@@ -55,6 +55,9 @@ python -S genesis_kernel.py --help
 
 ## Run the tests
 
+For the branch, commit, and pull request workflow, see [CONTRIBUTING.md](CONTRIBUTING.md).
+GitHub Actions runs the core and G-213 checks on pushes and pull requests into `main`.
+
 Start with the 11 core engine and archive tests:
 
 ```powershell
