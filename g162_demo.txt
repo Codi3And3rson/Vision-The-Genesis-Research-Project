@@ -1,0 +1,104 @@
+{
+  "phase": {
+    "population": 14,
+    "potential": 17,
+    "periods": 3,
+    "events": 48,
+    "certified_range": [
+      12,
+      52
+    ]
+  },
+  "controls": {
+    "trials": 108,
+    "events": 2124,
+    "returns": 0,
+    "roots": 36,
+    "continuation_steps": 4608
+  },
+  "groups": [
+    {
+      "k": 0,
+      "cuts": 2,
+      "cross": 0,
+      "initial": 48,
+      "daughter": 14,
+      "parent_inactive": 10,
+      "remainder_inactive": 0
+    },
+    {
+      "k": 0,
+      "cuts": 3,
+      "cross": 0,
+      "initial": 48,
+      "daughter": 14,
+      "parent_inactive": 10,
+      "remainder_inactive": 0
+    },
+    {
+      "k": 0,
+      "cuts": 4,
+      "cross": 0,
+      "initial": 48,
+      "daughter": 14,
+      "parent_inactive": 8,
+      "remainder_inactive": 0
+    },
+    {
+      "k": 1,
+      "cuts": 2,
+      "cross": 0,
+      "initial": 56,
+      "daughter": 14,
+      "parent_inactive": 8,
+      "remainder_inactive": 0
+    },
+    {
+      "k": 1,
+      "cuts": 2,
+      "cross": 1,
+      "initial": 56,
+      "daughter": 14,
+      "parent_inactive": 10,
+      "remainder_inactive": 0
+    },
+    {
+      "k": 1,
+      "cuts": 3,
+      "cross": 0,
+      "initial": 56,
+      "daughter": 14,
+      "parent_inactive": 10,
+      "remainder_inactive": 0
+    },
+    {
+      "k": 1,
+      "cuts": 3,
+      "cross": 1,
+      "initial": 56,
+      "daughter": 14,
+      "parent_inactive": 10,
+      "remainder_inactive": 0
+    },
+    {
+      "k": 1,
+      "cuts": 4,
+      "cross": 0,
+      "initial": 56,
+      "daughter": 14,
+      "parent_inactive": 10,
+      "remainder_inactive": 0
+    },
+    {
+      "k": 1,
+      "cuts": 4,
+      "cross": 1,
+      "initial": 56,
+      "daughter": 14,
+      "parent_inactive": 10,
+      "remainder_inactive": 0
+    }
+  ],
+  "neighborhood_examples_replayed": 18,
+  "returning_constructor": false
+}

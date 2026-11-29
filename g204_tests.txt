@@ -1,0 +1,14 @@
+....../tmp/g204/g201_research.py:5: ResourceWarning: unclosed file <_io.TextIOWrapper name='g203_shared.json' mode='w' encoding='utf-8'>
+  open(fn,'w').write(json.dumps(z,separators=(',',':'))+'\n')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...../tmp/g204/g201_research.py:5: ResourceWarning: unclosed file <_io.TextIOWrapper name='g203_audit.json' mode='w' encoding='utf-8'>
+  open(fn,'w').write(json.dumps(z,separators=(',',':'))+'\n')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+shared [(220, 23, 4, 4, 11)]
+Counter({'growth_steps': 3630, 'reverse_steps': 3630, 'variant_steps': 3458, 'normalized_steps': 2045, 'edge_steps': 2039, 'snapshots': 434, 'branch_steps': 123, 'side_steps': 103, 'capacity_steps': 85, 'variants': 72, 'growth_histories': 40, 'normalized': 36, 'edges': 28, 'branches': 8, 'side_certs': 4, 'capacity_witnesses': 3})
+packing 29 343 172 16
+.
+----------------------------------------------------------------------
+Ran 12 tests in 7.909s
+
+OK

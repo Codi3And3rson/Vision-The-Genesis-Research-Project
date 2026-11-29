@@ -1,0 +1,5 @@
+mode,bit,output,native_born,principal_output,clean,occupied_auxiliaries,native_rewrites,initial_agent_count,final_peer,runtime_host_operations
+clean,G,gamma,True,True,True,0,3,7,"[10, 0]",0
+clean,D,delta,True,True,True,0,3,7,"[8, 0]",0
+identity,G,gamma,True,True,True,0,4,7,"[10, 0]",0
+identity,D,delta,True,True,False,2,7,7,"[8, 0]",0

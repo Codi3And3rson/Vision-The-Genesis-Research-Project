@@ -1,0 +1,5 @@
+architecture,message_symbol_values,native_born_carrier_reaches_receiver,host_creates_message_after_initialization,host_contacts_gate_after_initialization,finite_prebuilt_capacity,native_autonomous_new_information
+G-045 native pointer plus host packet,G/D,yes for internal gate reactions,yes,yes,yes,not shown
+G-047 fixed name external adapter,G/D,yes for internal gate reactions,yes,yes via adapter,yes,not shown
+G-048 pre-encoded parallel closed net,G/D,yes,no,no,yes,not shown
+G-048 single-trigger serial relay,initial G/D; subsequent D repeats,yes,no,no,yes,not shown

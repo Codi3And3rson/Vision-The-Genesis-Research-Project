@@ -1,0 +1,9 @@
+G-204: motif interface extraction and causal module functionality
+source trunks 29 occurrences 58 motifs 18
+active motif codes 8
+passive contexts 174 passive steps 348 projection checks 522
+active contexts {'extinct': 50, 'round_cap': 8} steps 1218 original cap interactions 376
+copy trials 4 outputs 8 construction steps 5165 copy operation steps 38
+newborn agents 124
+audit {'passive_contexts': 174, 'active_steps': 1218, 'active_contexts': 58, 'same_motif_comparisons': 40, 'passive_steps': 348, 'source_steps': 348, 'reverse_steps': 348, 'rounds': 156, 'construction_steps': 5165, 'reverse_copy_operation_steps': 38, 'copy_operation_steps': 38, 'replication_trials': 4, 'motifs': 18, 'motifs_with_distinct_outer_alias_patterns': 3, 'boundary_pairing_instances': 0, 'boundary_pairs': 0}
+No autonomous reproductive closure demonstrated.

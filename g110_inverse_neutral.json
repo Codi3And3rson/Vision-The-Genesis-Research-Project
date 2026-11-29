@@ -1,0 +1,1 @@
+{"status":"acyclic","mode":"neutral","stats":{"roots":267,"states":329,"normal_forms":10,"candidates":436,"path_conserved":320,"new_frozen":0,"free_principal_increase":40,"retained":320,"blocked_active":20,"other_excluded":115,"growth_excluded":1,"removed":329,"longest":4},"hist":[[0,0,1,172],[1,2,-1,116],[2,4,-3,32]],"examples":{}}

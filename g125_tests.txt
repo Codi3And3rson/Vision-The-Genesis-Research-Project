@@ -1,0 +1,17 @@
+test_coverage (test_g125.G125.test_coverage) ... ok
+test_finite (test_g125.G125.test_finite) ... ok
+test_finite_controls (test_g125.G125.test_finite_controls) ... ok
+test_gateway (test_g125.G125.test_gateway) ... ok
+test_independent_query_sample (test_g125.G125.test_independent_query_sample) ... ok
+test_kernel (test_g125.G125.test_kernel) ... ok
+test_larger (test_g125.G125.test_larger) ... ok
+test_local (test_g125.G125.test_local) ... ok
+test_models (test_g125.G125.test_models) ... ok
+test_transport_cycle (test_g123.G123.test_transport_cycle) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 13.112s
+
+OK

@@ -1,0 +1,61 @@
+{
+  "candidate_auxiliary_endpoints": [
+    [
+      9,
+      1
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      13,
+      2
+    ],
+    [
+      14,
+      2
+    ],
+    [
+      15,
+      2
+    ],
+    [
+      17,
+      2
+    ]
+  ],
+  "counts": {
+    "four_changed": 1,
+    "four_changed_unique": 1,
+    "four_mutable": 60,
+    "four_unique": 2,
+    "invalid": 82,
+    "tested": 168,
+    "valid": 86
+  },
+  "scope": "Two initially dormant original-gate auxiliary relay wires; 168 label-specific legal placements; same G-037 packet.",
+  "witnesses": [
+    {
+      "mutable_count": 2,
+      "relay": [
+        [
+          "primary",
+          1,
+          14,
+          2
+        ],
+        [
+          "alternate",
+          2,
+          17,
+          2
+        ]
+      ]
+    }
+  ]
+}

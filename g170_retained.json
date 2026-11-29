@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "K": 1,
+      "q": [
+        2,
+        2,
+        5
+      ],
+      "events": 49,
+      "waves": 3,
+      "blocked": 13,
+      "path_terms": 469,
+      "potential_terms": 180,
+      "cap": 300000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 68,
+        "nodes": 85,
+        "square_branch": 52,
+        "motif_pruned": 22,
+        "defect_pruned": 11
+      },
+      "witness": null,
+      "label": "active:18"
+    },
+    {
+      "K": 2,
+      "q": [
+        4,
+        3,
+        6
+      ],
+      "events": 58,
+      "waves": 4,
+      "blocked": 15,
+      "path_terms": 538,
+      "potential_terms": 194,
+      "cap": 300000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 7174,
+        "nodes": 8386,
+        "square_branch": 5731,
+        "motif_pruned": 2059,
+        "defect_pruned": 595,
+        "memo": 138,
+        "event_branch": 1
+      },
+      "witness": null,
+      "label": "active:18"
+    },
+    {
+      "K": 3,
+      "q": [
+        6,
+        4,
+        7
+      ],
+      "events": 68,
+      "waves": 6,
+      "blocked": 36,
+      "path_terms": 640,
+      "potential_terms": 233,
+      "cap": 300000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 126838,
+        "nodes": 142627,
+        "square_branch": 107331,
+        "motif_pruned": 15987,
+        "defect_pruned": 16808,
+        "memo": 7708,
+        "ledger_endpoints": 410,
+        "topology_checked": 410,
+        "event_branch": 2091,
+        "retained_rejected": 1167
+      },
+      "witness": null,
+      "label": "active:18"
+    },
+    {
+      "K": 4,
+      "q": [
+        8,
+        5,
+        8
+      ],
+      "events": 79,
+      "waves": 8,
+      "blocked": 48,
+      "path_terms": 742,
+      "potential_terms": 267,
+      "cap": 300000,
+      "complete": false,
+      "stats": {
+        "oracle_calls": 270462,
+        "nodes": 300000,
+        "square_branch": 198727,
+        "motif_pruned": 26272,
+        "event_branch": 26339,
+        "defect_pruned": 45765,
+        "memo": 91871,
+        "retained_rejected": 8295,
+        "ledger_endpoints": 2897,
+        "topology_checked": 2861,
+        "actual_motif_rejected": 36,
+        "cap": 1
+      },
+      "witness": null,
+      "label": "active:18"
+    }
+  ]
+}

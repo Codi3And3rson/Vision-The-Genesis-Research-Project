@@ -1,0 +1,9 @@
+receiver_variant,word,symbol,initial_readout,terminal_peer_port,terminal_peer_native_born,native_rewrites,counterfactual_rewrites,native_observation_equals_counterfactual,native_host_disconnects,counterfactual_host_disconnects
+A,GG,delta,gamma,0,True,12,8,True,0,2
+A,GD,gamma,gamma,2,False,4,4,True,0,2
+A,DG,gamma,gamma,2,False,14,14,True,0,2
+A,DD,gamma,gamma,2,False,8,8,True,0,2
+B,GG,delta,gamma,0,True,14,9,True,0,2
+B,GD,gamma,gamma,2,False,4,4,True,0,2
+B,DG,gamma,gamma,2,False,14,14,True,0,2
+B,DD,gamma,gamma,2,False,8,8,True,0,2

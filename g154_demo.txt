@@ -1,0 +1,45 @@
+{
+  "reflected_retirement": {
+    "native_steps": 102,
+    "peak": 48,
+    "remaining": 0
+  },
+  "binary_renewal": {
+    "cycles": 255,
+    "native_steps": 1020,
+    "peak": 516,
+    "final": 4
+  },
+  "six_stage_cascades": [
+    {
+      "stages": 6,
+      "steps": 717,
+      "peak": 402,
+      "bound": 724,
+      "resource_ceiling": 128,
+      "retiring_agents": 0,
+      "remaining_agents": 50,
+      "complete": 653
+    },
+    {
+      "stages": 6,
+      "steps": 737,
+      "peak": 418,
+      "bound": 754,
+      "resource_ceiling": 112,
+      "retiring_agents": 0,
+      "remaining_agents": 66,
+      "complete": 673
+    },
+    {
+      "stages": 6,
+      "steps": 678,
+      "peak": 404,
+      "bound": 770,
+      "resource_ceiling": 80,
+      "retiring_agents": 0,
+      "remaining_agents": 52,
+      "complete": 614
+    }
+  ]
+}

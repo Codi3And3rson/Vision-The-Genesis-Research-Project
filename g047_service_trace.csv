@@ -1,0 +1,9 @@
+stage,symbol,client_address,environment_contact_gate_id,register_id,readout,native_rewrites,native_births,root_peer_after_agent,environment_ready_port_agent
+1,G,genesis://binary-inlet/one,2,27,G,3,0,3,3
+2,D,genesis://binary-inlet/one,3,28,D,3,4,4,4
+3,G,genesis://binary-inlet/one,4,29,G,3,0,5,5
+4,G,genesis://binary-inlet/one,5,30,G,3,0,6,6
+5,D,genesis://binary-inlet/one,6,31,D,3,4,7,7
+6,D,genesis://binary-inlet/one,7,32,D,3,4,8,8
+7,G,genesis://binary-inlet/one,8,33,G,3,0,9,9
+8,D,genesis://binary-inlet/one,9,34,D,3,4,10,10

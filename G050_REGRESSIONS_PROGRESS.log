@@ -1,0 +1,11 @@
+START early 20 modules
+DONE early pass True count 330 seconds 34.93
+START middle 6 modules
+DONE middle pass True count 143 seconds 17.54
+START recent_A 6 modules
+DONE recent_A pass True count 145 seconds 10.04
+START recent_B 6 modules
+DONE recent_B pass True count 172 seconds 2.21
+START recent_C 12 modules
+DONE recent_C pass True count 576 seconds 50.49
+ALL PASSED 1366 5 groups

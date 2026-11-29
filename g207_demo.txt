@@ -1,0 +1,8 @@
+G-207: Exact Same-Interface Restoration and Reuse
+template     contexts   runs   restored before second   reuse
+raw              1504   6016                        0       0
+normalized       1504   6016                        0       0
+separate loop control: selected-use successes 4 causally ready successes 0
+audited certificate events 42280
+No sampled motif restored its exact interface in this screen.
+The known loop control renews its core under selected schedules; readiness is not protected.

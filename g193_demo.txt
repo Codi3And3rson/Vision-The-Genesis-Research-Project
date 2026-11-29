@@ -1,0 +1,97 @@
+{
+  "parents": 13,
+  "bank_sizes": [
+    1987,
+    1987
+  ],
+  "controls": 4,
+  "methods": {
+    "population": {
+      "tiers": 19,
+      "tier_status": {
+        "capped": 12,
+        "restricted_negative": 7
+      },
+      "final_status": {
+        "capped": 8,
+        "restricted_negative": 5
+      },
+      "states": 2204,
+      "stats": {
+        "expanded": 2204,
+        "native_trials": 8858,
+        "omitted": 2504,
+        "split_checks": 565,
+        "branch_queries": 324,
+        "branch_trials": 13321,
+        "branch_prune": 6283,
+        "split_prune": 1146,
+        "contractions": 536,
+        "erasure_steps": 810,
+        "trunk_prune": 1247,
+        "branch_omitted": 246,
+        "branch_capped": 11
+      }
+    },
+    "ledger": {
+      "tiers": 19,
+      "tier_status": {
+        "capped": 9,
+        "restricted_negative": 10
+      },
+      "final_status": {
+        "capped": 7,
+        "restricted_negative": 6
+      },
+      "states": 2063,
+      "stats": {
+        "expanded": 2063,
+        "native_trials": 8367,
+        "omitted": 1738,
+        "trunk_prune": 1872,
+        "split_checks": 474,
+        "split_prune": 1508,
+        "contractions": 450,
+        "erasure_steps": 628,
+        "branch_queries": 100,
+        "branch_trials": 672,
+        "branch_prune": 533
+      }
+    },
+    "inventory": {
+      "tiers": 19,
+      "tier_status": {
+        "capped": 9,
+        "restricted_negative": 10
+      },
+      "final_status": {
+        "capped": 7,
+        "restricted_negative": 6
+      },
+      "states": 2007,
+      "stats": {
+        "expanded": 2007,
+        "native_trials": 8189,
+        "omitted": 1738,
+        "trunk_prune": 1802,
+        "split_checks": 474,
+        "split_prune": 1868,
+        "contractions": 450,
+        "erasure_steps": 628,
+        "branch_queries": 4,
+        "branch_trials": 30,
+        "branch_prune": 24
+      }
+    }
+  },
+  "audit": {
+    "forward_reverse_comparisons": 11558,
+    "inventory_stronger": 1671,
+    "ledger_stronger": 11026,
+    "repair_steps": 4832,
+    "repair_certificates": 1824,
+    "control_steps": 96,
+    "control_certificates": 12,
+    "matched_searches": 57
+  }
+}

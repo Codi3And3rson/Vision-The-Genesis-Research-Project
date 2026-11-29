@@ -1,0 +1,10 @@
+G-206: A Second Native Input Without External Rewiring
+second-input placements 524 main runs 10480
+input    placements  sequential contacts  output responses
+epsilon         524                  328               108
+gamma           524                  328               106
+delta           524                  328               106
+blocked-first gate releases 0
+audited certificate events 55816
+All main runs reached normal form; labelled endpoints agreed across four policies.
+Finite processing at another boundary demonstrated; same-port reuse and renewal unproven.

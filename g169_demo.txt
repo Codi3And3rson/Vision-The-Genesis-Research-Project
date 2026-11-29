@@ -1,0 +1,31 @@
+{
+  "cases": 12,
+  "closed_negative": 12,
+  "inherited_zero_defect_exclusions": 6,
+  "causal_events": 606,
+  "rounds": 41,
+  "blocked_pair_incidences": 259,
+  "covers": 51468,
+  "cover_stats": {
+    "nodes": 234001,
+    "size_pruned": 15349,
+    "memo": 14271
+  },
+  "extension_stats": {
+    "nodes": 172526,
+    "motif_pruned": 140941,
+    "memo": 164260,
+    "replayed": 5,
+    "defect_rejected": 5,
+    "observed_defect_1": 1,
+    "observed_defect_0": 4
+  },
+  "dependency_audit": {
+    "roots": 31,
+    "native_trials": 18662,
+    "ideals": 4154,
+    "cover_audits": 93
+  },
+  "positive_witnesses": 5,
+  "exact_reproduction": false
+}

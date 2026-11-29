@@ -1,0 +1,14 @@
+test_classification (test_g106.G106.test_classification) ... ok
+test_closures (test_g106.G106.test_closures) ... ok
+test_dual (test_g106.G106.test_dual) ... ok
+test_g086 (test_g106.G106.test_g086) ... ok
+test_g093 (test_g106.G106.test_g093) ... ok
+test_generation (test_g106.G106.test_generation) ... ok
+test_kernel (test_g106.G106.test_kernel) ... ok
+test_local (test_g106.G106.test_local) ... ok
+test_witnesses (test_g106.G106.test_witnesses) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 20.914s
+
+OK

@@ -1,0 +1,180 @@
+{
+  "stats": {
+    "exhaustive_M2": {
+      "skeletons": 1728,
+      "contradiction_cross": 1456,
+      "iterations": 1760,
+      "strand_steps": 4992,
+      "contradiction_principal": 272
+    },
+    "M3_1_1": {
+      "skeletons": 16000,
+      "contradiction_cross": 8669,
+      "iterations": 16028,
+      "strand_steps": 67103,
+      "contradiction_principal": 7331
+    },
+    "M3_3_1": {
+      "skeletons": 8000,
+      "contradiction_cross": 4986,
+      "iterations": 8000,
+      "strand_steps": 28148,
+      "contradiction_principal": 3014
+    },
+    "M3_1_3": {
+      "skeletons": 8000,
+      "contradiction_principal": 2984,
+      "iterations": 8000,
+      "strand_steps": 28256,
+      "contradiction_cross": 5016
+    },
+    "M4_2_2": {
+      "skeletons": 12000,
+      "contradiction_cross": 4809,
+      "iterations": 12021,
+      "strand_steps": 57321,
+      "contradiction_principal": 7191
+    },
+    "M4_4_2": {
+      "skeletons": 6000,
+      "contradiction_cross": 2797,
+      "iterations": 6004,
+      "strand_steps": 24897,
+      "contradiction_principal": 3203
+    },
+    "M4_2_4": {
+      "skeletons": 6000,
+      "contradiction_cross": 2833,
+      "iterations": 6002,
+      "strand_steps": 24950,
+      "contradiction_principal": 3167
+    },
+    "M5_3_3": {
+      "skeletons": 6000,
+      "contradiction_cross": 1739,
+      "iterations": 6000,
+      "strand_steps": 31642,
+      "contradiction_principal": 4261
+    },
+    "M6_4_4": {
+      "skeletons": 6000,
+      "contradiction_principal": 4672,
+      "iterations": 6000,
+      "strand_steps": 34971,
+      "contradiction_cross": 1328
+    }
+  },
+  "examples": {
+    "contradiction_cross": {
+      "spec": {
+        "order": "MMD",
+        "assign": {
+          "gamma": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "delta": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "out": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "group": "exhaustive_M2"
+      },
+      "result": {
+        "status": "contradiction_cross",
+        "iteration": 0,
+        "stats": {
+          "iterations": 1,
+          "strand_steps": 3
+        }
+      }
+    },
+    "contradiction_principal": {
+      "spec": {
+        "order": "MMD",
+        "assign": {
+          "gamma": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "delta": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "out": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "group": "exhaustive_M2"
+      },
+      "result": {
+        "status": "contradiction_principal",
+        "iteration": 1,
+        "event": 2,
+        "stats": {
+          "iterations": 2,
+          "strand_steps": 5
+        }
+      }
+    }
+  },
+  "witnesses": [],
+  "partial": []
+}

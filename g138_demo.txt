@@ -1,0 +1,66 @@
+{
+  "assembly_population": [
+    26,
+    28,
+    26,
+    28,
+    26,
+    28,
+    26,
+    28,
+    26,
+    24
+  ],
+  "surviving_newborns": [
+    4,
+    6
+  ],
+  "total_births": 16,
+  "product_maximum": 104,
+  "peak_attainment_steps": 76,
+  "conservative_root_upper_bound": 114,
+  "random_steps": 4096,
+  "random_peak": 70,
+  "selector_branches": [
+    [
+      72,
+      "delta",
+      128
+    ],
+    [
+      72,
+      "gamma",
+      132
+    ],
+    [
+      264,
+      "delta",
+      128
+    ],
+    [
+      264,
+      "gamma",
+      112
+    ],
+    [
+      278,
+      "delta",
+      128
+    ],
+    [
+      278,
+      "gamma",
+      126
+    ],
+    [
+      371,
+      "delta",
+      128
+    ],
+    [
+      371,
+      "gamma",
+      132
+    ]
+  ]
+}

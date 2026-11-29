@@ -1,0 +1,3884 @@
+{
+  "format": "genesis-g018-events-1",
+  "initial_conditions": "postquiescent random_net with G-018 generator",
+  "physics": "genesis-ic-0.1",
+  "protocol": "6 delta pulses, nearest gamma, fixed two-port receiver, min scheduler",
+  "worlds": {
+    "10097": {
+      "entries": [
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 16,
+            "round": 1,
+            "source": 11,
+            "state_hash": "ec38ec85a957368f6a9bef6a85403cd8d37e309744ebf489c94be7d44e7a0170",
+            "symbol": "delta"
+          },
+          "event_hash": "cc9a385926a359c33af37b74930cac88faa8bace659a43b557a9d1319ea6f793",
+          "previous_hash": "cd974545f57550765472b717d2917290f137d4d3699c16d10f9b9bcc21c9a8ba"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              11,
+              16
+            ],
+            "round": 1,
+            "rule": "gamma-delta",
+            "state_hash": "496199aec532f086f003cc5a1893b467336101d080a5f6be6e3780808ac5dc96"
+          },
+          "event_hash": "e2e5ef6aba1f2f6687dfd6580d7ba962ff7f6fc3698709bcdc9c5dfd1abd362c",
+          "previous_hash": "cc9a385926a359c33af37b74930cac88faa8bace659a43b557a9d1319ea6f793"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              6,
+              17
+            ],
+            "round": 1,
+            "rule": "delta-delta",
+            "state_hash": "34e6ad9220e1ed626d87c11f354bc709a4b697649c2660b102186a889ff4a369"
+          },
+          "event_hash": "2a49c410b630fbe4ccdb7fdf5bfb781637068d090d3559fbd5aa30078b7360d5",
+          "previous_hash": "e2e5ef6aba1f2f6687dfd6580d7ba962ff7f6fc3698709bcdc9c5dfd1abd362c"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 21,
+            "round": 2,
+            "source": 19,
+            "state_hash": "6cc5abb0a09a8ec9ee8318e24a7d52a2e57429855e038236b0dd938948b6bc5f",
+            "symbol": "delta"
+          },
+          "event_hash": "29123c2c4a425ae9e88cf9386b515661c850721b8a0d48e9ce1a78581873da3a",
+          "previous_hash": "2a49c410b630fbe4ccdb7fdf5bfb781637068d090d3559fbd5aa30078b7360d5"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              19,
+              21
+            ],
+            "round": 2,
+            "rule": "gamma-delta",
+            "state_hash": "51a93b2020f742939703d0a9901766b3ff32568edd0a13ad5a7af371c006354f"
+          },
+          "event_hash": "f0a0181fba51d9db5d61faf5f5b930c081ca5ebd66fbd8259d013984ae1b1705",
+          "previous_hash": "29123c2c4a425ae9e88cf9386b515661c850721b8a0d48e9ce1a78581873da3a"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 26,
+            "round": 3,
+            "source": 20,
+            "state_hash": "7070fd02ed850c0187b6ff8f6901b701e83eb7a76aefcaec325b50894672deeb",
+            "symbol": "delta"
+          },
+          "event_hash": "4be54c9226494a77bc487c68cc39b152dc801fe7e015d304e15d04636be38d61",
+          "previous_hash": "f0a0181fba51d9db5d61faf5f5b930c081ca5ebd66fbd8259d013984ae1b1705"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              20,
+              26
+            ],
+            "round": 3,
+            "rule": "gamma-delta",
+            "state_hash": "fd1e5a51be6cafaa254924f0364e77f2c3082df9e390c370418534a34a7e575f"
+          },
+          "event_hash": "a2d8bcd4d86aba6e17d98a231dddb74f55b56d66c7d983994228965dee6a98f4",
+          "previous_hash": "4be54c9226494a77bc487c68cc39b152dc801fe7e015d304e15d04636be38d61"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              10,
+              27
+            ],
+            "round": 3,
+            "rule": "delta-delta",
+            "state_hash": "8893a568f24e4fc7f5ad0f03a5e85b6b801808c39afbe487d4252f87ce208511"
+          },
+          "event_hash": "92063d6d09ff27598108c62ae7da867af847448461f01a7f67e62771e2607dc8",
+          "previous_hash": "a2d8bcd4d86aba6e17d98a231dddb74f55b56d66c7d983994228965dee6a98f4"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 31,
+            "round": 4,
+            "source": 30,
+            "state_hash": "20d99dcfad4dcc2b4bd669198f5015e328b64c7ffe8617224d6a5ea1d32070fc",
+            "symbol": "delta"
+          },
+          "event_hash": "921d62efe48ef0cdb45bdc11562c464e8f9e85c926a752cffc245a630fb57e13",
+          "previous_hash": "92063d6d09ff27598108c62ae7da867af847448461f01a7f67e62771e2607dc8"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              30,
+              31
+            ],
+            "round": 4,
+            "rule": "gamma-delta",
+            "state_hash": "651506e044db1da6173ced4e245d0af4a342d86f9d7bbf48924040803fa6e6a1"
+          },
+          "event_hash": "dd87ccd4084abd3e28b6b0ed1c727260db5dc256b6ae1d39639594081e6f11e2",
+          "previous_hash": "921d62efe48ef0cdb45bdc11562c464e8f9e85c926a752cffc245a630fb57e13"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 36,
+            "round": 5,
+            "source": 24,
+            "state_hash": "7e217401f564fec0d0cb07a68df93a186c92c83690bb3c1146c091cce57778ac",
+            "symbol": "delta"
+          },
+          "event_hash": "6141ec77a4e10a2da47bb2b722fa134710ceed97fa2084e55da3dd1cb130cdaf",
+          "previous_hash": "dd87ccd4084abd3e28b6b0ed1c727260db5dc256b6ae1d39639594081e6f11e2"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              24,
+              36
+            ],
+            "round": 5,
+            "rule": "gamma-delta",
+            "state_hash": "bf346cae61d0f611f59c13d09c7061d10c0139044f77c59bcea08f204d6d4557"
+          },
+          "event_hash": "9ca1f36407d36987faf6bfef08e82849e70cf22999ae558f99835b6f863335af",
+          "previous_hash": "6141ec77a4e10a2da47bb2b722fa134710ceed97fa2084e55da3dd1cb130cdaf"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 41,
+            "round": 6,
+            "source": 25,
+            "state_hash": "b9e1032fd25a3deccd4d2c73aad9bc57d89830dbd9dc9b7822e9617a89d09c71",
+            "symbol": "delta"
+          },
+          "event_hash": "3af8487f0202ba19931044e26154ee5fb2d2a066cd940051179f7452c169e539",
+          "previous_hash": "9ca1f36407d36987faf6bfef08e82849e70cf22999ae558f99835b6f863335af"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              25,
+              41
+            ],
+            "round": 6,
+            "rule": "gamma-delta",
+            "state_hash": "992938f1ea00450d3ace14d1213d320ceaa3acb7922259942ac6c1814e351aee"
+          },
+          "event_hash": "c0496977a13bae1fdebc7b16f321aa91a671661898947078266f68c0bf87b27f",
+          "previous_hash": "3af8487f0202ba19931044e26154ee5fb2d2a066cd940051179f7452c169e539"
+        }
+      ],
+      "event_chain_tip": "c0496977a13bae1fdebc7b16f321aa91a671661898947078266f68c0bf87b27f",
+      "final_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "delta"
+          ],
+          [
+            5,
+            "delta"
+          ],
+          [
+            12,
+            "delta"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "epsilon"
+          ],
+          [
+            15,
+            "epsilon"
+          ],
+          [
+            18,
+            "delta"
+          ],
+          [
+            22,
+            "delta"
+          ],
+          [
+            23,
+            "delta"
+          ],
+          [
+            28,
+            "delta"
+          ],
+          [
+            29,
+            "gamma"
+          ],
+          [
+            32,
+            "delta"
+          ],
+          [
+            33,
+            "delta"
+          ],
+          [
+            34,
+            "gamma"
+          ],
+          [
+            35,
+            "gamma"
+          ],
+          [
+            37,
+            "delta"
+          ],
+          [
+            38,
+            "delta"
+          ],
+          [
+            39,
+            "gamma"
+          ],
+          [
+            40,
+            "gamma"
+          ],
+          [
+            42,
+            "delta"
+          ],
+          [
+            43,
+            "delta"
+          ],
+          [
+            44,
+            "gamma"
+          ],
+          [
+            45,
+            "gamma"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 240,
+        "next_id": 46,
+        "tick": 10,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              32,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              12,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              18,
+              0
+            ]
+          ],
+          [
+            [
+              18,
+              1
+            ],
+            [
+              23,
+              0
+            ]
+          ],
+          [
+            [
+              18,
+              2
+            ],
+            [
+              28,
+              0
+            ]
+          ],
+          [
+            [
+              22,
+              1
+            ],
+            [
+              37,
+              0
+            ]
+          ],
+          [
+            [
+              22,
+              2
+            ],
+            [
+              42,
+              0
+            ]
+          ],
+          [
+            [
+              23,
+              1
+            ],
+            [
+              38,
+              0
+            ]
+          ],
+          [
+            [
+              23,
+              2
+            ],
+            [
+              43,
+              0
+            ]
+          ],
+          [
+            [
+              28,
+              1
+            ],
+            [
+              29,
+              2
+            ]
+          ],
+          [
+            [
+              28,
+              2
+            ],
+            [
+              33,
+              0
+            ]
+          ],
+          [
+            [
+              32,
+              1
+            ],
+            [
+              34,
+              1
+            ]
+          ],
+          [
+            [
+              32,
+              2
+            ],
+            [
+              35,
+              1
+            ]
+          ],
+          [
+            [
+              33,
+              1
+            ],
+            [
+              34,
+              2
+            ]
+          ],
+          [
+            [
+              33,
+              2
+            ],
+            [
+              35,
+              2
+            ]
+          ],
+          [
+            [
+              37,
+              1
+            ],
+            [
+              39,
+              1
+            ]
+          ],
+          [
+            [
+              37,
+              2
+            ],
+            [
+              40,
+              1
+            ]
+          ],
+          [
+            [
+              38,
+              1
+            ],
+            [
+              39,
+              2
+            ]
+          ],
+          [
+            [
+              38,
+              2
+            ],
+            [
+              40,
+              2
+            ]
+          ],
+          [
+            [
+              42,
+              1
+            ],
+            [
+              44,
+              1
+            ]
+          ],
+          [
+            [
+              42,
+              2
+            ],
+            [
+              45,
+              1
+            ]
+          ],
+          [
+            [
+              43,
+              1
+            ],
+            [
+              44,
+              2
+            ]
+          ],
+          [
+            [
+              43,
+              2
+            ],
+            [
+              45,
+              2
+            ]
+          ]
+        ]
+      },
+      "final_state_hash": "992938f1ea00450d3ace14d1213d320ceaa3acb7922259942ac6c1814e351aee",
+      "index": 10097,
+      "initial_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "delta"
+          ],
+          [
+            5,
+            "delta"
+          ],
+          [
+            6,
+            "delta"
+          ],
+          [
+            10,
+            "delta"
+          ],
+          [
+            11,
+            "gamma"
+          ],
+          [
+            12,
+            "delta"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "epsilon"
+          ],
+          [
+            15,
+            "epsilon"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 248,
+        "next_id": 16,
+        "tick": 2,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              10,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              12,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              13,
+              1
+            ]
+          ]
+        ]
+      },
+      "initial_state_hash": "cd974545f57550765472b717d2917290f137d4d3699c16d10f9b9bcc21c9a8ba",
+      "receiver": [
+        1,
+        1
+      ],
+      "rounds": [
+        {
+          "after": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 1,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "34e6ad9220e1ed626d87c11f354bc709a4b697649c2660b102186a889ff4a369",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 2,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "51a93b2020f742939703d0a9901766b3ff32568edd0a13ad5a7af371c006354f",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 3,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "8893a568f24e4fc7f5ad0f03a5e85b6b801808c39afbe487d4252f87ce208511",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 4,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "651506e044db1da6173ced4e245d0af4a342d86f9d7bbf48924040803fa6e6a1",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "receiver_changed": false,
+          "receiver_survives": true,
+          "round": 5,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "bf346cae61d0f611f59c13d09c7061d10c0139044f77c59bcea08f204d6d4557",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "receiver_changed": false,
+          "receiver_survives": true,
+          "round": 6,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "992938f1ea00450d3ace14d1213d320ceaa3acb7922259942ac6c1814e351aee",
+          "stop": "quiescent"
+        }
+      ],
+      "size": 13
+    },
+    "25985": {
+      "entries": [
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 10,
+            "round": 1,
+            "source": 2,
+            "state_hash": "2e29cb02bb6ba1222aa569e128bf460654764b1da08ef41bbd1ddd6ce12a2001",
+            "symbol": "delta"
+          },
+          "event_hash": "ddfe73126c57032ee845bd2121dc9876c3dd07849834f856e0818f631a9bb257",
+          "previous_hash": "21070e365b032be65ee769cb922a55fa9bcd80fa979b214ce4dbf2e57cbc5f51"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              2,
+              10
+            ],
+            "round": 1,
+            "rule": "gamma-delta",
+            "state_hash": "2be58ed9827cdc259d0caf4b3f8435285bee4377d44f16887865d9b7e6f5d793"
+          },
+          "event_hash": "8474c5f4624c2024ae12552ac172ce03c596af1606f4d40e67aa3871bffd29f8",
+          "previous_hash": "ddfe73126c57032ee845bd2121dc9876c3dd07849834f856e0818f631a9bb257"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              6,
+              12
+            ],
+            "round": 1,
+            "rule": "delta-delta",
+            "state_hash": "93904242cf92796ace2e9055c4821a30ac9dcd19183216418c089fa83cd3f0d6"
+          },
+          "event_hash": "5db0cd9b05e6f2e4b4ca132d70d58f0cf7b7e76e2fd68a744cc7a324238edff2",
+          "previous_hash": "8474c5f4624c2024ae12552ac172ce03c596af1606f4d40e67aa3871bffd29f8"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 15,
+            "round": 2,
+            "source": 13,
+            "state_hash": "65b1e397fb340da89a049cd89ad6e1c2c389ee5bd7b7a83e1d0888ee02be875d",
+            "symbol": "delta"
+          },
+          "event_hash": "ef1eb901b554e92c2f78e224d9d35ed3b8d0a3ac72f66b66fca80672bb266253",
+          "previous_hash": "5db0cd9b05e6f2e4b4ca132d70d58f0cf7b7e76e2fd68a744cc7a324238edff2"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              13,
+              15
+            ],
+            "round": 2,
+            "rule": "gamma-delta",
+            "state_hash": "7b2b74cd519d3e6461eb8fb96b5cdac460b6cc86badcc0449fb0eb1c238ad4db"
+          },
+          "event_hash": "57c47eac858cf35606b6a2a43d339ca896e0feff3077d78729f59a02e1e4cc00",
+          "previous_hash": "ef1eb901b554e92c2f78e224d9d35ed3b8d0a3ac72f66b66fca80672bb266253"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 20,
+            "round": 3,
+            "source": 14,
+            "state_hash": "3326b89ad6d299fb54d0a3e4f31adb04a6d8ca13573a6c79c4e01aef9158c246",
+            "symbol": "delta"
+          },
+          "event_hash": "1f00476b7e1b36040e3e1f6d6298c3b9dadb3a39ca1868f60e7fecda03ea7a6a",
+          "previous_hash": "57c47eac858cf35606b6a2a43d339ca896e0feff3077d78729f59a02e1e4cc00"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              14,
+              20
+            ],
+            "round": 3,
+            "rule": "gamma-delta",
+            "state_hash": "2c29a7b42ff6497d4307ab413d505b07a60c6a27d4ad73261f082c2495794c81"
+          },
+          "event_hash": "56c0c08093bab35c4b60912ad65020a644785d718885728378b8a148d3116ce3",
+          "previous_hash": "1f00476b7e1b36040e3e1f6d6298c3b9dadb3a39ca1868f60e7fecda03ea7a6a"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              4,
+              22
+            ],
+            "round": 3,
+            "rule": "delta-delta",
+            "state_hash": "1aaeeeafd9a5f3aabcc7ed0ef9da61fd5ba9e8e614bcb935bb8262ade6773dc5"
+          },
+          "event_hash": "9deb80095d009e08634bb67cac0ec6591de3658eb851a3bd5ce8236bfabf046d",
+          "previous_hash": "56c0c08093bab35c4b60912ad65020a644785d718885728378b8a148d3116ce3"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 25,
+            "round": 4,
+            "source": 24,
+            "state_hash": "7597ca0c32f3d09209a5c03bef3c7e1c2aa2348004b4fe74e1cd018d18ec88ed",
+            "symbol": "delta"
+          },
+          "event_hash": "b71226f075fc9ee3e73d52c7f5dcc16037b57ef3aaa5c7d25022086319b33eb7",
+          "previous_hash": "9deb80095d009e08634bb67cac0ec6591de3658eb851a3bd5ce8236bfabf046d"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              24,
+              25
+            ],
+            "round": 4,
+            "rule": "gamma-delta",
+            "state_hash": "6b42845002aaaf2539b3bc637829a0d43c9fb59b4dc71ffbc3d9011931d06f4b"
+          },
+          "event_hash": "aa8788b4ce8515c077882927b5881baac86c92ebf37d5476d79f60685b705088",
+          "previous_hash": "b71226f075fc9ee3e73d52c7f5dcc16037b57ef3aaa5c7d25022086319b33eb7"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 30,
+            "round": 5,
+            "source": 18,
+            "state_hash": "6648c3c087f9fa0565646aaff3176b95c12a1c2730a8041c3d127beea406f253",
+            "symbol": "delta"
+          },
+          "event_hash": "13b77ab96ca0ea99c9eb983978dc033d319dbbefa58a4bc41d9b630eff370678",
+          "previous_hash": "aa8788b4ce8515c077882927b5881baac86c92ebf37d5476d79f60685b705088"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              18,
+              30
+            ],
+            "round": 5,
+            "rule": "gamma-delta",
+            "state_hash": "01bb8b91e84d5abd8ffcdf275d2375b726b47c2ce9171f60e91a76a20ac81850"
+          },
+          "event_hash": "4e287355ad0d8e40420f69db28bc9a18a718f46b3374e359fe6e53c73353c77f",
+          "previous_hash": "13b77ab96ca0ea99c9eb983978dc033d319dbbefa58a4bc41d9b630eff370678"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 35,
+            "round": 6,
+            "source": 19,
+            "state_hash": "d2d56ff6279d3ffe4e3858afc457d290af0c8b99f366a0f9927d7e069ae015af",
+            "symbol": "delta"
+          },
+          "event_hash": "7180f2da3f51ba621545bac292ce6ce8ab0e0253778dfab0e716cea0c06a026b",
+          "previous_hash": "4e287355ad0d8e40420f69db28bc9a18a718f46b3374e359fe6e53c73353c77f"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              19,
+              35
+            ],
+            "round": 6,
+            "rule": "gamma-delta",
+            "state_hash": "166482b46aecd88f9d6ddc9397555582a1e4af605064cba28be0f86001c42cb5"
+          },
+          "event_hash": "9a049954433e2a915a6707967c2225b54861f730d17e6c7ef122f56547cfe6b6",
+          "previous_hash": "7180f2da3f51ba621545bac292ce6ce8ab0e0253778dfab0e716cea0c06a026b"
+        }
+      ],
+      "event_chain_tip": "9a049954433e2a915a6707967c2225b54861f730d17e6c7ef122f56547cfe6b6",
+      "final_state": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            9,
+            "delta"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            16,
+            "delta"
+          ],
+          [
+            17,
+            "delta"
+          ],
+          [
+            21,
+            "delta"
+          ],
+          [
+            23,
+            "gamma"
+          ],
+          [
+            26,
+            "delta"
+          ],
+          [
+            27,
+            "delta"
+          ],
+          [
+            28,
+            "gamma"
+          ],
+          [
+            29,
+            "gamma"
+          ],
+          [
+            31,
+            "delta"
+          ],
+          [
+            32,
+            "delta"
+          ],
+          [
+            33,
+            "gamma"
+          ],
+          [
+            34,
+            "gamma"
+          ],
+          [
+            36,
+            "delta"
+          ],
+          [
+            37,
+            "delta"
+          ],
+          [
+            38,
+            "gamma"
+          ],
+          [
+            39,
+            "gamma"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 240,
+        "next_id": 40,
+        "tick": 10,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              17,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              27,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              16,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          [
+            [
+              16,
+              1
+            ],
+            [
+              31,
+              0
+            ]
+          ],
+          [
+            [
+              16,
+              2
+            ],
+            [
+              36,
+              0
+            ]
+          ],
+          [
+            [
+              17,
+              1
+            ],
+            [
+              32,
+              0
+            ]
+          ],
+          [
+            [
+              17,
+              2
+            ],
+            [
+              37,
+              0
+            ]
+          ],
+          [
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              1
+            ]
+          ],
+          [
+            [
+              21,
+              2
+            ],
+            [
+              26,
+              0
+            ]
+          ],
+          [
+            [
+              26,
+              1
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          [
+            [
+              26,
+              2
+            ],
+            [
+              29,
+              1
+            ]
+          ],
+          [
+            [
+              27,
+              1
+            ],
+            [
+              28,
+              2
+            ]
+          ],
+          [
+            [
+              27,
+              2
+            ],
+            [
+              29,
+              2
+            ]
+          ],
+          [
+            [
+              31,
+              1
+            ],
+            [
+              33,
+              1
+            ]
+          ],
+          [
+            [
+              31,
+              2
+            ],
+            [
+              34,
+              1
+            ]
+          ],
+          [
+            [
+              32,
+              1
+            ],
+            [
+              33,
+              2
+            ]
+          ],
+          [
+            [
+              32,
+              2
+            ],
+            [
+              34,
+              2
+            ]
+          ],
+          [
+            [
+              36,
+              1
+            ],
+            [
+              38,
+              1
+            ]
+          ],
+          [
+            [
+              36,
+              2
+            ],
+            [
+              39,
+              1
+            ]
+          ],
+          [
+            [
+              37,
+              1
+            ],
+            [
+              38,
+              2
+            ]
+          ],
+          [
+            [
+              37,
+              2
+            ],
+            [
+              39,
+              2
+            ]
+          ]
+        ]
+      },
+      "final_state_hash": "166482b46aecd88f9d6ddc9397555582a1e4af605064cba28be0f86001c42cb5",
+      "index": 25985,
+      "initial_state": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            4,
+            "delta"
+          ],
+          [
+            6,
+            "delta"
+          ],
+          [
+            9,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 248,
+        "next_id": 10,
+        "tick": 2,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              1
+            ]
+          ]
+        ]
+      },
+      "initial_state_hash": "21070e365b032be65ee769cb922a55fa9bcd80fa979b214ce4dbf2e57cbc5f51",
+      "receiver": [
+        1,
+        1
+      ],
+      "rounds": [
+        {
+          "after": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 1,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "93904242cf92796ace2e9055c4821a30ac9dcd19183216418c089fa83cd3f0d6",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 2,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "7b2b74cd519d3e6461eb8fb96b5cdac460b6cc86badcc0449fb0eb1c238ad4db",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 3,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "1aaeeeafd9a5f3aabcc7ed0ef9da61fd5ba9e8e614bcb935bb8262ade6773dc5",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 4,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "6b42845002aaaf2539b3bc637829a0d43c9fb59b4dc71ffbc3d9011931d06f4b",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "receiver_changed": false,
+          "receiver_survives": true,
+          "round": 5,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "01bb8b91e84d5abd8ffcdf275d2375b726b47c2ce9171f60e91a76a20ac81850",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "receiver_changed": false,
+          "receiver_survives": true,
+          "round": 6,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "166482b46aecd88f9d6ddc9397555582a1e4af605064cba28be0f86001c42cb5",
+          "stop": "quiescent"
+        }
+      ],
+      "size": 9
+    },
+    "26171": {
+      "entries": [
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 10,
+            "round": 1,
+            "source": 4,
+            "state_hash": "ace85443b541b1bf74cdc9944c802247324aa1bef41c1c5aaf7a7d17564c7128",
+            "symbol": "delta"
+          },
+          "event_hash": "1e05265b90b4af0de6787f1450ad64a5999070debd20d4858a550b1c847c4fd8",
+          "previous_hash": "f3050fdf48cee37fcb38f60688935964a4ea3a8c740379182662ddbb1610a1ac"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              4,
+              10
+            ],
+            "round": 1,
+            "rule": "gamma-delta",
+            "state_hash": "430b5971bee7abfe693d05e083df2f3caad643cc3604ad6316e50633ba04879f"
+          },
+          "event_hash": "520510774f6efd9d9edc608c4e8db457a0adf4748a52ddc5b13970232c9791c1",
+          "previous_hash": "1e05265b90b4af0de6787f1450ad64a5999070debd20d4858a550b1c847c4fd8"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              8,
+              12
+            ],
+            "round": 1,
+            "rule": "delta-delta",
+            "state_hash": "742a040d2ecff20955af15900359574de7f7420c0e4e99123822c8ec6c36f15c"
+          },
+          "event_hash": "9d4380fa7ca793ff3511105bb93cd56d91537a1d1ea3827fbe791be7593a443a",
+          "previous_hash": "520510774f6efd9d9edc608c4e8db457a0adf4748a52ddc5b13970232c9791c1"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 15,
+            "round": 2,
+            "source": 13,
+            "state_hash": "3cf7ad5800a21d37f13ebf13854c13f9d83104923d63263c79e22fdb8f45031f",
+            "symbol": "delta"
+          },
+          "event_hash": "074ea685220e1dac700c0cdf97703e7591035f6582f8b16826b3e5d060a3fccf",
+          "previous_hash": "9d4380fa7ca793ff3511105bb93cd56d91537a1d1ea3827fbe791be7593a443a"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              13,
+              15
+            ],
+            "round": 2,
+            "rule": "gamma-delta",
+            "state_hash": "218119b65315d288286ec46478e1dc5cf949ab408feb947e3ed4a3336811cbcf"
+          },
+          "event_hash": "d74c6df76311584979f8143666f5c7f9824283cd1d5b9cc4007ff88a59ee29ac",
+          "previous_hash": "074ea685220e1dac700c0cdf97703e7591035f6582f8b16826b3e5d060a3fccf"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 20,
+            "round": 3,
+            "source": 7,
+            "state_hash": "d863d6a7bb7c5e607c189d114d515d7e9eaca9b94059ec32907173b3171535be",
+            "symbol": "delta"
+          },
+          "event_hash": "d8fc785a78fb0e5fb25f0f122843f21c85e4473449f6d88a3791b7e26a9378c1",
+          "previous_hash": "d74c6df76311584979f8143666f5c7f9824283cd1d5b9cc4007ff88a59ee29ac"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              7,
+              20
+            ],
+            "round": 3,
+            "rule": "gamma-delta",
+            "state_hash": "7a9e2532d8b826ed954f349da0702985f53294a4f0c8bab4441c090a73afdee2"
+          },
+          "event_hash": "9d90ef58852f8c8ba96861b59f788adb7ef9f725dcf7a3b2e0b95ae117179b51",
+          "previous_hash": "d8fc785a78fb0e5fb25f0f122843f21c85e4473449f6d88a3791b7e26a9378c1"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              3,
+              21
+            ],
+            "round": 3,
+            "rule": "delta-delta",
+            "state_hash": "c7bc879876aea5f110a6754017feccc0f33b53c81dd13be7c821e6f382759f6a"
+          },
+          "event_hash": "adfe63ff7e81d3e52f9ab42c3e3d47ac9e64be1c48590f6e34d4b9f3dea468d5",
+          "previous_hash": "9d90ef58852f8c8ba96861b59f788adb7ef9f725dcf7a3b2e0b95ae117179b51"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 25,
+            "round": 4,
+            "source": 24,
+            "state_hash": "e061d9b5a512097ff8e253a99446ae5fbcfbcc51be68e185f626499dcd50fdcb",
+            "symbol": "delta"
+          },
+          "event_hash": "c5eb47c586b596d5d26f84a226cb8473054704fa30fe78faa1624d99cfe7e14b",
+          "previous_hash": "adfe63ff7e81d3e52f9ab42c3e3d47ac9e64be1c48590f6e34d4b9f3dea468d5"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              24,
+              25
+            ],
+            "round": 4,
+            "rule": "gamma-delta",
+            "state_hash": "f9529af5c9fc416dae865cb59b4d0e4771fe7056b9e4b84e612b49c702e7c4cd"
+          },
+          "event_hash": "e69eff30a73997c42f624417b363c7bdbe59335941fc847f4e527c70c6908cd4",
+          "previous_hash": "c5eb47c586b596d5d26f84a226cb8473054704fa30fe78faa1624d99cfe7e14b"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 30,
+            "round": 5,
+            "source": 18,
+            "state_hash": "0e09659cd439c88b365a0d91b3000a2375c834726f6660f222d0f699b590a8e0",
+            "symbol": "delta"
+          },
+          "event_hash": "bdcd211bcd4b133c0c8b84fe639facf66259f805ff99d5600103a4343689efb9",
+          "previous_hash": "e69eff30a73997c42f624417b363c7bdbe59335941fc847f4e527c70c6908cd4"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              18,
+              30
+            ],
+            "round": 5,
+            "rule": "gamma-delta",
+            "state_hash": "d6b4d3d20f8db6abe0095f1b60a79cec65ab9e01ff1889f8581120b0e2e70630"
+          },
+          "event_hash": "fca990af5b1f0872b9a20d5e762e3f3135989854e652face8ca23c7ad5bc9a34",
+          "previous_hash": "bdcd211bcd4b133c0c8b84fe639facf66259f805ff99d5600103a4343689efb9"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 35,
+            "round": 6,
+            "source": 19,
+            "state_hash": "24a7fa6e951bdf41e08bce61670670d69827dea72bfb2d5945d0d64219126eeb",
+            "symbol": "delta"
+          },
+          "event_hash": "e64683b48503682edc9140cc8f3be4318d37cc06292f8e4220c7533d2235840f",
+          "previous_hash": "fca990af5b1f0872b9a20d5e762e3f3135989854e652face8ca23c7ad5bc9a34"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              19,
+              35
+            ],
+            "round": 6,
+            "rule": "gamma-delta",
+            "state_hash": "15e18dd9f1d51784c8aad4fb07d3eafdd886040afa32867dced159b39c936d36"
+          },
+          "event_hash": "a745d568666c09e6c2c86a172dc229b64258675a8e2059823845aabef4daac7b",
+          "previous_hash": "e64683b48503682edc9140cc8f3be4318d37cc06292f8e4220c7533d2235840f"
+        }
+      ],
+      "event_chain_tip": "a745d568666c09e6c2c86a172dc229b64258675a8e2059823845aabef4daac7b",
+      "final_state": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            5,
+            "gamma"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            14,
+            "gamma"
+          ],
+          [
+            16,
+            "delta"
+          ],
+          [
+            17,
+            "delta"
+          ],
+          [
+            22,
+            "delta"
+          ],
+          [
+            23,
+            "gamma"
+          ],
+          [
+            26,
+            "delta"
+          ],
+          [
+            27,
+            "delta"
+          ],
+          [
+            28,
+            "gamma"
+          ],
+          [
+            29,
+            "gamma"
+          ],
+          [
+            31,
+            "delta"
+          ],
+          [
+            32,
+            "delta"
+          ],
+          [
+            33,
+            "gamma"
+          ],
+          [
+            34,
+            "gamma"
+          ],
+          [
+            36,
+            "delta"
+          ],
+          [
+            37,
+            "delta"
+          ],
+          [
+            38,
+            "gamma"
+          ],
+          [
+            39,
+            "gamma"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 241,
+        "next_id": 40,
+        "tick": 9,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              17,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              26,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              16,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          [
+            [
+              16,
+              1
+            ],
+            [
+              31,
+              0
+            ]
+          ],
+          [
+            [
+              16,
+              2
+            ],
+            [
+              36,
+              0
+            ]
+          ],
+          [
+            [
+              17,
+              1
+            ],
+            [
+              32,
+              0
+            ]
+          ],
+          [
+            [
+              17,
+              2
+            ],
+            [
+              37,
+              0
+            ]
+          ],
+          [
+            [
+              22,
+              1
+            ],
+            [
+              23,
+              2
+            ]
+          ],
+          [
+            [
+              22,
+              2
+            ],
+            [
+              27,
+              0
+            ]
+          ],
+          [
+            [
+              26,
+              1
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          [
+            [
+              26,
+              2
+            ],
+            [
+              29,
+              1
+            ]
+          ],
+          [
+            [
+              27,
+              1
+            ],
+            [
+              28,
+              2
+            ]
+          ],
+          [
+            [
+              27,
+              2
+            ],
+            [
+              29,
+              2
+            ]
+          ],
+          [
+            [
+              31,
+              1
+            ],
+            [
+              33,
+              1
+            ]
+          ],
+          [
+            [
+              31,
+              2
+            ],
+            [
+              34,
+              1
+            ]
+          ],
+          [
+            [
+              32,
+              1
+            ],
+            [
+              33,
+              2
+            ]
+          ],
+          [
+            [
+              32,
+              2
+            ],
+            [
+              34,
+              2
+            ]
+          ],
+          [
+            [
+              36,
+              1
+            ],
+            [
+              38,
+              1
+            ]
+          ],
+          [
+            [
+              36,
+              2
+            ],
+            [
+              39,
+              1
+            ]
+          ],
+          [
+            [
+              37,
+              1
+            ],
+            [
+              38,
+              2
+            ]
+          ],
+          [
+            [
+              37,
+              2
+            ],
+            [
+              39,
+              2
+            ]
+          ]
+        ]
+      },
+      "final_state_hash": "15e18dd9f1d51784c8aad4fb07d3eafdd886040afa32867dced159b39c936d36",
+      "index": 26171,
+      "initial_state": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "delta"
+          ],
+          [
+            4,
+            "gamma"
+          ],
+          [
+            5,
+            "gamma"
+          ],
+          [
+            7,
+            "gamma"
+          ],
+          [
+            8,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 249,
+        "next_id": 10,
+        "tick": 1,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        ]
+      },
+      "initial_state_hash": "f3050fdf48cee37fcb38f60688935964a4ea3a8c740379182662ddbb1610a1ac",
+      "receiver": [
+        1,
+        1
+      ],
+      "rounds": [
+        {
+          "after": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 1,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "742a040d2ecff20955af15900359574de7f7420c0e4e99123822c8ec6c36f15c",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 2,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "218119b65315d288286ec46478e1dc5cf949ab408feb947e3ed4a3336811cbcf",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 3,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "c7bc879876aea5f110a6754017feccc0f33b53c81dd13be7c821e6f382759f6a",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 4,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "f9529af5c9fc416dae865cb59b4d0e4771fe7056b9e4b84e612b49c702e7c4cd",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "receiver_changed": false,
+          "receiver_survives": true,
+          "round": 5,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "d6b4d3d20f8db6abe0095f1b60a79cec65ab9e01ff1889f8581120b0e2e70630",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "receiver_changed": false,
+          "receiver_survives": true,
+          "round": 6,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "15e18dd9f1d51784c8aad4fb07d3eafdd886040afa32867dced159b39c936d36",
+          "stop": "quiescent"
+        }
+      ],
+      "size": 9
+    },
+    "8764": {
+      "entries": [
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 16,
+            "round": 1,
+            "source": 8,
+            "state_hash": "050d912e3bf37330bfa0589750bb0061f90f046f5f02e3aa1af4a56c78800e79",
+            "symbol": "delta"
+          },
+          "event_hash": "5de53e8424b542a4ab4f64e465ed11e6fdeb734089150805dcdb779dd93a2fae",
+          "previous_hash": "27d3395c6854bfe57b12aefa0ecae314490012c497ba8c87996584a51d2ae61b"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              8,
+              16
+            ],
+            "round": 1,
+            "rule": "gamma-delta",
+            "state_hash": "1df286ffa7333dffe4c99e3fd61d7f9f2026e79ed21a6d711fcf766790a00f9e"
+          },
+          "event_hash": "bb7d0d4afa9cfef66ada422d0edc3491b73c8fa880ae3570f5959a28fbf4ff6c",
+          "previous_hash": "5de53e8424b542a4ab4f64e465ed11e6fdeb734089150805dcdb779dd93a2fae"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              3,
+              18
+            ],
+            "round": 1,
+            "rule": "delta-delta",
+            "state_hash": "6b7048b4ecef81ee186c6d0019b3183841898af2d8c00bb3a12a9824311faae6"
+          },
+          "event_hash": "4c8eaa5e7011e5944ccc4c864b5a2fb6b43404daa65d0d8fd3dd06a0007507e5",
+          "previous_hash": "bb7d0d4afa9cfef66ada422d0edc3491b73c8fa880ae3570f5959a28fbf4ff6c"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 21,
+            "round": 2,
+            "source": 19,
+            "state_hash": "74c779e3097a075cdbe56f0c6eab85064a8e79134173ac3cd622891cefe2719c",
+            "symbol": "delta"
+          },
+          "event_hash": "05930ccbc5237eeff15b9805c0f9bc28347001f18fea4b5ea96d2995fa2e115a",
+          "previous_hash": "4c8eaa5e7011e5944ccc4c864b5a2fb6b43404daa65d0d8fd3dd06a0007507e5"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              19,
+              21
+            ],
+            "round": 2,
+            "rule": "gamma-delta",
+            "state_hash": "1bf2695786d0bef06a9b9e68d2801b7ef463ae0836695f224b6dc307af70e303"
+          },
+          "event_hash": "619e968ec8344cc6c82f1c8214188520803a00eab42ba129d7e0c102cd9559dc",
+          "previous_hash": "05930ccbc5237eeff15b9805c0f9bc28347001f18fea4b5ea96d2995fa2e115a"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 26,
+            "round": 3,
+            "source": 20,
+            "state_hash": "63faae387f2565c7f5b98e7f942534c2c5e76510f7cc413625fc524f187e7eed",
+            "symbol": "delta"
+          },
+          "event_hash": "cc1d086dc7593a87d8b91f959f246d92bd9884022622890b68f850f8660d7fbd",
+          "previous_hash": "619e968ec8344cc6c82f1c8214188520803a00eab42ba129d7e0c102cd9559dc"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              20,
+              26
+            ],
+            "round": 3,
+            "rule": "gamma-delta",
+            "state_hash": "bfa5c9d3bbbb6fe94629a049cf6e260787b3130b9a1af728440fe5a830f488f9"
+          },
+          "event_hash": "32f7de3046b3ae47c9318e1b7d13fd661590801a2670516a048257fb913ac78f",
+          "previous_hash": "cc1d086dc7593a87d8b91f959f246d92bd9884022622890b68f850f8660d7fbd"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              9,
+              28
+            ],
+            "round": 3,
+            "rule": "delta-delta",
+            "state_hash": "54d640f56acb19d7c0ec2b67a0fc5c4b8ca15dbc6c68689b15572c7f7fb86e4c"
+          },
+          "event_hash": "216fcb7aafc1074921252edbe8f3552ab743f5785271605ea8be9e0fd566a412",
+          "previous_hash": "32f7de3046b3ae47c9318e1b7d13fd661590801a2670516a048257fb913ac78f"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 31,
+            "round": 4,
+            "source": 29,
+            "state_hash": "c227568ec9721d54e17159622be544dc5057331a553bc5213d14ff70ce4c82ad",
+            "symbol": "delta"
+          },
+          "event_hash": "95fb36b5382c0a7ad98b7fb04505c712b004f70af99a3639f5489cbafe4fe36f",
+          "previous_hash": "216fcb7aafc1074921252edbe8f3552ab743f5785271605ea8be9e0fd566a412"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              29,
+              31
+            ],
+            "round": 4,
+            "rule": "gamma-delta",
+            "state_hash": "043566f60c39bf8e5f105875322039c0c5ea25be3a05cce6fe62d4cc3e3ff5e7"
+          },
+          "event_hash": "fd2306e961a6b618f5d0cdcf392b4fc6ad762cddffe4f190fea638bc9556b50c",
+          "previous_hash": "95fb36b5382c0a7ad98b7fb04505c712b004f70af99a3639f5489cbafe4fe36f"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 36,
+            "round": 5,
+            "source": 24,
+            "state_hash": "20f721f26d6900f020054f3aac484910728308a8959cab78e7028e55fd1aeaef",
+            "symbol": "delta"
+          },
+          "event_hash": "32e66cce0dbadd3c0350f21d60f249610456f60a695fbdd0ab465820e018dfab",
+          "previous_hash": "fd2306e961a6b618f5d0cdcf392b4fc6ad762cddffe4f190fea638bc9556b50c"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              24,
+              36
+            ],
+            "round": 5,
+            "rule": "gamma-delta",
+            "state_hash": "0309cb7982d0328eb2b4f432c4c466979c96ad2815fbb3c263a67f921f745f21"
+          },
+          "event_hash": "68829e9fdd4444788fbf068b71b646affb203093aea22613e2aeccc8e17a75fc",
+          "previous_hash": "32e66cce0dbadd3c0350f21d60f249610456f60a695fbdd0ab465820e018dfab"
+        },
+        {
+          "event": {
+            "kind": "external_input",
+            "node": 41,
+            "round": 6,
+            "source": 25,
+            "state_hash": "1a18d1c839c493e37e1d13c97e9fed50f7449f7a13dbf863b8e879c5d194e4c8",
+            "symbol": "delta"
+          },
+          "event_hash": "2e0c6a6a7a2ba6ecd591f787f5021152e5843a636557d5e46e1a6ef90685f7b4",
+          "previous_hash": "68829e9fdd4444788fbf068b71b646affb203093aea22613e2aeccc8e17a75fc"
+        },
+        {
+          "event": {
+            "kind": "native_rewrite",
+            "pair": [
+              25,
+              41
+            ],
+            "round": 6,
+            "rule": "gamma-delta",
+            "state_hash": "f7d3657286d77e5d814eb2d4b14e1ead7570f1e01f53c42a4187be8886c082a8"
+          },
+          "event_hash": "537e3f812e6db13df7211b5069b2741382f6a0f8657d6f70d2e090bf427c4c12",
+          "previous_hash": "2e0c6a6a7a2ba6ecd591f787f5021152e5843a636557d5e46e1a6ef90685f7b4"
+        }
+      ],
+      "event_chain_tip": "537e3f812e6db13df7211b5069b2741382f6a0f8657d6f70d2e090bf427c4c12",
+      "final_state": {
+        "agents": [
+          [
+            2,
+            "gamma"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "gamma"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "epsilon"
+          ],
+          [
+            15,
+            "epsilon"
+          ],
+          [
+            17,
+            "delta"
+          ],
+          [
+            22,
+            "delta"
+          ],
+          [
+            23,
+            "delta"
+          ],
+          [
+            27,
+            "delta"
+          ],
+          [
+            30,
+            "gamma"
+          ],
+          [
+            32,
+            "delta"
+          ],
+          [
+            33,
+            "delta"
+          ],
+          [
+            34,
+            "gamma"
+          ],
+          [
+            35,
+            "gamma"
+          ],
+          [
+            37,
+            "delta"
+          ],
+          [
+            38,
+            "delta"
+          ],
+          [
+            39,
+            "gamma"
+          ],
+          [
+            40,
+            "gamma"
+          ],
+          [
+            42,
+            "delta"
+          ],
+          [
+            43,
+            "delta"
+          ],
+          [
+            44,
+            "gamma"
+          ],
+          [
+            45,
+            "gamma"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 239,
+        "next_id": 46,
+        "tick": 11,
+        "wires": [
+          [
+            [
+              2,
+              1
+            ],
+            [
+              33,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              23,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              1
+            ]
+          ],
+          [
+            [
+              14,
+              0
+            ],
+            [
+              30,
+              2
+            ]
+          ],
+          [
+            [
+              17,
+              1
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          [
+            [
+              17,
+              2
+            ],
+            [
+              27,
+              0
+            ]
+          ],
+          [
+            [
+              22,
+              1
+            ],
+            [
+              37,
+              0
+            ]
+          ],
+          [
+            [
+              22,
+              2
+            ],
+            [
+              42,
+              0
+            ]
+          ],
+          [
+            [
+              23,
+              1
+            ],
+            [
+              38,
+              0
+            ]
+          ],
+          [
+            [
+              23,
+              2
+            ],
+            [
+              43,
+              0
+            ]
+          ],
+          [
+            [
+              27,
+              1
+            ],
+            [
+              32,
+              0
+            ]
+          ],
+          [
+            [
+              27,
+              2
+            ],
+            [
+              30,
+              1
+            ]
+          ],
+          [
+            [
+              32,
+              1
+            ],
+            [
+              34,
+              1
+            ]
+          ],
+          [
+            [
+              32,
+              2
+            ],
+            [
+              35,
+              1
+            ]
+          ],
+          [
+            [
+              33,
+              1
+            ],
+            [
+              34,
+              2
+            ]
+          ],
+          [
+            [
+              33,
+              2
+            ],
+            [
+              35,
+              2
+            ]
+          ],
+          [
+            [
+              37,
+              1
+            ],
+            [
+              39,
+              1
+            ]
+          ],
+          [
+            [
+              37,
+              2
+            ],
+            [
+              40,
+              1
+            ]
+          ],
+          [
+            [
+              38,
+              1
+            ],
+            [
+              39,
+              2
+            ]
+          ],
+          [
+            [
+              38,
+              2
+            ],
+            [
+              40,
+              2
+            ]
+          ],
+          [
+            [
+              42,
+              1
+            ],
+            [
+              44,
+              1
+            ]
+          ],
+          [
+            [
+              42,
+              2
+            ],
+            [
+              45,
+              1
+            ]
+          ],
+          [
+            [
+              43,
+              1
+            ],
+            [
+              44,
+              2
+            ]
+          ],
+          [
+            [
+              43,
+              2
+            ],
+            [
+              45,
+              2
+            ]
+          ]
+        ]
+      },
+      "final_state_hash": "f7d3657286d77e5d814eb2d4b14e1ead7570f1e01f53c42a4187be8886c082a8",
+      "index": 8764,
+      "initial_state": {
+        "agents": [
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "delta"
+          ],
+          [
+            8,
+            "gamma"
+          ],
+          [
+            9,
+            "delta"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "gamma"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "epsilon"
+          ],
+          [
+            15,
+            "epsilon"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 247,
+        "next_id": 16,
+        "tick": 3,
+        "wires": [
+          [
+            [
+              2,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              1
+            ]
+          ]
+        ]
+      },
+      "initial_state_hash": "27d3395c6854bfe57b12aefa0ecae314490012c497ba8c87996584a51d2ae61b",
+      "receiver": [
+        2,
+        1
+      ],
+      "rounds": [
+        {
+          "after": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 1,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "6b7048b4ecef81ee186c6d0019b3183841898af2d8c00bb3a12a9824311faae6",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 2,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "1bf2695786d0bef06a9b9e68d2801b7ef463ae0836695f224b6dc307af70e303",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 3,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "54d640f56acb19d7c0ec2b67a0fc5c4b8ca15dbc6c68689b15572c7f7fb86e4c",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "receiver_changed": true,
+          "receiver_survives": true,
+          "round": 4,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "043566f60c39bf8e5f105875322039c0c5ea25be3a05cce6fe62d4cc3e3ff5e7",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "receiver_changed": false,
+          "receiver_survives": true,
+          "round": 5,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "0309cb7982d0328eb2b4f432c4c466979c96ad2815fbb3c263a67f921f745f21",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "attachment_changed_output": false,
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "delta",
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "receiver_changed": false,
+          "receiver_survives": true,
+          "round": 6,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "f7d3657286d77e5d814eb2d4b14e1ead7570f1e01f53c42a4187be8886c082a8",
+          "stop": "quiescent"
+        }
+      ],
+      "size": 13
+    }
+  }
+}

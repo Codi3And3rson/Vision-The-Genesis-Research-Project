@@ -1,0 +1,17 @@
+test_best_cut (test_g133.G133.test_best_cut) ... ok
+test_birth_flow_balance (test_g133.G133.test_birth_flow_balance) ... ok
+test_exact_slot_cut (test_g133.G133.test_exact_slot_cut) ... ok
+test_native_ancestry (test_g133.G133.test_native_ancestry) ... ok
+test_native_fairness (test_g133.G133.test_native_fairness) ... ok
+test_native_ideal_checks (test_g133.G133.test_native_ideal_checks) ... ok
+test_native_pump (test_g133.G133.test_native_pump) ... ok
+test_native_replay (test_g133.G133.test_native_replay) ... ok
+test_partition_classes (test_g133.G133.test_partition_classes) ... ok
+test_pins (test_g133.G133.test_pins) ... ok
+test_search_counts (test_g133.G133.test_search_counts) ... ok
+test_small_classes (test_g133.G133.test_small_classes) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.458s
+
+OK

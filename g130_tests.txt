@@ -1,0 +1,16 @@
+test_controls (test_g130.G130.test_controls) ... ok
+test_fixed_route_sample (test_g130.G130.test_fixed_route_sample) ... ok
+test_growth (test_g130.G130.test_growth) ... ok
+test_inherited (test_g130.G130.test_inherited) ... ok
+test_kernel (test_g130.G130.test_kernel) ... ok
+test_native_and_lags (test_g130.G130.test_native_and_lags) ... ok
+test_native_paired_open (test_g130.G130.test_native_paired_open) ... ok
+test_relaxed_sat (test_g130.G130.test_relaxed_sat) ... ok
+test_screen (test_g130.G130.test_screen) ... ok
+test_timing (test_g130.G130.test_timing) ... ok
+test_universal_scope (test_g130.G130.test_universal_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 6.637s
+
+OK

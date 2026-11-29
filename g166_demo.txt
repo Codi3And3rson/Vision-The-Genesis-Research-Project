@@ -1,0 +1,59 @@
+{
+  "waves": {
+    "roots": 63,
+    "rounds": 839,
+    "events": 13755,
+    "stops": {
+      "population_cap": 36,
+      "round_limit": 10,
+      "normal": 12,
+      "cycle": 5
+    },
+    "global_exclusions": 17
+  },
+  "extended": {
+    "rounds": 120,
+    "events": 866,
+    "initial_population": 72,
+    "final_population": 288,
+    "final_components": [
+      24,
+      264
+    ],
+    "excluded_emission_lengths_at_most": 60
+  },
+  "embedding": {
+    "cases": 35,
+    "events": 801,
+    "residual": 417,
+    "max_rounds": 9
+  },
+  "lineage": {
+    "cases": 26,
+    "extra_rounds": 154,
+    "daughter_events": 1070,
+    "remainder_events": 4498,
+    "turnover": 26,
+    "daughter_range": [
+      16,
+      28
+    ]
+  },
+  "product_prefix": {
+    "cases": 4,
+    "raw": {
+      "native_trials": 45257,
+      "schedules": 41907,
+      "defect_rejected": 1293
+    },
+    "reduced": {
+      "native_trials": 9138,
+      "schedules": 7410,
+      "defect_rejected": 638,
+      "sleep_skips": 14939
+    },
+    "endpoint_incidences": 7410,
+    "depth": 3
+  },
+  "exact_returning_constructor": false
+}

@@ -1,0 +1,22 @@
+test_calibration_and_replay (test_g078.TestG078.test_calibration_and_replay) ... ok
+test_cuts (test_g078.TestG078.test_cuts) ... ok
+test_independent_search (test_g078.TestG078.test_independent_search) ... ok
+test_integrated_baseline (test_g078.TestG078.test_integrated_baseline) ... ok
+test_reduced_search (test_g078.TestG078.test_reduced_search) ... ok
+test_tail_bound (test_g078.TestG078.test_tail_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.233s
+
+OK
+test_calibration_and_cuts (test_g077.TestG077.test_calibration_and_cuts) ... ok
+test_fixed_input_reproduction (test_g077.TestG077.test_fixed_input_reproduction) ... ok
+test_mixed_witness (test_g077.TestG077.test_mixed_witness) ... ok
+test_parent_baseline (test_g077.TestG077.test_parent_baseline) ... ok
+test_tree_cover_fixed (test_g077.TestG077.test_tree_cover_fixed) ... ok
+test_tree_reproduction (test_g077.TestG077.test_tree_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 9.126s
+
+OK

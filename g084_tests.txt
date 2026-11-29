@@ -1,0 +1,14 @@
+test_all_controls (test_g084.TestG084.test_all_controls) ... ok
+test_baselines (test_g084.TestG084.test_baselines) ... ok
+test_literal_one_stage (test_g084.TestG084.test_literal_one_stage) ... ok
+test_native_trace_and_resources (test_g084.TestG084.test_native_trace_and_resources) ... ok
+test_poset_and_native_last_event (test_g084.TestG084.test_poset_and_native_last_event) ... ok
+test_wire_cuts (test_g084.TestG084.test_wire_cuts) ... ok
+test_all_postponements (test_g083.TestG083.test_all_postponements) ... ok
+test_exact_native_trace_replay (test_g083.TestG083.test_exact_native_trace_replay) ... ok
+test_baseline (test_g083.TestG083.test_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 6.535s
+
+OK

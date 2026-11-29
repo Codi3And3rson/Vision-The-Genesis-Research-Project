@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "endpoint_regenerations": 8,
+    "policy_cases": 24,
+    "recorded_inverse_checks": 9033,
+    "recorded_targeted_inverses": 98,
+    "fresh_seed_steps": 12,
+    "bound_audit_steps": 262,
+    "positive_controls": 6,
+    "positive_steps": 24,
+    "local_descriptions_audited": 63792,
+    "motif_descriptions_identified": 140
+  },
+  "full_search_regeneration": true,
+  "exact_reproduction": false
+}

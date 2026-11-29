@@ -1,0 +1,14 @@
+test_ancestry (test_g088.G088.test_ancestry) ... ok
+test_integrated (test_g088.G088.test_integrated) ... ok
+test_inverse (test_g088.G088.test_inverse) ... ok
+test_kernel (test_g088.G088.test_kernel) ... ok
+test_local_literal (test_g088.G088.test_local_literal) ... ok
+test_synthesis (test_g088.G088.test_synthesis) ... ok
+test_calibration (test_g087.TestG087.test_calibration) ... ok
+test_gate_literal (test_g087.TestG087.test_gate_literal) ... ok
+test_postponement (test_g087.TestG087.test_postponement) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 8.834s
+
+OK

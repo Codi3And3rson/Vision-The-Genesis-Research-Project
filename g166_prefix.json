@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "K": 0,
+      "depth": 3,
+      "raw": {
+        "native_trials": 11255,
+        "schedules": 9779,
+        "defect_rejected": 984
+      },
+      "reduced": {
+        "native_trials": 2512,
+        "schedules": 1729,
+        "defect_rejected": 522,
+        "sleep_skips": 3483
+      },
+      "endpoints": 1729
+    },
+    {
+      "index": 0,
+      "K": 1,
+      "depth": 3,
+      "raw": {
+        "native_trials": 13432,
+        "schedules": 12542,
+        "defect_rejected": 309
+      },
+      "reduced": {
+        "native_trials": 2632,
+        "schedules": 2209,
+        "sleep_skips": 4490,
+        "defect_rejected": 116
+      },
+      "endpoints": 2209
+    },
+    {
+      "index": 4,
+      "K": 0,
+      "depth": 3,
+      "raw": {
+        "native_trials": 10282,
+        "schedules": 9790
+      },
+      "reduced": {
+        "native_trials": 1996,
+        "schedules": 1735,
+        "sleep_skips": 3483
+      },
+      "endpoints": 1735
+    },
+    {
+      "index": 4,
+      "K": 1,
+      "depth": 3,
+      "raw": {
+        "native_trials": 10288,
+        "schedules": 9796
+      },
+      "reduced": {
+        "native_trials": 1998,
+        "schedules": 1737,
+        "sleep_skips": 3483
+      },
+      "endpoints": 1737
+    }
+  ]
+}

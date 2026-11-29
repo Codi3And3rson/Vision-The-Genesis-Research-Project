@@ -1,0 +1,5 @@
+physical 500 {'states': 37060, 'mixed_rejections': 1015, 'cases': 500, 'steps': 37432, 'unclosable': 17635, 'memo_hits': 872}
+physical 1000 {'states': 54478, 'mixed_rejections': 2774, 'cases': 1000, 'steps': 54826, 'unclosable': 19924, 'memo_hits': 1348}
+physical 1500 {'states': 96303, 'mixed_rejections': 6937, 'cases': 1500, 'steps': 97394, 'unclosable': 21803, 'memo_hits': 2591}
+physical 2000 {'states': 105069, 'mixed_rejections': 7018, 'cases': 2000, 'steps': 106045, 'unclosable': 22137, 'memo_hits': 2976}
+physical 2500 {'states': 130435, 'mixed_rejections': 9227, 'cases': 2500, 'steps': 134883, 'unclosable': 27547, 'memo_hits': 6948}

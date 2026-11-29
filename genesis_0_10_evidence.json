@@ -1,0 +1,193 @@
+{
+  "baseline_report": "bridge_report.json",
+  "baseline_sha256": "2b5bbe32e1293093aa10268a2e45b978995eda26d4b61ca77810173bd2e2a233",
+  "checksum": "76df735fe6d41382bb9680f50593f5f5b0469f63fe7949d26170ed79fd34b475",
+  "experiment": "G-010: functional bridging across spatial separation",
+  "holdout_report": "bridge_holdout.json",
+  "holdout_sha256": "801b9f427463d9d49aab75c20cda256e3c035c06051267380a0eeb9efc9bbe12",
+  "initial_screen": {
+    "graceful_restorations": 7,
+    "isolated_matches": 0,
+    "matches": 7,
+    "mixed_path": 287,
+    "restored": 7,
+    "sham_matches": 0,
+    "trials": 576
+  },
+  "label_check": {
+    "failures": [],
+    "matches": 64,
+    "total": 64
+  },
+  "physics": "Original 6 rewrites unchanged; experimental adjacency contact in 3-site line",
+  "unused_seed_holdout": {
+    "graceful_restorations": 28,
+    "isolated_matches": 0,
+    "matches": 29,
+    "mixed_path": 1233,
+    "restored": 28,
+    "sham_matches": 0,
+    "trials": 2496
+  },
+  "witnesses": {
+    "isolated": {
+      "archive": {
+        "contacts": 0,
+        "events": 20,
+        "final_hash": "7c4be87a23e63191c7824288f81eb39d1d7da107a4b72d695196a716d669a86d",
+        "rewrites": 1,
+        "supplies": 3,
+        "verified": true
+      },
+      "summary": {
+        "ablated_assay": {
+          "max": [
+            false,
+            false,
+            false
+          ],
+          "min": [
+            false,
+            false,
+            false
+          ]
+        },
+        "assay": {
+          "max": [
+            false,
+            false,
+            false
+          ],
+          "min": [
+            false,
+            false,
+            false
+          ]
+        },
+        "connected": false,
+        "contacts": 0,
+        "final_hash": "7c4be87a23e63191c7824288f81eb39d1d7da107a4b72d695196a716d669a86d",
+        "grace_assay": {
+          "max": [
+            false,
+            false,
+            false
+          ],
+          "min": [
+            false,
+            false,
+            false
+          ]
+        },
+        "mixed_path": false,
+        "mixed_rewrites": 0
+      }
+    },
+    "sham": {
+      "archive": {
+        "contacts": 1,
+        "events": 17,
+        "final_hash": "43a86f7b5c6d92eb2651d8b7d3f32fe3d447fb1c24de5079179152dd906f4374",
+        "rewrites": 1,
+        "supplies": 0,
+        "verified": true
+      },
+      "summary": {
+        "ablated_assay": {
+          "max": [
+            false,
+            false,
+            false
+          ],
+          "min": [
+            false,
+            false,
+            false
+          ]
+        },
+        "assay": {
+          "max": [
+            false,
+            false,
+            false
+          ],
+          "min": [
+            false,
+            false,
+            false
+          ]
+        },
+        "connected": false,
+        "contacts": 1,
+        "final_hash": "43a86f7b5c6d92eb2651d8b7d3f32fe3d447fb1c24de5079179152dd906f4374",
+        "grace_assay": {
+          "max": [
+            false,
+            false,
+            false
+          ],
+          "min": [
+            false,
+            false,
+            false
+          ]
+        },
+        "mixed_path": false,
+        "mixed_rewrites": 0
+      }
+    },
+    "supplied": {
+      "archive": {
+        "contacts": 5,
+        "events": 20,
+        "final_hash": "ca674fdcc86330334de14768f9c94cde889cc52c4d73d228975244d3b1f265e9",
+        "rewrites": 1,
+        "supplies": 3,
+        "verified": true
+      },
+      "summary": {
+        "ablated_assay": {
+          "max": [
+            false,
+            false,
+            false
+          ],
+          "min": [
+            false,
+            false,
+            false
+          ]
+        },
+        "assay": {
+          "max": [
+            false,
+            false,
+            true
+          ],
+          "min": [
+            false,
+            false,
+            true
+          ]
+        },
+        "connected": true,
+        "contacts": 5,
+        "final_hash": "ca674fdcc86330334de14768f9c94cde889cc52c4d73d228975244d3b1f265e9",
+        "grace_assay": {
+          "max": [
+            false,
+            false,
+            true
+          ],
+          "min": [
+            false,
+            false,
+            true
+          ]
+        },
+        "mixed_path": true,
+        "mixed_rewrites": 0
+      }
+    }
+  }
+}

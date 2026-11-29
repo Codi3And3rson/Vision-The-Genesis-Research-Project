@@ -1,0 +1,15 @@
+{
+  "pair": [
+    "264",
+    "264"
+  ],
+  "kind": "latent_gamma",
+  "native_guard_steps": 4,
+  "projected_steps": 284,
+  "independent_checks": 288,
+  "boundary_changes": 3,
+  "root_upper_bound": 110,
+  "post_release_maximum": 104,
+  "random_continuation_steps": 4096,
+  "random_peak": 76
+}

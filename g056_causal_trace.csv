@@ -1,0 +1,23 @@
+bit,mode,step,original_pair,native_rule,born_ids,active_after,before_sha256,after_sha256,prepared_clean,docked_symbol
+G,dock,0,"[1, 2]",gamma-delta,"[10, 11, 12, 13]","[[3, 10], [4, 11], [5, 13]]",fb3ed6f7a7c9e59324ed0ada441c275530892c992d6ed3a5a5a4c0d3a1c8e956,869c37cdcefeb7279b4f42cccc1a0db84f0d38553574a27cd1af143afa10230a,False,
+G,dock,1,"[3, 10]",delta-delta,[],"[[4, 11], [5, 13]]",869c37cdcefeb7279b4f42cccc1a0db84f0d38553574a27cd1af143afa10230a,2545a09dba9f355ec99d9c15c48b03c022e87f673711b24c018ac2fc1dd2f84f,False,
+G,dock,2,"[4, 11]",delta-delta,[],"[[5, 13]]",2545a09dba9f355ec99d9c15c48b03c022e87f673711b24c018ac2fc1dd2f84f,cb922998eeefa714aa06c9b8fd7a100c6541b436521d946f790bf31aa37f0067,True,
+G,dock,3,"[5, 13]",gamma-gamma,[],"[[8, 9]]",cb922998eeefa714aa06c9b8fd7a100c6541b436521d946f790bf31aa37f0067,2483828c55d5466cb74e6eb2e96bf8fe1b600a0eb3fe8b1dc50f2dd345f3a3cb,True,
+G,dock,4,"[8, 9]",gamma-gamma,[],[],2483828c55d5466cb74e6eb2e96bf8fe1b600a0eb3fe8b1dc50f2dd345f3a3cb,1c59721211dce511ec122e212e88829bd26a2e8b22cf89bd744ce4d9f69862ce,False,gamma
+D,dock,0,"[1, 2]",gamma-delta,"[10, 11, 12, 13]","[[4, 11], [5, 12], [6, 13]]",b68262e2e90f2eca9dc092831368ed533838b2101e8e27199884119382344264,2519061e63a3968f1879587e3ced147e1490f25ff998e9f671681e161fb432d9,False,
+D,dock,1,"[4, 11]",delta-delta,[],"[[5, 12], [6, 13]]",2519061e63a3968f1879587e3ced147e1490f25ff998e9f671681e161fb432d9,1a55de6ca807a9963403dc94963d9d613bb59e9f3fe01b05363711548da9ab0d,False,
+D,dock,2,"[5, 12]",gamma-gamma,[],"[[6, 13]]",1a55de6ca807a9963403dc94963d9d613bb59e9f3fe01b05363711548da9ab0d,0f1bd89edf7795cb9f0ea28de373084e62514a04c08dd0eb310f3bc00982908e,False,
+D,dock,3,"[6, 13]",gamma-gamma,[],"[[8, 9]]",0f1bd89edf7795cb9f0ea28de373084e62514a04c08dd0eb310f3bc00982908e,3da1841c467da8542019a878bf9337bcd7f081c04e0d48c87b11823b5ab876b0,True,
+D,dock,4,"[8, 9]",gamma-gamma,[],[],3da1841c467da8542019a878bf9337bcd7f081c04e0d48c87b11823b5ab876b0,3374f9553dad6a7b827d75e509d9b3d11fad85f3ddddbf7b19bde3cc6e32d1f1,False,delta
+G,receiver,0,"[1, 2]",gamma-delta,"[12, 13, 14, 15]","[[3, 12], [4, 13], [5, 15]]",0839057cd9f11e59af4e4bda9c36f20e02c2a97681976ed53547b85ee35f984e,adc4e7a8bf4cc2b9be4e5778a2aa7b1ec711805eecc8ff9feac2ad63f71c24c7,False,
+G,receiver,1,"[3, 12]",delta-delta,[],"[[4, 13], [5, 15]]",adc4e7a8bf4cc2b9be4e5778a2aa7b1ec711805eecc8ff9feac2ad63f71c24c7,9298eb143f092dcdcd212b1eb87d7640a74296c3065d41e479e4b68eb01818dd,False,
+G,receiver,2,"[4, 13]",delta-delta,[],"[[5, 15]]",9298eb143f092dcdcd212b1eb87d7640a74296c3065d41e479e4b68eb01818dd,73a2708390d4ee88416834c1ec37bde0b3123a21d566b75986592275252e9aea,True,
+G,receiver,3,"[5, 15]",gamma-gamma,[],"[[8, 9]]",73a2708390d4ee88416834c1ec37bde0b3123a21d566b75986592275252e9aea,ba746e8b7f71c006eca1b1df3022f85294585601322020041b71637f0d758b20,True,
+G,receiver,4,"[8, 9]",gamma-gamma,[],"[[7, 14]]",ba746e8b7f71c006eca1b1df3022f85294585601322020041b71637f0d758b20,72710189cff1753fd2c16bbfe2472c3ca9c35d9e27e43ed2c2f32be4a2482bdd,False,gamma
+G,receiver,5,"[7, 14]",gamma-gamma,[],[],72710189cff1753fd2c16bbfe2472c3ca9c35d9e27e43ed2c2f32be4a2482bdd,1ad5b1357a52dda888b9a4b2d68660efab6128cba378e2cbb39364125bb7f08a,False,
+D,receiver,0,"[1, 2]",gamma-delta,"[12, 13, 14, 15]","[[4, 13], [5, 14], [6, 15]]",a04af56d28f7f7409a60f4907e334fc858faf5a3b60d95e913d67e62af7e5c04,11b5e1f8abced121cdd0d5d738febbb534222a3896d1d380aa40918e2eef9011,False,
+D,receiver,1,"[4, 13]",delta-delta,[],"[[5, 14], [6, 15]]",11b5e1f8abced121cdd0d5d738febbb534222a3896d1d380aa40918e2eef9011,ab710db9c53a6050ee4f51aa867a66b1289a2af7a30c1c770808036735be3c1e,False,
+D,receiver,2,"[5, 14]",gamma-gamma,[],"[[6, 15]]",ab710db9c53a6050ee4f51aa867a66b1289a2af7a30c1c770808036735be3c1e,6bc8f98b90db25ff1cf837767fb81258600db99a39da6a6fca4a4c6ec64a570b,False,
+D,receiver,3,"[6, 15]",gamma-gamma,[],"[[8, 9]]",6bc8f98b90db25ff1cf837767fb81258600db99a39da6a6fca4a4c6ec64a570b,4e5401eaaf98bf8b15e93f43d0ffc086c805e55784f93dc43f44631c58f6a0b1,True,
+D,receiver,4,"[8, 9]",gamma-gamma,[],"[[7, 12]]",4e5401eaaf98bf8b15e93f43d0ffc086c805e55784f93dc43f44631c58f6a0b1,e9b0c98a1837e37e6c8e273e05ff2c4b8caba76f91f6f53bb358ca7c6afebfd0,False,delta
+D,receiver,5,"[7, 12]",gamma-delta,"[16, 17, 18, 19]",[],e9b0c98a1837e37e6c8e273e05ff2c4b8caba76f91f6f53bb358ca7c6afebfd0,e83f056c466632ac9eb6de098f00867c521bf6f97af5422badea8e00bc7606ec,False,

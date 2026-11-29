@@ -1,0 +1,43 @@
+{
+  "stats": {
+    "roots": 12,
+    "construction_steps": 228,
+    "continuation_steps": 1536,
+    "exact_returns": 0,
+    "endpoint_regenerations": 24,
+    "audit_cases": 23,
+    "audit_policies": 92
+  },
+  "policies": {
+    "proof": {
+      "attempts": 972,
+      "defect_evaluations": 922,
+      "lower_sum": 70,
+      "ledger_witnesses": 0,
+      "completed": 0
+    },
+    "witness": {
+      "attempts": 972,
+      "defect_evaluations": 554,
+      "lower_sum": 3,
+      "ledger_witnesses": 4,
+      "completed": 0
+    },
+    "hybrid": {
+      "attempts": 972,
+      "defect_evaluations": 735,
+      "lower_sum": 46,
+      "ledger_witnesses": 1,
+      "completed": 0
+    },
+    "random": {
+      "attempts": 972,
+      "defect_evaluations": 825,
+      "lower_sum": 8,
+      "ledger_witnesses": 0,
+      "completed": 0
+    }
+  },
+  "full_policy_regeneration": true,
+  "returning_constructor": false
+}

@@ -1,0 +1,85 @@
+{
+  "target": "264",
+  "previous_partitions": 106816,
+  "admitted_partitions": 35,
+  "relaxed_older_bounds": [
+    {
+      "M": 8,
+      "events": 10,
+      "minimum_older_relaxed": 5,
+      "states": 279
+    },
+    {
+      "M": 10,
+      "events": 14,
+      "minimum_older_relaxed": 1,
+      "states": 1836
+    },
+    {
+      "M": 12,
+      "events": 18,
+      "minimum_older_relaxed": 0,
+      "states": 3343
+    }
+  ],
+  "replayed_precursors": [
+    {
+      "older": 0,
+      "newborn": 12,
+      "initial": 24,
+      "construction_steps": 18,
+      "peak": 32,
+      "continuation_steps": 64
+    },
+    {
+      "older": 2,
+      "newborn": 10,
+      "initial": 22,
+      "construction_steps": 15,
+      "peak": 26,
+      "continuation_steps": 64
+    },
+    {
+      "older": 4,
+      "newborn": 8,
+      "initial": 20,
+      "construction_steps": 12,
+      "peak": 24,
+      "continuation_steps": 64
+    },
+    {
+      "older": 6,
+      "newborn": 6,
+      "initial": 18,
+      "construction_steps": 9,
+      "peak": 22,
+      "continuation_steps": 64
+    },
+    {
+      "older": 8,
+      "newborn": 4,
+      "initial": 16,
+      "construction_steps": 6,
+      "peak": 18,
+      "continuation_steps": 64
+    },
+    {
+      "older": 10,
+      "newborn": 2,
+      "initial": 14,
+      "construction_steps": 3,
+      "peak": 16,
+      "continuation_steps": 64
+    },
+    {
+      "older": 12,
+      "newborn": 0,
+      "initial": 12,
+      "construction_steps": 0,
+      "peak": 12,
+      "continuation_steps": 64
+    }
+  ],
+  "representative_productive_skeleton": "contradiction_principal",
+  "productive_emitter_found": false
+}

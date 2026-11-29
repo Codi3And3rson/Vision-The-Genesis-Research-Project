@@ -1,0 +1,35 @@
+{
+  "retirement": {
+    "parent": "264",
+    "branch": 0,
+    "split": 1,
+    "native_steps": 291,
+    "retirement_steps": 55,
+    "signal_complete_at": 36,
+    "first_binary_erasure_at": 63,
+    "parent_extinction_at": 196,
+    "resource_steps": 230,
+    "resource_recurrent_ceiling": 128,
+    "final_parent_agents": 0,
+    "observed_peak": 78,
+    "certified_root_bound": 200,
+    "native_completion_checks": 21
+  },
+  "survival_control": {
+    "parent": "264",
+    "branch": 2,
+    "split": 2,
+    "native_steps": 166,
+    "retirement_steps": null,
+    "signal_complete_at": 53,
+    "first_binary_erasure_at": null,
+    "parent_extinction_at": null,
+    "resource_steps": 96,
+    "resource_recurrent_ceiling": 80,
+    "final_parent_agents": 30,
+    "observed_peak": 96,
+    "certified_root_bound": 238,
+    "native_completion_checks": 12
+  },
+  "capped_wire_rewrites": 55
+}

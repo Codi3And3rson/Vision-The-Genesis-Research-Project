@@ -1,0 +1,54 @@
+{
+  "phase_reconvergence": {
+    "phases": [
+      {
+        "step": 20,
+        "population": 12,
+        "potential": 18
+      },
+      {
+        "step": 31,
+        "population": 14,
+        "potential": 17
+      }
+    ],
+    "completion": 17,
+    "total": 48,
+    "original_periods": 3,
+    "certified_range": [
+      12,
+      52
+    ]
+  },
+  "ledger_controls": {
+    "stats": {
+      "construction_steps": 1440,
+      "trials": 72,
+      "continuation_steps": 3072,
+      "roots": 24
+    },
+    "examples": [
+      {
+        "defects": 0,
+        "initial": 48,
+        "events": 18,
+        "peak": 72,
+        "daughter_separation": 13,
+        "remaining": 48,
+        "daughter": 12,
+        "exact_return": false
+      },
+      {
+        "defects": 1,
+        "initial": 56,
+        "events": 22,
+        "peak": 84,
+        "daughter_separation": 15,
+        "remaining": 56,
+        "daughter": 12,
+        "exact_return": false
+      }
+    ]
+  },
+  "returning_constructor": false
+}

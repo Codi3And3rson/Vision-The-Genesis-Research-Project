@@ -1,0 +1,16 @@
+test_controls (test_g114.G114.test_controls) ... ok
+test_cuts (test_g114.G114.test_cuts) ... ok
+test_g086 (test_g114.G114.test_g086) ... ok
+test_g093 (test_g114.G114.test_g093) ... ok
+test_g112_traps (test_g114.G114.test_g112_traps) ... ok
+test_g113_examples (test_g114.G114.test_g113_examples) ... ok
+test_g113_rank (test_g114.G114.test_g113_rank) ... ok
+test_kernel (test_g114.G114.test_kernel) ... ok
+test_large_cut (test_g114.G114.test_large_cut) ... ok
+test_mapping_disconnected (test_g114.G114.test_mapping_disconnected) ... ok
+test_returns (test_g114.G114.test_returns) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 7.204s
+
+OK

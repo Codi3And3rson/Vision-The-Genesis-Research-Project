@@ -1,0 +1,18 @@
+{
+  "attempts": 6000,
+  "both_readout_distinct": 0,
+  "both_ready": 0,
+  "delta_ready": 75,
+  "edge_pool": 20,
+  "failures": {
+    "delta": 546,
+    "gamma": 75,
+    "gammadelta": 1838
+  },
+  "gamma_ready": 546,
+  "initial_gate": "gamma",
+  "seed": 4500000,
+  "type_pool": 16,
+  "valid_distinct": 2459,
+  "witnesses": []
+}

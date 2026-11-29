@@ -1,0 +1,47 @@
+[
+  {
+    "group": "early",
+    "returncode": 0,
+    "seconds": 25.51,
+    "last": [
+      "Ran 330 tests in 24.397s",
+      "OK"
+    ]
+  },
+  {
+    "group": "middle",
+    "returncode": 0,
+    "seconds": 12.59,
+    "last": [
+      "Ran 143 tests in 11.863s",
+      "OK"
+    ]
+  },
+  {
+    "group": "recent_A",
+    "returncode": 0,
+    "seconds": 6.75,
+    "last": [
+      "Ran 145 tests in 6.045s",
+      "OK"
+    ]
+  },
+  {
+    "group": "recent_B",
+    "returncode": 0,
+    "seconds": 1.61,
+    "last": [
+      "Ran 172 tests in 0.892s",
+      "OK"
+    ]
+  },
+  {
+    "group": "recent_C",
+    "returncode": 0,
+    "seconds": 31.71,
+    "last": [
+      "Ran 339 tests in 30.761s",
+      "OK"
+    ]
+  }
+]

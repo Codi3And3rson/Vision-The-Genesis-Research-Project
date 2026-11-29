@@ -1,0 +1,11 @@
+G-205: Active Interface Contracts and Finite Native Composition
+occurrences 58 motifs 18 boundary labels 376
+input     trials  consumed  distal response  routed pairs
+epsilon      376       212              100             0
+gamma        376       212               98            52
+delta        376       212               98            44
+native consumer comparisons 164 input-required 164
+payload routes 96 exact deliveries across all policies 96 runs 768
+finite controls 6 steps 10
+total audited rewrite events 26806
+No reusable module cycle or autonomous reproductive closure demonstrated.

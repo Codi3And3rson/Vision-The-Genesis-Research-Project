@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "native_witnesses": 128,
+    "native_steps": 811,
+    "stored_primary_negative": 36,
+    "stored_heldout_negative": 12
+  },
+  "mode": "native upper-witness replay; stored negative statuses not regenerated",
+  "returning_constructor": false
+}

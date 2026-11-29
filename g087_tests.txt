@@ -1,0 +1,16 @@
+test_calibration (test_g087.TestG087.test_calibration) ... ok
+test_gate_literal (test_g087.TestG087.test_gate_literal) ... ok
+test_postponement (test_g087.TestG087.test_postponement) ... ok
+test_refinements (test_g087.TestG087.test_refinements) ... Refinement layouts reproduced: 4551 stratified audits: 178
+ok
+test_resource_and_receipt (test_g087.TestG087.test_resource_and_receipt) ... ok
+test_stratified_reduction_reproduction (test_g087.TestG087.test_stratified_reduction_reproduction) ... Reduction layouts reproduced: 13260 stratified audits per contract: 106
+ok
+test_literal_preparation (test_g086.TestG086.test_literal_preparation) ... ok
+test_controls (test_g086.TestG086.test_controls) ... ok
+test_cuts (test_g086.TestG086.test_cuts) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 12.113s
+
+OK

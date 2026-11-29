@@ -1,0 +1,57 @@
+test_kernel (test_g122.G122.test_kernel) ... /tmp/g122/test_g122.py:9: ResourceWarning: unclosed file <_io.BufferedReader name='genesis_kernel.py'>
+  self.assertEqual(hashlib.sha256(open('genesis_kernel.py','rb').read()).hexdigest(),'67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_lifetime_coverage_and_sample (test_g122.G122.test_lifetime_coverage_and_sample) ... ok
+test_lineages (test_g122.G122.test_lineages) ... ok
+test_neighborhood (test_g122.G122.test_neighborhood) ... ok
+test_permuted_permanent_scaffold (test_g122.G122.test_permuted_permanent_scaffold) ... FAIL
+test_scaffold_projection (test_g122.G122.test_scaffold_projection) ... ok
+test_template_equivalence (test_g122.G122.test_template_equivalence) ... ok
+test_unique_witnesses (test_g122.G122.test_unique_witnesses) ... ok
+test_template_coverage (test_g121.G121.test_template_coverage) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+======================================================================
+FAIL: test_permuted_permanent_scaffold (test_g122.G122.test_permuted_permanent_scaffold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/g122/test_g122.py", line 40, in test_permuted_permanent_scaffold
+    r=next(a for a in read('g122_scaffold.json')['rows'] if a['kind']=='inert' and len(a['reduced']['removed'])==3);c=r['certificate'];x,y,z=r['reduced']['removed'];c['mapping'][str(x)]=z;c['mapping'][str(z)]=x;self.assertEqual(set(strip(c)['removed']),{x,y,z});self.assertEqual(set(extract(c)['permanent']),{x,y,z})
+                                                                                                                                                                                                                                                                                           ~~~~~~~^^^
+  File "/tmp/g122/g122_lineage.py", line 68, in extract
+    assert verify_mapping(w,v,{a:ids[a] for a in w.agents})
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 11 tests in 20.641s
+
+FAILED (failures=1)
+
+--- Corrected run: support species-preserving scaffold permutations and close test file handle ---
+test_kernel (test_g122.G122.test_kernel) ... ok
+test_lifetime_coverage_and_sample (test_g122.G122.test_lifetime_coverage_and_sample) ... ok
+test_lineages (test_g122.G122.test_lineages) ... ok
+test_neighborhood (test_g122.G122.test_neighborhood) ... ok
+test_permuted_permanent_scaffold (test_g122.G122.test_permuted_permanent_scaffold) ... ok
+test_scaffold_projection (test_g122.G122.test_scaffold_projection) ... ok
+test_template_equivalence (test_g122.G122.test_template_equivalence) ... ok
+test_unique_witnesses (test_g122.G122.test_unique_witnesses) ... ok
+test_template_coverage (test_g121.G121.test_template_coverage) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 22.596s
+
+OK
+
+--- Additional scaffold stress regression ---
+test_scaffold_stress (test_g122.G122.test_scaffold_stress) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.636s
+
+OK

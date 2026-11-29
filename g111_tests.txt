@@ -1,0 +1,13 @@
+test_cycles (test_g111.G111.test_cycles) ... ok
+test_g086 (test_g111.G111.test_g086) ... ok
+test_g093 (test_g111.G111.test_g093) ... ok
+test_generator (test_g111.G111.test_generator) ... ok
+test_independent_small (test_g111.G111.test_independent_small) ... ok
+test_kernel (test_g111.G111.test_kernel) ... ok
+test_rank (test_g111.G111.test_rank) ... ok
+test_replay (test_g111.G111.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.688s
+
+OK

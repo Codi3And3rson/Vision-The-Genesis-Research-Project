@@ -1,0 +1,19 @@
+/usr/lib/python3.13/json/decoder.py:361: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba5ca9f790>
+  obj, end = self.scan_once(s, idx)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/decoder.py:361: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba5ca9f4c0>
+  obj, end = self.scan_once(s, idx)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/genesis_g052_work/genesis_kernel.py:43: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba5ca9f4c0>
+  def new_agent(self, symbol: str) -> int:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/genesis_g052_work/genesis_kernel.py:99: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba5ca9f4c0>
+  "agents": [[n, symbol] for n, symbol in sorted(self.agents.items())],
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/genesis_g052_work/genesis_kernel.py:99: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fba5ca9f790>
+  "agents": [[n, symbol] for n, symbol in sorted(self.agents.items())],
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+----------------------------------------------------------------------
+Ran 391 tests in 34.462s
+
+OK

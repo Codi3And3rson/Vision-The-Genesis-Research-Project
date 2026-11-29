@@ -1,0 +1,13 @@
+{
+  "scope": "one anchored delta root; root.aux1--bridge.aux1; bridge.principal--gamma_gate.aux1; all partial matchings of remaining root.aux2 gate.aux2 bridge.aux2 and 0..2 extra gamma/delta helpers; G-040 fixed 3-agent external packet",
+  "max_helpers": 2,
+  "counts": {
+    "enumerated": 21272,
+    "both_quiescent_root_survives": 19416,
+    "0_of_2_pointer_after_contact": 19416,
+    "0_of_2_NATIVE_pointer_after_contact": 19416,
+    "precontact_active_skipped": 1856
+  },
+  "witnesses_native_two_branch": [],
+  "near_two_branch": []
+}

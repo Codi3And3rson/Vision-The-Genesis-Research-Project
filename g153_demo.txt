@@ -1,0 +1,47 @@
+{
+  "constructor": {
+    "orientation": [
+      1,
+      1
+    ],
+    "renewal_cycles": 255,
+    "steps": 1020,
+    "delayed_peak": 260,
+    "restored_population": 4
+  },
+  "bounded_relay": {
+    "group": "g147",
+    "id": "8",
+    "selected_agents": 6,
+    "cycles": 8,
+    "steps": 1536,
+    "peak": 92,
+    "selected_agent_turnovers": 48
+  },
+  "six_stage_erasure_postponement": {
+    "initial": 216,
+    "initial_epsilon": 24,
+    "reference_steps": 612,
+    "binary_steps": 477,
+    "binary_erasures": 82,
+    "epsilon_annihilations": 53,
+    "reference_final": 44,
+    "reference_binary": 44,
+    "postponed_final": 150,
+    "postponed_binary": 126,
+    "reference_peak": 258,
+    "postponed_peak": 262,
+    "edge_checks": 112378,
+    "population_checks": 612,
+    "completed": true,
+    "final_population": 44,
+    "hist": {
+      "gamma-delta": 222,
+      "delta-delta": 148,
+      "gamma-gamma": 107,
+      "epsilon-epsilon": 53,
+      "delta-epsilon": 12,
+      "gamma-epsilon": 70
+    }
+  }
+}

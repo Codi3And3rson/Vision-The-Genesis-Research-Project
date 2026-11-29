@@ -1,0 +1,20 @@
+{
+  "assembly_population": [
+    26,
+    28,
+    26,
+    24
+  ],
+  "assembly_components": [
+    1,
+    1,
+    1,
+    2
+  ],
+  "surviving_shared_births": 2,
+  "exact_minimum": 24,
+  "attained_product_maximum": 104,
+  "conservative_root_upper_bound": 108,
+  "random_steps": 4096,
+  "random_peak": 70
+}

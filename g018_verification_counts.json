@@ -1,0 +1,9 @@
+{
+  "events": {
+    "entries": 56,
+    "external_inputs": 24,
+    "native_rewrites": 32,
+    "rounds": 24,
+    "worlds": 4
+  }
+}

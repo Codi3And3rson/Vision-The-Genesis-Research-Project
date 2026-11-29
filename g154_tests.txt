@@ -1,0 +1,40 @@
+Inherited G134–G153 regression suite
+...............................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 175 tests in 74.125s
+
+OK
+
+G154 initial test run (tuple/list representation mismatch, corrected)
+..F....
+======================================================================
+FAIL: test_fresh_arbitrary_reflections (test_g154.G154.test_fresh_arbitrary_reflections)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/g154/test_g154.py", line 15, in test_fresh_arbitrary_reflections
+    a=lift(r['quotient_root'],r['quotient_trace']);self.assertEqual(a['final'],r['final']);self.assertEqual(a['trace'],r['trace']);self.assertEqual(a['counts'],r['counts'])
+                                                                                           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [(1, 2)] != [[1, 2]]
+
+First differing element 0:
+(1, 2)
+[1, 2]
+
+- [(1, 2)]
+?  ^    -
+
++ [[1, 2]]
+?  ^     +
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 29.754s
+
+FAILED (failures=1)
+
+G154 corrected regression suite
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 33.993s
+
+OK

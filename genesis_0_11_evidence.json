@@ -1,0 +1,32 @@
+{
+  "archive_worlds": 4,
+  "causal_round_any": 195,
+  "checksum": "a3f3c11ddd604994f1fd27ee9fdd8343522b97623a354b5315ca95784469d5b3",
+  "consecutive_two": 5,
+  "damage_challenges": 66,
+  "date": "2026-11-22",
+  "experiment": "G-011 sequential response + repeat injury",
+  "files_sha256": {
+    "causal_near_holdout.json": "7a94043e03b62f423a4a64af1e895bba458edec97badc268f3abc23e46b39251",
+    "causal_near_screen.json": "389807176af18e3a8c82bf1e29e86d453824e2fdef5f56756a11542d74183f5d",
+    "damage_screen.json": "6c8c3617845e2c9a5b4c897cc9e84a7958efed10c1c9a62376a7376aa2b7a6e3",
+    "g011_causal.py": "057f7f369d8c7e004212f8af053689e0baa5333c5798369e89f6943e9df74498",
+    "g011_damage.py": "434779bfd5fc6e36ccc78481684e2074abfcaa996cf4836c8510255ac55e3065",
+    "g011_reuse.py": "bd4e89fb1a15c6bffd8fa70f16658b672672fb08baf993fe1e32e16106a61c32",
+    "g011_verify.py": "0c8b123133cbc55dac01a0b0ce4dbead4b191d0db362de3bfdb9c4a880112fe0",
+    "genesis_0_11_report.md": "b128355dc20df9f0a47127a2e32286afc81ce89055bd4d6c166f67c743d0b417",
+    "genesis_invariant.py": "8fc5809aa6c167173ba3894eb03e88be15cd07ad07e72b06fc81c53b1b72c160",
+    "genesis_kernel.py": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+    "reuse_screen.json": "d52097674291d98209525bf17a1a554330bdd33de1562226481c539ba036bc8d",
+    "reuse_witness.json": "80393f187e6fb58263e446b4fc636aec26c5b849daafe4b89a8897f908ffb25d",
+    "test_g011.py": "887ac683f716abca2994ca44af5f19e39454f662d2a49f964357b6b3fb78c517"
+  },
+  "interpretation": "Finite externally triggered transduction; no autonomous self-maintenance or regeneration",
+  "node_id_checks": 64,
+  "physics": "Existing six interaction combinator rewrites unchanged; G-010 adjacency contact remains experimental",
+  "qualified_regenerations": 0,
+  "sequential_trials": 2048,
+  "three_of_three": 0,
+  "two_of_three": 9,
+  "unit_tests": 143
+}

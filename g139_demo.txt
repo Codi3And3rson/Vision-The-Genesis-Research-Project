@@ -1,0 +1,66 @@
+[
+  {
+    "parent": "264",
+    "signal": "delta",
+    "parent_prefix": 0,
+    "construction_steps": 6,
+    "population": [
+      56,
+      54,
+      52,
+      50,
+      52,
+      50,
+      48
+    ],
+    "daughter_recurrent_ceiling": 128,
+    "root_upper_bound": 190,
+    "random_peak": 120,
+    "parent_steps": 1164,
+    "daughter_steps": 2932
+  },
+  {
+    "parent": "264",
+    "signal": "gamma",
+    "parent_prefix": 0,
+    "construction_steps": 6,
+    "population": [
+      58,
+      56,
+      54,
+      52,
+      54,
+      52,
+      50
+    ],
+    "daughter_recurrent_ceiling": 112,
+    "root_upper_bound": 220,
+    "random_peak": 106,
+    "parent_steps": 1343,
+    "daughter_steps": 2753
+  },
+  {
+    "parent": "parent",
+    "signal": "gamma",
+    "parent_prefix": 4,
+    "construction_steps": 10,
+    "population": [
+      60,
+      62,
+      60,
+      58,
+      56,
+      54,
+      52,
+      50,
+      52,
+      50,
+      48
+    ],
+    "daughter_recurrent_ceiling": 112,
+    "root_upper_bound": 250,
+    "random_peak": 110,
+    "parent_steps": 1720,
+    "daughter_steps": 2376
+  }
+]

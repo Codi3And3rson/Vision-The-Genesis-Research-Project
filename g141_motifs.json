@@ -1,0 +1,79 @@
+{
+  "birth": [
+    {
+      "parent": "parent",
+      "motifs": {
+        "ddmg/0123": "1/4",
+        "ddmm/0123": "1/8",
+        "dmmg/0123": "1/4",
+        "mmgg/0123": "1/8",
+        "mmmg/0123": "1/4"
+      },
+      "rotations": 16,
+      "reordered": 8,
+      "placement_incidences": 0
+    },
+    {
+      "parent": "72",
+      "motifs": {
+        "ddmg/0123": "1/4",
+        "ddmm/0123": "1/8",
+        "dmmg/0123": "1/8",
+        "mdmg/0123": "1/8",
+        "mmgg/0123": "1/8",
+        "mmmg/0123": "1/4"
+      },
+      "rotations": 32,
+      "reordered": 8,
+      "placement_incidences": 0
+    },
+    {
+      "parent": "264",
+      "motifs": {
+        "ddmg/0123": "1/4",
+        "ddmm/0123": "1/8",
+        "dmmg/0123": "1/4",
+        "mmgg/0123": "1/8",
+        "mmmg/0123": "1/4"
+      },
+      "rotations": 16,
+      "reordered": 8,
+      "placement_incidences": 0
+    },
+    {
+      "parent": "278",
+      "motifs": {
+        "ddgg/0123": "1/12",
+        "ddgm/0123": "1/12",
+        "ddmm/0123": "1/6",
+        "dmgg/0123": "1/8",
+        "dmgm/0123": "1/12",
+        "dmmm/0123": "1/12",
+        "mdmm/0123": "1/24",
+        "mmgg/0123": "1/6",
+        "mmgm/0123": "1/12",
+        "mmmm/0123": "1/12"
+      },
+      "rotations": 48,
+      "reordered": 8,
+      "placement_incidences": 72
+    },
+    {
+      "parent": "371",
+      "motifs": {
+        "ddmg/0123": "1/8",
+        "ddmm/0123": "1/8",
+        "dmmg/0123": "1/4",
+        "mdmg/0123": "1/4",
+        "mmgg/0123": "1/8",
+        "mmmg/0123": "1/8"
+      },
+      "rotations": 32,
+      "reordered": 8,
+      "placement_incidences": 0
+    }
+  ],
+  "placement_incidences": 72,
+  "local_signatures": 4,
+  "matched": []
+}

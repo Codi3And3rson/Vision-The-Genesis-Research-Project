@@ -1,0 +1,51 @@
+{
+  "accepted_persistent_physical_dock": false,
+  "accepted_unbounded_native_service": false,
+  "binary_depth_eight_distinct_register_vectors": 256,
+  "binary_depth_eight_histories": 256,
+  "binary_length_64_accepted": 64,
+  "complete_disjoint_regression_status": "PASS",
+  "complete_disjoint_test_count": 1104,
+  "experiment": "G-045",
+  "host_provided_packet_and_moving_gate_contact": true,
+  "inherited_g044_manifest_sha256": "58fb1213734e6a92aaaa3b38dec7d6a3d51942856610548955fe00721d940d13",
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "new_g045_test_count": 82,
+  "new_g045_tests_status": "PASS",
+  "no_founding_kernel_changes": true,
+  "previous_monolithic_recent_group_timed_out_without_result": true,
+  "recent_tests_rerun_in_three_disjoint_groups_all_pass": true,
+  "regression_groups": [
+    {
+      "group": "early",
+      "result": "PASS",
+      "seconds": 26.096,
+      "tests": 330
+    },
+    {
+      "group": "middle",
+      "result": "PASS",
+      "seconds": 13.082,
+      "tests": 143
+    },
+    {
+      "group": "recentA",
+      "result": "PASS",
+      "seconds": 7.34,
+      "tests": 145
+    },
+    {
+      "group": "recentB",
+      "result": "PASS",
+      "seconds": 1.15,
+      "tests": 172
+    },
+    {
+      "group": "recentC",
+      "result": "PASS",
+      "seconds": 33.566,
+      "tests": 314
+    }
+  ],
+  "verdict": "finite natively rewritten binary pointer relay with prebuilt write-once registers; no autonomous fixed dock"
+}

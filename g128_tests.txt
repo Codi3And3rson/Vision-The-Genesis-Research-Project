@@ -1,0 +1,16 @@
+test_balance (test_g128.G128.test_balance) ... ok
+test_coupling (test_g128.G128.test_coupling) ... ok
+test_coverage_and_search (test_g128.G128.test_coverage_and_search) ... ok
+test_g126_positive_return (test_g128.G128.test_g126_positive_return) ... ok
+test_generation (test_g128.G128.test_generation) ... ok
+test_inherited_integrity (test_g128.G128.test_inherited_integrity) ... ok
+test_kernel (test_g128.G128.test_kernel) ... ok
+test_ledger (test_g128.G128.test_ledger) ... ok
+test_pinned (test_g128.G128.test_pinned) ... ok
+test_solver_sample (test_g128.G128.test_solver_sample) ... ok
+test_two_entry_regression (test_g128.G128.test_two_entry_regression) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 29.424s
+
+OK

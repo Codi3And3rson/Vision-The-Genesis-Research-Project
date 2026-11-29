@@ -1,0 +1,315 @@
+{
+  "protocol": "all gamma/delta/epsilon prefix branches up to length seven; prune failed branches",
+  "rows": [
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "eligible": true,
+      "index": 37726,
+      "result": {
+        "best_sequences": [
+          "dddd",
+          "dddg",
+          "ddde",
+          "dgdd",
+          "dgdg",
+          "dgde",
+          "dedd",
+          "dedg",
+          "dede"
+        ],
+        "counts": {
+          "attempted": 78,
+          "failed_length_1": 1,
+          "failed_length_2": 1,
+          "failed_length_3": 6,
+          "failed_length_4": 18,
+          "failed_length_5": 27,
+          "qualified_length_1": 2,
+          "qualified_length_2": 5,
+          "qualified_length_3": 9,
+          "qualified_length_4": 9
+        },
+        "depth": 7,
+        "failure_examples": [
+          {
+            "last": "quiescent",
+            "sequence": "g",
+            "streak": 0
+          },
+          {
+            "last": "quiescent",
+            "sequence": "eg",
+            "streak": 1
+          },
+          {
+            "last": "quiescent",
+            "sequence": "ddg",
+            "streak": 2
+          },
+          {
+            "last": "quiescent",
+            "sequence": "dgg",
+            "streak": 2
+          },
+          {
+            "last": "quiescent",
+            "sequence": "deg",
+            "streak": 2
+          },
+          {
+            "last": "no_source",
+            "sequence": "eed",
+            "streak": 2
+          },
+          {
+            "last": "no_source",
+            "sequence": "eeg",
+            "streak": 2
+          },
+          {
+            "last": "no_source",
+            "sequence": "eee",
+            "streak": 2
+          }
+        ],
+        "max_streak": 4,
+        "successes": []
+      },
+      "size": 13
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "eligible": true,
+      "index": 50574,
+      "result": {
+        "best_sequences": [
+          "dddd",
+          "dddg",
+          "ddde",
+          "dgdd",
+          "dgdg",
+          "dgde",
+          "dedd",
+          "dedg",
+          "dede"
+        ],
+        "counts": {
+          "attempted": 63,
+          "failed_length_1": 1,
+          "failed_length_2": 3,
+          "failed_length_3": 3,
+          "failed_length_4": 9,
+          "failed_length_5": 27,
+          "qualified_length_1": 2,
+          "qualified_length_2": 3,
+          "qualified_length_3": 6,
+          "qualified_length_4": 9
+        },
+        "depth": 7,
+        "failure_examples": [
+          {
+            "last": "quiescent",
+            "sequence": "g",
+            "streak": 0
+          },
+          {
+            "last": "no_source",
+            "sequence": "ed",
+            "streak": 1
+          },
+          {
+            "last": "no_source",
+            "sequence": "eg",
+            "streak": 1
+          },
+          {
+            "last": "no_source",
+            "sequence": "ee",
+            "streak": 1
+          },
+          {
+            "last": "quiescent",
+            "sequence": "ddg",
+            "streak": 2
+          },
+          {
+            "last": "quiescent",
+            "sequence": "dgg",
+            "streak": 2
+          },
+          {
+            "last": "quiescent",
+            "sequence": "deg",
+            "streak": 2
+          },
+          {
+            "last": "quiescent",
+            "sequence": "dded",
+            "streak": 3
+          }
+        ],
+        "max_streak": 4,
+        "successes": []
+      },
+      "size": 21
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "eligible": true,
+      "index": 75574,
+      "result": {
+        "best_sequences": [
+          "ddd",
+          "ddg",
+          "dde",
+          "gdd",
+          "gdg",
+          "gde",
+          "edd",
+          "edg",
+          "ede"
+        ],
+        "counts": {
+          "attempted": 57,
+          "failed_length_2": 3,
+          "failed_length_3": 9,
+          "failed_length_4": 27,
+          "qualified_length_1": 3,
+          "qualified_length_2": 6,
+          "qualified_length_3": 9
+        },
+        "depth": 7,
+        "failure_examples": [
+          {
+            "last": "quiescent",
+            "sequence": "dg",
+            "streak": 1
+          },
+          {
+            "last": "quiescent",
+            "sequence": "gg",
+            "streak": 1
+          },
+          {
+            "last": "quiescent",
+            "sequence": "eg",
+            "streak": 1
+          },
+          {
+            "last": "quiescent",
+            "sequence": "ded",
+            "streak": 2
+          },
+          {
+            "last": "quiescent",
+            "sequence": "deg",
+            "streak": 2
+          },
+          {
+            "last": "quiescent",
+            "sequence": "dee",
+            "streak": 2
+          },
+          {
+            "last": "no_source",
+            "sequence": "ged",
+            "streak": 2
+          },
+          {
+            "last": "no_source",
+            "sequence": "geg",
+            "streak": 2
+          }
+        ],
+        "max_streak": 3,
+        "successes": []
+      },
+      "size": 17
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "eligible": true,
+      "index": 77389,
+      "result": {
+        "best_sequences": [
+          "ddd",
+          "ddg",
+          "dde",
+          "gdd",
+          "gdg",
+          "gde",
+          "edd",
+          "edg",
+          "ede"
+        ],
+        "counts": {
+          "attempted": 57,
+          "failed_length_2": 3,
+          "failed_length_3": 9,
+          "failed_length_4": 27,
+          "qualified_length_1": 3,
+          "qualified_length_2": 6,
+          "qualified_length_3": 9
+        },
+        "depth": 7,
+        "failure_examples": [
+          {
+            "last": "quiescent",
+            "sequence": "dg",
+            "streak": 1
+          },
+          {
+            "last": "quiescent",
+            "sequence": "gg",
+            "streak": 1
+          },
+          {
+            "last": "quiescent",
+            "sequence": "eg",
+            "streak": 1
+          },
+          {
+            "last": "quiescent",
+            "sequence": "ded",
+            "streak": 2
+          },
+          {
+            "last": "quiescent",
+            "sequence": "deg",
+            "streak": 2
+          },
+          {
+            "last": "quiescent",
+            "sequence": "dee",
+            "streak": 2
+          },
+          {
+            "last": "no_source",
+            "sequence": "ged",
+            "streak": 2
+          },
+          {
+            "last": "no_source",
+            "sequence": "geg",
+            "streak": 2
+          }
+        ],
+        "max_streak": 3,
+        "successes": []
+      },
+      "size": 21
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+10 tested 289948 valid 2143 graphs 599 assignments 1970
+20 tested 579148 valid 3488 graphs 953 assignments 3091
+30 tested 868348 valid 4852 graphs 1351 assignments 4311
+40 tested 1157548 valid 6156 graphs 1692 assignments 5393
+50 tested 1446748 valid 7542 graphs 2074 assignments 6588
+60 tested 1735948 valid 8889 graphs 2429 assignments 7705
+70 tested 2025148 valid 10273 graphs 2790 assignments 8797
+80 tested 2314348 valid 11709 graphs 3226 assignments 10058
+90 tested 2603548 valid 13087 graphs 3569 assignments 11205
+100 tested 2892748 valid 14491 graphs 3879 assignments 12330
+110 tested 3181948 valid 15961 graphs 4283 assignments 13582
+120 tested 3471148 valid 17348 graphs 4659 assignments 14766
+130 tested 3760348 valid 18680 graphs 4963 assignments 15765
+140 tested 4049548 valid 20152 graphs 5322 assignments 16963
+150 tested 4338748 valid 21492 graphs 5659 assignments 18049
+160 tested 4627948 valid 22865 graphs 6005 assignments 19220
+170 tested 4917148 valid 24257 graphs 6339 assignments 20352
+180 tested 5206348 valid 25610 graphs 6683 assignments 21503
+FINAL 5206348 25610 21503 6683 180

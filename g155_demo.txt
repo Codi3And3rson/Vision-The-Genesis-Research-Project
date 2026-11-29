@@ -1,0 +1,39 @@
+{
+  "all_born_fission": {
+    "pair": [
+      "264",
+      "264"
+    ],
+    "initial": 48,
+    "births": 12,
+    "cross_births": 12,
+    "construction_steps": 36,
+    "remaining_original_agents": 0,
+    "daughter_sizes": [
+      12,
+      12
+    ],
+    "attainment_steps": 76,
+    "attained_product_maximum": 104,
+    "construction_peak": 58,
+    "certified_root_bound": 152
+  },
+  "positive_growth_reconvergence": {
+    "group": "g122",
+    "id": "0",
+    "gain": 4,
+    "prefix_steps": 24,
+    "completion_steps": 24,
+    "reference_periods": 12,
+    "peak": 62,
+    "exact_return": true
+  },
+  "search": {
+    "roots": 3458,
+    "trajectories": 6916,
+    "native_steps": 408307,
+    "first_splits": 630,
+    "exact_returning_parent_matches": 0
+  },
+  "productive_self_embedding_verified": false
+}

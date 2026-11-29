@@ -1,0 +1,43 @@
+{
+  "cores": {
+    "relaxation_replays": 207,
+    "cores": 73,
+    "minimal": 73,
+    "size_2": 26,
+    "units": 494,
+    "initial_units": 1771,
+    "core_nodes": 15396,
+    "reduction_queries": 1687,
+    "size_3": 20,
+    "size_4": 16,
+    "size_1": 6,
+    "size_5": 5
+  },
+  "relief": {
+    "cores": 12,
+    "excluded": 30,
+    "reachable": 3,
+    "relieved_cores": 3
+  },
+  "design": {
+    "candidates": 48,
+    "core_excluded": 21,
+    "zero_demand": 0,
+    "endpoint_negative": 15,
+    "endpoint_nodes": 89,
+    "core_reachable": 27
+  },
+  "daughters": {
+    "daughters": 6,
+    "continuation_events": 768,
+    "endpoint_negative": 36,
+    "endpoint_nodes": 504
+  },
+  "deficit": {
+    "exact": 12,
+    "checks": 198,
+    "deficit_2": 3,
+    "deficit_3": 5,
+    "deficit_4": 4
+  }
+}

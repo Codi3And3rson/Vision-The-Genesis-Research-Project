@@ -1,0 +1,33 @@
+test_all_exact_peaks (test_g134.G134.test_all_exact_peaks) ... ok
+test_all_ideals (test_g134.G134.test_all_ideals) ... ok
+test_compact_controls (test_g134.G134.test_compact_controls) ... ok
+test_distinct_topology (test_g134.G134.test_distinct_topology) ... ok
+test_event_identity (test_g134.G134.test_event_identity) ... ok
+test_fair_recurrence (test_g134.G134.test_fair_recurrence) ... ok
+test_frontier (test_g134.G134.test_frontier) ... ok
+test_handshake_equations (test_g134.G134.test_handshake_equations) ... ok
+test_kernel_hash (test_g134.G134.test_kernel_hash) ... ok
+test_native_closure_scope (test_g134.G134.test_native_closure_scope) ... ok
+test_native_count (test_g134.G134.test_native_count) ... ok
+test_native_edges (test_g134.G134.test_native_edges) ... ok
+test_primary_attainment (test_g134.G134.test_primary_attainment) ... ok
+test_primary_dual (test_g134.G134.test_primary_dual) ... ok
+test_solver_status (test_g134.G134.test_solver_status) ... ok
+test_timing (test_g134.G134.test_timing) ... ok
+test_best_cut (test_g133.G133.test_best_cut) ... ok
+test_birth_flow_balance (test_g133.G133.test_birth_flow_balance) ... ok
+test_exact_slot_cut (test_g133.G133.test_exact_slot_cut) ... ok
+test_native_ancestry (test_g133.G133.test_native_ancestry) ... ok
+test_native_fairness (test_g133.G133.test_native_fairness) ... ok
+test_native_ideal_checks (test_g133.G133.test_native_ideal_checks) ... ok
+test_native_pump (test_g133.G133.test_native_pump) ... ok
+test_native_replay (test_g133.G133.test_native_replay) ... ok
+test_partition_classes (test_g133.G133.test_partition_classes) ... ok
+test_pins (test_g133.G133.test_pins) ... ok
+test_search_counts (test_g133.G133.test_search_counts) ... ok
+test_small_classes (test_g133.G133.test_small_classes) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.371s
+
+OK

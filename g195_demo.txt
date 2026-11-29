@@ -1,0 +1,52 @@
+{
+  "inherited_profiles": 112,
+  "extended_outcomes": {
+    "population_cap": 176
+  },
+  "new_grafts": 320,
+  "graft_outcomes": {
+    "round_cap": 80,
+    "cycle": 135,
+    "normal": 17,
+    "population_cap": 88
+  },
+  "screen_audit": {
+    "isolated_steps": 1336,
+    "combined_steps": 1336,
+    "capacity_two": 129,
+    "inherited_construction_steps": 2628,
+    "extended_replays": 176,
+    "extended_steps": 23156,
+    "grafts_replays": 320,
+    "grafts_steps": 13474,
+    "new_two_lineage": 17
+  },
+  "search_outcomes": {
+    "capped": 10
+  },
+  "forward": {
+    "expanded": 1280,
+    "native_trials": 6450,
+    "split_skips": 593,
+    "omitted": 2588,
+    "ledger_prune": 253
+  },
+  "inverse": {
+    "possible": 14400,
+    "inventory_skipped": 2016,
+    "split_verified": 12384,
+    "frontier_1": 5400,
+    "mixed_verified": 2418,
+    "frontier_2": 2154,
+    "second_mixed_verified": 22,
+    "frontier_3": 16
+  },
+  "suffix_audit": {
+    "states": 1302,
+    "trials_1": 6532,
+    "trials_2": 22528,
+    "trials_3": 84660,
+    "matches": 6
+  },
+  "autonomous_reproduction": false
+}

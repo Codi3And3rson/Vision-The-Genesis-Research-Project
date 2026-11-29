@@ -1,0 +1,5359 @@
+{
+  "archive_verification": {
+    "size-0-seed-3-closed": {
+      "contacts": 0,
+      "encounters": 32,
+      "events": 65,
+      "final_state_hash": "9b0abed7f82126dbe8a5a4d0300e201f68f7874899129824fe8d390e358d528b",
+      "verified": true,
+      "world_ticks": 64
+    },
+    "size-0-seed-3-contact": {
+      "contacts": 1,
+      "encounters": 32,
+      "events": 65,
+      "final_state_hash": "12600ba0feb3d1cafa30b54e9fde6b08461b8fa94ee85e527d2c711176535cdf",
+      "verified": true,
+      "world_ticks": 64
+    },
+    "size-4-seed-3-closed": {
+      "contacts": 0,
+      "encounters": 32,
+      "events": 65,
+      "final_state_hash": "885530d0750dc286e7acbb687f2515a9d2f0692c62c0c072f302c8371848633c",
+      "verified": true,
+      "world_ticks": 64
+    },
+    "size-4-seed-3-contact": {
+      "contacts": 3,
+      "encounters": 32,
+      "events": 65,
+      "final_state_hash": "5ce18fbd9494de9b1e4ab69941a853b6c4f9e1fed01e6d8c7373980a343c3400",
+      "verified": true,
+      "world_ticks": 64
+    }
+  },
+  "contact_rule": "At each epoch, move each connected component one seeded local step; if distinct components share a cell, connect the lexicographically first available free-port pair; charge one fuel per epoch. Lower node IDs and port numbers break ties; the rule does not inspect symbols, organism labels, function, or repair goals.",
+  "experiment": "GENESIS G-006 / Local contact hypothesis",
+  "injured_state_hash": "34effb5b0e776701e6bf77bbc79f2694608dc490e51983cc3512f5fc0b2df40e",
+  "limitations": [
+    "H1 is an added hypothetical contact law, not a consequence of Lafont interaction combinators.",
+    "Spatial diffusion is also an experimental environmental assumption, common to both arms.",
+    "The lexical port tie-break can bias the discovered graph; alternative contact schedules remain to test.",
+    "The G-004 assay is a narrow operational readout and does not establish reusable function, organism, or life.",
+    "The numerical search is finite and generated externally, not by autonomous inhabitants.",
+    "New edges can permit contact and native rewrites without demonstrating maintenance, recovery, or reproduction."
+  ],
+  "manifest_hash": "672ab666fc0e09042e47a69ddaa864a9cbfd2b346ba36783d1ba1cbe7637c102",
+  "pairs": [
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "b5932712b80dc1fca77938112f16a0a8f279393efcee6895f9d5a2d403d60283",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 0,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "5eb97d183b14569610bb5404dac83135c2c00df767872bb33f5c03d86ab8f72d",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 0,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 0
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "436214d65128979cc17ab50e9a3916b3bbf52726ab962e7b1348d7bd4f1bee91",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 1,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "dbac484eeb52481415641eb6e43ba545b2fe5588d98a5b10b43bd61a581cc032",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 1,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 1
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "0661b31fdc03b1105cfd6e053c1888fd35bbc7701cb21151c1c5b047503dac67",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 2,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "be06294c9edb239f1edaf588c913a195887e3626bee2b926a506b5dba6416835",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 2,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 2
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "6443a95884ddbbc3564e1ed32f62f8c83207413e966dcebdc02f4a5f57b74fee",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 3,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "6ce4b3dbacb56e15f6d2744121cf9459707f82de9e1be6cc45739922a0dc58dd",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 3,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 3
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "d8d2aef9a341167a0f02d0695726b926ec87778360f3259836f8942dad592eb6",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 4,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "a2f23744f66aab2786d4f65effe2f7482e6143fccc9e5060210d07d098c6d5bd",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 4,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 4
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "6a5469be6fe00a06a4102714450e662962119bde069300a82d2d6ae3ead0b6b7",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 5,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "239fb569086ea68698c7f97f6105edc492e8e3ab7467b8737abef29bd7ef37c1",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 5,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 5
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "43926d59fda8f4d041124a977b97c004e2946d121df55a52e02567eb0b02022a",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 6,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "fd54a99a32652562f6a21dfabdba45e59a3f5a921075113aee7e419bb3a37381",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 6,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 6
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "49de01ed8d39154998758568bb7a44225577d396e532506b960d4d1cfc636e42",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 7,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "2715aa7d39339ea0cf9bbbb12d9941275c48aba256121933b64228a6891ebc0d",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 7,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 7
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "8f829aa5a1c56123b1affcb2e7e959b8e5fa1108b5ca0132c5854a4b8070bf28",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 8,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "52b623a71962731cc7bc510fc00b504f90be75c96bcfce303f907cef210c0bf9",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 8,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 8
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "babd9951602cd05d060dec163d93bfdd802afccde3522f7dbb6ba8f89bdbc138",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 9,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "626c44a735f40139b6b2e81f2a43337a6919f6e6878b6c4d3530d786d495f748",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 9,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 9
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "c15a1c568d0e4d0dc540918d229a47044e39a2ff7b7262f64c9ad1fe33ed60bd",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 10,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 2,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 1,
+        "final_state_hash": "6f38c03cf2a868d07c51a6b0e413f57b2cfb7fbbc300001d2378d06b050cca1b",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 10,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 2,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 10
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "6eeb1550610df16ffcb1f51cc8bf8163b3ea2861851436dfe8b0fd65453b3f55",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 11,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "d5d3d7dd92fa138d8ed0342da1eee7596dccedc89479d4b4ca9edf59807aeb4f",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 11,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 11
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "4d1b608a383a3ddd5033e6987c2df9e67ac14249462c4ba6eac97619d17d137f",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 12,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "983e3b52de5b757d442bd45cd3c42b431a5a9d1493fa2cf4b5c8336b641a4a12",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 12,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 12
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "18df90ffca0c9d153e6f7a63f94458a4a9121504ebf29656427efb447ab5d641",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 13,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "e3f70282ab445c9f9f0ad650111645df28585d08458e3459ea041834a0b4f35e",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 13,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 13
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "de2c88525528a3791c6d0ad116b4e89e081048d28dc599f43623843c1dd78e9b",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 14,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "be4afcef422d86d44c1c7be234907eeeb259b56b35b36a1caeada0d039690faa",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 14,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 14
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "3a02ef6457cf22af999e1e01bb4a8f4c82407c999eec33b1a5e2db51f7b6ec94",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 15,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "47563748cf42576b7b916b1401b08d47df5bcf7feb7c48a05cfbc61360e8c508",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 15,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 15
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "07f0ea5687ef49dfe092e060bcbb0f7ece4a0a8de60b72951d04c96a1ca3bf4e",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 16,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "20e5989acf4484e4074963e7aebcd0c713b9f62096922d9640c724bb75511995",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 16,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 16
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "5331189a9a4cef42d7f93a7f9190224b923d704422b6451a326120225c856cb5",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 17,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "a4ec4e3a68f7d30b29da34f4cfb863d3009d3540952bd6267ab79e21618bbbe0",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 17,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 17
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "8f88d8393473cb13ceed894cb18086d2622b8f0bd9064189bee546f017d220a6",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 18,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "7160c50e404c77a1f52fd4dce09b69266b5a4bda9e87fc4e260fc070d4105233",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 18,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 18
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "6b8586e6ad4c7e03a92db763d9bf9cbdedeb75e074d25c8cf8702dd7c0aacf44",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 19,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "87c5ab6b000c1fa6185ccbc8e99c5958e4ff5a82bfbd9ff3b45c9a23fbd46df3",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 19,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 19
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "ebddc1fa069697335830c2e50e0bc80af07dc37f9d1be2dc4e427c8882327736",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 20,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "a019a350dcfb5f64e10417ae0ea14cf1b39441599d67531efd4c550706a5f3bd",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 20,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 20
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "a74489e61eb3e129bf950ced436148cc35e48dee66dc1761b8a10d068ae31171",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 21,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "407562b1fc243208ae63a606bb6ebca445abfe2e76452bff984b3cc4215924cc",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 21,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 21
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "bbcf7f2d0d29ed01bfa2eb02313b80e8744dc364ef8af0d571b08fdc9d083d4c",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 22,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "f17c210c3991c9e16fed120516406d4f1c2274ef79b9148a13de10bca8ee27c7",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 22,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 22
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "5a6eb85ffd57112d402fd01fcffbc1aaa23e56495c9d5ca6b50e8c677e103a94",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 23,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "5337fc913ebd4adefff3003bf1adca07114fffde6e095fe43a24389cc66824c1",
+        "initial_components": 3,
+        "resource_agents": 0,
+        "seed": 23,
+        "trace": [
+          {
+            "active_pairs": 1,
+            "agents": 7,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 0,
+      "seed": 23
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "e08bbd1c43349c4e43d53b3d4650cf2a2ab89fad11a517ca5883a8fcf513a47d",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 0,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 2,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "0bd93a2324e7bae4bab4d8a629e1add35be8d02e489af100716693a7fbdced30",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 0,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 0
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "640c001b18f9a67dcc0156dcca05b1ebc6400ba6240396173454997fb8e401f7",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 1,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 2,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "290a625cf178d57624069c0445f2ee4b20d6fb9b40a8fef7febfe6bfcaa2f9c0",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 1,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 1
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "4334c250e76851cc203e9c7c1efbb0c1ebd86882536d63e745bfcbb496ca084d",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 2,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 33,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 57,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 105,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "3d458036324c19fffb16634f91a1925022a7c4716f30bc1989707ca0c136c273",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 2,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 33,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 57,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 105,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 2
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 5,
+        "final_state_hash": "ee7737a0a24afcdbf445c55226a214fa9b71302adaebbdb56b3c533e2c2c9cf9",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 3,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 3,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "f6aba99c6e81293833f5ece07a91396a887829996b495f5787f7e3cd04dd0c35",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 3,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 3
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 5,
+        "final_state_hash": "5802fe2549c13930483a29a3e8616c35e29b1aca18c837c3faf688af504147a3",
+        "initial_components": 6,
+        "resource_agents": 4,
+        "seed": 4,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 4,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "bf08d250e56c32e50edf595dd8d61175bb2e9784447608b9815835b9359fd3de",
+        "initial_components": 6,
+        "resource_agents": 4,
+        "seed": 4,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 4,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 4,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 4
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 5,
+        "final_state_hash": "30499fa32dad3728d33066247fe112e0b18a22bb20d6b112713e4f7f46f64fb0",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 5,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 3,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "bf101d1d3eae19b786223a010e3d0b7047bf66dac821f1be5193596bc82ac30f",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 5,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 2,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 5
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 6,
+        "final_state_hash": "9ca42df6d33e36bc5df6f5b28be7c9187c03d58c7e076d416878afd43102ac13",
+        "initial_components": 6,
+        "resource_agents": 4,
+        "seed": 6,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 4,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "942ce52dc8944aa894191cadb605285d074ba6aebfcdba42d7a81996f916e9fc",
+        "initial_components": 6,
+        "resource_agents": 4,
+        "seed": 6,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 3,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 5,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 4,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 6
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 5,
+        "final_state_hash": "b493fab2ae3842977bbfd3598cca2bad3d498cde95d6a9d834b027fc55483920",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 7,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 3,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "e02e6be7cbdab079ad5d58a0003eaf37c10d6074c20927f99fb0c3bc5bccc16b",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 7,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 95,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 7
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "ef2bf8eb6ad358ecc4aaf65a222f0d044454e87d54f621c6f0bade5ac828e5fc",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 8,
+        "trace": [
+          {
+            "active_pairs": 3,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 2,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "fdbae9e6f011a5d74fec211a9be761aff04467fdfbc6eddacdcd26de12df5174",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 8,
+        "trace": [
+          {
+            "active_pairs": 3,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 8
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 5,
+        "final_state_hash": "bfba44a44bd24371c34e18149ab287e6b5eae06674530f2304009303039ea3ed",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 9,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 2,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "058541923446d182a5bacf0e85304908ad48bdac3404f41375fee0680a117f77",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 9,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 9
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "7cad3d0cc91b3ccf84a2b7dab9f8f40dfe3db37cc16b2fc8efbbf7178ca0d41e",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 10,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 23,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 47,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 95,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "fbb6cfc7d5558e9805235a7390b4a6eecd4e72ef604c76347d1d99ec0042efc0",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 10,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 23,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 47,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 91,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 10
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "c9bd9b2d907d933db8f43d1847ca7741bd9f5b44e1130f7253a449292dffd4c3",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 11,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "4b8234f282c5e64b8b339720d9216ff012812337fba7a2f097f659ec025fe4d8",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 11,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 11
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "ba08df1a3c998b32a08e42c9f99e09cd94cee7453103257c5843f3e726046a50",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 12,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "7645e52a3d2eb95bad38d82c8bcac81f7678b6e41b4429b04f3361d1d495203a",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 12,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 12
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 6,
+        "final_state_hash": "6688e763993885f552a1d2fd469f4b3ea3e3ff5a6698c4aea6d3b2a9e987d6c3",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 13,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 33,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 57,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 105,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 5,
+        "final_state_hash": "f5717a63a4ab5e0560d5d22fe62c46246a0e792530ffcad65cd1fd4a4728f289",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 13,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 33,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 57,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 105,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 13
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "b3e8bbfa11c4740544039a6608d1fe1b013631df06c5f176731a52b48a27a21e",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 14,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 2,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "3626cb2091e0fd4ea8a1e6df19443736deaa2c74ce23ed9c4423f4c119dc9ef7",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 14,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 2,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 2,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 14
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 5,
+        "final_state_hash": "4ba07b1560cc7d3433c492dfad2b466736f39b590d90b4c66ce2af6d309de9dc",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 15,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 3,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "23f936b16e4cf0867404f2410a2f5f808a5ed2568f8f7067908357e4967e79c7",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 15,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 15
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "97c87d96c5e98e878f578db8139cb4f87b46a5235df5b716fdcb95cd2d755df9",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 16,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "8d006f316684f6a3895f6b53664b977bfbe68005cb7cfd53172e6a523e0eef21",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 16,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 16
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 6,
+        "final_state_hash": "4af86ad82ae19e960115d0f1bc7f64dc006975685a2cf5ab6aca3e444f8a5cc1",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 17,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 3,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "6038d0dc206be74d5ee663de03d1793e1dd88bbc5c5d5833c8bd2f0b08905398",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 17,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 19,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 43,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 1,
+            "agents": 91,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 17
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 5,
+        "final_state_hash": "8bf723d08dd5a4fba1bda9b1780e02a74efa8a79dc92217324be8b2ff8938513",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 18,
+        "trace": [
+          {
+            "active_pairs": 3,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "14ae3b023ed291a1d222417befd3fbb400d9150c62ea7b5cc6f9b8846076aebc",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 18,
+        "trace": [
+          {
+            "active_pairs": 3,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 23,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 47,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 95,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 18
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "57191e3ab31a8c2bf12082c5f85243eeb1237dc324ae5993854fac56e0e9f597",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 19,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 2,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "51aa1beb39ea84e17856d3a148dffe4ad7f0a348153437998382bad945bd14c9",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 19,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 5,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 6,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 19
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 5,
+        "final_state_hash": "c797d352bd6dbfa587d5f6124beb01f3a2af8bf1f6111f8c1f00c1e3537d148d",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 20,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 3,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "384ce7b00f7543c3550727aaddfabe7a51d57e882fce2306df0949cd313223c8",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 20,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 3,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 51,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 2,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 20
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "516542d29ac2b4a910aee73ac3d138f928fc1cc86382e3c000570180e60d0e38",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 21,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 35,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 59,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 107,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 1,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "39e4d84c40d8fcb113e1b6a3c595350302dba1c9d859e88558945f67bf90e0fd",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 21,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 2,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 2,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 21
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 4,
+        "final_state_hash": "d4e3acbc6ed7633da2127bf6107c09ea80cfd53535192756c5a4c32498fa762c",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 22,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 2,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 2,
+        "final_state_hash": "2ca38905a6b0b3ec554b46e47c9980099ae343f0214571671812d1b8b2d2f0ae",
+        "initial_components": 4,
+        "resource_agents": 4,
+        "seed": 22,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 1,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 2,
+            "agents": 99,
+            "connected_input_output": false,
+            "contacts": 2,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 22
+    },
+    {
+      "closed": {
+        "arm": "H0_closed",
+        "contacts": 0,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 6,
+        "final_state_hash": "2ae212c8cd460c33d4d656c0266dbcb2f45e6fec0476be8181b722caa3a786b0",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 23,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 31,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 55,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 1,
+            "agents": 103,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": true
+          }
+        ]
+      },
+      "contact": {
+        "arm": "H1_contact",
+        "contacts": 3,
+        "ever_functional_at_checkpoints": false,
+        "ever_input_output_connected_at_checkpoints": false,
+        "final_components": 3,
+        "final_state_hash": "4d92f4ae97a2e5c80dde0237950cf5d65c360bd74f55c928df4c0b24c562aace",
+        "initial_components": 5,
+        "resource_agents": 4,
+        "seed": 23,
+        "trace": [
+          {
+            "active_pairs": 2,
+            "agents": 11,
+            "connected_input_output": false,
+            "contacts": 0,
+            "epoch": 0,
+            "fuel": 400,
+            "g004_function": false,
+            "input_output_assay_available": true
+          },
+          {
+            "active_pairs": 3,
+            "agents": 23,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 12,
+            "fuel": 376,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 2,
+            "agents": 27,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 24,
+            "fuel": 352,
+            "g004_function": false,
+            "input_output_assay_available": false
+          },
+          {
+            "active_pairs": 2,
+            "agents": 43,
+            "connected_input_output": false,
+            "contacts": 3,
+            "epoch": 48,
+            "fuel": 304,
+            "g004_function": false,
+            "input_output_assay_available": false
+          }
+        ]
+      },
+      "resource_agents": 4,
+      "seed": 23
+    }
+  ],
+  "parameters": {
+    "cells": 31,
+    "checkpoints": [
+      0,
+      12,
+      24,
+      48
+    ],
+    "epochs": 48,
+    "resource_sizes": [
+      0,
+      4
+    ],
+    "seeds_per_resource_group": 24
+  },
+  "physics_H0": "Original 3 symbols and 6 rules; spatial diffusion is observed but no contact edges",
+  "physics_H1": "Same 3 symbols and 6 rules plus one type-neutral co-location/free-port contact operation",
+  "source_manifest_hash": "d47221228126ecb2914085398cace0c43ec7b1b24aae019945574279d2c809cd",
+  "source_state_hash": "243d9c3219411f6d4e7d820429bdc5a8a52e18433832b08ed01ad27101561da9",
+  "summary": {
+    "closed_arm_g004_recovered": 0,
+    "closed_arm_new_edges": 0,
+    "closed_arm_reconnected_io": 0,
+    "contact_arm_g004_recovered": 0,
+    "contact_arm_reconnected_io": 0,
+    "contact_arm_with_new_edges": 40,
+    "paired_trials": 48,
+    "total_contact_edges": 68
+  }
+}

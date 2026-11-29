@@ -1,0 +1,59 @@
+{
+  "search": {
+    "cases": 29,
+    "complete": 27,
+    "positive": 22,
+    "closed_negative": 5,
+    "meetings": 43,
+    "witness_events": 59,
+    "unresolved_products": 2,
+    "forward": {
+      "expanded": 291,
+      "native_checks": 3762,
+      "admitted": 1920,
+      "memo_hits": 1633,
+      "defect_rejected": 207
+    },
+    "backward": {
+      "expanded": 30,
+      "descriptions_admitted": 19908,
+      "native_checks": 19908,
+      "admitted": 9950,
+      "descriptions_filtered": 712501,
+      "memo_hits": 9926,
+      "defect_infeasible": 32
+    }
+  },
+  "diamonds": {
+    "roots": 349,
+    "diamonds": 667
+  },
+  "inverse_filter": {
+    "unfiltered": 3948,
+    "filtered_replays": 5052,
+    "comparisons": 30
+  },
+  "causal_reduction": {
+    "roots": 17,
+    "raw": {
+      "native_trials": 4472,
+      "schedules": 3591
+    },
+    "reduced": {
+      "native_trials": 760,
+      "schedules": 407,
+      "sleep_skips": 906
+    },
+    "endpoint_incidences": 407
+  },
+  "fair_cycle": {
+    "period": 48,
+    "initial_agents": 24,
+    "turnover": true,
+    "trials": 16,
+    "prefix_events": 744,
+    "residual_events": 504,
+    "max_periods": 2
+  },
+  "exact_returning_constructor": false
+}

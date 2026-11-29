@@ -1,0 +1,14 @@
+test_all_small_and_independent_orders (test_g091.G091.test_all_small_and_independent_orders) ... ok
+test_chains_and_samples (test_g091.G091.test_chains_and_samples) ... ok
+test_kernel (test_g091.G091.test_kernel) ... ok
+test_literal_requests (test_g091.G091.test_literal_requests) ... ok
+test_prefix_and_bypass (test_g091.G091.test_prefix_and_bypass) ... ok
+test_trace_replay (test_g091.G091.test_trace_replay) ... ok
+test_selective_retention (test_g090.G090.test_selective_retention) ... ok
+test_bypass (test_g090.G090.test_bypass) ... ok
+test_shared_role_connections (test_g086.TestG086.test_shared_role_connections) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.928s
+
+OK

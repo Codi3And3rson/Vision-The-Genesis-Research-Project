@@ -1,0 +1,13 @@
+{
+  "small_trials": 12,
+  "small_outputs": 56,
+  "small_replay": 14565,
+  "screen_roots": 262,
+  "screen_replay": 6631,
+  "emission_cycles": 256,
+  "emitter_replay": 1024,
+  "bfs_native_trials": 17368,
+  "persistent_reproduction": false
+}
+Full machine replay stopped at research execution limit; independent stage-boundary comparison and 424 native operation/continuation interactions PASS.
+Both selected erasure orders verified for all four emitters (8 checks).

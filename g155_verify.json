@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "birth_witnesses": 15,
+    "birth_rewrites": 612,
+    "attainment_rewrites": 2010,
+    "native_projection_comparisons": 2544,
+    "completion_rewrites": 37927,
+    "ordinary": 5364,
+    "birth_trials": 45,
+    "reconvergence_trials": 370,
+    "reconvergence_rewrites": 35124,
+    "split_replays": 101,
+    "split_rewrites": 1649,
+    "child_replays": 202,
+    "child_rewrites": 14917,
+    "inactive_matches": 51,
+    "growth_cycle_matches": 62,
+    "certified_core_matches": 31
+  }
+}

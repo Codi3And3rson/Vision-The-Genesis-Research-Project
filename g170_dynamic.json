@@ -1,0 +1,620 @@
+{
+  "rows": [
+    {
+      "K": 1,
+      "q": [
+        2,
+        2,
+        5
+      ],
+      "events": 49,
+      "waves": 3,
+      "blocked": 13,
+      "path_terms": 469,
+      "potential_terms": 180,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 74,
+        "nodes": 91,
+        "square_branch": 56,
+        "motif_pruned": 24,
+        "defect_pruned": 11
+      },
+      "witness": null,
+      "label": "active:18"
+    },
+    {
+      "K": 2,
+      "q": [
+        4,
+        3,
+        6
+      ],
+      "events": 58,
+      "waves": 4,
+      "blocked": 15,
+      "path_terms": 538,
+      "potential_terms": 194,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 8266,
+        "nodes": 9941,
+        "square_branch": 6727,
+        "motif_pruned": 2522,
+        "memo": 328,
+        "defect_pruned": 691,
+        "event_branch": 1
+      },
+      "witness": null,
+      "label": "active:18"
+    },
+    {
+      "K": 3,
+      "q": [
+        6,
+        4,
+        7
+      ],
+      "events": 68,
+      "waves": 6,
+      "blocked": 36,
+      "path_terms": 640,
+      "potential_terms": 233,
+      "cap": 100000,
+      "complete": false,
+      "stats": {
+        "oracle_calls": 76974,
+        "nodes": 100000,
+        "square_branch": 71786,
+        "motif_pruned": 12973,
+        "defect_pruned": 11957,
+        "memo": 12879,
+        "ledger_endpoints": 634,
+        "topology_checked": 634,
+        "event_branch": 2650,
+        "cap": 1
+      },
+      "witness": null,
+      "label": "active:18"
+    },
+    {
+      "K": 4,
+      "q": [
+        8,
+        5,
+        8
+      ],
+      "events": 79,
+      "waves": 8,
+      "blocked": 48,
+      "path_terms": 742,
+      "potential_terms": 267,
+      "cap": 100000,
+      "complete": false,
+      "stats": {
+        "oracle_calls": 85756,
+        "nodes": 100000,
+        "square_branch": 66901,
+        "motif_pruned": 9196,
+        "event_branch": 6060,
+        "defect_pruned": 17179,
+        "memo": 20202,
+        "ledger_endpoints": 664,
+        "topology_checked": 664,
+        "cap": 1
+      },
+      "witness": null,
+      "label": "active:18"
+    },
+    {
+      "K": 1,
+      "q": [
+        2,
+        2,
+        5
+      ],
+      "events": 44,
+      "waves": 3,
+      "blocked": 28,
+      "path_terms": 481,
+      "potential_terms": 193,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 12,
+        "nodes": 12,
+        "square_branch": 6,
+        "motif_pruned": 6
+      },
+      "witness": null,
+      "label": "mixed:12"
+    },
+    {
+      "K": 2,
+      "q": [
+        4,
+        3,
+        6
+      ],
+      "events": 59,
+      "waves": 4,
+      "blocked": 25,
+      "path_terms": 630,
+      "potential_terms": 228,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 274,
+        "nodes": 274,
+        "square_branch": 207,
+        "defect_pruned": 32,
+        "motif_pruned": 35
+      },
+      "witness": null,
+      "label": "mixed:12"
+    },
+    {
+      "K": 3,
+      "q": [
+        6,
+        4,
+        7
+      ],
+      "events": 74,
+      "waves": 6,
+      "blocked": 40,
+      "path_terms": 744,
+      "potential_terms": 254,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 2612,
+        "nodes": 2612,
+        "square_branch": 2222,
+        "defect_pruned": 364,
+        "event_branch": 8,
+        "memo": 310,
+        "motif_pruned": 18
+      },
+      "witness": null,
+      "label": "mixed:12"
+    },
+    {
+      "K": 4,
+      "q": [
+        8,
+        5,
+        8
+      ],
+      "events": 91,
+      "waves": 8,
+      "blocked": 74,
+      "path_terms": 881,
+      "potential_terms": 264,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 74931,
+        "nodes": 74931,
+        "square_branch": 62756,
+        "memo": 18067,
+        "event_branch": 2390,
+        "defect_pruned": 7401,
+        "motif_pruned": 2364,
+        "ledger_endpoints": 20,
+        "topology_checked": 20
+      },
+      "witness": null,
+      "label": "mixed:12"
+    },
+    {
+      "K": 1,
+      "q": [
+        2,
+        2,
+        5
+      ],
+      "events": 45,
+      "waves": 3,
+      "blocked": 28,
+      "path_terms": 489,
+      "potential_terms": 201,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 13,
+        "nodes": 13,
+        "square_branch": 6,
+        "motif_pruned": 7
+      },
+      "witness": null,
+      "label": "mixed:12:0"
+    },
+    {
+      "K": 2,
+      "q": [
+        4,
+        3,
+        6
+      ],
+      "events": 58,
+      "waves": 4,
+      "blocked": 26,
+      "path_terms": 621,
+      "potential_terms": 236,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 328,
+        "nodes": 328,
+        "square_branch": 232,
+        "motif_pruned": 60,
+        "defect_pruned": 36,
+        "memo": 3
+      },
+      "witness": null,
+      "label": "mixed:12:0"
+    },
+    {
+      "K": 3,
+      "q": [
+        6,
+        4,
+        7
+      ],
+      "events": 68,
+      "waves": 6,
+      "blocked": 47,
+      "path_terms": 713,
+      "potential_terms": 249,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 3417,
+        "nodes": 3417,
+        "square_branch": 2880,
+        "defect_pruned": 504,
+        "memo": 348,
+        "motif_pruned": 24,
+        "event_branch": 9
+      },
+      "witness": null,
+      "label": "mixed:12:0"
+    },
+    {
+      "K": 4,
+      "q": [
+        8,
+        5,
+        8
+      ],
+      "events": 84,
+      "waves": 8,
+      "blocked": 75,
+      "path_terms": 836,
+      "potential_terms": 260,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 93967,
+        "nodes": 93967,
+        "square_branch": 78328,
+        "defect_pruned": 9784,
+        "event_branch": 3120,
+        "memo": 24908,
+        "motif_pruned": 2726,
+        "ledger_endpoints": 9,
+        "topology_checked": 9
+      },
+      "witness": null,
+      "label": "mixed:12:0"
+    },
+    {
+      "K": 1,
+      "q": [
+        2,
+        2,
+        5
+      ],
+      "events": 40,
+      "waves": 2,
+      "blocked": 12,
+      "path_terms": 459,
+      "potential_terms": 180,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 14,
+        "nodes": 14,
+        "square_branch": 6,
+        "motif_pruned": 7,
+        "defect_pruned": 1
+      },
+      "witness": null,
+      "label": "mixed:12:1"
+    },
+    {
+      "K": 2,
+      "q": [
+        4,
+        3,
+        6
+      ],
+      "events": 51,
+      "waves": 4,
+      "blocked": 24,
+      "path_terms": 548,
+      "potential_terms": 195,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 303,
+        "nodes": 303,
+        "square_branch": 214,
+        "defect_pruned": 47,
+        "motif_pruned": 42,
+        "memo": 6
+      },
+      "witness": null,
+      "label": "mixed:12:1"
+    },
+    {
+      "K": 3,
+      "q": [
+        6,
+        4,
+        7
+      ],
+      "events": 62,
+      "waves": 6,
+      "blocked": 39,
+      "path_terms": 632,
+      "potential_terms": 204,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 2342,
+        "nodes": 2342,
+        "square_branch": 1892,
+        "memo": 273,
+        "defect_pruned": 381,
+        "event_branch": 15,
+        "motif_pruned": 54
+      },
+      "witness": null,
+      "label": "mixed:12:1"
+    },
+    {
+      "K": 4,
+      "q": [
+        8,
+        5,
+        8
+      ],
+      "events": 89,
+      "waves": 9,
+      "blocked": 77,
+      "path_terms": 828,
+      "potential_terms": 235,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 61383,
+        "nodes": 61383,
+        "square_branch": 51809,
+        "memo": 12718,
+        "event_branch": 2495,
+        "motif_pruned": 2447,
+        "defect_pruned": 4588,
+        "ledger_endpoints": 44,
+        "topology_checked": 44
+      },
+      "witness": null,
+      "label": "mixed:12:1"
+    },
+    {
+      "K": 1,
+      "q": [
+        2,
+        2,
+        5
+      ],
+      "events": 44,
+      "waves": 3,
+      "blocked": 28,
+      "path_terms": 452,
+      "potential_terms": 180,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 9,
+        "nodes": 9,
+        "square_branch": 4,
+        "motif_pruned": 5
+      },
+      "witness": null,
+      "label": "mixed:12:3"
+    },
+    {
+      "K": 2,
+      "q": [
+        4,
+        3,
+        6
+      ],
+      "events": 59,
+      "waves": 4,
+      "blocked": 22,
+      "path_terms": 590,
+      "potential_terms": 214,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 270,
+        "nodes": 270,
+        "square_branch": 183,
+        "defect_pruned": 49,
+        "motif_pruned": 38,
+        "memo": 5
+      },
+      "witness": null,
+      "label": "mixed:12:3"
+    },
+    {
+      "K": 3,
+      "q": [
+        6,
+        4,
+        7
+      ],
+      "events": 71,
+      "waves": 6,
+      "blocked": 35,
+      "path_terms": 686,
+      "potential_terms": 222,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 2823,
+        "nodes": 2823,
+        "square_branch": 2390,
+        "defect_pruned": 401,
+        "event_branch": 8,
+        "memo": 315,
+        "motif_pruned": 24
+      },
+      "witness": null,
+      "label": "mixed:12:3"
+    },
+    {
+      "K": 4,
+      "q": [
+        8,
+        5,
+        8
+      ],
+      "events": 81,
+      "waves": 8,
+      "blocked": 67,
+      "path_terms": 771,
+      "potential_terms": 226,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 85448,
+        "nodes": 85448,
+        "square_branch": 73730,
+        "event_branch": 2753,
+        "defect_pruned": 6396,
+        "memo": 18305,
+        "motif_pruned": 2569
+      },
+      "witness": null,
+      "label": "mixed:12:3"
+    },
+    {
+      "K": 1,
+      "q": [
+        2,
+        2,
+        5
+      ],
+      "events": 43,
+      "waves": 3,
+      "blocked": 19,
+      "path_terms": 459,
+      "potential_terms": 185,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 12,
+        "nodes": 12,
+        "square_branch": 6,
+        "motif_pruned": 6
+      },
+      "witness": null,
+      "label": "mixed:12:9"
+    },
+    {
+      "K": 2,
+      "q": [
+        4,
+        3,
+        6
+      ],
+      "events": 56,
+      "waves": 4,
+      "blocked": 19,
+      "path_terms": 599,
+      "potential_terms": 222,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 110,
+        "nodes": 110,
+        "square_branch": 83,
+        "motif_pruned": 14,
+        "defect_pruned": 13,
+        "memo": 2
+      },
+      "witness": null,
+      "label": "mixed:12:9"
+    },
+    {
+      "K": 3,
+      "q": [
+        6,
+        4,
+        7
+      ],
+      "events": 70,
+      "waves": 6,
+      "blocked": 31,
+      "path_terms": 707,
+      "potential_terms": 243,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 1437,
+        "nodes": 1437,
+        "square_branch": 1141,
+        "defect_pruned": 246,
+        "motif_pruned": 42,
+        "memo": 122,
+        "event_branch": 8
+      },
+      "witness": null,
+      "label": "mixed:12:9"
+    },
+    {
+      "K": 4,
+      "q": [
+        8,
+        5,
+        8
+      ],
+      "events": 87,
+      "waves": 8,
+      "blocked": 60,
+      "path_terms": 855,
+      "potential_terms": 251,
+      "cap": 100000,
+      "complete": true,
+      "stats": {
+        "oracle_calls": 77704,
+        "nodes": 77704,
+        "square_branch": 64294,
+        "memo": 15931,
+        "event_branch": 2731,
+        "defect_pruned": 7418,
+        "motif_pruned": 3250,
+        "ledger_endpoints": 11,
+        "topology_checked": 11
+      },
+      "witness": null,
+      "label": "mixed:12:9"
+    }
+  ]
+}

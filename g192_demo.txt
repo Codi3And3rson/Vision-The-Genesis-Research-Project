@@ -1,0 +1,110 @@
+{
+  "daughter_banks": [
+    {
+      "base": 1795,
+      "size": 1987,
+      "seeds": 12,
+      "verified_descriptions": 14761,
+      "unique_incidences": 7203,
+      "new": 192,
+      "waste_new": 48
+    },
+    {
+      "base": 1795,
+      "size": 1987,
+      "seeds": 12,
+      "verified_descriptions": 14761,
+      "unique_incidences": 7203,
+      "new": 192,
+      "waste_new": 48
+    }
+  ],
+  "probes": 67,
+  "distinct_endpoints": 63,
+  "selected": 20,
+  "distinct_signatures": 9,
+  "search_tiers": 39,
+  "final_status": {
+    "capped": 19,
+    "restricted_negative": 1
+  },
+  "tier_status": {
+    "capped": 38,
+    "restricted_negative": 1
+  },
+  "parent_expansion": {
+    "seeds": 80,
+    "verified_descriptions": 84224,
+    "unique_incidences": 40552,
+    "new": 1440,
+    "waste_new": 480
+  },
+  "search_stats": {
+    "expanded": 6532,
+    "native_trials": 28416,
+    "omitted": 12961,
+    "split_checks": 861,
+    "fallback_queries": 537,
+    "fallback_trials": 26322,
+    "contractions": 832,
+    "erasure_steps": 1106,
+    "fallback_capped": 50
+  },
+  "states": 6532,
+  "controls": [
+    {
+      "daughter": 0,
+      "waste": false,
+      "construction": 7,
+      "repair": [
+        3,
+        3
+      ]
+    },
+    {
+      "daughter": 0,
+      "waste": true,
+      "construction": 9,
+      "repair": [
+        4,
+        4
+      ]
+    },
+    {
+      "daughter": 1,
+      "waste": false,
+      "construction": 7,
+      "repair": [
+        3,
+        3
+      ]
+    },
+    {
+      "daughter": 1,
+      "waste": true,
+      "construction": 9,
+      "repair": [
+        4,
+        4
+      ]
+    }
+  ],
+  "audit": {
+    "repair_certificates": 1824,
+    "repair_steps": 4832,
+    "ledger_stronger": 1072,
+    "ledger_exact": 1784,
+    "ledger_gap_sum": 1272,
+    "forward_audits": 66,
+    "forward_trials": 527,
+    "forward_recovered": 66,
+    "probe_certificates": 67,
+    "probe_steps": 647,
+    "extinction_certificates": 5,
+    "extinction_steps": 24,
+    "controls": 4,
+    "control_steps": 288,
+    "recurrence_cycles": 64
+  },
+  "ledger_vectors": 6546
+}

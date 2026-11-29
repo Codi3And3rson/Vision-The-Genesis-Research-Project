@@ -1,0 +1,2934 @@
+{
+  "integrated": [
+    {
+      "label": "active:18",
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 174,
+          "groups": 413,
+          "terms": 6353,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 188,
+          "groups": 416,
+          "terms": 6929,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "active:18",
+      "phase": 20,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            8,
+            10
+          ],
+          "events": 184,
+          "groups": 413,
+          "terms": 6803,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            9,
+            11
+          ],
+          "events": 190,
+          "groups": 416,
+          "terms": 7217,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "active:18",
+      "phase": 28,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            25,
+            7,
+            10
+          ],
+          "events": 175,
+          "groups": 413,
+          "terms": 6369,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            27,
+            8,
+            11
+          ],
+          "events": 191,
+          "groups": 416,
+          "terms": 6982,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12",
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 374,
+          "groups": 444,
+          "terms": 11327,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 454,
+          "groups": 446,
+          "terms": 13279,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12",
+      "phase": 20,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            8,
+            10
+          ],
+          "events": 391,
+          "groups": 446,
+          "terms": 11889,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            9,
+            11
+          ],
+          "events": 456,
+          "groups": 446,
+          "terms": 13478,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12",
+      "phase": 28,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            25,
+            7,
+            10
+          ],
+          "events": 401,
+          "groups": 444,
+          "terms": 11914,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            27,
+            8,
+            11
+          ],
+          "events": 465,
+          "groups": 446,
+          "terms": 13752,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:0",
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 346,
+          "groups": 445,
+          "terms": 10957,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 431,
+          "groups": 445,
+          "terms": 13063,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:0",
+      "phase": 20,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            8,
+            10
+          ],
+          "events": 367,
+          "groups": 445,
+          "terms": 11649,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            9,
+            11
+          ],
+          "events": 438,
+          "groups": 447,
+          "terms": 13383,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:0",
+      "phase": 28,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            25,
+            7,
+            10
+          ],
+          "events": 372,
+          "groups": 445,
+          "terms": 11534,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            27,
+            8,
+            11
+          ],
+          "events": 442,
+          "groups": 445,
+          "terms": 13544,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:1",
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 357,
+          "groups": 441,
+          "terms": 10540,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 3,
+            "signature_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 431,
+          "groups": 441,
+          "terms": 12255,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 3,
+            "signature_conflict": 2
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:1",
+      "phase": 20,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            8,
+            10
+          ],
+          "events": 365,
+          "groups": 441,
+          "terms": 10808,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 3,
+            "signature_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            9,
+            11
+          ],
+          "events": 433,
+          "groups": 442,
+          "terms": 12389,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 3,
+            "signature_conflict": 2
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:1",
+      "phase": 28,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            25,
+            7,
+            10
+          ],
+          "events": 385,
+          "groups": 441,
+          "terms": 11147,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 3,
+            "signature_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            27,
+            8,
+            11
+          ],
+          "events": 438,
+          "groups": 441,
+          "terms": 12656,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 3,
+            "signature_conflict": 2
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:3",
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 374,
+          "groups": 441,
+          "terms": 10522,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 449,
+          "groups": 441,
+          "terms": 12246,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:3",
+      "phase": 20,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            8,
+            10
+          ],
+          "events": 385,
+          "groups": 441,
+          "terms": 10852,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            9,
+            11
+          ],
+          "events": 459,
+          "groups": 442,
+          "terms": 12613,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:3",
+      "phase": 28,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            25,
+            7,
+            10
+          ],
+          "events": 401,
+          "groups": 441,
+          "terms": 11117,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            27,
+            8,
+            11
+          ],
+          "events": 461,
+          "groups": 441,
+          "terms": 12724,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:9",
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 377,
+          "groups": 444,
+          "terms": 11595,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 463,
+          "groups": 446,
+          "terms": 13683,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:9",
+      "phase": 20,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            8,
+            10
+          ],
+          "events": 393,
+          "groups": 446,
+          "terms": 12133,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            9,
+            11
+          ],
+          "events": 467,
+          "groups": 447,
+          "terms": 13951,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:9",
+      "phase": 28,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            25,
+            7,
+            10
+          ],
+          "events": 405,
+          "groups": 444,
+          "terms": 12236,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            27,
+            8,
+            11
+          ],
+          "events": 478,
+          "groups": 446,
+          "terms": 14246,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    }
+  ],
+  "redesign": [
+    {
+      "label": "active:18",
+      "prefix": 1,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 95,
+          "groups": 303,
+          "terms": 2188,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 121,
+          "groups": 345,
+          "terms": 3031,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 139,
+          "groups": 371,
+          "terms": 3902,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 146,
+          "groups": 387,
+          "terms": 4484,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 4,
+            "assignment_conflict": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 165,
+          "groups": 402,
+          "terms": 5745,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 5,
+            "propagations": 6,
+            "assignment_conflict": 2,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 173,
+          "groups": 408,
+          "terms": 6211,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 5,
+            "assignment_conflict": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 187,
+          "groups": 411,
+          "terms": 6781,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 5,
+            "assignment_conflict": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "active:18",
+      "prefix": 3,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 93,
+          "groups": 288,
+          "terms": 2105,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 119,
+          "groups": 342,
+          "terms": 2941,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 137,
+          "groups": 369,
+          "terms": 3807,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 4,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 145,
+          "groups": 386,
+          "terms": 4380,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 5,
+            "propagations": 3,
+            "signature_conflict": 2,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 165,
+          "groups": 401,
+          "terms": 5618,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 17,
+            "propagations": 6,
+            "signature_conflict": 7,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 171,
+          "groups": 406,
+          "terms": 6045,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 17,
+            "propagations": 4,
+            "signature_conflict": 8,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 185,
+          "groups": 411,
+          "terms": 6610,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 23,
+            "propagations": 6,
+            "signature_conflict": 9,
+            "assignment_conflict": 3
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12",
+      "prefix": 12,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 102,
+          "groups": 271,
+          "terms": 2217,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 139,
+          "groups": 355,
+          "terms": 3398,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 157,
+          "groups": 377,
+          "terms": 4376,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 187,
+          "groups": 397,
+          "terms": 5448,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 93,
+            "propagations": 42,
+            "assignment_conflict": 22,
+            "signature_conflict": 25
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 244,
+          "groups": 411,
+          "terms": 7222,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 317,
+            "propagations": 74,
+            "signature_conflict": 128,
+            "assignment_conflict": 31
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 521,
+          "groups": 414,
+          "terms": 13886,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 467,
+            "propagations": 152,
+            "signature_conflict": 174,
+            "assignment_conflict": 60
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 613,
+          "groups": 417,
+          "terms": 16404,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 369,
+            "propagations": 100,
+            "signature_conflict": 155,
+            "assignment_conflict": 30
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12",
+      "prefix": 15,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 101,
+          "groups": 262,
+          "terms": 2170,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 137,
+          "groups": 343,
+          "terms": 3320,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 156,
+          "groups": 362,
+          "terms": 4291,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 187,
+          "groups": 382,
+          "terms": 5362,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 19,
+            "propagations": 6,
+            "assignment_conflict": 3,
+            "signature_conflict": 7
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 242,
+          "groups": 398,
+          "terms": 7080,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 65,
+            "propagations": 30,
+            "signature_conflict": 24,
+            "assignment_conflict": 9
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 565,
+          "groups": 400,
+          "terms": 15049,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 95,
+            "propagations": 34,
+            "signature_conflict": 40,
+            "assignment_conflict": 8
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 736,
+          "groups": 403,
+          "terms": 18934,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 273,
+            "propagations": 49,
+            "signature_conflict": 122,
+            "assignment_conflict": 15
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:0",
+      "prefix": 1,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 103,
+          "groups": 336,
+          "terms": 2574,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 131,
+          "groups": 401,
+          "terms": 3764,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 2,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 144,
+          "groups": 415,
+          "terms": 4783,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 2,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 166,
+          "groups": 429,
+          "terms": 5853,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 5,
+            "propagations": 5,
+            "assignment_conflict": 1,
+            "signature_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 211,
+          "groups": 441,
+          "terms": 7469,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 9,
+            "propagations": 5,
+            "signature_conflict": 3,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 346,
+          "groups": 445,
+          "terms": 10855,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 7,
+            "propagations": 4,
+            "signature_conflict": 2,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 431,
+          "groups": 445,
+          "terms": 12980,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 7,
+            "propagations": 4,
+            "signature_conflict": 2,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:0",
+      "prefix": 9,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 95,
+          "groups": 302,
+          "terms": 2203,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 124,
+          "groups": 377,
+          "terms": 3313,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 2,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 140,
+          "groups": 394,
+          "terms": 4293,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 2,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 164,
+          "groups": 411,
+          "terms": 5301,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 3,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 215,
+          "groups": 426,
+          "terms": 6951,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 17,
+            "propagations": 19,
+            "signature_conflict": 7,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 448,
+          "groups": 428,
+          "terms": 12719,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 23,
+            "propagations": 20,
+            "signature_conflict": 8,
+            "assignment_conflict": 4
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 584,
+          "groups": 430,
+          "terms": 15862,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 23,
+            "propagations": 20,
+            "signature_conflict": 8,
+            "assignment_conflict": 4
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:1",
+      "prefix": 1,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 113,
+          "groups": 327,
+          "terms": 2661,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 130,
+          "groups": 392,
+          "terms": 3518,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 143,
+          "groups": 410,
+          "terms": 4371,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "signature_conflict": 2,
+            "propagations": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 161,
+          "groups": 427,
+          "terms": 5280,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 2,
+            "assignment_conflict": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 215,
+          "groups": 438,
+          "terms": 7010,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 15,
+            "propagations": 11,
+            "signature_conflict": 5,
+            "assignment_conflict": 3
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 360,
+          "groups": 441,
+          "terms": 10498,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "propagations": 4,
+            "signature_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 431,
+          "groups": 441,
+          "terms": 12169,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 27,
+            "propagations": 17,
+            "signature_conflict": 10,
+            "assignment_conflict": 4
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:1",
+      "prefix": 12,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 110,
+          "groups": 269,
+          "terms": 2382,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 129,
+          "groups": 338,
+          "terms": 3153,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 141,
+          "groups": 363,
+          "terms": 3859,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 161,
+          "groups": 382,
+          "terms": 4671,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 19,
+            "propagations": 11,
+            "signature_conflict": 5,
+            "assignment_conflict": 5
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 231,
+          "groups": 398,
+          "terms": 6603,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 49,
+            "propagations": 20,
+            "signature_conflict": 17,
+            "assignment_conflict": 8
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 522,
+          "groups": 404,
+          "terms": 13615,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 133,
+            "propagations": 43,
+            "signature_conflict": 46,
+            "assignment_conflict": 21
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 604,
+          "groups": 404,
+          "terms": 15802,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 181,
+            "propagations": 58,
+            "signature_conflict": 67,
+            "assignment_conflict": 24
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:3",
+      "prefix": 12,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 94,
+          "groups": 278,
+          "terms": 2062,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 122,
+          "groups": 350,
+          "terms": 2987,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 134,
+          "groups": 371,
+          "terms": 3679,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 170,
+          "groups": 387,
+          "terms": 4741,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 228,
+          "groups": 403,
+          "terms": 6434,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 11,
+            "propagations": 6,
+            "signature_conflict": 5,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 532,
+          "groups": 408,
+          "terms": 13583,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 11,
+            "signature_conflict": 5,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 610,
+          "groups": 408,
+          "terms": 15691,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 53,
+            "signature_conflict": 21,
+            "propagations": 9,
+            "assignment_conflict": 6
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:3",
+      "prefix": 15,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 93,
+          "groups": 269,
+          "terms": 2013,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 120,
+          "groups": 339,
+          "terms": 2911,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": {
+            "signature": [
+              "star",
+              "delta",
+              [
+                [
+                  "gamma",
+                  0
+                ],
+                [
+                  "gamma",
+                  1
+                ],
+                [
+                  "gamma",
+                  2
+                ]
+              ]
+            ],
+            "target": 2,
+            "lower": 0,
+            "upper": 1
+          },
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 132,
+          "groups": 358,
+          "terms": 3580,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 170,
+          "groups": 374,
+          "terms": 4658,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 226,
+          "groups": 393,
+          "terms": 6303,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "signature_conflict": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 577,
+          "groups": 398,
+          "terms": 14783,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 3,
+            "signature_conflict": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 730,
+          "groups": 398,
+          "terms": 18184,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 71,
+            "signature_conflict": 34,
+            "propagations": 6,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:9",
+      "prefix": 12,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 103,
+          "groups": 274,
+          "terms": 2231,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 132,
+          "groups": 350,
+          "terms": 3259,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 158,
+          "groups": 378,
+          "terms": 4416,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 186,
+          "groups": 397,
+          "terms": 5558,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 2,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 255,
+          "groups": 413,
+          "terms": 7650,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 7,
+            "propagations": 3,
+            "signature_conflict": 3,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 536,
+          "groups": 416,
+          "terms": 14436,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 7,
+            "propagations": 3,
+            "signature_conflict": 3,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 638,
+          "groups": 419,
+          "terms": 17177,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 33,
+            "propagations": 7,
+            "signature_conflict": 15,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:9",
+      "prefix": 15,
+      "phase": 31,
+      "solves": [
+        {
+          "root_conflict": null,
+          "K": 0,
+          "q": [
+            12,
+            1,
+            4
+          ],
+          "events": 102,
+          "groups": 264,
+          "terms": 2184,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 1,
+          "q": [
+            14,
+            2,
+            5
+          ],
+          "events": 130,
+          "groups": 337,
+          "terms": 3181,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 2,
+          "q": [
+            16,
+            3,
+            6
+          ],
+          "events": 158,
+          "groups": 363,
+          "terms": 4347,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 1,
+            "signature_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 3,
+          "q": [
+            18,
+            4,
+            7
+          ],
+          "events": 189,
+          "groups": 382,
+          "terms": 5540,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 1,
+            "propagations": 2,
+            "assignment_conflict": 1
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 5,
+          "q": [
+            22,
+            6,
+            9
+          ],
+          "events": 256,
+          "groups": 399,
+          "terms": 7578,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 7,
+            "propagations": 5,
+            "signature_conflict": 2,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 6,
+          "q": [
+            24,
+            7,
+            10
+          ],
+          "events": 585,
+          "groups": 401,
+          "terms": 15700,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 7,
+            "propagations": 5,
+            "signature_conflict": 2,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        },
+        {
+          "root_conflict": null,
+          "K": 7,
+          "q": [
+            26,
+            8,
+            11
+          ],
+          "events": 762,
+          "groups": 404,
+          "terms": 19765,
+          "cap": 1000,
+          "complete": true,
+          "stats": {
+            "nodes": 27,
+            "propagations": 5,
+            "signature_conflict": 12,
+            "assignment_conflict": 2
+          },
+          "witness": null
+        }
+      ]
+    }
+  ]
+}

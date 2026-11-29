@@ -1,0 +1,1 @@
+{"rows":[{"profile":337,"quota":[4,5,8],"result":{"status":"capped","states":4000,"stats":{"expanded":4000,"native_trials":26346,"duplicate_topologies":10912,"quota_pruned":13992,"omitted":11435},"hit":null}}]}

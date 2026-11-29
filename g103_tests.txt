@@ -1,0 +1,28 @@
+test_epsilon (test_g103.G103.test_epsilon) ... /mnt/data/g103_work/g103_recurrence.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g103_epsilon.json' mode='r' encoding='utf-8'>
+  def read(f):return json.load(open(f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_polarity (test_g103.G103.test_polarity) ... ok
+test_small (test_g103.G103.test_small) ... /mnt/data/g103_work/g103_recurrence.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g103_small2.json' mode='r' encoding='utf-8'>
+  def read(f):return json.load(open(f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/g103_work/g103_recurrence.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g103_small3.json' mode='r' encoding='utf-8'>
+  def read(f):return json.load(open(f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.868s
+
+OK
+test_conversion (test_g103.G103.test_conversion) ... ok
+test_carried (test_g103.G103.test_carried) ... ok
+test_transport (test_g103.G103.test_transport) ... ok
+test_kernel (test_g103.G103.test_kernel) ... ok
+test_g093 (test_g103.G103.test_g093) ... ok
+test_g086 (test_g103.G103.test_g086) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.105s
+
+OK

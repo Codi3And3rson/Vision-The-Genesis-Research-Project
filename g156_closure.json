@@ -1,0 +1,437 @@
+{
+  "target": {
+    "stats": {
+      "parent": {
+        "proposals": 6000,
+        "suffix_rejected": 2732,
+        "admitted": 3268,
+        "contradiction_principal": 3268,
+        "iterations": 3268,
+        "strand_steps": 17958
+      },
+      "72": {
+        "proposals": 6000,
+        "suffix_rejected": 2798,
+        "admitted": 3202,
+        "contradiction_principal": 3202,
+        "iterations": 3202,
+        "strand_steps": 17518
+      },
+      "264": {
+        "proposals": 6000,
+        "suffix_rejected": 2199,
+        "admitted": 3801,
+        "contradiction_principal": 3801,
+        "iterations": 3801,
+        "strand_steps": 21940
+      },
+      "278": {
+        "proposals": 6000,
+        "admitted": 3899,
+        "contradiction_principal": 3899,
+        "iterations": 3899,
+        "strand_steps": 24756,
+        "suffix_rejected": 2101
+      },
+      "371": {
+        "proposals": 6000,
+        "suffix_rejected": 2904,
+        "admitted": 3096,
+        "contradiction_principal": 3096,
+        "iterations": 3096,
+        "strand_steps": 17024
+      }
+    },
+    "examples": {
+      "contradiction_principal": {
+        "daughter": "parent",
+        "M": 8,
+        "order": [
+          "M",
+          "M",
+          "M",
+          "M",
+          "M",
+          "M",
+          "M",
+          "M",
+          "D"
+        ],
+        "assign": {
+          "gamma": [
+            [
+              1,
+              3
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "delta": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ]
+        },
+        "daughter_slots": {
+          "5": [
+            6,
+            0
+          ],
+          "6": [
+            6,
+            1
+          ],
+          "12": [
+            6,
+            2
+          ],
+          "7": [
+            0,
+            2
+          ],
+          "11": [
+            0,
+            3
+          ],
+          "9": [
+            7,
+            3
+          ],
+          "1": [
+            2,
+            0
+          ],
+          "4": [
+            2,
+            1
+          ],
+          "13": [
+            3,
+            2
+          ],
+          "8": [
+            3,
+            3
+          ],
+          "3": [
+            4,
+            0
+          ],
+          "2": [
+            4,
+            1
+          ],
+          "14": [
+            5,
+            2
+          ],
+          "10": [
+            5,
+            3
+          ]
+        },
+        "result": {
+          "status": "contradiction_principal",
+          "iteration": 0,
+          "event": 2,
+          "stats": {
+            "iterations": 1,
+            "strand_steps": 2
+          }
+        }
+      }
+    },
+    "rows": []
+  },
+  "small": {
+    "stats": {
+      "2_2_0": {
+        "proposals": 2500,
+        "admitted": 661,
+        "contradiction_principal": 442,
+        "iterations": 799,
+        "strand_steps": 1924,
+        "suffix_rejected": 1839,
+        "contradiction_cross": 219
+      },
+      "2_0_2": {
+        "proposals": 2500,
+        "admitted": 595,
+        "contradiction_cross": 203,
+        "iterations": 702,
+        "strand_steps": 1692,
+        "contradiction_principal": 392,
+        "suffix_rejected": 1905
+      },
+      "3_1_1": {
+        "proposals": 2500,
+        "admitted": 1812,
+        "contradiction_principal": 1507,
+        "iterations": 1826,
+        "strand_steps": 5803,
+        "contradiction_cross": 305,
+        "suffix_rejected": 688
+      },
+      "3_3_1": {
+        "proposals": 2500,
+        "suffix_rejected": 1899,
+        "admitted": 601,
+        "contradiction_cross": 189,
+        "iterations": 601,
+        "strand_steps": 1764,
+        "contradiction_principal": 412
+      },
+      "3_1_3": {
+        "proposals": 2500,
+        "suffix_rejected": 1916,
+        "admitted": 584,
+        "contradiction_principal": 412,
+        "iterations": 584,
+        "strand_steps": 1702,
+        "contradiction_cross": 172
+      },
+      "4_2_2": {
+        "proposals": 2500,
+        "admitted": 1495,
+        "contradiction_principal": 1422,
+        "iterations": 1498,
+        "strand_steps": 4764,
+        "suffix_rejected": 1005,
+        "contradiction_cross": 73
+      },
+      "4_4_2": {
+        "proposals": 2500,
+        "admitted": 516,
+        "contradiction_principal": 455,
+        "iterations": 517,
+        "strand_steps": 1564,
+        "suffix_rejected": 1984,
+        "contradiction_cross": 61
+      },
+      "4_2_4": {
+        "proposals": 2500,
+        "suffix_rejected": 1977,
+        "admitted": 523,
+        "contradiction_principal": 480,
+        "iterations": 525,
+        "strand_steps": 1554,
+        "contradiction_cross": 43
+      },
+      "5_3_3": {
+        "proposals": 2500,
+        "suffix_rejected": 1150,
+        "admitted": 1350,
+        "contradiction_principal": 1330,
+        "iterations": 1350,
+        "strand_steps": 4429,
+        "contradiction_cross": 20
+      },
+      "6_4_4": {
+        "proposals": 2500,
+        "admitted": 1261,
+        "contradiction_principal": 1258,
+        "iterations": 1261,
+        "strand_steps": 4272,
+        "suffix_rejected": 1239,
+        "contradiction_cross": 3
+      },
+      "8_4_4": {
+        "proposals": 2500,
+        "admitted": 1601,
+        "contradiction_principal": 1600,
+        "iterations": 1601,
+        "strand_steps": 7420,
+        "suffix_rejected": 899,
+        "contradiction_cross": 1
+      },
+      "10_4_4": {
+        "proposals": 2500,
+        "admitted": 1681,
+        "contradiction_principal": 1680,
+        "iterations": 1681,
+        "strand_steps": 9947,
+        "suffix_rejected": 819,
+        "contradiction_cross": 1
+      }
+    },
+    "examples": {
+      "contradiction_principal": {
+        "M": 2,
+        "order": [
+          "M",
+          "M",
+          "D"
+        ],
+        "assign": {
+          "gamma": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "delta": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "out": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "result": {
+          "status": "contradiction_principal",
+          "iteration": 0,
+          "event": 2,
+          "stats": {
+            "iterations": 1,
+            "strand_steps": 2
+          }
+        }
+      },
+      "contradiction_cross": {
+        "M": 2,
+        "order": [
+          "M",
+          "D",
+          "M"
+        ],
+        "assign": {
+          "gamma": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "delta": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "out": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "result": {
+          "status": "contradiction_cross",
+          "iteration": 0,
+          "stats": {
+            "iterations": 1,
+            "strand_steps": 3
+          }
+        }
+      }
+    },
+    "rows": []
+  }
+}

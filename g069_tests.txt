@@ -1,0 +1,20 @@
+test_baselines (test_g069.TestG069.test_baselines) ... ok
+test_controls (test_g069.TestG069.test_controls) ... ok
+test_independent_unmemoized_schedules (test_g069.TestG069.test_independent_unmemoized_schedules) ... ok
+test_native_replay (test_g069.TestG069.test_native_replay) ... ok
+test_resource_accounting (test_g069.TestG069.test_resource_accounting) ... ok
+test_role_relative_restoration (test_g069.TestG069.test_role_relative_restoration) ... ok
+test_baselines (test_g068.TestG068.test_baselines) ... ok
+test_controls (test_g068.TestG068.test_controls) ... ok
+test_native_replay (test_g068.TestG068.test_native_replay) ... ok
+test_resource_accounting (test_g068.TestG068.test_resource_accounting) ... ok
+test_role_relative_restoration (test_g068.TestG068.test_role_relative_restoration) ... ok
+test_small_screen (test_g068.TestG068.test_small_screen) ... 1 2 {'designs': 6, 'quiescent': 6, 'restored': 1, 'all_replaced': 1, 'support_replaced': 0}
+2 38 {'designs': 162, 'quiescent': 162}
+3 873 {'designs': 4313, 'quiescent': 4297, 'size_bound': 16}
+ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.388s
+
+OK

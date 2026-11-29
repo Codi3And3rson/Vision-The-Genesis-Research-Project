@@ -1,0 +1,191 @@
+{
+  "scope": "G-040-style 5-agent seeded anchor; fixed packet with 1 or 2 gamma/delta helpers, all labeled partial matchings; after each native drain host selects a freshly native-created free gamma/delta principal in the connected component of the surviving receiver, selecting by min or max agent ID. Selection is host performed, not internal!",
+  "max_helpers": 2,
+  "target_depth": 3,
+  "counts": {
+    "enumerated": 3108,
+    "depth_0_branch_complete_attempts": 11088,
+    "premature_skipped": 304,
+    "depth_1_branch_complete_attempts": 128
+  },
+  "max_complete_depth": 1,
+  "best_examples": [
+    {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "native_dock_symbol": "gamma",
+      "selector": "min",
+      "data": {
+        "max_complete_depth": 1,
+        "failure_prefix": "GG"
+      }
+    },
+    {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "native_dock_symbol": "gamma",
+      "selector": "max",
+      "data": {
+        "max_complete_depth": 1,
+        "failure_prefix": "GG"
+      }
+    },
+    {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "native_dock_symbol": "gamma",
+      "selector": "min",
+      "data": {
+        "max_complete_depth": 1,
+        "failure_prefix": "GG"
+      }
+    },
+    {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "native_dock_symbol": "gamma",
+      "selector": "max",
+      "data": {
+        "max_complete_depth": 1,
+        "failure_prefix": "GG"
+      }
+    },
+    {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "native_dock_symbol": "gamma",
+      "selector": "min",
+      "data": {
+        "max_complete_depth": 1,
+        "failure_prefix": "GG"
+      }
+    },
+    {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "native_dock_symbol": "gamma",
+      "selector": "max",
+      "data": {
+        "max_complete_depth": 1,
+        "failure_prefix": "GG"
+      }
+    },
+    {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "native_dock_symbol": "gamma",
+      "selector": "min",
+      "data": {
+        "max_complete_depth": 1,
+        "failure_prefix": "GG"
+      }
+    },
+    {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "native_dock_symbol": "gamma",
+      "selector": "max",
+      "data": {
+        "max_complete_depth": 1,
+        "failure_prefix": "GG"
+      }
+    }
+  ],
+  "target_examples": []
+}

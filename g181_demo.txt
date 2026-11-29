@@ -1,0 +1,40 @@
+{
+  "replay": {
+    "routing_certificates": 12,
+    "routing_replay_steps": 2936,
+    "output_checks": 24,
+    "live_continuation_steps": 1536,
+    "live_branches": 12,
+    "relay_certificates": 18,
+    "relay_replay_steps": 808
+  },
+  "routing": {
+    "continuation_steps": 3072,
+    "trials": 180,
+    "copy_steps": 1168,
+    "decode_steps": 9962,
+    "typed_outputs": 96,
+    "flag_outputs": 96,
+    "species_flags": 936
+  },
+  "relay": {
+    "trials": 54,
+    "steps": 2448,
+    "outputs": 216
+  },
+  "marker_search": {
+    "exhaustive_descriptions": 3990,
+    "epsilon_disconnected": 17230,
+    "epsilon_other_normal": 4529,
+    "sampled_descriptions": 17998,
+    "epsilon_delta": 11,
+    "epsilon_step_cap": 145,
+    "epsilon_population_cap": 67,
+    "epsilon_gamma": 6,
+    "loop_gamma": 6
+  },
+  "full_regeneration": true,
+  "native_species_instantiation": false,
+  "controller_renewal": false,
+  "exact_reproduction": false
+}

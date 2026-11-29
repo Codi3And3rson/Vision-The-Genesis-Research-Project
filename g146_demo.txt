@@ -1,0 +1,33 @@
+{
+  "witnesses": [
+    {
+      "parent": "264",
+      "branch": 0,
+      "modules": 6,
+      "native_sources": 6,
+      "native_helpers": 12,
+      "readouts": 1,
+      "replay_checks": 128,
+      "root_upper_bound": 224,
+      "random_steps": 2048,
+      "random_peak": 112
+    },
+    {
+      "parent": "278",
+      "branch": [
+        0,
+        0,
+        0
+      ],
+      "modules": 18,
+      "native_sources": 18,
+      "native_helpers": 36,
+      "readouts": 3,
+      "replay_checks": 192,
+      "root_upper_bound": 578,
+      "random_steps": 2048,
+      "random_peak": 238
+    }
+  ],
+  "transported_principals": 4
+}

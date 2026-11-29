@@ -1,0 +1,20 @@
+{
+  "parent": "264",
+  "initial": 48,
+  "period": 64,
+  "voltage_orbit": [
+    12800,
+    3159040,
+    12800
+  ],
+  "minimum": 24,
+  "maximum": 104,
+  "attained_minimum": 24,
+  "attained_maximum": 104,
+  "reference_periods": 64,
+  "reference_peak": 52,
+  "random_steps": 4096,
+  "random_minimum": 30,
+  "random_peak": 72,
+  "initial_agents_all_consumed_at": 57
+}

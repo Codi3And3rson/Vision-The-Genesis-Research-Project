@@ -1,0 +1,1 @@
+{"status":"acyclic","stats":{"roots":5591,"states":11140,"normal_forms":3400,"candidate_edges":9833,"retained_edges":9505,"neutral_edges":3356,"blocked_active":296,"growth_excluded":328,"topologically_removed":11140,"max_macro_path":6}}

@@ -1,0 +1,34 @@
+test_kernel (test_g108.G108.test_kernel) ... ok
+test_small (test_g108.G108.test_small) ... ok
+test_scaling (test_g108.G108.test_scaling) ... ok
+test_g093 (test_g108.G108.test_g093) ... ok
+test_g086 (test_g108.G108.test_g086) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 6.646s
+
+OK
+test_replay (test_g108.G108.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 19.656s
+
+OK
+test_dual (test_g108.G108.test_dual) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 5.835s
+
+OK
+test_reverse (test_g108.G108.test_reverse) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 19.179s
+
+OK
+test_synthesis (test_g108.G108.test_synthesis) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 15.854s
+
+OK

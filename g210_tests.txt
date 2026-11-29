@@ -1,0 +1,23 @@
+test_all_retained_native_events_replay_and_balance_material (test_g210_probe.NativeHelperProbe.test_all_retained_native_events_replay_and_balance_material) ... ok
+test_blocked_first_input_has_no_native_activity (test_g210_probe.NativeHelperProbe.test_blocked_first_input_has_no_native_activity) ... ok
+test_delayed_witness_renews_roles_but_does_not_protect_readiness (test_g210_probe.NativeHelperProbe.test_delayed_witness_renews_roles_but_does_not_protect_readiness) ... ok
+test_every_first_release_prefix_has_newborn_but_unready_roles (test_g210_probe.NativeHelperProbe.test_every_first_release_prefix_has_newborn_but_unready_roles) ... ok
+test_every_isolated_cycle_restores_both_roles_natively (test_g210_probe.NativeHelperProbe.test_every_isolated_cycle_restores_both_roles_natively) ... ok
+test_helper_disabled_still_releases_next_input (test_g210_probe.NativeHelperProbe.test_helper_disabled_still_releases_next_input) ... ok
+test_identical_delta_packets_have_no_prepared_gamma_helper_bank (test_g210_probe.NativeHelperProbe.test_identical_delta_packets_have_no_prepared_gamma_helper_bank) ... ok
+test_independent_rewrite_order (test_genesis.ArchiveTests.test_independent_rewrite_order) ... ok
+test_rejects_forged_world_transition (test_genesis.ArchiveTests.test_rejects_forged_world_transition) ... ok
+test_tampering_detected (test_genesis.ArchiveTests.test_tampering_detected) ... ok
+test_transactional_persistence_and_full_replay (test_genesis.ArchiveTests.test_transactional_persistence_and_full_replay) ... ok
+test_annihilation_connectivity (test_genesis.RewriteTests.test_annihilation_connectivity) ... ok
+test_capacity_fuel (test_genesis.RewriteTests.test_capacity_fuel) ... ok
+test_erasure_propagates (test_genesis.RewriteTests.test_erasure_propagates) ... ok
+test_free_ports_and_restore (test_genesis.RewriteTests.test_free_ports_and_restore) ... ok
+test_gamma_delta_feedback_loop (test_genesis.RewriteTests.test_gamma_delta_feedback_loop) ... ok
+test_reverse_order (test_genesis.RewriteTests.test_reverse_order) ... ok
+test_six_rules (test_genesis.RewriteTests.test_six_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.093s
+
+OK

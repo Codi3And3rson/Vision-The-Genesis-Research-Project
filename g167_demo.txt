@@ -1,0 +1,114 @@
+{
+  "primary": {
+    "roots": 207,
+    "rounds": 2119,
+    "events": 34376,
+    "splits": 132,
+    "extinctions": 33,
+    "split_roots": 113,
+    "repeated_split_roots": 4,
+    "topology_checks": 2470,
+    "expanding_matches": 0,
+    "stops": {
+      "population_cap": 110,
+      "round_limit": 19,
+      "cycle": 31,
+      "normal": 47
+    },
+    "improved_bounds": 5,
+    "max_active": {
+      "2": 104,
+      "3": 2,
+      "1": 101
+    }
+  },
+  "mutations": {
+    "roots": 48,
+    "rounds": 722,
+    "events": 14036,
+    "splits": 34,
+    "extinctions": 1,
+    "split_roots": 25,
+    "repeated_split_roots": 8,
+    "topology_checks": 565,
+    "expanding_matches": 0,
+    "stops": {
+      "round_limit": 11,
+      "population_cap": 34,
+      "cycle": 1,
+      "normal": 2
+    },
+    "improved_bounds": 8,
+    "max_active": {
+      "2": 16,
+      "1": 28,
+      "3": 4
+    }
+  },
+  "extensions": {
+    "roots": 4,
+    "rounds": 167,
+    "events": 3917,
+    "splits": 86,
+    "extinctions": 79,
+    "split_roots": 4,
+    "repeated_split_roots": 4,
+    "topology_checks": 176,
+    "expanding_matches": 0,
+    "stops": {
+      "population_cap": 2,
+      "round_limit": 1,
+      "cycle": 1
+    },
+    "improved_bounds": 1,
+    "max_active": {
+      "3": 2,
+      "2": 2
+    }
+  },
+  "replayed_scans": 274,
+  "independent_event_replays": 5728,
+  "transient": {
+    "rounds": 120,
+    "events": 1741,
+    "splits": 79,
+    "extinctions": 78,
+    "single_component_round": 119,
+    "excluded_lengths_at_most": 119
+  },
+  "calibration": {
+    "roots": 4,
+    "daughters": 14,
+    "steps": 1792,
+    "range": [
+      12,
+      42
+    ],
+    "turnover": 14
+  },
+  "branch_scans": {
+    "roots": 11,
+    "rounds": 58,
+    "events": 1115,
+    "splits": 27,
+    "extinctions": 27,
+    "split_roots": 1,
+    "repeated_split_roots": 1,
+    "topology_checks": 40,
+    "expanding_matches": 0,
+    "stops": {
+      "population_cap": 3,
+      "cycle": 3,
+      "normal": 4,
+      "round_limit": 1
+    },
+    "improved_bounds": 0,
+    "max_active": {
+      "1": 7,
+      "2": 1,
+      "0": 3
+    }
+  },
+  "certified_phase_matches": 2,
+  "exact_reproductive_constructor": false
+}

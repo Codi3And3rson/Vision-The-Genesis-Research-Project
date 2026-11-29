@@ -1,0 +1,72 @@
+{
+  "fingerprints": [
+    {
+      "parent": "72",
+      "direction": [
+        -1,
+        -2
+      ],
+      "maximum": -19,
+      "attainment_steps": 15,
+      "gamma": 9,
+      "delta": 5
+    },
+    {
+      "parent": "371",
+      "direction": [
+        -1,
+        -2
+      ],
+      "maximum": -20,
+      "attainment_steps": 22,
+      "gamma": 8,
+      "delta": 6
+    }
+  ],
+  "signals": [
+    {
+      "parent": "264",
+      "signals": [
+        "delta",
+        "delta"
+      ],
+      "output": "delta",
+      "construction_steps": 10,
+      "daughter_ceiling": 128,
+      "root_upper_bound": 196,
+      "random_peak": 108,
+      "random_steps": 2048,
+      "parent_steps": 575
+    },
+    {
+      "parent": "264",
+      "signals": [
+        "delta",
+        "gamma"
+      ],
+      "output": "gamma",
+      "construction_steps": 9,
+      "daughter_ceiling": 112,
+      "root_upper_bound": 226,
+      "random_peak": 112,
+      "random_steps": 2048,
+      "parent_steps": 708
+    },
+    {
+      "parent": "parent",
+      "signals": [
+        "delta",
+        "delta",
+        "delta",
+        "delta"
+      ],
+      "output": "delta",
+      "construction_steps": 15,
+      "daughter_ceiling": 128,
+      "root_upper_bound": 232,
+      "random_peak": 114,
+      "random_steps": 2048,
+      "parent_steps": 728
+    }
+  ]
+}

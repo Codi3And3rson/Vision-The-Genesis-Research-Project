@@ -1,0 +1,7193 @@
+{
+  "causal_controls": {
+    "alternate_relay_only": {
+      "changed_count": 0,
+      "four_unique": false,
+      "mutable_count": 4,
+      "outputs": {
+        "deltadelta": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "deltagamma": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "gammadelta": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "gammagamma": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "second_distinct": false
+    },
+    "both_relays": {
+      "changed_count": 4,
+      "four_unique": true,
+      "mutable_count": 2,
+      "outputs": {
+        "deltadelta": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "deltagamma": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "gammadelta": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "gammagamma": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        }
+      },
+      "second_distinct": true
+    },
+    "primary_relay_only": {
+      "changed_count": 2,
+      "four_unique": false,
+      "mutable_count": 3,
+      "outputs": {
+        "deltadelta": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "deltagamma": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "gammadelta": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "gammagamma": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        }
+      },
+      "second_distinct": false
+    },
+    "without_relays": {
+      "changed_count": 0,
+      "four_unique": false,
+      "mutable_count": 4,
+      "outputs": {
+        "deltadelta": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "deltagamma": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "gammadelta": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "gammagamma": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "second_distinct": false
+    }
+  },
+  "experiment": "G-037",
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "limitations": [
+    "The two relay wires are added by the host before the first input; they are not discovered or grown autonomously.",
+    "The host prepares and attaches both packets, using the same predeclared dock, without selecting an internal gate based on a bit.",
+    "Four distinguishable final states are TERMINAL readouts, not reusable two-bit memory: two lock the receiver and none releases a third gate.",
+    "The packet geometry is externally selected during bounded experimentation but then fixed for all four test words.",
+    "Native rewrites are solely genesis_kernel.Universe.rewrite; the experiment has finite prebuilt substrate.",
+    "Finite computational discrimination is not evidence of life, intelligence or independent continuation."
+  ],
+  "packet_helper": "gamma",
+  "packet_neutral": "delta",
+  "packet_shape": [
+    [
+      1,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "packet_survey": {
+    "counts": {
+      "all_four_valid": 3016,
+      "changed_1": 60,
+      "changed_2": 2276,
+      "changed_3": 88,
+      "changed_4": 592,
+      "four_changed_and_second_distinct": 212,
+      "four_unique_outputs": 2043,
+      "mutable_0": 400,
+      "mutable_1": 268,
+      "mutable_2": 68,
+      "mutable_3": 2280,
+      "second_bit_distinguished": 2512,
+      "tested_packet_designs": 6192
+    },
+    "examples": [
+      {
+        "helper": "gamma",
+        "mutable": 1,
+        "neutral": "delta",
+        "outputs": {
+          "deltadelta": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "deltagamma": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "gammadelta": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "gammagamma": {
+            "status": "free"
+          }
+        },
+        "shape": [
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      {
+        "helper": "gamma",
+        "mutable": 1,
+        "neutral": "delta",
+        "outputs": {
+          "deltadelta": {
+            "status": "free"
+          },
+          "deltagamma": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "gammadelta": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "gammagamma": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          }
+        },
+        "shape": [
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            7
+          ]
+        ]
+      },
+      {
+        "helper": "gamma",
+        "mutable": 1,
+        "neutral": "delta",
+        "outputs": {
+          "deltadelta": {
+            "peer_port": 2,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "deltagamma": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "gammadelta": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "gammagamma": {
+            "status": "free"
+          }
+        },
+        "shape": [
+          [
+            1,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ]
+      },
+      {
+        "helper": "gamma",
+        "mutable": 1,
+        "neutral": "delta",
+        "outputs": {
+          "deltadelta": {
+            "status": "free"
+          },
+          "deltagamma": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "gammadelta": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "gammagamma": {
+            "peer_port": 2,
+            "status": "linked",
+            "symbol": "gamma"
+          }
+        },
+        "shape": [
+          [
+            1,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ]
+      }
+    ],
+    "relay": [
+      [
+        "primary",
+        1,
+        14,
+        2
+      ],
+      [
+        "alternate",
+        2,
+        17,
+        2
+      ]
+    ],
+    "scope": "All noninternally active partial-matchings of eight ports in an externally created three-agent packet with two variable-symbol choices, on a prebuilt G-036 selected-successor circuit."
+  },
+  "relay": [
+    [
+      "primary",
+      1,
+      14,
+      2
+    ],
+    [
+      "alternate",
+      2,
+      17,
+      2
+    ]
+  ],
+  "robustness": {
+    "counts": {
+      "all_second_changed": 50,
+      "arms": 200,
+      "four_unique": 50,
+      "paired_conditions": 50,
+      "second_bit_distinguished": 50
+    },
+    "exceptions": [],
+    "random_schedules": 16,
+    "relabels": 32
+  },
+  "scope": {
+    "externally_preconstructed_relays": true,
+    "four_terminal_outputs_distinguishable": true,
+    "fully_reusable_decoder": false,
+    "future_gate_native_regeneration_demonstrated": false,
+    "native_rules_unchanged": true,
+    "packet_creation_and_contact_host_side": true
+  },
+  "truth": {
+    "all_receiver_survive": true,
+    "all_second_changed": true,
+    "four_unique_final_outputs": true,
+    "fully_reusable_two_message_decoder": false,
+    "mutable_count": 2,
+    "rows": {
+      "deltadelta": {
+        "final_hash": "057c5b3bc6b574befa48b3d2ffe285f28d43daf730570e429333e27d63bd35c7",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "epsilon"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              22,
+              "gamma"
+            ],
+            [
+              24,
+              "gamma"
+            ]
+          ],
+          "capacity": 220,
+          "format": "genesis-ic-0.1",
+          "fuel": 212,
+          "next_id": 26,
+          "tick": 8,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                7,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                2
+              ]
+            ],
+            [
+              [
+                22,
+                2
+              ],
+              [
+                24,
+                2
+              ]
+            ]
+          ]
+        },
+        "first_history": {
+          "contacted_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "delta"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  12,
+                  0
+                ],
+                [
+                  13,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "dock": [
+            "alternate"
+          ],
+          "events": [
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "0e9eca087dfcc264ecd58c3b877a08da4ff2e5887915bd4481ec1877d324dc44",
+              "kind": "native_rewrite",
+              "pair": [
+                12,
+                13
+              ],
+              "rule": "gamma-gamma"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "0bcdb93b0d2c69e5112f02e80d742df47a7160c63b28e75db72bdeb4b3a95307",
+              "kind": "native_rewrite",
+              "pair": [
+                2,
+                10
+              ],
+              "rule": "delta-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "f799be4ef9d0ea6f2934deee8353ee31da0e359256751ce11a205f7ee75e972b",
+              "kind": "native_rewrite",
+              "pair": [
+                11,
+                14
+              ],
+              "rule": "gamma-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "933a88567ccd0d7016ca10fa293c78ac9cd7132be0fbaceaf779e5af12385ed7",
+              "kind": "native_rewrite",
+              "pair": [
+                3,
+                21
+              ],
+              "rule": "gamma-gamma"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "40ae65e3d8ddf31b99cf7de31661ab88b9eebbacd75b74b0fb0a0455884df3bb",
+              "kind": "native_rewrite",
+              "pair": [
+                15,
+                19
+              ],
+              "rule": "delta-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "free",
+                "primary": "consumed"
+              },
+              "hash": "212ac7615558bf70e5f244fa081b2481b9f5d6e09535ceccd9e5312dcb31a6ea",
+              "kind": "native_rewrite",
+              "pair": [
+                16,
+                17
+              ],
+              "rule": "gamma-gamma"
+            }
+          ],
+          "final_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ],
+              [
+                20,
+                "delta"
+              ],
+              [
+                22,
+                "gamma"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 214,
+            "next_id": 23,
+            "tick": 6,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  20,
+                  1
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  18,
+                  2
+                ],
+                [
+                  20,
+                  0
+                ]
+              ],
+              [
+                [
+                  20,
+                  2
+                ],
+                [
+                  22,
+                  2
+                ]
+              ]
+            ]
+          },
+          "host_first_contact": true,
+          "host_first_payload_assignment": true,
+          "initial_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "gamma"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "input": "delta",
+          "mutable": true,
+          "native_rewrites": 6,
+          "prepared_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "delta"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "quiescent": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "receiver_survives": true,
+          "roles": {
+            "alternate": 18,
+            "cap_b": 15,
+            "head": 12,
+            "input_carrier": 13,
+            "payload": 10,
+            "primary": 16,
+            "receiver": 1,
+            "selector": 17
+          },
+          "state_hash": "212ac7615558bf70e5f244fa081b2481b9f5d6e09535ceccd9e5312dcb31a6ea",
+          "status": {
+            "alternate": "free",
+            "primary": "consumed"
+          }
+        },
+        "first_input": "delta",
+        "first_readout": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "native_rewrites_first": 6,
+        "native_rewrites_second": 2,
+        "quiescent": true,
+        "receiver_mutable": true,
+        "receiver_port_class": "mutable_auxiliary",
+        "receiver_survives": true,
+        "remaining_available": [],
+        "second_changed": true,
+        "second_contact": {
+          "agent_ids": [
+            23,
+            24,
+            25
+          ],
+          "host_contact_created": true,
+          "host_packet_created": true,
+          "shape": [
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "slot": "alternate"
+        },
+        "second_contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "epsilon"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              22,
+              "gamma"
+            ],
+            [
+              23,
+              "delta"
+            ],
+            [
+              24,
+              "gamma"
+            ],
+            [
+              25,
+              "delta"
+            ]
+          ],
+          "capacity": 220,
+          "format": "genesis-ic-0.1",
+          "fuel": 214,
+          "next_id": 26,
+          "tick": 6,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                7,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                2
+              ]
+            ],
+            [
+              [
+                18,
+                0
+              ],
+              [
+                23,
+                0
+              ]
+            ],
+            [
+              [
+                18,
+                2
+              ],
+              [
+                20,
+                0
+              ]
+            ],
+            [
+              [
+                20,
+                2
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                23,
+                2
+              ],
+              [
+                25,
+                0
+              ]
+            ],
+            [
+              [
+                24,
+                1
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                2
+              ],
+              [
+                25,
+                2
+              ]
+            ]
+          ]
+        },
+        "second_events": [
+          {
+            "gate_status": {
+              "alternate": "consumed",
+              "primary": "consumed"
+            },
+            "hash": "5cf96504e315260b91243e4e3e157c982bed3f4a250b0e3867fdc86de6213589",
+            "kind": "native_rewrite",
+            "pair": [
+              18,
+              23
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "gate_status": {
+              "alternate": "consumed",
+              "primary": "consumed"
+            },
+            "hash": "057c5b3bc6b574befa48b3d2ffe285f28d43daf730570e429333e27d63bd35c7",
+            "kind": "native_rewrite",
+            "pair": [
+              20,
+              25
+            ],
+            "rule": "delta-delta"
+          }
+        ],
+        "second_input": "delta",
+        "second_readout": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "selected_slot": "alternate",
+        "word": "deltadelta"
+      },
+      "deltagamma": {
+        "final_hash": "319b89897c3ff097a80a87d8340b30f3c8705719bfe71aa44978f1fa951df4c4",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "epsilon"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              22,
+              "gamma"
+            ],
+            [
+              24,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ],
+            [
+              28,
+              "gamma"
+            ],
+            [
+              30,
+              "delta"
+            ],
+            [
+              31,
+              "delta"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "gamma"
+            ]
+          ],
+          "capacity": 220,
+          "format": "genesis-ic-0.1",
+          "fuel": 211,
+          "next_id": 34,
+          "tick": 9,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                7,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                2
+              ]
+            ],
+            [
+              [
+                22,
+                2
+              ],
+              [
+                33,
+                0
+              ]
+            ],
+            [
+              [
+                24,
+                1
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            [
+              [
+                24,
+                2
+              ],
+              [
+                31,
+                0
+              ]
+            ],
+            [
+              [
+                26,
+                1
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            [
+              [
+                26,
+                2
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              [
+                30,
+                1
+              ],
+              [
+                32,
+                1
+              ]
+            ],
+            [
+              [
+                30,
+                2
+              ],
+              [
+                33,
+                1
+              ]
+            ],
+            [
+              [
+                31,
+                1
+              ],
+              [
+                32,
+                2
+              ]
+            ],
+            [
+              [
+                31,
+                2
+              ],
+              [
+                33,
+                2
+              ]
+            ]
+          ]
+        },
+        "first_history": {
+          "contacted_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "delta"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  12,
+                  0
+                ],
+                [
+                  13,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "dock": [
+            "alternate"
+          ],
+          "events": [
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "0e9eca087dfcc264ecd58c3b877a08da4ff2e5887915bd4481ec1877d324dc44",
+              "kind": "native_rewrite",
+              "pair": [
+                12,
+                13
+              ],
+              "rule": "gamma-gamma"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "0bcdb93b0d2c69e5112f02e80d742df47a7160c63b28e75db72bdeb4b3a95307",
+              "kind": "native_rewrite",
+              "pair": [
+                2,
+                10
+              ],
+              "rule": "delta-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "f799be4ef9d0ea6f2934deee8353ee31da0e359256751ce11a205f7ee75e972b",
+              "kind": "native_rewrite",
+              "pair": [
+                11,
+                14
+              ],
+              "rule": "gamma-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "933a88567ccd0d7016ca10fa293c78ac9cd7132be0fbaceaf779e5af12385ed7",
+              "kind": "native_rewrite",
+              "pair": [
+                3,
+                21
+              ],
+              "rule": "gamma-gamma"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "40ae65e3d8ddf31b99cf7de31661ab88b9eebbacd75b74b0fb0a0455884df3bb",
+              "kind": "native_rewrite",
+              "pair": [
+                15,
+                19
+              ],
+              "rule": "delta-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "free",
+                "primary": "consumed"
+              },
+              "hash": "212ac7615558bf70e5f244fa081b2481b9f5d6e09535ceccd9e5312dcb31a6ea",
+              "kind": "native_rewrite",
+              "pair": [
+                16,
+                17
+              ],
+              "rule": "gamma-gamma"
+            }
+          ],
+          "final_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ],
+              [
+                20,
+                "delta"
+              ],
+              [
+                22,
+                "gamma"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 214,
+            "next_id": 23,
+            "tick": 6,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  20,
+                  1
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  18,
+                  2
+                ],
+                [
+                  20,
+                  0
+                ]
+              ],
+              [
+                [
+                  20,
+                  2
+                ],
+                [
+                  22,
+                  2
+                ]
+              ]
+            ]
+          },
+          "host_first_contact": true,
+          "host_first_payload_assignment": true,
+          "initial_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "gamma"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "input": "delta",
+          "mutable": true,
+          "native_rewrites": 6,
+          "prepared_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "delta"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "quiescent": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "receiver_survives": true,
+          "roles": {
+            "alternate": 18,
+            "cap_b": 15,
+            "head": 12,
+            "input_carrier": 13,
+            "payload": 10,
+            "primary": 16,
+            "receiver": 1,
+            "selector": 17
+          },
+          "state_hash": "212ac7615558bf70e5f244fa081b2481b9f5d6e09535ceccd9e5312dcb31a6ea",
+          "status": {
+            "alternate": "free",
+            "primary": "consumed"
+          }
+        },
+        "first_input": "delta",
+        "first_readout": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "native_rewrites_first": 6,
+        "native_rewrites_second": 3,
+        "quiescent": true,
+        "receiver_mutable": false,
+        "receiver_port_class": "absorbing_principal",
+        "receiver_survives": true,
+        "remaining_available": [],
+        "second_changed": true,
+        "second_contact": {
+          "agent_ids": [
+            23,
+            24,
+            25
+          ],
+          "host_contact_created": true,
+          "host_packet_created": true,
+          "shape": [
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "slot": "alternate"
+        },
+        "second_contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "epsilon"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              22,
+              "gamma"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "gamma"
+            ],
+            [
+              25,
+              "delta"
+            ]
+          ],
+          "capacity": 220,
+          "format": "genesis-ic-0.1",
+          "fuel": 214,
+          "next_id": 26,
+          "tick": 6,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                7,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                2
+              ]
+            ],
+            [
+              [
+                18,
+                0
+              ],
+              [
+                23,
+                0
+              ]
+            ],
+            [
+              [
+                18,
+                2
+              ],
+              [
+                20,
+                0
+              ]
+            ],
+            [
+              [
+                20,
+                2
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                23,
+                2
+              ],
+              [
+                25,
+                0
+              ]
+            ],
+            [
+              [
+                24,
+                1
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                2
+              ],
+              [
+                25,
+                2
+              ]
+            ]
+          ]
+        },
+        "second_events": [
+          {
+            "gate_status": {
+              "alternate": "consumed",
+              "primary": "consumed"
+            },
+            "hash": "b63ed3a624cc8bb0a35bcc280a1bd47b1643cf18226df0f06b600ed6cda3f995",
+            "kind": "native_rewrite",
+            "pair": [
+              18,
+              23
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "gate_status": {
+              "alternate": "consumed",
+              "primary": "consumed"
+            },
+            "hash": "3dd9fbe43acd2ebf5e8ab7d8e029d305c0a5627521068fa8b7d5d7ccba317ac6",
+            "kind": "native_rewrite",
+            "pair": [
+              20,
+              29
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "gate_status": {
+              "alternate": "consumed",
+              "primary": "consumed"
+            },
+            "hash": "319b89897c3ff097a80a87d8340b30f3c8705719bfe71aa44978f1fa951df4c4",
+            "kind": "native_rewrite",
+            "pair": [
+              25,
+              27
+            ],
+            "rule": "delta-delta"
+          }
+        ],
+        "second_input": "gamma",
+        "second_readout": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "selected_slot": "alternate",
+        "word": "deltagamma"
+      },
+      "gammadelta": {
+        "final_hash": "c93e8cb80eac4581231c9d480173152a94e9bda0027a79e00b7bb5dfd0780099",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "epsilon"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              15,
+              "delta"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              24,
+              "gamma"
+            ],
+            [
+              27,
+              "delta"
+            ],
+            [
+              28,
+              "gamma"
+            ],
+            [
+              30,
+              "delta"
+            ],
+            [
+              31,
+              "delta"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "gamma"
+            ]
+          ],
+          "capacity": 220,
+          "format": "genesis-ic-0.1",
+          "fuel": 212,
+          "next_id": 34,
+          "tick": 8,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                7,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                17,
+                0
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                0
+              ]
+            ],
+            [
+              [
+                17,
+                2
+              ],
+              [
+                18,
+                2
+              ]
+            ],
+            [
+              [
+                24,
+                1
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                24,
+                2
+              ],
+              [
+                33,
+                0
+              ]
+            ],
+            [
+              [
+                27,
+                1
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            [
+              [
+                27,
+                2
+              ],
+              [
+                31,
+                0
+              ]
+            ],
+            [
+              [
+                30,
+                1
+              ],
+              [
+                32,
+                1
+              ]
+            ],
+            [
+              [
+                30,
+                2
+              ],
+              [
+                33,
+                1
+              ]
+            ],
+            [
+              [
+                31,
+                1
+              ],
+              [
+                32,
+                2
+              ]
+            ],
+            [
+              [
+                31,
+                2
+              ],
+              [
+                33,
+                2
+              ]
+            ]
+          ]
+        },
+        "first_history": {
+          "contacted_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "gamma"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  12,
+                  0
+                ],
+                [
+                  13,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "dock": [
+            "primary"
+          ],
+          "events": [
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "cd07182a95f62679bb7985fe0b80a71209f19614990cd97f7af93c78391dfbeb",
+              "kind": "native_rewrite",
+              "pair": [
+                12,
+                13
+              ],
+              "rule": "gamma-gamma"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "b8cc669b3109838e458c7eb8ae3e63d38fd03f6a4153e8c876c0db312a7498f5",
+              "kind": "native_rewrite",
+              "pair": [
+                2,
+                10
+              ],
+              "rule": "gamma-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "d65b94be88f97d5f24a978f2d000ec1fc137ab347bff84ea4fd050dc2edff687",
+              "kind": "native_rewrite",
+              "pair": [
+                3,
+                22
+              ],
+              "rule": "gamma-gamma"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "free"
+              },
+              "hash": "d07f0ad06f4822889ca72d825760455b0589c1847a86e7264ea5a82e7ca6840d",
+              "kind": "native_rewrite",
+              "pair": [
+                11,
+                19
+              ],
+              "rule": "delta-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "free"
+              },
+              "hash": "f8dd9455a0efd0a0118acb16ba3e69c8b8ba1d3ec9171c8ab158c7e1e85afc95",
+              "kind": "native_rewrite",
+              "pair": [
+                14,
+                21
+              ],
+              "rule": "gamma-gamma"
+            }
+          ],
+          "final_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ],
+              [
+                20,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 215,
+            "next_id": 23,
+            "tick": 5,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  20,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  15,
+                  0
+                ],
+                [
+                  20,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  16,
+                  1
+                ],
+                [
+                  20,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "host_first_contact": true,
+          "host_first_payload_assignment": true,
+          "initial_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "gamma"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "input": "gamma",
+          "mutable": true,
+          "native_rewrites": 5,
+          "prepared_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "gamma"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "quiescent": true,
+          "readout": {
+            "peer_port": 2,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "receiver_survives": true,
+          "roles": {
+            "alternate": 18,
+            "cap_b": 15,
+            "head": 12,
+            "input_carrier": 13,
+            "payload": 10,
+            "primary": 16,
+            "receiver": 1,
+            "selector": 17
+          },
+          "state_hash": "f8dd9455a0efd0a0118acb16ba3e69c8b8ba1d3ec9171c8ab158c7e1e85afc95",
+          "status": {
+            "alternate": "protected",
+            "primary": "free"
+          }
+        },
+        "first_input": "gamma",
+        "first_readout": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "native_rewrites_first": 5,
+        "native_rewrites_second": 3,
+        "quiescent": true,
+        "receiver_mutable": false,
+        "receiver_port_class": "absorbing_principal",
+        "receiver_survives": true,
+        "remaining_available": [],
+        "second_changed": true,
+        "second_contact": {
+          "agent_ids": [
+            23,
+            24,
+            25
+          ],
+          "host_contact_created": true,
+          "host_packet_created": true,
+          "shape": [
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "slot": "primary"
+        },
+        "second_contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "epsilon"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              15,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              23,
+              "delta"
+            ],
+            [
+              24,
+              "gamma"
+            ],
+            [
+              25,
+              "delta"
+            ]
+          ],
+          "capacity": 220,
+          "format": "genesis-ic-0.1",
+          "fuel": 215,
+          "next_id": 26,
+          "tick": 5,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                7,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                17,
+                0
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                23,
+                0
+              ]
+            ],
+            [
+              [
+                16,
+                1
+              ],
+              [
+                20,
+                0
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                0
+              ]
+            ],
+            [
+              [
+                17,
+                2
+              ],
+              [
+                18,
+                2
+              ]
+            ],
+            [
+              [
+                23,
+                2
+              ],
+              [
+                25,
+                0
+              ]
+            ],
+            [
+              [
+                24,
+                1
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                2
+              ],
+              [
+                25,
+                2
+              ]
+            ]
+          ]
+        },
+        "second_events": [
+          {
+            "gate_status": {
+              "alternate": "protected",
+              "primary": "consumed"
+            },
+            "hash": "14a9d24e5d0b07fd660a82069ebd71cfa1a1f7454ea34d45dd447c9f2996aec9",
+            "kind": "native_rewrite",
+            "pair": [
+              16,
+              23
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "gate_status": {
+              "alternate": "protected",
+              "primary": "consumed"
+            },
+            "hash": "523dcde6e94d7123b09734ae47ff773d5de0a86e1c44f38c6f315353fdb0253d",
+            "kind": "native_rewrite",
+            "pair": [
+              20,
+              26
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "gate_status": {
+              "alternate": "protected",
+              "primary": "consumed"
+            },
+            "hash": "c93e8cb80eac4581231c9d480173152a94e9bda0027a79e00b7bb5dfd0780099",
+            "kind": "native_rewrite",
+            "pair": [
+              25,
+              29
+            ],
+            "rule": "gamma-delta"
+          }
+        ],
+        "second_input": "delta",
+        "second_readout": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "selected_slot": "primary",
+        "word": "gammadelta"
+      },
+      "gammagamma": {
+        "final_hash": "92b52a912150be36955e23905dc1df4a24a1f1b33940a0fc95bcc21c6a8213d0",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "epsilon"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              15,
+              "delta"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              24,
+              "gamma"
+            ]
+          ],
+          "capacity": 220,
+          "format": "genesis-ic-0.1",
+          "fuel": 213,
+          "next_id": 26,
+          "tick": 7,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                7,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                17,
+                0
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                0
+              ]
+            ],
+            [
+              [
+                17,
+                2
+              ],
+              [
+                18,
+                2
+              ]
+            ]
+          ]
+        },
+        "first_history": {
+          "contacted_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "gamma"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  12,
+                  0
+                ],
+                [
+                  13,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "dock": [
+            "primary"
+          ],
+          "events": [
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "cd07182a95f62679bb7985fe0b80a71209f19614990cd97f7af93c78391dfbeb",
+              "kind": "native_rewrite",
+              "pair": [
+                12,
+                13
+              ],
+              "rule": "gamma-gamma"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "b8cc669b3109838e458c7eb8ae3e63d38fd03f6a4153e8c876c0db312a7498f5",
+              "kind": "native_rewrite",
+              "pair": [
+                2,
+                10
+              ],
+              "rule": "gamma-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "protected"
+              },
+              "hash": "d65b94be88f97d5f24a978f2d000ec1fc137ab347bff84ea4fd050dc2edff687",
+              "kind": "native_rewrite",
+              "pair": [
+                3,
+                22
+              ],
+              "rule": "gamma-gamma"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "free"
+              },
+              "hash": "d07f0ad06f4822889ca72d825760455b0589c1847a86e7264ea5a82e7ca6840d",
+              "kind": "native_rewrite",
+              "pair": [
+                11,
+                19
+              ],
+              "rule": "delta-delta"
+            },
+            {
+              "gate_status": {
+                "alternate": "protected",
+                "primary": "free"
+              },
+              "hash": "f8dd9455a0efd0a0118acb16ba3e69c8b8ba1d3ec9171c8ab158c7e1e85afc95",
+              "kind": "native_rewrite",
+              "pair": [
+                14,
+                21
+              ],
+              "rule": "gamma-gamma"
+            }
+          ],
+          "final_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ],
+              [
+                20,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 215,
+            "next_id": 23,
+            "tick": 5,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  20,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  15,
+                  0
+                ],
+                [
+                  20,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  16,
+                  1
+                ],
+                [
+                  20,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "host_first_contact": true,
+          "host_first_payload_assignment": true,
+          "initial_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "gamma"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "input": "gamma",
+          "mutable": true,
+          "native_rewrites": 5,
+          "prepared_state": {
+            "agents": [
+              [
+                1,
+                "delta"
+              ],
+              [
+                2,
+                "delta"
+              ],
+              [
+                3,
+                "gamma"
+              ],
+              [
+                4,
+                "delta"
+              ],
+              [
+                5,
+                "epsilon"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "gamma"
+              ],
+              [
+                8,
+                "gamma"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "gamma"
+              ],
+              [
+                11,
+                "delta"
+              ],
+              [
+                12,
+                "gamma"
+              ],
+              [
+                13,
+                "gamma"
+              ],
+              [
+                14,
+                "gamma"
+              ],
+              [
+                15,
+                "delta"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                17,
+                "gamma"
+              ],
+              [
+                18,
+                "delta"
+              ]
+            ],
+            "capacity": 220,
+            "format": "genesis-ic-0.1",
+            "fuel": 220,
+            "next_id": 19,
+            "tick": 0,
+            "wires": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  2
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                [
+                  6,
+                  2
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ]
+              ],
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              [
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                [
+                  14,
+                  1
+                ],
+                [
+                  15,
+                  0
+                ]
+              ],
+              [
+                [
+                  14,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  1
+                ],
+                [
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  1
+                ],
+                [
+                  18,
+                  0
+                ]
+              ],
+              [
+                [
+                  17,
+                  2
+                ],
+                [
+                  18,
+                  2
+                ]
+              ]
+            ]
+          },
+          "quiescent": true,
+          "readout": {
+            "peer_port": 2,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "receiver_survives": true,
+          "roles": {
+            "alternate": 18,
+            "cap_b": 15,
+            "head": 12,
+            "input_carrier": 13,
+            "payload": 10,
+            "primary": 16,
+            "receiver": 1,
+            "selector": 17
+          },
+          "state_hash": "f8dd9455a0efd0a0118acb16ba3e69c8b8ba1d3ec9171c8ab158c7e1e85afc95",
+          "status": {
+            "alternate": "protected",
+            "primary": "free"
+          }
+        },
+        "first_input": "gamma",
+        "first_readout": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "native_rewrites_first": 5,
+        "native_rewrites_second": 2,
+        "quiescent": true,
+        "receiver_mutable": true,
+        "receiver_port_class": "mutable_auxiliary",
+        "receiver_survives": true,
+        "remaining_available": [],
+        "second_changed": true,
+        "second_contact": {
+          "agent_ids": [
+            23,
+            24,
+            25
+          ],
+          "host_contact_created": true,
+          "host_packet_created": true,
+          "shape": [
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "slot": "primary"
+        },
+        "second_contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "epsilon"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              15,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "gamma"
+            ],
+            [
+              25,
+              "delta"
+            ]
+          ],
+          "capacity": 220,
+          "format": "genesis-ic-0.1",
+          "fuel": 215,
+          "next_id": 26,
+          "tick": 5,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                7,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                17,
+                0
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                23,
+                0
+              ]
+            ],
+            [
+              [
+                16,
+                1
+              ],
+              [
+                20,
+                0
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                0
+              ]
+            ],
+            [
+              [
+                17,
+                2
+              ],
+              [
+                18,
+                2
+              ]
+            ],
+            [
+              [
+                23,
+                2
+              ],
+              [
+                25,
+                0
+              ]
+            ],
+            [
+              [
+                24,
+                1
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                2
+              ],
+              [
+                25,
+                2
+              ]
+            ]
+          ]
+        },
+        "second_events": [
+          {
+            "gate_status": {
+              "alternate": "protected",
+              "primary": "consumed"
+            },
+            "hash": "d03b88d7b57257c5b9722599ae1bc9ab34176c1ad51956381b2381851c580a7e",
+            "kind": "native_rewrite",
+            "pair": [
+              16,
+              23
+            ],
+            "rule": "gamma-gamma"
+          },
+          {
+            "gate_status": {
+              "alternate": "protected",
+              "primary": "consumed"
+            },
+            "hash": "92b52a912150be36955e23905dc1df4a24a1f1b33940a0fc95bcc21c6a8213d0",
+            "kind": "native_rewrite",
+            "pair": [
+              20,
+              25
+            ],
+            "rule": "delta-delta"
+          }
+        ],
+        "second_input": "gamma",
+        "second_readout": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "selected_slot": "primary",
+        "word": "gammagamma"
+      }
+    },
+    "second_bit_distinguished_after_each_first": true,
+    "third_gate_available_count": 0
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "base_variants": 64,
+  "examined": 8064,
+  "examples": {
+    "DDGD": {
+      "configuration": {
+        "c_swap": 0,
+        "extra": [],
+        "helper": "gamma",
+        "intermediate": "gamma",
+        "intermediate_aux": 1,
+        "receiver": "gamma",
+        "receiver_swap": 0
+      },
+      "results": [
+        [
+          "D",
+          "linked",
+          1,
+          false,
+          false
+        ],
+        [
+          "D",
+          "linked",
+          1,
+          false,
+          false
+        ],
+        [
+          "G",
+          "linked",
+          4,
+          true,
+          true
+        ],
+        [
+          "D",
+          "linked",
+          3,
+          false,
+          true
+        ]
+      ]
+    },
+    "DGDD": {
+      "configuration": {
+        "c_swap": 0,
+        "extra": [],
+        "helper": "gamma",
+        "intermediate": "gamma",
+        "intermediate_aux": 1,
+        "receiver": "delta",
+        "receiver_swap": 0
+      },
+      "results": [
+        [
+          "D",
+          "linked",
+          3,
+          false,
+          true
+        ],
+        [
+          "G",
+          "linked",
+          4,
+          true,
+          true
+        ],
+        [
+          "D",
+          "linked",
+          1,
+          false,
+          false
+        ],
+        [
+          "D",
+          "linked",
+          1,
+          false,
+          false
+        ]
+      ]
+    }
+  },
+  "extra_samples": 8000,
+  "family": "G051-derived 7-node receiver, fixed free-aux incoming carrier",
+  "incoming_port_dereferences_during_runtime": 0,
+  "initial_input_symbols_vary_independently": true,
+  "nand_hit_count": 0,
+  "nand_hits": [],
+  "no_runtime_host_mutations": true,
+  "objective": "G-052",
+  "protocol": "one principal contact, all carrier auxiliaries unconnected",
+  "seed": 52051,
+  "truth_histogram": {
+    "DDGD": 3700,
+    "DGDD": 4364
+  }
+}

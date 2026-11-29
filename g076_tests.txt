@@ -1,0 +1,17 @@
+test_baseline (test_g076.TestG076.test_baseline) ... ok
+test_controls_and_cuts (test_g076.TestG076.test_controls_and_cuts) ... ok
+test_literal_and_parent (test_g076.TestG076.test_literal_and_parent) ... ok
+test_native_replay (test_g076.TestG076.test_native_replay) ... ok
+test_no_duplicate_graphs (test_g076.TestG076.test_no_duplicate_graphs) ... ok
+test_screen_exact (test_g076.TestG076.test_screen_exact) ... ok
+test_baselines (test_g075.TestG075.test_baselines) ... ok
+test_controls (test_g075.TestG075.test_controls) ... ok
+test_cuts (test_g075.TestG075.test_cuts) ... ok
+test_literal (test_g075.TestG075.test_literal) ... ok
+test_topology_comparison (test_g075.TestG075.test_topology_comparison) ... ok
+test_trace_replay (test_g075.TestG075.test_trace_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 11.823s
+
+OK

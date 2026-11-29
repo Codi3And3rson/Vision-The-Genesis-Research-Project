@@ -1,0 +1,484 @@
+{
+  "constructed": [
+    {
+      "changes": 1,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 1,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 1
+    },
+    {
+      "changes": 1,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 1,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 1
+    },
+    {
+      "changes": 1,
+      "contacts": 1,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 1,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 1
+    },
+    {
+      "changes": 1,
+      "contacts": 1,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 1,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 1
+    },
+    {
+      "changes": 2,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 2,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 2
+    },
+    {
+      "changes": 2,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 2,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 2
+    },
+    {
+      "changes": 2,
+      "contacts": 2,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 2,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 2
+    },
+    {
+      "changes": 2,
+      "contacts": 2,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 2,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 2
+    },
+    {
+      "changes": 7,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 7,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 7
+    },
+    {
+      "changes": 7,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 7,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 7
+    },
+    {
+      "changes": 7,
+      "contacts": 7,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 7,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 7
+    },
+    {
+      "changes": 7,
+      "contacts": 7,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 7,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 7
+    },
+    {
+      "changes": 12,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 12,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 12
+    },
+    {
+      "changes": 12,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 12,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 12
+    },
+    {
+      "changes": 12,
+      "contacts": 12,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 12,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 12
+    },
+    {
+      "changes": 12,
+      "contacts": 12,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 12,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 12
+    },
+    {
+      "changes": 32,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 32,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 32
+    },
+    {
+      "changes": 32,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 32,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 32
+    },
+    {
+      "changes": 32,
+      "contacts": 32,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 32,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 32
+    },
+    {
+      "changes": 32,
+      "contacts": 32,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 32,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 32
+    },
+    {
+      "changes": 64,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 64,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 64
+    },
+    {
+      "changes": 64,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 64,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 64
+    },
+    {
+      "changes": 64,
+      "contacts": 64,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 64,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 64
+    },
+    {
+      "changes": 64,
+      "contacts": 64,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 64,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 64
+    },
+    {
+      "changes": 96,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 96,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 96
+    },
+    {
+      "changes": 96,
+      "contacts": 0,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 96,
+      "mode": "native",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 96
+    },
+    {
+      "changes": 96,
+      "contacts": 96,
+      "final_agents": 2,
+      "first": "gamma",
+      "length": 96,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 96
+    },
+    {
+      "changes": 96,
+      "contacts": 96,
+      "final_agents": 2,
+      "first": "delta",
+      "length": 96,
+      "mode": "contact",
+      "mutable_after": true,
+      "receiver_survives": true,
+      "rewrites": 96
+    }
+  ],
+  "dormant_no_contact": {
+    "active_pairs": 0
+  },
+  "isolated_input_controls": [
+    {
+      "after": {
+        "status": "free"
+      },
+      "before": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "input": "gamma",
+      "native_rewrites": 1,
+      "port_class": "free",
+      "receiver_survives": true,
+      "remaining_active": 0,
+      "rules": [
+        "gamma-gamma"
+      ]
+    },
+    {
+      "after": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "before": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "input": "delta",
+      "native_rewrites": 1,
+      "port_class": "absorbing_principal",
+      "receiver_survives": true,
+      "remaining_active": 0,
+      "rules": [
+        "gamma-delta"
+      ]
+    },
+    {
+      "after": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "epsilon"
+      },
+      "before": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "input": "epsilon",
+      "native_rewrites": 1,
+      "port_class": "absorbing_principal",
+      "receiver_survives": true,
+      "remaining_active": 0,
+      "rules": [
+        "gamma-epsilon"
+      ]
+    }
+  ],
+  "objective": "G-021 constructive same-symbol annihilation cascade",
+  "relabels": [
+    {
+      "first": "gamma",
+      "mode": "native",
+      "passed": 64,
+      "tested": 64
+    },
+    {
+      "first": "delta",
+      "mode": "native",
+      "passed": 64,
+      "tested": 64
+    },
+    {
+      "first": "gamma",
+      "mode": "contact",
+      "passed": 64,
+      "tested": 64
+    },
+    {
+      "first": "delta",
+      "mode": "contact",
+      "passed": 64,
+      "tested": 64
+    }
+  ],
+  "scheduler_trials": {
+    "passed": 48,
+    "total": 48
+  },
+  "semantics": {
+    "contact": "external contact edge per round; NOT isolated agent input or autonomous contact",
+    "native": "one initially active pair triggers all rewrites; NOT independent messages"
+  },
+  "terminal_input_controls": [
+    {
+      "after": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "before": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "input": "gamma",
+      "native_rewrites": 1,
+      "port_class": "absorbing_principal",
+      "receiver_survives": true,
+      "rules": [
+        "gamma-delta"
+      ]
+    },
+    {
+      "after": {
+        "status": "free"
+      },
+      "before": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "input": "delta",
+      "native_rewrites": 1,
+      "port_class": "free",
+      "receiver_survives": true,
+      "rules": [
+        "delta-delta"
+      ]
+    },
+    {
+      "after": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "epsilon"
+      },
+      "before": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "input": "epsilon",
+      "native_rewrites": 1,
+      "port_class": "absorbing_principal",
+      "receiver_survives": true,
+      "rules": [
+        "delta-epsilon"
+      ]
+    }
+  ],
+  "wire_cut_control": {
+    "cut_after": 2,
+    "final": {
+      "peer_port": 1,
+      "status": "linked",
+      "symbol": "gamma"
+    },
+    "initial": {
+      "peer_port": 1,
+      "status": "linked",
+      "symbol": "gamma"
+    },
+    "native_rewrites": 2,
+    "observable_changes": 2,
+    "remaining_agents": 12,
+    "stages": 7
+  }
+}

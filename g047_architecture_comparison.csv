@@ -1,0 +1,4 @@
+architecture,stable_client_service_name,stable_physical_port,extra_environment_router,finite_binary_memory,host_packet_manufacture,native_autonomous_input
+G046 strict native fixed dock,False,True,False,False,True,False
+G047 environment token,True,False,True,True,True,False
+G045 host moving-gate lookup,False,False,True,True,True,False

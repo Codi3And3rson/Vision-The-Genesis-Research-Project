@@ -1,0 +1,21 @@
+{
+  "absorbing_port_checks": 238793,
+  "event_archive": {
+    "counterfactuals": 24,
+    "events": 43,
+    "external_inputs": 14,
+    "native_rewrites": 29,
+    "worlds": 2
+  },
+  "files_verified": 188,
+  "inherited_python_verified": 54,
+  "invariant_rewrites": 13918,
+  "screens": {
+    "eligible": 9343,
+    "five_responses": 0,
+    "four_responses": 2,
+    "generated": 12288,
+    "seven_responses": 0
+  },
+  "screens_recomputed": false
+}

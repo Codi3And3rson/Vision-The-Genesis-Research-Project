@@ -1,0 +1,15 @@
+{
+  "both_clean": 0,
+  "both_correct_native_born": 256,
+  "delta_clean_given_correct": 8,
+  "designs": 1536,
+  "examples": [],
+  "exceptions": 320,
+  "family": "2 scaffolds x 6 non-source wires x 2 same-kind relay types x 4 port placements x 16 helper assignments",
+  "gamma_clean_given_correct": 48,
+  "objective": "G-055",
+  "only_the_initial_input_symbol_changes": true,
+  "original_kernel_unchanged": true,
+  "resource_safe_two_worlds": 1216,
+  "scope": "Nine agents, initial relay plus source active pair, 75-rewrite and 125-agent limits, min scheduler"
+}

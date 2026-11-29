@@ -1,0 +1,231 @@
+{
+  "relabel_candidate_checks": 279,
+  "future_outcome_rechecks": 232,
+  "predictive_audit": [
+    {
+      "radius": 1,
+      "holdout": 90,
+      "seen": 88,
+      "unique_prediction": 3,
+      "correct": 3,
+      "positive_predictions": 0,
+      "positive_correct": 0
+    },
+    {
+      "radius": 2,
+      "holdout": 90,
+      "seen": 0,
+      "unique_prediction": 0,
+      "correct": 0,
+      "positive_predictions": 0,
+      "positive_correct": 0
+    },
+    {
+      "radius": 3,
+      "holdout": 90,
+      "seen": 0,
+      "unique_prediction": 0,
+      "correct": 0,
+      "positive_predictions": 0,
+      "positive_correct": 0
+    },
+    {
+      "radius": 4,
+      "holdout": 90,
+      "seen": 0,
+      "unique_prediction": 0,
+      "correct": 0,
+      "positive_predictions": 0,
+      "positive_correct": 0
+    }
+  ],
+  "blind_replays": [
+    {
+      "status": "growth",
+      "prefix": 207,
+      "pump": 8,
+      "increase": 16
+    },
+    {
+      "status": "period_replayed",
+      "period": 16,
+      "passive": 60
+    },
+    {
+      "status": "period_replayed",
+      "period": 16,
+      "passive": 76
+    },
+    {
+      "status": "growth",
+      "prefix": 174,
+      "pump": 8,
+      "increase": 16
+    },
+    {
+      "status": "non_scc_return",
+      "prefix": 0
+    },
+    {
+      "status": "period_replayed",
+      "period": 16,
+      "passive": 82
+    },
+    {
+      "status": "growth",
+      "prefix": 181,
+      "pump": 8,
+      "increase": 16
+    },
+    {
+      "status": "non_scc_return",
+      "prefix": 0
+    },
+    {
+      "status": "population_limit",
+      "prefix": 0
+    },
+    {
+      "status": "growth",
+      "prefix": 125,
+      "pump": 8,
+      "increase": 16
+    },
+    {
+      "status": "period_replayed",
+      "period": 16,
+      "passive": 60
+    },
+    {
+      "status": "growth",
+      "prefix": 191,
+      "pump": 8,
+      "increase": 16
+    },
+    {
+      "status": "period_replayed",
+      "period": 16,
+      "passive": 68
+    },
+    {
+      "status": "period_replayed",
+      "period": 16,
+      "passive": 76
+    },
+    {
+      "status": "period_replayed",
+      "period": 16,
+      "passive": 68
+    },
+    {
+      "status": "period_replayed",
+      "period": 16,
+      "passive": 82
+    },
+    {
+      "status": "growth",
+      "prefix": 177,
+      "pump": 8,
+      "increase": 16
+    }
+  ],
+  "positive_replays": [
+    {
+      "parent": "72",
+      "signal": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "output": "delta",
+      "daughter_ceiling": 128,
+      "native_prefix": 21,
+      "random_steps": 512,
+      "random_peak": 102,
+      "root_upper_bound": 240
+    },
+    {
+      "parent": "72",
+      "signal": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "output": "delta",
+      "daughter_ceiling": 128,
+      "native_prefix": 28,
+      "random_steps": 512,
+      "random_peak": 110,
+      "root_upper_bound": 246
+    },
+    {
+      "parent": "72",
+      "signal": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "output": "gamma",
+      "daughter_ceiling": 112,
+      "native_prefix": 24,
+      "random_steps": 512,
+      "random_peak": 110,
+      "root_upper_bound": 266
+    },
+    {
+      "parent": "72",
+      "signal": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "output": "delta",
+      "daughter_ceiling": 128,
+      "native_prefix": 21,
+      "random_steps": 512,
+      "random_peak": 102,
+      "root_upper_bound": 240
+    },
+    {
+      "parent": "371",
+      "signal": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "output": "gamma",
+      "daughter_ceiling": 112,
+      "native_prefix": 16,
+      "random_steps": 512,
+      "random_peak": 108,
+      "root_upper_bound": 264
+    }
+  ],
+  "component_locality_steps": 2560,
+  "surviving_free_port_checks": 17900
+}

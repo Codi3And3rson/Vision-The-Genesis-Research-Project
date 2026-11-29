@@ -1,0 +1,207 @@
+{
+  "inherited": {
+    "nodes": 119,
+    "edges": 68,
+    "unique_arcs": 68,
+    "productive_edges": 68,
+    "productive_cycle_edges": [],
+    "sccs": 119,
+    "cyclic_sccs": 0,
+    "max_scc": 1,
+    "reachable_pairs": 68,
+    "productive_composable_vertices": 0
+  },
+  "expanded": {
+    "nodes": 210,
+    "edges": 197,
+    "unique_arcs": 197,
+    "productive_edges": 73,
+    "productive_cycle_edges": [],
+    "sccs": 208,
+    "cyclic_sccs": 5,
+    "max_scc": 2,
+    "reachable_pairs": 446,
+    "productive_composable_vertices": 2
+  },
+  "final": {
+    "nodes": 210,
+    "edges": 204,
+    "unique_arcs": 199,
+    "productive_edges": 73,
+    "productive_cycle_edges": [],
+    "sccs": 208,
+    "cyclic_sccs": 5,
+    "max_scc": 2,
+    "reachable_pairs": 450,
+    "productive_composable_vertices": 2
+  },
+  "roots": 53,
+  "segments": {
+    "known_match": 7,
+    "population_cap": 41,
+    "round_cap": 37,
+    "split": 32
+  },
+  "segment_generations": {
+    "0": 53,
+    "1": 44,
+    "2": 20
+  },
+  "segment_interactions": 3684,
+  "connectors": {
+    "searches": 53,
+    "status": {
+      "closed": 18,
+      "capped": 35
+    },
+    "states": 8262,
+    "trials": 46318,
+    "matches": 7
+  },
+  "audit": {
+    "edge_steps": 5031,
+    "edges": 204,
+    "side_steps": 1551,
+    "renewing": 17,
+    "recurrence_steps": 112,
+    "nonempty_normal": 10,
+    "extinct": 4,
+    "unresolved": 26,
+    "segment_steps": 3684,
+    "segments": 117
+  },
+  "compositions": [
+    {
+      "start": 51,
+      "path": [
+        28,
+        92,
+        147,
+        181
+      ],
+      "emissions": 2,
+      "construction_steps": 60,
+      "total_steps": 64,
+      "outputs": {
+        "nonempty_normal": 2,
+        "extinct": 2
+      },
+      "restored": false
+    },
+    {
+      "start": 62,
+      "path": [
+        34,
+        102,
+        155
+      ],
+      "emissions": 2,
+      "construction_steps": 56,
+      "total_steps": 122,
+      "outputs": {
+        "renewing": 2,
+        "extinct": 1
+      },
+      "restored": false
+    },
+    {
+      "start": 89,
+      "path": [
+        48,
+        119
+      ],
+      "emissions": 2,
+      "construction_steps": 13,
+      "total_steps": 21,
+      "outputs": {
+        "nonempty_normal": 1,
+        "renewing": 1
+      },
+      "restored": false
+    },
+    {
+      "start": 107,
+      "path": [
+        60,
+        92,
+        147,
+        181
+      ],
+      "emissions": 2,
+      "construction_steps": 60,
+      "total_steps": 64,
+      "outputs": {
+        "nonempty_normal": 2,
+        "extinct": 2
+      },
+      "restored": false
+    },
+    {
+      "start": 117,
+      "path": [
+        67,
+        135
+      ],
+      "emissions": 2,
+      "construction_steps": 45,
+      "total_steps": 121,
+      "outputs": {
+        "renewing": 2
+      },
+      "restored": false
+    }
+  ],
+  "terminal_fates": [
+    {
+      "node": 146,
+      "status": "extinct",
+      "prefix_steps": 1,
+      "period_steps": 0
+    },
+    {
+      "node": 159,
+      "status": "renewing",
+      "prefix_steps": 6,
+      "period_steps": 4
+    },
+    {
+      "node": 198,
+      "status": "waste_renewing",
+      "prefix_steps": 19,
+      "period_steps": 40
+    }
+  ],
+  "capacity": [
+    {
+      "start": 51,
+      "capacity": 3,
+      "prefix_steps": 19,
+      "period_steps": 40
+    },
+    {
+      "start": 62,
+      "capacity": 2,
+      "prefix_steps": 1,
+      "period_steps": 20
+    },
+    {
+      "start": 89,
+      "capacity": 3,
+      "prefix_steps": 6,
+      "period_steps": 8
+    },
+    {
+      "start": 107,
+      "capacity": 3,
+      "prefix_steps": 19,
+      "period_steps": 40
+    },
+    {
+      "start": 117,
+      "capacity": 2,
+      "prefix_steps": 1,
+      "period_steps": 32
+    }
+  ],
+  "autonomous_reproduction": false
+}

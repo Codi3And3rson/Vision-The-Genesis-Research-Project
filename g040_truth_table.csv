@@ -1,0 +1,17 @@
+word,receiver_1_aux2,receiver_1_aux1,receiver_3_aux1,receiver_4_aux1,native_rewrites_stage1,native_rewrites_stage2,native_rewrites_stage3,native_rewrites_stage4
+DDDD,delta:1,delta:0,delta:0,delta:0,6,5,5,4
+DDDG,delta:1,delta:0,delta:0,gamma:0,6,5,5,3
+DDGD,delta:1,delta:0,gamma:0,delta:0,6,5,4,4
+DDGG,delta:1,delta:0,gamma:0,gamma:0,6,5,4,3
+DGDD,delta:1,gamma:0,delta:0,delta:0,6,4,5,4
+DGDG,delta:1,gamma:0,delta:0,gamma:0,6,4,5,3
+DGGD,delta:1,gamma:0,gamma:0,delta:0,6,4,4,4
+DGGG,delta:1,gamma:0,gamma:0,gamma:0,6,4,4,3
+GDDD,delta:2,delta:0,delta:0,delta:0,5,5,5,4
+GDDG,delta:2,delta:0,delta:0,gamma:0,5,5,5,3
+GDGD,delta:2,delta:0,gamma:0,delta:0,5,5,4,4
+GDGG,delta:2,delta:0,gamma:0,gamma:0,5,5,4,3
+GGDD,delta:2,gamma:0,delta:0,delta:0,5,4,5,4
+GGDG,delta:2,gamma:0,delta:0,gamma:0,5,4,5,3
+GGGD,delta:2,gamma:0,gamma:0,delta:0,5,4,4,4
+GGGG,delta:2,gamma:0,gamma:0,gamma:0,5,4,4,3

@@ -1,0 +1,472 @@
+{
+  "rows": [
+    {
+      "rules": [
+        [
+          "gamma",
+          "gamma"
+        ],
+        [
+          "gamma",
+          "gamma"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "gamma"
+        ],
+        [
+          "delta",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "gamma"
+        ],
+        [
+          "gamma",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "gamma"
+        ],
+        [
+          "gamma",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "gamma"
+        ],
+        [
+          "delta",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "gamma"
+        ],
+        [
+          "epsilon",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "delta"
+        ],
+        [
+          "gamma",
+          "gamma"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "delta"
+        ],
+        [
+          "delta",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "delta"
+        ],
+        [
+          "gamma",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "delta"
+        ],
+        [
+          "gamma",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "delta"
+        ],
+        [
+          "delta",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "delta"
+        ],
+        [
+          "epsilon",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "delta"
+        ],
+        [
+          "gamma",
+          "gamma"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "delta"
+        ],
+        [
+          "delta",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "delta"
+        ],
+        [
+          "gamma",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "delta"
+        ],
+        [
+          "gamma",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "delta"
+        ],
+        [
+          "delta",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "delta"
+        ],
+        [
+          "epsilon",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "epsilon"
+        ],
+        [
+          "gamma",
+          "gamma"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "epsilon"
+        ],
+        [
+          "delta",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "epsilon"
+        ],
+        [
+          "gamma",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "epsilon"
+        ],
+        [
+          "gamma",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "epsilon"
+        ],
+        [
+          "delta",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "gamma",
+          "epsilon"
+        ],
+        [
+          "epsilon",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "epsilon"
+        ],
+        [
+          "gamma",
+          "gamma"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "epsilon"
+        ],
+        [
+          "delta",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "epsilon"
+        ],
+        [
+          "gamma",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "epsilon"
+        ],
+        [
+          "gamma",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "epsilon"
+        ],
+        [
+          "delta",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "delta",
+          "epsilon"
+        ],
+        [
+          "epsilon",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "epsilon",
+          "epsilon"
+        ],
+        [
+          "gamma",
+          "gamma"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "epsilon",
+          "epsilon"
+        ],
+        [
+          "delta",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "epsilon",
+          "epsilon"
+        ],
+        [
+          "gamma",
+          "delta"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "epsilon",
+          "epsilon"
+        ],
+        [
+          "gamma",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "epsilon",
+          "epsilon"
+        ],
+        [
+          "delta",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    },
+    {
+      "rules": [
+        [
+          "epsilon",
+          "epsilon"
+        ],
+        [
+          "epsilon",
+          "epsilon"
+        ]
+      ],
+      "fixtures": 64
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "replay": {
+    "extinction_steps": 145,
+    "extinction_types": 24,
+    "trunk_steps": 1810,
+    "trunks": 24,
+    "control_steps": 14,
+    "controls": 2
+  },
+  "trunk_status": {
+    "step_cap": 24
+  },
+  "search_status": {
+    "restricted_negative": 28,
+    "capped": 14
+  },
+  "search_stats": {
+    "expanded": 1964,
+    "native_trials": 5692,
+    "split_checks": 576,
+    "branch_queries": 242,
+    "branch_trials": 3868,
+    "branch_lookups": 454,
+    "contractions": 668,
+    "erasure_steps": 1574,
+    "omitted": 1808
+  },
+  "factor_cases": 24,
+  "reachable": 18,
+  "global_trials": 2225,
+  "exact_reproductive_returns": 0
+}

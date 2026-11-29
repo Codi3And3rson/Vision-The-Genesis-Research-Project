@@ -1,0 +1,8 @@
+STARTED [('foundation', 24046), ('early', 24047), ('middle', 24048), ('recent_A', 24049), ('recent_B', 24050), ('recent_C', 24051)]
+foundation {'exit_code': 0, 'tests': 47, 'status': 'PASS'}
+early {'exit_code': 0, 'tests': 391, 'status': 'PASS'}
+middle {'exit_code': 0, 'tests': 132, 'status': 'PASS'}
+recent_A {'exit_code': 0, 'tests': 158, 'status': 'PASS'}
+recent_B {'exit_code': 0, 'tests': 205, 'status': 'PASS'}
+recent_C {'exit_code': 0, 'tests': 561, 'status': 'PASS'}
+COMPLETE 1494 tests passed

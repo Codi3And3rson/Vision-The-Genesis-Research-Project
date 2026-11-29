@@ -1,0 +1,79 @@
+Inherited G-134 through G-148 regression suite
+.........................................................................../tmp/g149/test_g141.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='g141_bus.json' mode='r' encoding='utf-8'>
+  cls.b=json.load(open('g141_bus.json'));cls.m=json.load(open('g141_match.json'));cls.f=json.load(open('g141_motifs.json'));cls.c={r['id']:r for r in json.load(open('g136_cores.json'))['rows']}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g141.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='g141_match.json' mode='r' encoding='utf-8'>
+  cls.b=json.load(open('g141_bus.json'));cls.m=json.load(open('g141_match.json'));cls.f=json.load(open('g141_motifs.json'));cls.c={r['id']:r for r in json.load(open('g136_cores.json'))['rows']}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g141.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='g141_motifs.json' mode='r' encoding='utf-8'>
+  cls.b=json.load(open('g141_bus.json'));cls.m=json.load(open('g141_match.json'));cls.f=json.load(open('g141_motifs.json'));cls.c={r['id']:r for r in json.load(open('g136_cores.json'))['rows']}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g141.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='g136_cores.json' mode='r' encoding='utf-8'>
+  cls.b=json.load(open('g141_bus.json'));cls.m=json.load(open('g141_match.json'));cls.f=json.load(open('g141_motifs.json'));cls.c={r['id']:r for r in json.load(open('g136_cores.json'))['rows']}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./tmp/g149/test_g141.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='g141_seed.json' mode='r' encoding='utf-8'>
+  a,b=json.load(open('g141_seed.json'))['nonparity'];self.assertEqual(a['parent'],b['parent']);self.assertEqual(a['symbols'].count('gamma'),b['symbols'].count('gamma'));self.assertNotEqual(a['daughter_ceiling'],b['daughter_ceiling'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.../tmp/g149/test_g141.py:25: ResourceWarning: unclosed file <_io.TextIOWrapper name='g140_reorder.json' mode='r' encoding='utf-8'>
+  refs={(r['parent'],r['trial']):r['witness'] for r in json.load(open('g140_reorder.json'))['rows']};stars=[];matchings=[]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..../tmp/g149/test_g142.py:11: ResourceWarning: unclosed file <_io.TextIOWrapper name='g142_acquire.json' mode='r' encoding='utf-8'>
+  cls.a=json.load(open('g142_acquire.json'));cls.b=json.load(open('g142_context.json'));cls.c=json.load(open('g142_pair.json'));cls.v=json.load(open('g142_verify.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g142.py:11: ResourceWarning: unclosed file <_io.TextIOWrapper name='g142_context.json' mode='r' encoding='utf-8'>
+  cls.a=json.load(open('g142_acquire.json'));cls.b=json.load(open('g142_context.json'));cls.c=json.load(open('g142_pair.json'));cls.v=json.load(open('g142_verify.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g142.py:11: ResourceWarning: unclosed file <_io.TextIOWrapper name='g142_pair.json' mode='r' encoding='utf-8'>
+  cls.a=json.load(open('g142_acquire.json'));cls.b=json.load(open('g142_context.json'));cls.c=json.load(open('g142_pair.json'));cls.v=json.load(open('g142_verify.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g142.py:11: ResourceWarning: unclosed file <_io.TextIOWrapper name='g142_verify.json' mode='r' encoding='utf-8'>
+  cls.a=json.load(open('g142_acquire.json'));cls.b=json.load(open('g142_context.json'));cls.c=json.load(open('g142_pair.json'));cls.v=json.load(open('g142_verify.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......./tmp/g149/test_g143.py:8: ResourceWarning: unclosed file <_io.TextIOWrapper name='g143_guard.json' mode='r' encoding='utf-8'>
+  cls.g=json.load(open('g143_guard.json'));cls.m=json.load(open('g143_multi.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g143.py:8: ResourceWarning: unclosed file <_io.TextIOWrapper name='g143_multi.json' mode='r' encoding='utf-8'>
+  cls.g=json.load(open('g143_guard.json'));cls.m=json.load(open('g143_multi.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......./tmp/g149/test_g143.py:27: ResourceWarning: unclosed file <_io.TextIOWrapper name='g136_cores.json' mode='r' encoding='utf-8'>
+  cores=json.load(open('g136_cores.json'))['rows'];c=next(x for x in cores if x['id']=='264');ref,groups=product(clone(c['min_state']),clone(c['min_state']));a,b=[next(w for w in wires(ref) if w[0][0] in g) for g in groups]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./tmp/g149/test_g144.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g144_branches.json' mode='r' encoding='utf-8'>
+  cls.b=json.load(open('g144_branches.json'));cls.z=json.load(open('g144_conditional.json'));cls.v=json.load(open('g144_verify.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g144.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g144_conditional.json' mode='r' encoding='utf-8'>
+  cls.b=json.load(open('g144_branches.json'));cls.z=json.load(open('g144_conditional.json'));cls.v=json.load(open('g144_verify.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g144.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g144_verify.json' mode='r' encoding='utf-8'>
+  cls.b=json.load(open('g144_branches.json'));cls.z=json.load(open('g144_conditional.json'));cls.v=json.load(open('g144_verify.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./tmp/g149/test_g144.py:22: ResourceWarning: unclosed file <_io.TextIOWrapper name='g136_cores.json' mode='r' encoding='utf-8'>
+  cs={r['id']:r['maximum'] for r in json.load(open('g136_cores.json'))['rows']}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......../tmp/g149/test_g145.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g145_rendezvous.json' mode='r' encoding='utf-8'>
+  cls.z=json.load(open('g145_rendezvous.json'));cls.v=json.load(open('g145_verify.json'));cls.g=json.load(open('g145_guarded.json'));cls.rows=cls.z['rows']+cls.v['rows'];cls.c={r['id']:r['maximum'] for r in json.load(open('g136_cores.json'))['rows']};cls.b=json.load(open('g144_branches.json'))['branches']
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g145.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g145_verify.json' mode='r' encoding='utf-8'>
+  cls.z=json.load(open('g145_rendezvous.json'));cls.v=json.load(open('g145_verify.json'));cls.g=json.load(open('g145_guarded.json'));cls.rows=cls.z['rows']+cls.v['rows'];cls.c={r['id']:r['maximum'] for r in json.load(open('g136_cores.json'))['rows']};cls.b=json.load(open('g144_branches.json'))['branches']
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g145.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g145_guarded.json' mode='r' encoding='utf-8'>
+  cls.z=json.load(open('g145_rendezvous.json'));cls.v=json.load(open('g145_verify.json'));cls.g=json.load(open('g145_guarded.json'));cls.rows=cls.z['rows']+cls.v['rows'];cls.c={r['id']:r['maximum'] for r in json.load(open('g136_cores.json'))['rows']};cls.b=json.load(open('g144_branches.json'))['branches']
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g145.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g136_cores.json' mode='r' encoding='utf-8'>
+  cls.z=json.load(open('g145_rendezvous.json'));cls.v=json.load(open('g145_verify.json'));cls.g=json.load(open('g145_guarded.json'));cls.rows=cls.z['rows']+cls.v['rows'];cls.c={r['id']:r['maximum'] for r in json.load(open('g136_cores.json'))['rows']};cls.b=json.load(open('g144_branches.json'))['branches']
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/g149/test_g145.py:9: ResourceWarning: unclosed file <_io.TextIOWrapper name='g144_branches.json' mode='r' encoding='utf-8'>
+  cls.z=json.load(open('g145_rendezvous.json'));cls.v=json.load(open('g145_verify.json'));cls.g=json.load(open('g145_guarded.json'));cls.rows=cls.z['rows']+cls.v['rows'];cls.c={r['id']:r['maximum'] for r in json.load(open('g136_cores.json'))['rows']};cls.b=json.load(open('g144_branches.json'))['branches']
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..................................
+----------------------------------------------------------------------
+Ran 141 tests in 40.661s
+
+OK
+
+G-149 new tests
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 4.800s
+
+OK

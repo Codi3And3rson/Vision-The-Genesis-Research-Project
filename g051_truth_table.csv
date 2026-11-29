@@ -1,0 +1,9 @@
+word,a,b,c,first_nand,nand_of_nand,direct_register_bit,cascade_terminal_peer_born,cascade_terminal_peer_port,cascade_rewrites,direct_rewrites,cascade_third_partner_born
+DDD,D,D,D,G,G,G,True,0,14,9,True
+DDG,D,D,G,G,D,D,False,1,11,8,True
+DGD,D,G,D,G,G,G,True,0,26,17,True
+DGG,D,G,G,G,D,G,False,1,19,14,True
+GDD,G,D,D,G,G,G,True,0,7,4,True
+GDG,G,D,G,G,D,D,False,1,6,4,True
+GGD,G,G,D,D,G,D,True,0,10,7,True
+GGG,G,G,G,D,G,D,True,2,11,10,True

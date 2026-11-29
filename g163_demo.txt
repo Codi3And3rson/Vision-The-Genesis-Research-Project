@@ -1,0 +1,97 @@
+{
+  "controls": {
+    "roots": 24,
+    "events": 480,
+    "continuation_steps": 3072,
+    "mixed_age": 16,
+    "newborn_consuming": 8,
+    "inactive_restored": 24,
+    "returns": 0
+  },
+  "groups": [
+    {
+      "k": 0,
+      "prefix": 0,
+      "old_daughter": 14,
+      "new_daughter": 0,
+      "parent_inactive": 16,
+      "remainder_inactive": 16,
+      "parent_blocks": 0,
+      "daughter_blocks": 0,
+      "remainder_blocks": 12,
+      "required_newborn": 12
+    },
+    {
+      "k": 0,
+      "prefix": 1,
+      "old_daughter": 12,
+      "new_daughter": 4,
+      "parent_inactive": 18,
+      "remainder_inactive": 18,
+      "parent_blocks": 0,
+      "daughter_blocks": 1,
+      "remainder_blocks": 12,
+      "required_newborn": 12
+    },
+    {
+      "k": 0,
+      "prefix": 2,
+      "old_daughter": 11,
+      "new_daughter": 7,
+      "parent_inactive": 18,
+      "remainder_inactive": 18,
+      "parent_blocks": 0,
+      "daughter_blocks": 1,
+      "remainder_blocks": 12,
+      "required_newborn": 13
+    },
+    {
+      "k": 1,
+      "prefix": 0,
+      "old_daughter": 14,
+      "new_daughter": 0,
+      "parent_inactive": 16,
+      "remainder_inactive": 16,
+      "parent_blocks": 0,
+      "daughter_blocks": 0,
+      "remainder_blocks": 14,
+      "required_newborn": 14
+    },
+    {
+      "k": 1,
+      "prefix": 1,
+      "old_daughter": 12,
+      "new_daughter": 4,
+      "parent_inactive": 16,
+      "remainder_inactive": 16,
+      "parent_blocks": 0,
+      "daughter_blocks": 1,
+      "remainder_blocks": 14,
+      "required_newborn": 14
+    },
+    {
+      "k": 1,
+      "prefix": 2,
+      "old_daughter": 11,
+      "new_daughter": 7,
+      "parent_inactive": 16,
+      "remainder_inactive": 16,
+      "parent_blocks": 0,
+      "daughter_blocks": 1,
+      "remainder_blocks": 14,
+      "required_newborn": 15
+    }
+  ],
+  "repair_search": {
+    "motif_excluded_budgets": 12,
+    "expanded": 1495,
+    "native_trials": 23120,
+    "admitted": 18351,
+    "beam_discarded": 16868,
+    "memo_hits": 2388,
+    "defect_rejected": 187,
+    "motif_pruned": 2194
+  },
+  "repair_examples_replayed": 0,
+  "returning_constructor": false
+}

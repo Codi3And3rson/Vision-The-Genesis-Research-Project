@@ -1,0 +1,14 @@
+test_full_reproduction (test_g089.G089.test_full_reproduction) ... ok
+test_kernel (test_g089.G089.test_kernel) ... ok
+test_lineage_and_boundaries (test_g089.G089.test_lineage_and_boundaries) ... ok
+test_literal (test_g089.G089.test_literal) ... ok
+test_nonprotected_and_extinction (test_g089.G089.test_nonprotected_and_extinction) ... ok
+test_resource_limits (test_g089.G089.test_resource_limits) ... ok
+test_local_literal (test_g088.G088.test_local_literal) ... ok
+test_integrated (test_g088.G088.test_integrated) ... ok
+test_ancestry (test_g088.G088.test_ancestry) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 21.961s
+
+OK

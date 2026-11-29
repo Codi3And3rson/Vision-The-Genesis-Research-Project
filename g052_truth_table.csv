@@ -1,0 +1,9 @@
+word,first_stage_NAND,expected_second_NAND,baseline,isolated_aux_control,changed,first_carrier_symbol,aux_occupied,baseline_rewrites,intervention_rewrites
+DDD,G,G,G,G,False,gamma,2,14,11
+DDG,G,D,D,D,False,gamma,2,11,10
+DGD,G,G,G,G,False,gamma,2,26,17
+DGG,G,D,D,D,False,gamma,2,19,16
+GDD,G,G,G,G,False,gamma,2,7,7
+GDG,G,D,D,D,False,gamma,2,6,6
+GGD,D,G,G,D,True,delta,2,10,7
+GGG,D,G,G,D,True,delta,2,11,7

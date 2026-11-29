@@ -1,0 +1,62 @@
+{
+  "controls": {
+    "roots": 20,
+    "events": 460,
+    "mixed": 300,
+    "defect": 30,
+    "created": 300,
+    "destroyed": 53,
+    "mixed_destroyed": 25,
+    "mixed_recycling": 25,
+    "newborn_consumed": 24,
+    "continuation_steps": 2560,
+    "inactive_count_restored": 6,
+    "exact_returns": 0
+  },
+  "inverse_trace_audit": {
+    "ann_inverse_four_exterior": 184,
+    "mixed_inverse": 324
+  },
+  "local_inverse_audit": {
+    "inverse_candidates_checked": 658,
+    "mixed": 360,
+    "ann_2": 22,
+    "ann_4": 34
+  },
+  "bridge_counts": {
+    "gamma:2": 9000,
+    "gamma:1": 1590,
+    "gamma:0": 57,
+    "delta:2": 7378,
+    "delta:1": 2977,
+    "delta:0": 292
+  },
+  "successful_inverse_suffix_stitches": 20,
+  "search": {
+    "cases": 15,
+    "full_depth_cases": 8,
+    "forward": {
+      "expanded": 2373,
+      "native_trials": 49232,
+      "motif_destroying_trials": 4220,
+      "newborn_consuming_trials": 7122,
+      "admitted": 41356,
+      "defect_rejected": 2144,
+      "beam_discarded": 38975,
+      "memo_hits": 3005,
+      "motif_pruned": 2727,
+      "ledger_endpoints": 23
+    },
+    "backward": {
+      "expanded": 155,
+      "inverse_trials": 3893,
+      "native_inverse_checks": 3893,
+      "bridging_candidates": 653,
+      "admitted": 461,
+      "defect_rejected": 3422,
+      "beam_discarded": 266,
+      "memo_hits": 10
+    },
+    "returning_constructor": false
+  }
+}

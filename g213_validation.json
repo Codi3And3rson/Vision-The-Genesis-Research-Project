@@ -1,0 +1,91 @@
+{
+  "archived_transitions_replayed_with_explicit_bijections": 9669,
+  "artifact_sha256": {
+    "README_G213.md": "ea7cee5e573d4fd08b5763baf6853d99bd249a919dd5d9a73e35685ec6f7fba7",
+    "g213_evidence.json": "93c10942ea2d699fbe0f9f4ed19b807309c5fc73ffba61885617bdcdc9d9ec42",
+    "g213_explore.py": "42e455b316d888662c7a1b9de60863a327133b77656dbdea6c72e9e006044077",
+    "g213_graph.json": "5ebedd82f14fb2b194019fd1c7b074e748542069fe3b0a77e091d1648a99a1e7",
+    "g213_tests.txt": "fd5d971d87fdd583f09bc528aae865999083dc57f77c2ab0afaa41be49569524",
+    "g213_topology.py": "a3e5f30e0da228a872bdce6e81055fc8aa17e176acf28cd3cfff470532c0af78",
+    "genesis_2_13_report.md": "84199def462d35e16ac9d52d54c958d5ab15b3c8d24e32c7b9e6733231f65393",
+    "test_g213.py": "aaa076f91c9742cac9705efba5de6c06ef9917ee16585436cc6ba194b75994bc"
+  },
+  "both_evidence_artifacts_reproduce_byte_identically": true,
+  "client_date": "2026-11-29",
+  "complete_native_quotient_graph": true,
+  "errors": 0,
+  "existing_kernel_archive_tests": 11,
+  "failures": 0,
+  "focused_probe_tests": 6,
+  "inherited_checks": {
+    "all_recorded_hashes_match": true,
+    "g207_file_entries_verified": 2942,
+    "g207_manifest_sha256": "36310448846691bd4ec9ddb000fd7451919f24087371d1eaf2232211fc5e36d0",
+    "later_recorded_artifact_entries_verified": 34,
+    "validation_sha256": {
+      "g208_validation.json": "18f329b4c00a98cef41954b6e54cf05ef3c9aa0b1cba516d0ad9c432c54d3486",
+      "g209_validation.json": "b4c0e9417e2c92672d010227c4696af8cf75a9ef2aa284c7cbb868245bb379c9",
+      "g210_validation.json": "2ac77e8dfe8325cbe5416027c0a3344c3af83e144f5d5a0ff4fa79a869cc3168",
+      "g211_validation.json": "b097d73df28866882640fcafee3a8972acd0c2b1a5064deb60d0bafe3bca07e2",
+      "g212_validation.json": "a714f2147344e1c9fc38c9207b34fe7712f90a36867bbe0909184ffc687b4478"
+    }
+  },
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "kernel_unchanged": true,
+  "python": "3.14.4",
+  "schema": "genesis-g213-validation-v1",
+  "summary": {
+    "all_maximal_paths_terminal_ready": true,
+    "bounds": {
+      "events": 64,
+      "states": 50000
+    },
+    "complete": true,
+    "cutoffs": [],
+    "edges": 9669,
+    "expanded": 2362,
+    "history_entries": 9171,
+    "interface_only_sensitivity": {
+      "definition": "Exact five-gamma labelled interface and intact input tail; detached leftover material is permitted. This is a diagnostic, not a change to the primary boundary.",
+      "safe_paths": 11454378355929600,
+      "unsafe_paths": 19803267169513920
+    },
+    "max_depth": 32,
+    "maximal_paths": 31257645525443520,
+    "packets": 2,
+    "peak_agents": 40,
+    "renewal_states": [
+      1,
+      1
+    ],
+    "safe_live_paths": 4989423772569600,
+    "states": 2362,
+    "terminal_classes": [
+      {
+        "admitted_mask": 0,
+        "events": 32,
+        "paths": 21357268165033920,
+        "terminal_ready": true,
+        "unsafe": true
+      },
+      {
+        "admitted_mask": 1,
+        "events": 32,
+        "paths": 4989423772569600,
+        "terminal_ready": true,
+        "unsafe": false
+      },
+      {
+        "admitted_mask": 1,
+        "events": 32,
+        "paths": 4910953587840000,
+        "terminal_ready": true,
+        "unsafe": true
+      }
+    ],
+    "terminal_states": 1,
+    "unsafe_paths": 26268221752873920
+  },
+  "test_command": "python -S -m unittest -v test_g213 test_genesis",
+  "tests_run": 17
+}

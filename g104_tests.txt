@@ -1,0 +1,14 @@
+test_eps (test_g104.G104.test_eps) ... ok
+test_g086 (test_g104.G104.test_g086) ... ok
+test_g093 (test_g104.G104.test_g093) ... ok
+test_inherited (test_g104.G104.test_inherited) ... ok
+test_kernel (test_g104.G104.test_kernel) ... ok
+test_local (test_g104.G104.test_local) ... ok
+test_odd (test_g104.G104.test_odd) ... ok
+test_small2 (test_g104.G104.test_small2) ... ok
+test_small3 (test_g104.G104.test_small3) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 10.586s
+
+OK

@@ -1,0 +1,428 @@
+{
+  "stats": {
+    "reject_wire": 5040,
+    "passes": 5061,
+    "forward_steps": 41368,
+    "backward_steps": 254
+  },
+  "rows": [
+    {
+      "M": 8,
+      "older": 0,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1046
+      }
+    },
+    {
+      "M": 8,
+      "older": 2,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1025
+      }
+    },
+    {
+      "M": 8,
+      "older": 4,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 996
+      }
+    },
+    {
+      "M": 8,
+      "older": 6,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1025
+      }
+    },
+    {
+      "M": 8,
+      "older": 8,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1068
+      }
+    },
+    {
+      "M": 8,
+      "older": 10,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 992
+      }
+    },
+    {
+      "M": 8,
+      "older": 12,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 192,
+        "forward_steps": 1071,
+        "backward_steps": 120
+      }
+    },
+    {
+      "M": 10,
+      "older": 0,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1316
+      }
+    },
+    {
+      "M": 10,
+      "older": 2,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1379
+      }
+    },
+    {
+      "M": 10,
+      "older": 4,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1301
+      }
+    },
+    {
+      "M": 10,
+      "older": 6,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1411
+      }
+    },
+    {
+      "M": 10,
+      "older": 8,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1365
+      }
+    },
+    {
+      "M": 10,
+      "older": 10,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1383
+      }
+    },
+    {
+      "M": 10,
+      "older": 12,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 188,
+        "forward_steps": 1364,
+        "backward_steps": 112
+      }
+    },
+    {
+      "M": 12,
+      "older": 0,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1517
+      }
+    },
+    {
+      "M": 12,
+      "older": 2,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1632
+      }
+    },
+    {
+      "M": 12,
+      "older": 4,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1695
+      }
+    },
+    {
+      "M": 12,
+      "older": 6,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1619
+      }
+    },
+    {
+      "M": 12,
+      "older": 8,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1700
+      }
+    },
+    {
+      "M": 12,
+      "older": 10,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1568
+      }
+    },
+    {
+      "M": 12,
+      "older": 12,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1654
+      }
+    },
+    {
+      "M": 14,
+      "older": 0,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1851
+      }
+    },
+    {
+      "M": 14,
+      "older": 2,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1877
+      }
+    },
+    {
+      "M": 14,
+      "older": 4,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1936
+      }
+    },
+    {
+      "M": 14,
+      "older": 6,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1889
+      }
+    },
+    {
+      "M": 14,
+      "older": 8,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1904
+      }
+    },
+    {
+      "M": 14,
+      "older": 10,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 180,
+        "forward_steps": 1920
+      }
+    },
+    {
+      "M": 14,
+      "older": 12,
+      "stats": {
+        "reject_wire": 180,
+        "passes": 181,
+        "forward_steps": 1864,
+        "backward_steps": 22
+      }
+    }
+  ],
+  "examples": {
+    "reject_wire": {
+      "M": 8,
+      "older": 0,
+      "order": [
+        "M",
+        "M",
+        "M",
+        "D",
+        "M",
+        "M",
+        "D",
+        "M",
+        "M",
+        "M"
+      ],
+      "assign": {
+        "gamma": [
+          [
+            2,
+            3
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "delta": [
+          [
+            7,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "slots": {
+        "161": [
+          8,
+          2
+        ],
+        "141": [
+          8,
+          3
+        ],
+        "157": [
+          1,
+          2
+        ],
+        "145": [
+          1,
+          3
+        ],
+        "164": [
+          4,
+          1
+        ],
+        "165": [
+          4,
+          2
+        ],
+        "146": [
+          4,
+          3
+        ],
+        "148": [
+          8,
+          0
+        ],
+        "163": [
+          8,
+          1
+        ],
+        "153": [
+          9,
+          2
+        ],
+        "169": [
+          9,
+          3
+        ],
+        "160": [
+          0,
+          1
+        ]
+      },
+      "donor_slots": [],
+      "result": {
+        "status": "reject_wire",
+        "stats": {
+          "passes": 1,
+          "forward_steps": 4
+        }
+      }
+    }
+  },
+  "nonrejections": []
+}

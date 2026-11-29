@@ -1,0 +1,137 @@
+{
+  "rows": [
+    {
+      "id": "parent",
+      "rows": [
+        {
+          "M": 8,
+          "events": 9,
+          "minimum_older_relaxed": 10,
+          "states": 63
+        },
+        {
+          "M": 10,
+          "events": 13,
+          "minimum_older_relaxed": 5,
+          "states": 639
+        },
+        {
+          "M": 12,
+          "events": 17,
+          "minimum_older_relaxed": 1,
+          "states": 1658
+        },
+        {
+          "M": 14,
+          "events": 21,
+          "minimum_older_relaxed": 0,
+          "states": 2695
+        }
+      ]
+    },
+    {
+      "id": "72",
+      "rows": [
+        {
+          "M": 8,
+          "events": 9,
+          "minimum_older_relaxed": 10,
+          "states": 111
+        },
+        {
+          "M": 10,
+          "events": 13,
+          "minimum_older_relaxed": 5,
+          "states": 1625
+        },
+        {
+          "M": 12,
+          "events": 17,
+          "minimum_older_relaxed": 1,
+          "states": 5186
+        },
+        {
+          "M": 14,
+          "events": 21,
+          "minimum_older_relaxed": 0,
+          "states": 7691
+        }
+      ]
+    },
+    {
+      "id": "264",
+      "rows": [
+        {
+          "M": 8,
+          "events": 10,
+          "minimum_older_relaxed": 5,
+          "states": 279
+        },
+        {
+          "M": 10,
+          "events": 14,
+          "minimum_older_relaxed": 1,
+          "states": 1836
+        },
+        {
+          "M": 12,
+          "events": 18,
+          "minimum_older_relaxed": 0,
+          "states": 3343
+        }
+      ]
+    },
+    {
+      "id": "278",
+      "rows": [
+        {
+          "M": 10,
+          "events": 13,
+          "minimum_older_relaxed": 4,
+          "states": 1135
+        },
+        {
+          "M": 12,
+          "events": 17,
+          "minimum_older_relaxed": 1,
+          "states": 3595
+        },
+        {
+          "M": 14,
+          "events": 21,
+          "minimum_older_relaxed": 0,
+          "states": 5841
+        }
+      ]
+    },
+    {
+      "id": "371",
+      "rows": [
+        {
+          "M": 8,
+          "events": 9,
+          "minimum_older_relaxed": 12,
+          "states": 90
+        },
+        {
+          "M": 10,
+          "events": 13,
+          "minimum_older_relaxed": 7,
+          "states": 1046
+        },
+        {
+          "M": 12,
+          "events": 17,
+          "minimum_older_relaxed": 3,
+          "states": 4361
+        },
+        {
+          "M": 14,
+          "events": 21,
+          "minimum_older_relaxed": 0,
+          "states": 7353
+        }
+      ]
+    }
+  ]
+}

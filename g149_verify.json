@@ -1,0 +1,289 @@
+{
+  "rows": [
+    {
+      "id": "parent",
+      "mode": "cyclic",
+      "degree": 3,
+      "period": 144,
+      "saturation_periods": 4,
+      "max_dependency_lag": 1,
+      "mask_checks": 576,
+      "additional_native_influences": 0,
+      "full_window_start": 3,
+      "symmetry_frontiers": 48,
+      "automorphism_histogram": {
+        "3": 48
+      },
+      "event_role_histogram": {
+        "1": 48
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "parent",
+      "mode": "symmetric",
+      "degree": 3,
+      "period": 144,
+      "saturation_periods": 4,
+      "max_dependency_lag": 1,
+      "mask_checks": 576,
+      "additional_native_influences": 0,
+      "full_window_start": 3,
+      "symmetry_frontiers": 48,
+      "automorphism_histogram": {
+        "1": 48
+      },
+      "event_role_histogram": {
+        "3": 48
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "parent",
+      "mode": "cyclic",
+      "degree": 4,
+      "period": 192,
+      "saturation_periods": 4,
+      "max_dependency_lag": 1,
+      "mask_checks": 768,
+      "additional_native_influences": 0,
+      "full_window_start": 3,
+      "symmetry_frontiers": 48,
+      "automorphism_histogram": {
+        "4": 48
+      },
+      "event_role_histogram": {
+        "1": 48
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "72",
+      "mode": "cyclic",
+      "degree": 3,
+      "period": 288,
+      "saturation_periods": 2,
+      "max_dependency_lag": 1,
+      "mask_checks": 576,
+      "additional_native_influences": 0,
+      "full_window_start": 1,
+      "symmetry_frontiers": 96,
+      "automorphism_histogram": {
+        "3": 96
+      },
+      "event_role_histogram": {
+        "1": 96
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "72",
+      "mode": "symmetric",
+      "degree": 3,
+      "period": 576,
+      "saturation_periods": 2,
+      "max_dependency_lag": 1,
+      "mask_checks": 1152,
+      "additional_native_influences": 0,
+      "full_window_start": 1,
+      "symmetry_frontiers": 192,
+      "automorphism_histogram": {
+        "1": 192
+      },
+      "event_role_histogram": {
+        "3": 192
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "72",
+      "mode": "cyclic",
+      "degree": 4,
+      "period": 256,
+      "saturation_periods": 3,
+      "max_dependency_lag": 1,
+      "mask_checks": 768,
+      "additional_native_influences": 0,
+      "full_window_start": 2,
+      "symmetry_frontiers": 64,
+      "automorphism_histogram": {
+        "4": 64
+      },
+      "event_role_histogram": {
+        "1": 64
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "264",
+      "mode": "cyclic",
+      "degree": 3,
+      "period": 48,
+      "saturation_periods": 6,
+      "max_dependency_lag": 2,
+      "mask_checks": 288,
+      "additional_native_influences": 0,
+      "full_window_start": 4,
+      "symmetry_frontiers": 16,
+      "automorphism_histogram": {
+        "3": 16
+      },
+      "event_role_histogram": {
+        "1": 16
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "264",
+      "mode": "symmetric",
+      "degree": 3,
+      "period": 48,
+      "saturation_periods": 7,
+      "max_dependency_lag": 2,
+      "mask_checks": 336,
+      "additional_native_influences": 0,
+      "full_window_start": 5,
+      "symmetry_frontiers": 16,
+      "automorphism_histogram": {
+        "1": 16
+      },
+      "event_role_histogram": {
+        "3": 16
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "264",
+      "mode": "cyclic",
+      "degree": 4,
+      "period": 64,
+      "saturation_periods": 6,
+      "max_dependency_lag": 2,
+      "mask_checks": 384,
+      "additional_native_influences": 0,
+      "full_window_start": 4,
+      "symmetry_frontiers": 16,
+      "automorphism_histogram": {
+        "4": 16
+      },
+      "event_role_histogram": {
+        "1": 16
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "278",
+      "mode": "cyclic",
+      "degree": 3,
+      "period": 432,
+      "saturation_periods": 2,
+      "max_dependency_lag": 1,
+      "mask_checks": 864,
+      "additional_native_influences": 0,
+      "full_window_start": 1,
+      "symmetry_frontiers": 144,
+      "automorphism_histogram": {
+        "3": 144
+      },
+      "event_role_histogram": {
+        "1": 144
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "278",
+      "mode": "symmetric",
+      "degree": 3,
+      "period": 864,
+      "saturation_periods": 2,
+      "max_dependency_lag": 1,
+      "mask_checks": 1728,
+      "additional_native_influences": 0,
+      "full_window_start": 1,
+      "symmetry_frontiers": 288,
+      "automorphism_histogram": {
+        "1": 288
+      },
+      "event_role_histogram": {
+        "3": 288
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "278",
+      "mode": "cyclic",
+      "degree": 4,
+      "period": 384,
+      "saturation_periods": 3,
+      "max_dependency_lag": 1,
+      "mask_checks": 1152,
+      "additional_native_influences": 0,
+      "full_window_start": 2,
+      "symmetry_frontiers": 96,
+      "automorphism_histogram": {
+        "4": 96
+      },
+      "event_role_histogram": {
+        "1": 96
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "371",
+      "mode": "cyclic",
+      "degree": 3,
+      "period": 96,
+      "saturation_periods": 8,
+      "max_dependency_lag": 2,
+      "mask_checks": 768,
+      "additional_native_influences": 0,
+      "full_window_start": 6,
+      "symmetry_frontiers": 32,
+      "automorphism_histogram": {
+        "3": 32
+      },
+      "event_role_histogram": {
+        "1": 32
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "371",
+      "mode": "symmetric",
+      "degree": 3,
+      "period": 384,
+      "saturation_periods": 2,
+      "max_dependency_lag": 1,
+      "mask_checks": 768,
+      "additional_native_influences": 0,
+      "full_window_start": 1,
+      "symmetry_frontiers": 128,
+      "automorphism_histogram": {
+        "1": 128
+      },
+      "event_role_histogram": {
+        "3": 128
+      },
+      "gauge_checks": 12
+    },
+    {
+      "id": "371",
+      "mode": "cyclic",
+      "degree": 4,
+      "period": 128,
+      "saturation_periods": 5,
+      "max_dependency_lag": 2,
+      "mask_checks": 640,
+      "additional_native_influences": 0,
+      "full_window_start": 3,
+      "symmetry_frontiers": 32,
+      "automorphism_histogram": {
+        "4": 32
+      },
+      "event_role_histogram": {
+        "1": 32
+      },
+      "gauge_checks": 12
+    }
+  ]
+}

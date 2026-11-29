@@ -1,0 +1,33 @@
+{
+  "parent": "264",
+  "degree": 3,
+  "monodromy_group": "S3",
+  "deck_size": 1,
+  "initial": 72,
+  "period": 48,
+  "minimum": 36,
+  "maximum": 156,
+  "reference_peak": 78,
+  "random_steps": 4096,
+  "random_minimum": 48,
+  "random_peak": 98,
+  "initial_agents_consumed_at": 94,
+  "readouts": [
+    {
+      "bit": 0,
+      "branch": 0,
+      "native_steps": 96,
+      "prepared_root_bound": 248,
+      "observed_peak": 114,
+      "resource_recurrent_ceiling": 128
+    },
+    {
+      "bit": 1,
+      "branch": 1,
+      "native_steps": 96,
+      "prepared_root_bound": 278,
+      "observed_peak": 104,
+      "resource_recurrent_ceiling": 112
+    }
+  ]
+}

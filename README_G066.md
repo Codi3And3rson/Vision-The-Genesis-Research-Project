@@ -1,0 +1,3 @@
+# G-066 — parity-balanced material exchange
+
+Read `genesis_0_66_report.md` first. Verify package before regenerating outputs: `python g066_verify_package.py`. Run `python -m unittest test_g066 -v` to reproduce continuation audits and representative traces plus the small topology screen. Run `python g066_exchange.py` to reproduce the entire 110,552-design screen and all continuation audits; `python g066_exchange.py --audit-only` reruns the latter using the archived screen. The generated result JSON and test logs are archival artifacts; regenerating them may change their file hashes (especially the timed test log). Original kernel unchanged.

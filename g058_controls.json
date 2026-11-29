@@ -1,0 +1,42 @@
+{
+  "G": {
+    "False": {
+      "nodes": 23,
+      "terminal": 6,
+      "success": 6,
+      "failed": 0,
+      "bounded": false,
+      "reasons": {},
+      "example": null
+    },
+    "True": {
+      "nodes": 29,
+      "terminal": 6,
+      "success": 6,
+      "failed": 0,
+      "bounded": false,
+      "reasons": {},
+      "example": null
+    }
+  },
+  "D": {
+    "False": {
+      "nodes": 23,
+      "terminal": 6,
+      "success": 6,
+      "failed": 0,
+      "bounded": false,
+      "reasons": {},
+      "example": null
+    },
+    "True": {
+      "nodes": 29,
+      "terminal": 6,
+      "success": 6,
+      "failed": 0,
+      "bounded": false,
+      "reasons": {},
+      "example": null
+    }
+  }
+}

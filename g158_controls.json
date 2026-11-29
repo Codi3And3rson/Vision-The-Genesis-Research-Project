@@ -1,0 +1,1862 @@
+{
+  "stats": {
+    "native_connected": 122,
+    "pinned_native": 142,
+    "native_steps": 6480,
+    "passes": 417,
+    "forward_steps": 18596,
+    "backward_steps": 18596,
+    "known_root_ports": 8960,
+    "root_ports": 8988,
+    "known_all_ports": 1348084,
+    "partial": 20
+  },
+  "rows": [
+    {
+      "id": "0",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 1098
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "1",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 60,
+        "root_ports": 60,
+        "known_all_ports": 1104
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "2",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 78,
+        "root_ports": 78,
+        "known_all_ports": 1350
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "3",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 60,
+        "root_ports": 60,
+        "known_all_ports": 1056
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "4",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 60,
+        "root_ports": 60,
+        "known_all_ports": 1104
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "5",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 72,
+        "root_ports": 72,
+        "known_all_ports": 1212
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "6",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 60,
+        "root_ports": 60,
+        "known_all_ports": 1248
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "7",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 72,
+        "root_ports": 72,
+        "known_all_ports": 1224
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "8",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 66,
+        "root_ports": 66,
+        "known_all_ports": 1266
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "9",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 60,
+        "root_ports": 60,
+        "known_all_ports": 1128
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "10",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 66,
+        "root_ports": 66,
+        "known_all_ports": 1098
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "11",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 66,
+        "root_ports": 66,
+        "known_all_ports": 1122
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "12",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 78,
+        "root_ports": 78,
+        "known_all_ports": 1230
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "13",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 60,
+        "root_ports": 60,
+        "known_all_ports": 1188
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "14",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 84,
+        "root_ports": 84,
+        "known_all_ports": 1176
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "15",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 66,
+        "root_ports": 66,
+        "known_all_ports": 1230
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "16",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 90,
+        "root_ports": 90,
+        "known_all_ports": 1338
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "17",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 78,
+        "root_ports": 78,
+        "known_all_ports": 1266
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "18",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 84,
+        "root_ports": 84,
+        "known_all_ports": 1236
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "19",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 72,
+        "root_ports": 72,
+        "known_all_ports": 1200
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "20",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 78,
+        "root_ports": 78,
+        "known_all_ports": 1242
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "21",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 84,
+        "root_ports": 84,
+        "known_all_ports": 1368
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "22",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 78,
+        "root_ports": 78,
+        "known_all_ports": 1254
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "23",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 64,
+        "backward_steps": 64,
+        "known_root_ports": 84,
+        "root_ports": 84,
+        "known_all_ports": 1272
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "parent",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 1098
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "72",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 96,
+        "backward_steps": 96,
+        "known_root_ports": 84,
+        "root_ports": 84,
+        "known_all_ports": 2784
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "264",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 72,
+        "root_ports": 72,
+        "known_all_ports": 1188
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "278",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 144,
+        "backward_steps": 144,
+        "known_root_ports": 90,
+        "root_ports": 90,
+        "known_all_ports": 4266
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "371",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 96,
+        "backward_steps": 96,
+        "known_root_ports": 90,
+        "root_ports": 90,
+        "known_all_ports": 2778
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "0",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 96,
+        "backward_steps": 96,
+        "known_root_ports": 84,
+        "root_ports": 84,
+        "known_all_ports": 4308
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "1",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 128,
+        "backward_steps": 128,
+        "known_root_ports": 84,
+        "root_ports": 84,
+        "known_all_ports": 8532
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "2",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 192,
+        "backward_steps": 192,
+        "known_root_ports": 84,
+        "root_ports": 84,
+        "known_all_ports": 12756
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "3",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 384,
+        "backward_steps": 384,
+        "known_root_ports": 84,
+        "root_ports": 84,
+        "known_all_ports": 25428
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "4",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 192,
+        "backward_steps": 192,
+        "known_root_ports": 168,
+        "root_ports": 168,
+        "known_all_ports": 10968
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "5",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 576,
+        "backward_steps": 576,
+        "known_root_ports": 168,
+        "root_ports": 168,
+        "known_all_ports": 32568
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "6",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 96,
+        "backward_steps": 96,
+        "known_root_ports": 144,
+        "root_ports": 144,
+        "known_all_ports": 4608
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "7",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 192,
+        "backward_steps": 192,
+        "known_root_ports": 144,
+        "root_ports": 144,
+        "known_all_ports": 9072
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "8",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 288,
+        "backward_steps": 288,
+        "known_root_ports": 180,
+        "root_ports": 180,
+        "known_all_ports": 16884
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "9",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 576,
+        "backward_steps": 576,
+        "known_root_ports": 180,
+        "root_ports": 180,
+        "known_all_ports": 33588
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "10",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 192,
+        "backward_steps": 192,
+        "known_root_ports": 180,
+        "root_ports": 180,
+        "known_all_ports": 10932
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "11",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 576,
+        "backward_steps": 576,
+        "known_root_ports": 180,
+        "root_ports": 180,
+        "known_all_ports": 32436
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "parent-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 288,
+        "backward_steps": 288,
+        "known_root_ports": 126,
+        "root_ports": 126,
+        "known_all_ports": 28638
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "parent-symmetric",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 288,
+        "backward_steps": 288,
+        "known_root_ports": 126,
+        "root_ports": 126,
+        "known_all_ports": 28638
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "parent-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 384,
+        "backward_steps": 384,
+        "known_root_ports": 168,
+        "root_ports": 168,
+        "known_all_ports": 50856
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "72-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 864,
+        "backward_steps": 864,
+        "known_root_ports": 252,
+        "root_ports": 252,
+        "known_all_ports": 73152
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "72-symmetric",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 1728,
+        "backward_steps": 1728,
+        "known_root_ports": 252,
+        "root_ports": 252,
+        "known_all_ports": 146052
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "72-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 768,
+        "backward_steps": 768,
+        "known_root_ports": 336,
+        "root_ports": 336,
+        "known_all_ports": 86736
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "264-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 144,
+        "backward_steps": 144,
+        "known_root_ports": 216,
+        "root_ports": 216,
+        "known_all_ports": 10260
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "264-symmetric",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 144,
+        "backward_steps": 144,
+        "known_root_ports": 216,
+        "root_ports": 216,
+        "known_all_ports": 10260
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "264-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 192,
+        "backward_steps": 192,
+        "known_root_ports": 288,
+        "root_ports": 288,
+        "known_all_ports": 18144
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "278-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 1296,
+        "backward_steps": 1296,
+        "known_root_ports": 270,
+        "root_ports": 270,
+        "known_all_ports": 113022
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "278-symmetric",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 2592,
+        "backward_steps": 2592,
+        "known_root_ports": 270,
+        "root_ports": 270,
+        "known_all_ports": 225774
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "278-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 1152,
+        "backward_steps": 1152,
+        "known_root_ports": 360,
+        "root_ports": 360,
+        "known_all_ports": 133992
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "371-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 288,
+        "backward_steps": 288,
+        "known_root_ports": 270,
+        "root_ports": 270,
+        "known_all_ports": 24462
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "371-symmetric",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 1152,
+        "backward_steps": 1152,
+        "known_root_ports": 270,
+        "root_ports": 270,
+        "known_all_ports": 97038
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "371-cyclic",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 384,
+        "backward_steps": 384,
+        "known_root_ports": 360,
+        "root_ports": 360,
+        "known_all_ports": 43368
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "0",
+      "status": "native_connected",
+      "stats": {
+        "passes": 7,
+        "forward_steps": 28,
+        "backward_steps": 28,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 222
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "1",
+      "status": "native_connected",
+      "stats": {
+        "passes": 5,
+        "forward_steps": 40,
+        "backward_steps": 40,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 402
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "2",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 582
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "3",
+      "status": "native_connected",
+      "stats": {
+        "passes": 7,
+        "forward_steps": 28,
+        "backward_steps": 28,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 222
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "4",
+      "status": "native_connected",
+      "stats": {
+        "passes": 5,
+        "forward_steps": 40,
+        "backward_steps": 40,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 402
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "5",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 582
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "6",
+      "status": "native_connected",
+      "stats": {
+        "passes": 7,
+        "forward_steps": 28,
+        "backward_steps": 28,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 222
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "7",
+      "status": "native_connected",
+      "stats": {
+        "passes": 5,
+        "forward_steps": 40,
+        "backward_steps": 40,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 402
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "8",
+      "status": "native_connected",
+      "stats": {
+        "passes": 4,
+        "forward_steps": 48,
+        "backward_steps": 48,
+        "known_root_ports": 42,
+        "root_ports": 42,
+        "known_all_ports": 582
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "9",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "10",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "11",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "12",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "13",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "14",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "15",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "16",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "17",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "18",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "19",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "20",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "21",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "22",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "23",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "24",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "25",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "26",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "27",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "28",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "29",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "30",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "31",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "32",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "33",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "34",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "35",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "36",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "37",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "38",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "39",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "40",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "41",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "42",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 84
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "43",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 156
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "44",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 228
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "45",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 72
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "46",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 132
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "47",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 192
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "48",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 82
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "49",
+      "status": "partial",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 150
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "50",
+      "status": "partial",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 218
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "51",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 72
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "52",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 132
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "53",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 192
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "54",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 82
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "55",
+      "status": "partial",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 150
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "56",
+      "status": "partial",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 218
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "57",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 72
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "58",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 132
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "59",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 192
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "60",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 82
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "61",
+      "status": "partial",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 150
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "62",
+      "status": "partial",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 218
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "63",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 72
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "64",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 132
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "65",
+      "status": "native_connected",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 12,
+        "root_ports": 12,
+        "known_all_ports": 192
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "66",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 82
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "67",
+      "status": "partial",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 16,
+        "backward_steps": 16,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 150
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "68",
+      "status": "partial",
+      "stats": {
+        "passes": 2,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 14,
+        "root_ports": 15,
+        "known_all_ports": 218
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "0",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 16,
+        "root_ports": 18,
+        "known_all_ports": 92
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "1",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 16,
+        "root_ports": 18,
+        "known_all_ports": 92
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "2",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 16,
+        "root_ports": 18,
+        "known_all_ports": 92
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "3",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 16,
+        "root_ports": 18,
+        "known_all_ports": 92
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "4",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 16,
+        "root_ports": 18,
+        "known_all_ports": 92
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "5",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 16,
+        "root_ports": 18,
+        "known_all_ports": 92
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "6",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 16,
+        "root_ports": 18,
+        "known_all_ports": 92
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "7",
+      "status": "partial",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 16,
+        "root_ports": 18,
+        "known_all_ports": 92
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "8",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 18,
+        "root_ports": 18,
+        "known_all_ports": 102
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "9",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 18,
+        "root_ports": 18,
+        "known_all_ports": 102
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "10",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 18,
+        "root_ports": 18,
+        "known_all_ports": 102
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "11",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 18,
+        "root_ports": 18,
+        "known_all_ports": 102
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "12",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 18,
+        "root_ports": 18,
+        "known_all_ports": 102
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "13",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 18,
+        "root_ports": 18,
+        "known_all_ports": 102
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "14",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 18,
+        "root_ports": 18,
+        "known_all_ports": 102
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "15",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 12,
+        "backward_steps": 12,
+        "known_root_ports": 18,
+        "root_ports": 18,
+        "known_all_ports": 102
+      },
+      "pinned": "native_connected"
+    },
+    {
+      "id": "0",
+      "status": "native_connected",
+      "stats": {
+        "passes": 3,
+        "forward_steps": 24,
+        "backward_steps": 24,
+        "known_root_ports": 30,
+        "root_ports": 30,
+        "known_all_ports": 318
+      },
+      "pinned": "native_connected"
+    }
+  ]
+}

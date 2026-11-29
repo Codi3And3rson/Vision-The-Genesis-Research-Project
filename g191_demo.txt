@@ -1,0 +1,91 @@
+{
+  "daughter_banks": [
+    {
+      "size": 1795,
+      "descriptions": 3316,
+      "native_verified": 3316,
+      "gamma-gamma": 1656,
+      "delta-delta": 1656,
+      "unique": 1651,
+      "gamma-delta": 4,
+      "waste_bridge_descriptions": 576,
+      "waste_bridge_unique": 144,
+      "waste_repair_admitted": 144
+    },
+    {
+      "size": 1795,
+      "descriptions": 3316,
+      "native_verified": 3316,
+      "gamma-gamma": 1656,
+      "delta-delta": 1656,
+      "unique": 1651,
+      "gamma-delta": 4,
+      "waste_bridge_descriptions": 576,
+      "waste_bridge_unique": 144,
+      "waste_repair_admitted": 144
+    }
+  ],
+  "parent_cases": 27,
+  "statuses": {
+    "capped": 20,
+    "restricted_negative": 7
+  },
+  "search_stats": {
+    "expanded": 3104,
+    "native_trials": 12099,
+    "omitted": 5299,
+    "split_checks": 354,
+    "contractions": 342,
+    "erasure_steps": 430
+  },
+  "parent_inverse_stats": {
+    "descriptions": 17028,
+    "native_verified": 17028,
+    "gamma-gamma": 8460,
+    "delta-delta": 8460,
+    "gamma-epsilon": 54,
+    "delta-epsilon": 54,
+    "unique": 8568
+  },
+  "inverse_audit": {
+    "roots": 7429,
+    "forward_trials": 9418,
+    "inverse_targets": 266,
+    "inverse_native_verified": 45540,
+    "recovered": 648,
+    "connected_recovered": 120,
+    "connected:gamma-delta": 24,
+    "connected:gamma-gamma": 24,
+    "connected:delta-delta": 24,
+    "split_recovered": 528,
+    "split:delta-epsilon": 264,
+    "connected:delta-epsilon": 24,
+    "connected:gamma-epsilon": 24,
+    "split:gamma-epsilon": 264
+  },
+  "control_replay": {
+    "waste_steps": 21,
+    "waste_types": 4,
+    "independent_branch_trials": 144,
+    "repair_steps": 40,
+    "split_steps": 8,
+    "reverse_repair_steps": 40,
+    "continuation_steps": 1024,
+    "cycles": 256,
+    "controls": 8
+  },
+  "small_split": {
+    "target_pairs": 108,
+    "inverse_descriptions": 14048,
+    "forward_trials": 5146,
+    "split_recovered": 4082,
+    "gamma-gamma": 2055,
+    "delta-delta": 1993,
+    "gamma-epsilon": 17,
+    "delta-epsilon": 17,
+    "output_types": 44,
+    "unique_sources": 4082,
+    "possible_target_pairs": 990
+  },
+  "exact_reproductive_returns": 0
+}

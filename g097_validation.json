@@ -1,0 +1,25 @@
+{
+  "witnesses": {
+    "first_pass": {
+      "embedded_growth": 415,
+      "node_bound": 98,
+      "quiescent": 2087,
+      "directed_growth": 414,
+      "overflow": 62
+    },
+    "refinement_walks": 316,
+    "prefix_rewrites": 25214,
+    "new_pump_records": 52,
+    "new_pump_rewrites": 1984
+  },
+  "diamonds": {
+    "sample": 160,
+    "prefix_states": 1336,
+    "diamonds": 2579,
+    "max_length": 33,
+    "literal_cases": 24,
+    "literal_paths": 220,
+    "literal_nodes": 739,
+    "literal_diamonds": 216
+  }
+}

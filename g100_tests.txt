@@ -1,0 +1,14 @@
+test_continuation_classification (test_g100.G100.test_continuation_classification) ... ok
+test_distinct (test_g100.G100.test_distinct) ... ok
+test_exact_return (test_g100.G100.test_exact_return) ... ok
+test_follow (test_g100.G100.test_follow) ... ok
+test_g086_16 (test_g100.G100.test_g086_16) ... ok
+test_g086_4 (test_g100.G100.test_g086_4) ... ok
+test_g093 (test_g100.G100.test_g093) ... ok
+test_kernel (test_g100.G100.test_kernel) ... ok
+test_layout_counts (test_g100.G100.test_layout_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 15.812s
+
+OK

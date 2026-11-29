@@ -1,0 +1,15 @@
+test_g086_16 (test_g099.G099.test_g086_16) ... ok
+test_g086_4 (test_g099.G099.test_g086_4) ... ok
+test_g093 (test_g099.G099.test_g093) ... ok
+test_kernel (test_g099.G099.test_kernel) ... ok
+test_layouts (test_g099.G099.test_layouts) ... ok
+test_prefix (test_g099.G099.test_prefix) ... ok
+test_refinements (test_g099.G099.test_refinements) ... ok
+test_stratified_classifier (test_g099.G099.test_stratified_classifier) ... Stratified classifier records: 110
+ok
+test_witnesses (test_g099.G099.test_witnesses) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 24.677s
+
+OK

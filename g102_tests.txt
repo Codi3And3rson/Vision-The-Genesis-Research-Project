@@ -1,0 +1,19 @@
+test_witnesses (test_g102.G102.test_witnesses) ... ok
+test_transport (test_g102.G102.test_transport) ... ok
+test_diamonds (test_g102.G102.test_diamonds) ... ok
+test_reverse_hidden (test_g102.G102.test_reverse_hidden) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 12.351s
+
+OK
+test_screened_frontiers (test_g102.G102.test_screened_frontiers) ... ok
+test_refinement_walks (test_g102.G102.test_refinement_walks) ... ok
+test_kernel (test_g102.G102.test_kernel) ... ok
+test_g093 (test_g102.G102.test_g093) ... ok
+test_g086 (test_g102.G102.test_g086) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 15.746s
+
+OK

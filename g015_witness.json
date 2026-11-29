@@ -1,0 +1,1240 @@
+{
+  "damage": 1,
+  "seed": 1,
+  "worlds": {
+    "alternate": {
+      "archive": {
+        "contacts": 3,
+        "events": 10,
+        "final_hash": "c6dfe0358863194c409dd5b8f9590da68d8c8d8c88802c307ef7c07c8a6dd9e8",
+        "rewrites": 3,
+        "supplies": 1,
+        "verified": true
+      },
+      "contact": true,
+      "initial_state": {
+        "base": {
+          "agents": [
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 500,
+          "next_id": 9,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          ]
+        },
+        "cells": 3,
+        "contact_enabled": true,
+        "contacts": 0,
+        "epoch": 0,
+        "format": "genesis-spatial-bridge-0.10",
+        "locations": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "marks": [
+          [
+            2,
+            0,
+            "145847ed5a49571083d8631f857459cf"
+          ],
+          [
+            2,
+            1,
+            "8ea36a62dbdbcc6b8a3d3d8b75835db3"
+          ],
+          [
+            2,
+            2,
+            "b13d5df1b4d0f18665faf85cde0551b6"
+          ],
+          [
+            3,
+            0,
+            "ecba2ec64bf0949cf7ca97721b5aa1cf"
+          ],
+          [
+            3,
+            1,
+            "d055e20ab3a4000d2ec9f4dadfd96d0c"
+          ],
+          [
+            3,
+            2,
+            "5eb6df5516d42d2c322fda187eb2ad18"
+          ],
+          [
+            4,
+            0,
+            "8a62a99028f3ed462f50a718f0463436"
+          ],
+          [
+            4,
+            1,
+            "60a56054ea88b3b3ad5c05ee81641b8e"
+          ],
+          [
+            4,
+            2,
+            "803f911e54a1684007e5cabe555e8367"
+          ],
+          [
+            5,
+            0,
+            "779e01ab09d4c8052c8d908b984fbcb0"
+          ],
+          [
+            5,
+            1,
+            "d534cdc0ad212ef73081ba7bfd764f89"
+          ],
+          [
+            5,
+            2,
+            "66ddd6c874cd7991bb3a47e08501f870"
+          ],
+          [
+            6,
+            0,
+            "eecc34f46e5a47289173123af6e952f7"
+          ],
+          [
+            6,
+            1,
+            "ae656011ef4f349036a54ec216f3eb70"
+          ],
+          [
+            6,
+            2,
+            "da444264d1672b7e57d1c0d0b129836a"
+          ],
+          [
+            7,
+            0,
+            "23458145034af52702da53b6ddbdbd01"
+          ],
+          [
+            7,
+            1,
+            "d7dd294d35661a578fb124044f310646"
+          ],
+          [
+            7,
+            2,
+            "0d96fe9c2b8844257a64d0adb4e0d2c0"
+          ],
+          [
+            8,
+            0,
+            "3aff4055f0a706a62f4d3e2a2be1a701"
+          ],
+          [
+            8,
+            1,
+            "bb39d482b262a9303d60fea06941e70f"
+          ],
+          [
+            8,
+            2,
+            "e7d7f35eb3c97d5c7a2739f0d5dd97fe"
+          ]
+        ],
+        "mobility": 0,
+        "rewrites": 0,
+        "seed": 1,
+        "supplies": 0
+      },
+      "rounds": [
+        {
+          "after_hash": "c6dfe0358863194c409dd5b8f9590da68d8c8d8c88802c307ef7c07c8a6dd9e8",
+          "before_hash": "abbcb4918c3f13e8d21c66dcfca247e98039b2949a2f9be1dabb599c451da9ab",
+          "contacts": 3,
+          "derived_events": 2,
+          "input": "delta",
+          "output_events": [
+            {
+              "anchor_survives": true,
+              "event": 3,
+              "resource_derived": false,
+              "rule": "gamma-gamma",
+              "sensor_after": "9ee223922114f77c9ea63b0b8b97b11acf99bf63c9d6b6a900dca786ccc43d14",
+              "sensor_before": "74dc90c6a82b6356eb12d798d05d5b9ab15d34479b0ea3e2886c6f10629f5c49"
+            },
+            {
+              "anchor_survives": true,
+              "event": 6,
+              "resource_derived": true,
+              "rule": "gamma-delta",
+              "sensor_after": "3cbc494213eda6795d6ec7339f7c21c0bc0796eb0e65ad98173389b78a8f4910",
+              "sensor_before": "bd0181e24066405b365380287b96b643c3e93a971f2c7b7166bd8ad896107c01"
+            },
+            {
+              "anchor_survives": true,
+              "event": 7,
+              "resource_derived": true,
+              "rule": "delta-delta",
+              "sensor_after": "7e3db0eac71301ab9d80fa5e8d08fc709c9f43f232bdfa3c5670ec66dff83875",
+              "sensor_before": "3cbc494213eda6795d6ec7339f7c21c0bc0796eb0e65ad98173389b78a8f4910"
+            }
+          ],
+          "output_signature": [
+            [
+              "gamma-gamma",
+              "9ee223922114f77c9ea63b0b8b97b11acf99bf63c9d6b6a900dca786ccc43d14"
+            ],
+            [
+              "gamma-delta",
+              "3cbc494213eda6795d6ec7339f7c21c0bc0796eb0e65ad98173389b78a8f4910"
+            ],
+            [
+              "delta-delta",
+              "7e3db0eac71301ab9d80fa5e8d08fc709c9f43f232bdfa3c5670ec66dff83875"
+            ]
+          ],
+          "rewrites": 3,
+          "sensor_final_hash": "7e3db0eac71301ab9d80fa5e8d08fc709c9f43f232bdfa3c5670ec66dff83875",
+          "sensor_initial_hash": "74dc90c6a82b6356eb12d798d05d5b9ab15d34479b0ea3e2886c6f10629f5c49"
+        }
+      ],
+      "supply": true
+    },
+    "live": {
+      "archive": {
+        "contacts": 6,
+        "events": 28,
+        "final_hash": "5a211ae8990f10f9980fe67b62103570e74f116c63ebe982a0373d504b6ed30b",
+        "rewrites": 3,
+        "supplies": 4,
+        "verified": true
+      },
+      "contact": true,
+      "initial_state": {
+        "base": {
+          "agents": [
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 500,
+          "next_id": 9,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          ]
+        },
+        "cells": 3,
+        "contact_enabled": true,
+        "contacts": 0,
+        "epoch": 0,
+        "format": "genesis-spatial-bridge-0.10",
+        "locations": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "marks": [
+          [
+            2,
+            0,
+            "145847ed5a49571083d8631f857459cf"
+          ],
+          [
+            2,
+            1,
+            "8ea36a62dbdbcc6b8a3d3d8b75835db3"
+          ],
+          [
+            2,
+            2,
+            "b13d5df1b4d0f18665faf85cde0551b6"
+          ],
+          [
+            3,
+            0,
+            "ecba2ec64bf0949cf7ca97721b5aa1cf"
+          ],
+          [
+            3,
+            1,
+            "d055e20ab3a4000d2ec9f4dadfd96d0c"
+          ],
+          [
+            3,
+            2,
+            "5eb6df5516d42d2c322fda187eb2ad18"
+          ],
+          [
+            4,
+            0,
+            "8a62a99028f3ed462f50a718f0463436"
+          ],
+          [
+            4,
+            1,
+            "60a56054ea88b3b3ad5c05ee81641b8e"
+          ],
+          [
+            4,
+            2,
+            "803f911e54a1684007e5cabe555e8367"
+          ],
+          [
+            5,
+            0,
+            "779e01ab09d4c8052c8d908b984fbcb0"
+          ],
+          [
+            5,
+            1,
+            "d534cdc0ad212ef73081ba7bfd764f89"
+          ],
+          [
+            5,
+            2,
+            "66ddd6c874cd7991bb3a47e08501f870"
+          ],
+          [
+            6,
+            0,
+            "eecc34f46e5a47289173123af6e952f7"
+          ],
+          [
+            6,
+            1,
+            "ae656011ef4f349036a54ec216f3eb70"
+          ],
+          [
+            6,
+            2,
+            "da444264d1672b7e57d1c0d0b129836a"
+          ],
+          [
+            7,
+            0,
+            "23458145034af52702da53b6ddbdbd01"
+          ],
+          [
+            7,
+            1,
+            "d7dd294d35661a578fb124044f310646"
+          ],
+          [
+            7,
+            2,
+            "0d96fe9c2b8844257a64d0adb4e0d2c0"
+          ],
+          [
+            8,
+            0,
+            "3aff4055f0a706a62f4d3e2a2be1a701"
+          ],
+          [
+            8,
+            1,
+            "bb39d482b262a9303d60fea06941e70f"
+          ],
+          [
+            8,
+            2,
+            "e7d7f35eb3c97d5c7a2739f0d5dd97fe"
+          ]
+        ],
+        "mobility": 0,
+        "rewrites": 0,
+        "seed": 1,
+        "supplies": 0
+      },
+      "rounds": [
+        {
+          "after_hash": "7736a959db4833a8b6020049a8906268c4c3d1c3b636b62e3592e5bf61e77d7a",
+          "before_hash": "abbcb4918c3f13e8d21c66dcfca247e98039b2949a2f9be1dabb599c451da9ab",
+          "contacts": 3,
+          "derived_events": 1,
+          "input": "gamma",
+          "output_events": [
+            {
+              "anchor_survives": true,
+              "event": 3,
+              "resource_derived": false,
+              "rule": "gamma-gamma",
+              "sensor_after": "9ee223922114f77c9ea63b0b8b97b11acf99bf63c9d6b6a900dca786ccc43d14",
+              "sensor_before": "74dc90c6a82b6356eb12d798d05d5b9ab15d34479b0ea3e2886c6f10629f5c49"
+            },
+            {
+              "anchor_survives": true,
+              "event": 6,
+              "resource_derived": true,
+              "rule": "gamma-gamma",
+              "sensor_after": "94c7dc1930168ed13b5d54ae24169506494e8b8fc96815929afbb5299357a33d",
+              "sensor_before": "414e96b7fd080cb9c7367b18d578bed374aae873d8b0fb0496f9b3e1148eda55"
+            }
+          ],
+          "output_signature": [
+            [
+              "gamma-gamma",
+              "9ee223922114f77c9ea63b0b8b97b11acf99bf63c9d6b6a900dca786ccc43d14"
+            ],
+            [
+              "gamma-gamma",
+              "94c7dc1930168ed13b5d54ae24169506494e8b8fc96815929afbb5299357a33d"
+            ]
+          ],
+          "rewrites": 2,
+          "sensor_final_hash": "94c7dc1930168ed13b5d54ae24169506494e8b8fc96815929afbb5299357a33d",
+          "sensor_initial_hash": "74dc90c6a82b6356eb12d798d05d5b9ab15d34479b0ea3e2886c6f10629f5c49"
+        },
+        {
+          "after_hash": "3f6fc9f043915364e89caa9788b77f1f4ecbe7483d2079253870e87f1061ce3b",
+          "before_hash": "7736a959db4833a8b6020049a8906268c4c3d1c3b636b62e3592e5bf61e77d7a",
+          "contacts": 1,
+          "derived_events": 1,
+          "input": "delta",
+          "output_events": [
+            {
+              "anchor_survives": true,
+              "event": 3,
+              "resource_derived": true,
+              "rule": "gamma-delta",
+              "sensor_after": "c6b80b1660fdaf595c47359c54cc800c951e797cf6176ad81b609dce41cd0785",
+              "sensor_before": "b8998d1847f3c82809dcdb4c0fb6d89e43c182090310160db20712160e2145c3"
+            }
+          ],
+          "output_signature": [
+            [
+              "gamma-delta",
+              "c6b80b1660fdaf595c47359c54cc800c951e797cf6176ad81b609dce41cd0785"
+            ]
+          ],
+          "rewrites": 1,
+          "sensor_final_hash": "c6b80b1660fdaf595c47359c54cc800c951e797cf6176ad81b609dce41cd0785",
+          "sensor_initial_hash": "94c7dc1930168ed13b5d54ae24169506494e8b8fc96815929afbb5299357a33d"
+        },
+        {
+          "after_hash": "d7052b1df201706819d0c0f894a22a0c53dc4c2a53f30491d1a183355ac0c495",
+          "before_hash": "3f6fc9f043915364e89caa9788b77f1f4ecbe7483d2079253870e87f1061ce3b",
+          "contacts": 1,
+          "derived_events": 0,
+          "input": "gamma",
+          "output_events": [],
+          "output_signature": [],
+          "rewrites": 0,
+          "sensor_final_hash": "49b3477a8e31f65c09fadb4b1166a18fe4cff47ab15b2f81d87876e37abf0a38",
+          "sensor_initial_hash": "c6b80b1660fdaf595c47359c54cc800c951e797cf6176ad81b609dce41cd0785"
+        },
+        {
+          "after_hash": "5a211ae8990f10f9980fe67b62103570e74f116c63ebe982a0373d504b6ed30b",
+          "before_hash": "d7052b1df201706819d0c0f894a22a0c53dc4c2a53f30491d1a183355ac0c495",
+          "contacts": 1,
+          "derived_events": 0,
+          "input": "delta",
+          "output_events": [],
+          "output_signature": [],
+          "rewrites": 0,
+          "sensor_final_hash": "28cc08f86d5254fd878539a78fa89351bc26458fd58edd7271e9d46d6c22bbec",
+          "sensor_initial_hash": "49b3477a8e31f65c09fadb4b1166a18fe4cff47ab15b2f81d87876e37abf0a38"
+        }
+      ],
+      "supply": true
+    },
+    "no_contact": {
+      "archive": {
+        "contacts": 0,
+        "events": 8,
+        "final_hash": "058334ec8255cadd5c59f90cfe05cf125b28c4fd231516eb72b8362bb179fb03",
+        "rewrites": 1,
+        "supplies": 1,
+        "verified": true
+      },
+      "contact": false,
+      "initial_state": {
+        "base": {
+          "agents": [
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 500,
+          "next_id": 9,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          ]
+        },
+        "cells": 3,
+        "contact_enabled": false,
+        "contacts": 0,
+        "epoch": 0,
+        "format": "genesis-spatial-bridge-0.10",
+        "locations": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "marks": [
+          [
+            2,
+            0,
+            "145847ed5a49571083d8631f857459cf"
+          ],
+          [
+            2,
+            1,
+            "8ea36a62dbdbcc6b8a3d3d8b75835db3"
+          ],
+          [
+            2,
+            2,
+            "b13d5df1b4d0f18665faf85cde0551b6"
+          ],
+          [
+            3,
+            0,
+            "ecba2ec64bf0949cf7ca97721b5aa1cf"
+          ],
+          [
+            3,
+            1,
+            "d055e20ab3a4000d2ec9f4dadfd96d0c"
+          ],
+          [
+            3,
+            2,
+            "5eb6df5516d42d2c322fda187eb2ad18"
+          ],
+          [
+            4,
+            0,
+            "8a62a99028f3ed462f50a718f0463436"
+          ],
+          [
+            4,
+            1,
+            "60a56054ea88b3b3ad5c05ee81641b8e"
+          ],
+          [
+            4,
+            2,
+            "803f911e54a1684007e5cabe555e8367"
+          ],
+          [
+            5,
+            0,
+            "779e01ab09d4c8052c8d908b984fbcb0"
+          ],
+          [
+            5,
+            1,
+            "d534cdc0ad212ef73081ba7bfd764f89"
+          ],
+          [
+            5,
+            2,
+            "66ddd6c874cd7991bb3a47e08501f870"
+          ],
+          [
+            6,
+            0,
+            "eecc34f46e5a47289173123af6e952f7"
+          ],
+          [
+            6,
+            1,
+            "ae656011ef4f349036a54ec216f3eb70"
+          ],
+          [
+            6,
+            2,
+            "da444264d1672b7e57d1c0d0b129836a"
+          ],
+          [
+            7,
+            0,
+            "23458145034af52702da53b6ddbdbd01"
+          ],
+          [
+            7,
+            1,
+            "d7dd294d35661a578fb124044f310646"
+          ],
+          [
+            7,
+            2,
+            "0d96fe9c2b8844257a64d0adb4e0d2c0"
+          ],
+          [
+            8,
+            0,
+            "3aff4055f0a706a62f4d3e2a2be1a701"
+          ],
+          [
+            8,
+            1,
+            "bb39d482b262a9303d60fea06941e70f"
+          ],
+          [
+            8,
+            2,
+            "e7d7f35eb3c97d5c7a2739f0d5dd97fe"
+          ]
+        ],
+        "mobility": 0,
+        "rewrites": 0,
+        "seed": 1,
+        "supplies": 0
+      },
+      "rounds": [
+        {
+          "after_hash": "058334ec8255cadd5c59f90cfe05cf125b28c4fd231516eb72b8362bb179fb03",
+          "before_hash": "1888dcb043fd8be9a8ba03388a03e71e8e8b3542a32bcda9abbac7d5977729ff",
+          "contacts": 0,
+          "derived_events": 0,
+          "input": "gamma",
+          "output_events": [
+            {
+              "anchor_survives": true,
+              "event": 3,
+              "resource_derived": false,
+              "rule": "gamma-gamma",
+              "sensor_after": "9ee223922114f77c9ea63b0b8b97b11acf99bf63c9d6b6a900dca786ccc43d14",
+              "sensor_before": "74dc90c6a82b6356eb12d798d05d5b9ab15d34479b0ea3e2886c6f10629f5c49"
+            }
+          ],
+          "output_signature": [
+            [
+              "gamma-gamma",
+              "9ee223922114f77c9ea63b0b8b97b11acf99bf63c9d6b6a900dca786ccc43d14"
+            ]
+          ],
+          "rewrites": 1,
+          "sensor_final_hash": "9ee223922114f77c9ea63b0b8b97b11acf99bf63c9d6b6a900dca786ccc43d14",
+          "sensor_initial_hash": "74dc90c6a82b6356eb12d798d05d5b9ab15d34479b0ea3e2886c6f10629f5c49"
+        }
+      ],
+      "supply": true
+    },
+    "no_material": {
+      "archive": {
+        "contacts": 1,
+        "events": 7,
+        "final_hash": "e65140942678a444b9c524c61fb0f5e1db5dc5f5414ed285770fc9fc45db92c2",
+        "rewrites": 1,
+        "supplies": 0,
+        "verified": true
+      },
+      "contact": true,
+      "initial_state": {
+        "base": {
+          "agents": [
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 500,
+          "next_id": 9,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          ]
+        },
+        "cells": 3,
+        "contact_enabled": true,
+        "contacts": 0,
+        "epoch": 0,
+        "format": "genesis-spatial-bridge-0.10",
+        "locations": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        "marks": [
+          [
+            2,
+            0,
+            "145847ed5a49571083d8631f857459cf"
+          ],
+          [
+            2,
+            1,
+            "8ea36a62dbdbcc6b8a3d3d8b75835db3"
+          ],
+          [
+            2,
+            2,
+            "b13d5df1b4d0f18665faf85cde0551b6"
+          ],
+          [
+            3,
+            0,
+            "ecba2ec64bf0949cf7ca97721b5aa1cf"
+          ],
+          [
+            3,
+            1,
+            "d055e20ab3a4000d2ec9f4dadfd96d0c"
+          ],
+          [
+            3,
+            2,
+            "5eb6df5516d42d2c322fda187eb2ad18"
+          ],
+          [
+            4,
+            0,
+            "8a62a99028f3ed462f50a718f0463436"
+          ],
+          [
+            4,
+            1,
+            "60a56054ea88b3b3ad5c05ee81641b8e"
+          ],
+          [
+            4,
+            2,
+            "803f911e54a1684007e5cabe555e8367"
+          ],
+          [
+            5,
+            0,
+            "779e01ab09d4c8052c8d908b984fbcb0"
+          ],
+          [
+            5,
+            1,
+            "d534cdc0ad212ef73081ba7bfd764f89"
+          ],
+          [
+            5,
+            2,
+            "66ddd6c874cd7991bb3a47e08501f870"
+          ],
+          [
+            6,
+            0,
+            "eecc34f46e5a47289173123af6e952f7"
+          ],
+          [
+            6,
+            1,
+            "ae656011ef4f349036a54ec216f3eb70"
+          ],
+          [
+            6,
+            2,
+            "da444264d1672b7e57d1c0d0b129836a"
+          ],
+          [
+            7,
+            0,
+            "23458145034af52702da53b6ddbdbd01"
+          ],
+          [
+            7,
+            1,
+            "d7dd294d35661a578fb124044f310646"
+          ],
+          [
+            7,
+            2,
+            "0d96fe9c2b8844257a64d0adb4e0d2c0"
+          ],
+          [
+            8,
+            0,
+            "3aff4055f0a706a62f4d3e2a2be1a701"
+          ],
+          [
+            8,
+            1,
+            "bb39d482b262a9303d60fea06941e70f"
+          ],
+          [
+            8,
+            2,
+            "e7d7f35eb3c97d5c7a2739f0d5dd97fe"
+          ]
+        ],
+        "mobility": 0,
+        "rewrites": 0,
+        "seed": 1,
+        "supplies": 0
+      },
+      "rounds": [
+        {
+          "after_hash": "e65140942678a444b9c524c61fb0f5e1db5dc5f5414ed285770fc9fc45db92c2",
+          "before_hash": "abbcb4918c3f13e8d21c66dcfca247e98039b2949a2f9be1dabb599c451da9ab",
+          "contacts": 1,
+          "derived_events": 0,
+          "input": null,
+          "output_events": [
+            {
+              "anchor_survives": true,
+              "event": 2,
+              "resource_derived": false,
+              "rule": "gamma-gamma",
+              "sensor_after": "be50ec1e48107370ce0264b1cf30b0da0580452fb339f34b95a8f9333ff650a5",
+              "sensor_before": "4914276f6c7a5501e3229d47078893dc9050469b1b01fccb62b90f156417dec2"
+            }
+          ],
+          "output_signature": [
+            [
+              "gamma-gamma",
+              "be50ec1e48107370ce0264b1cf30b0da0580452fb339f34b95a8f9333ff650a5"
+            ]
+          ],
+          "rewrites": 1,
+          "sensor_final_hash": "be50ec1e48107370ce0264b1cf30b0da0580452fb339f34b95a8f9333ff650a5",
+          "sensor_initial_hash": "74dc90c6a82b6356eb12d798d05d5b9ab15d34479b0ea3e2886c6f10629f5c49"
+        }
+      ],
+      "supply": false
+    }
+  }
+}

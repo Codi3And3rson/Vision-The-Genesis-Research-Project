@@ -1,0 +1,22 @@
+{
+  "candidates": [],
+  "counts": {
+    "eligible": 842,
+    "ineligible": 182,
+    "productive_round_mutable_0": 359,
+    "productive_round_mutable_1": 118,
+    "productive_round_mutable_2": 4,
+    "rounds_with_native_nonabsorbing_change": 37,
+    "streak_0": 416,
+    "streak_1": 371,
+    "streak_2": 55
+  },
+  "parameters": {
+    "n": 1024,
+    "sequence": "dddddddd",
+    "size": 25,
+    "source_policy": "G-019 geometric/structural",
+    "start": 79000
+  },
+  "witnesses": []
+}

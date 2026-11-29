@@ -1,0 +1,5 @@
+input_a,input_b,input_bits,native_carrier,register_output,nand,native_rewrites,native_births,max_live_agents,terminal_agents,receiver_rewrite_index,native_carrier_birth_event,terminal_output_peer_native_born,post_init_host_contacts
+G,G,GG,D,D,0,7,16,10,10,2,1,True,0
+G,D,GD,G,G,1,4,8,8,8,3,2,True,0
+D,G,DG,G,G,1,17,48,22,22,1,0,True,0
+D,D,DD,G,G,1,9,24,16,14,1,0,True,0

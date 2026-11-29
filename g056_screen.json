@@ -1,0 +1,14 @@
+{
+  "clean_both": 0,
+  "clean_one_given_native_both": 0,
+  "designs": 3648,
+  "family": "2 motifs x (1 original + 8 choose 2 x 2 swaps) x 4 variable-helper positions x 2^3 fixed-helper types",
+  "identical_edges_across_binary_probe": true,
+  "invalid": 1931,
+  "native_matching_outputs_both": 28,
+  "no_runtime_host_graph_edits": true,
+  "objective": "G-056",
+  "positive_examples": [],
+  "scope": "Nine original agents; fixed source gamma-delta active pair; one original helper symbol varied; first-pair schedule; <=65 native rewrites and capacity 130; not exhaustive of Genesis",
+  "valid_both": 1717
+}

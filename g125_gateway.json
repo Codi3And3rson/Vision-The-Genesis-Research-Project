@@ -1,0 +1,1 @@
+{"stats":{"exhaustive_four_phase":1792,"sampled_8":150,"sampled_12":150},"gain_hist":{"0":601,"2":1072,"4":281,"6":47,"8":45,"10":29,"12":17},"examples":{"bounded":{"edges":[[0,1],[2,0],[3,0]],"result":{"target":0,"ancestors":[2,3],"descendants":[0,1],"gain":0}}}}

@@ -1,0 +1,8 @@
+# Seed 0.7 source integrity compared with immutable Seed 0.6 reference
+
+genesis_kernel.py  SHA256 67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2  UNCHANGED
+genesis_explorer.py  SHA256 fb63e7c3ba09278b194533b04f13e8c56ae4d2800261e865f740bea7a6e35749  UNCHANGED
+genesis_resilience.py  SHA256 188761b364e4d244d53732e591a4e54c8b0ec89629bb9d1a1d906f27d7edf859  UNCHANGED
+genesis_functional.py  SHA256 701ed04ed93262b248aa0b28d286979b102886e3bd5296008396e10915b03513  UNCHANGED
+genesis_recovery.py  SHA256 d5dd3e6c5ec743e28bb51188bb76181da70a02b9c4111bb48db509d2a16839ab  UNCHANGED
+genesis_contact.py  SHA256 5417a95bc2eb047b133c403a2f62212e63551cc1d51688e98d1d48601f7d8f85  UNCHANGED

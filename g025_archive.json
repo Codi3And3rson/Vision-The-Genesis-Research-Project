@@ -1,0 +1,7225 @@
+{
+  "experiment": "G-025",
+  "witnesses": [
+    {
+      "history": {
+        "all_processed": true,
+        "changed_rounds": 7,
+        "dock_contact_cell": [
+          0,
+          0
+        ],
+        "events": [
+          {
+            "event_hash": "d5841d4e99a58dd4ccacb880b5b878a98ab71f7617629cf2f91838d1ee12f273",
+            "gate": 19,
+            "kind": "external_spatial_packet",
+            "locations_hash": "09680d9438fe72c91a68b66e2559ffd27f7f84b61e470ec46da27ae16d4b71e3",
+            "loop": true,
+            "packet": 41,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "9bce03a271f947b3f7ad60b075965328cc9010966296224d1a28a59cb147b136",
+            "round": 1,
+            "symbol": "gamma",
+            "world_hash": "54f01702c52b3cf8be0c4c56481efb60161709cf9bc3949b4dbadbbcb72e3d15"
+          },
+          {
+            "event_hash": "2662b49b526572623347acf6ba8668b3f5e7bfb1a717c6c412b9f0fb12177984",
+            "kind": "native_rewrite",
+            "locations_hash": "b12240ff4bb2d06fc88488e729838de91a59f17b69d3b53240dcaf5a619f74d3",
+            "pair": [
+              19,
+              41
+            ],
+            "previous_event_hash": "d5841d4e99a58dd4ccacb880b5b878a98ab71f7617629cf2f91838d1ee12f273",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "493ddd6da8145537261899b2a1e1d1329e2270c24b63123dc30a5e8872adf9eb"
+          },
+          {
+            "event_hash": "fb2dbae519405c65dc45a71e42c35dbb70cf308bcd338bee88dbe0a06002e7fb",
+            "kind": "native_rewrite",
+            "locations_hash": "e635758aa73ac888adcb4d1510a555b2b0572de9f7fcabc53813e3580fa4ea87",
+            "pair": [
+              2,
+              3
+            ],
+            "previous_event_hash": "2662b49b526572623347acf6ba8668b3f5e7bfb1a717c6c412b9f0fb12177984",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "14ce931618912e6d2693da252f75d640204d0459f499c4ec4455e02296a8dc55"
+          },
+          {
+            "event_hash": "6777c6e7eb0fbf6ee6333caa4b5ea3656d306a2e12a4ff440215348dc1df1066",
+            "kind": "native_rewrite",
+            "locations_hash": "712faf09c63117031cf40d6ab3054e8c6221baae80221fbc2d07d939409089d1",
+            "pair": [
+              27,
+              28
+            ],
+            "previous_event_hash": "fb2dbae519405c65dc45a71e42c35dbb70cf308bcd338bee88dbe0a06002e7fb",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "0d6ee4eb66ea3a0364e25f0e1355bbde50114d3075fcf0618b15dbf54bc22588"
+          },
+          {
+            "event_hash": "341bde4acd39dbafc626930c95b81bd4688fc653c9e9e478d3534661b703d1c9",
+            "gate": 20,
+            "kind": "external_spatial_packet",
+            "locations_hash": "b6e65b17c60d617988c5e032f4c100f37d8937cdff27ea59f97b383b97ef352f",
+            "loop": true,
+            "packet": 42,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "6777c6e7eb0fbf6ee6333caa4b5ea3656d306a2e12a4ff440215348dc1df1066",
+            "round": 2,
+            "symbol": "delta",
+            "world_hash": "205c4487cc4d39460239400db0a57765c7e6e60d50b2e684e76975449a743fb2"
+          },
+          {
+            "event_hash": "0ecf939d59deb1845033748395deb3c9cf71f44904f8e3d11c433d51620334ec",
+            "kind": "native_rewrite",
+            "locations_hash": "8805dd03e668420c87db7328d4a4e8ac9379b5cd9f1c704051ba75d83752c34d",
+            "pair": [
+              20,
+              42
+            ],
+            "previous_event_hash": "341bde4acd39dbafc626930c95b81bd4688fc653c9e9e478d3534661b703d1c9",
+            "round": 2,
+            "rule": "delta-delta",
+            "world_hash": "5bdccf57c56a1d46c7906657f7ebe0cca8c4402fc47fee5baf77cdbd17a7e2ad"
+          },
+          {
+            "event_hash": "2dc5c7331b1848f392152aa912e9dd6a93b870dae551cd4ef250d398030e4fb1",
+            "kind": "native_rewrite",
+            "locations_hash": "77dddb065ad8d7823a5e44ca6dca74bdd6aeb11b1614c59a6a9b05c56e7f85d3",
+            "pair": [
+              4,
+              5
+            ],
+            "previous_event_hash": "0ecf939d59deb1845033748395deb3c9cf71f44904f8e3d11c433d51620334ec",
+            "round": 2,
+            "rule": "delta-delta",
+            "world_hash": "11c802b728d544e306d7b89dbf904f2886e1e99cd5ce23c767d700346f5cfbc8"
+          },
+          {
+            "event_hash": "b9f63d4ba1c17231be93d0deba4fa03e736a6007b62e5337333ad7bf7b61f646",
+            "kind": "native_rewrite",
+            "locations_hash": "d58dcb051fd77460ca99325e14ef1df2d0b96b4990bf2c715a03f8c7c0942823",
+            "pair": [
+              29,
+              30
+            ],
+            "previous_event_hash": "2dc5c7331b1848f392152aa912e9dd6a93b870dae551cd4ef250d398030e4fb1",
+            "round": 2,
+            "rule": "gamma-gamma",
+            "world_hash": "f641b2bc1ae70dafed0b5c5939fd4c54c80ad0e4c595a6c2ef7b416b28a0d32d"
+          },
+          {
+            "event_hash": "237c63279b3d444aa40e2fe9c8bddc23a92a8fd53b70b134214fd7f42fabf2f3",
+            "gate": 21,
+            "kind": "external_spatial_packet",
+            "locations_hash": "66fa092ea6ba9c936a2967ff0a26f36e8eb9662b1fd2774b3ca1fd415b5c84c3",
+            "loop": true,
+            "packet": 43,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "b9f63d4ba1c17231be93d0deba4fa03e736a6007b62e5337333ad7bf7b61f646",
+            "round": 3,
+            "symbol": "gamma",
+            "world_hash": "f529f789dbeb3cc4ad1c1cfc42289a2d994ebcf12487382ec1ba9a8f6c37d2ce"
+          },
+          {
+            "event_hash": "3955c9e0860f13ee5fc8b41debba039d1218e462a1f01cec0eeb3521de71830f",
+            "kind": "native_rewrite",
+            "locations_hash": "06c79b7dae8f341b2871f428e0f47417bb02d163f00fb4eba358e8bfc4b2be95",
+            "pair": [
+              21,
+              43
+            ],
+            "previous_event_hash": "237c63279b3d444aa40e2fe9c8bddc23a92a8fd53b70b134214fd7f42fabf2f3",
+            "round": 3,
+            "rule": "gamma-gamma",
+            "world_hash": "3f12738d1c17aa64237ab68b358fb57b7c3ec6a63343ea9749ba1dd0ba14e1b6"
+          },
+          {
+            "event_hash": "cf67a9d382a1b6301f80f20e78f564e554fd8080016538c1562331428e0ee22c",
+            "kind": "native_rewrite",
+            "locations_hash": "43289696fc95a27f2e2e7a11bbf06555235654d947ec73faca57bbacbf0dcea2",
+            "pair": [
+              6,
+              7
+            ],
+            "previous_event_hash": "3955c9e0860f13ee5fc8b41debba039d1218e462a1f01cec0eeb3521de71830f",
+            "round": 3,
+            "rule": "gamma-gamma",
+            "world_hash": "3001e3d7a06b2a5c902b2e5705d7ad3057f97fd7cf1c3d3ddd4353428c02819a"
+          },
+          {
+            "event_hash": "653c93df88e84b33144f90a50eff6d78275c5c45d6ac2acaf11197210bc59401",
+            "kind": "native_rewrite",
+            "locations_hash": "8510f4647e4ebdbb75d76284c2693630ee37d285fa0d435a0eeff08976cb1c76",
+            "pair": [
+              31,
+              32
+            ],
+            "previous_event_hash": "cf67a9d382a1b6301f80f20e78f564e554fd8080016538c1562331428e0ee22c",
+            "round": 3,
+            "rule": "gamma-gamma",
+            "world_hash": "0b59ce102c553b2224a3f0db19ec508be65331889d65bc1ab41a13a82ccd8b9b"
+          },
+          {
+            "event_hash": "ea811098b493ddbb70280a75c56efd87bea6d094f1b5a45bfeeda28dac397ad0",
+            "gate": 22,
+            "kind": "external_spatial_packet",
+            "locations_hash": "e82fda8ce69d20bc7bd0ceff305ec741505fe1899e2082e31c3935a46c5b9874",
+            "loop": true,
+            "packet": 44,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "653c93df88e84b33144f90a50eff6d78275c5c45d6ac2acaf11197210bc59401",
+            "round": 4,
+            "symbol": "delta",
+            "world_hash": "9f0dbdf9e7eb28789565f070ae852fc7179af8f6cfd4829db8696f700f3bc464"
+          },
+          {
+            "event_hash": "d3aacd6d5989e14e8fc2de3d37a492e4e13375d48b55e695c2431463e0b8b7fa",
+            "kind": "native_rewrite",
+            "locations_hash": "7a6978305a5153a7076be4b8f652328259ebe1c2ef8139aeec13bbd7837384b2",
+            "pair": [
+              22,
+              44
+            ],
+            "previous_event_hash": "ea811098b493ddbb70280a75c56efd87bea6d094f1b5a45bfeeda28dac397ad0",
+            "round": 4,
+            "rule": "delta-delta",
+            "world_hash": "10b3de30674fecefca5069aeb2d075ea949074061f980871499d3f28a1bf1c91"
+          },
+          {
+            "event_hash": "5aeb58b31c2d99b8fb7543ec445c443534c8e61d92a5d44d155857d0f62fb081",
+            "kind": "native_rewrite",
+            "locations_hash": "e7bae4b0738adfbb11a1110bec8e0806700b4e74789db2b3d7659f7ac6baf02e",
+            "pair": [
+              8,
+              9
+            ],
+            "previous_event_hash": "d3aacd6d5989e14e8fc2de3d37a492e4e13375d48b55e695c2431463e0b8b7fa",
+            "round": 4,
+            "rule": "delta-delta",
+            "world_hash": "406dad9107a4a36978ae8a85fd91a4f1d0935e2dd63fa6e9e514d6b51645d3bf"
+          },
+          {
+            "event_hash": "647f7ec3fcdfaba83a3bdfbc1944a7e5a497622cbf72e1d3990add26a15640fa",
+            "kind": "native_rewrite",
+            "locations_hash": "3f7f55a6222363cde8b508c68e6c039358cb9d13d297fbe464f1b52cb318ea72",
+            "pair": [
+              33,
+              34
+            ],
+            "previous_event_hash": "5aeb58b31c2d99b8fb7543ec445c443534c8e61d92a5d44d155857d0f62fb081",
+            "round": 4,
+            "rule": "gamma-gamma",
+            "world_hash": "59fac7f91a6f16e3525db5142f62af4185319f10d8793d90becf45775e7badb3"
+          },
+          {
+            "event_hash": "63ae12ed1301b2a30cdd478219755a626ecfff7df5ba97e18004a1464aad16c6",
+            "gate": 23,
+            "kind": "external_spatial_packet",
+            "locations_hash": "8433dce390797ff73597951d24d434f6bbbd09ca2107f3c89d7d1e82a8ce66a5",
+            "loop": true,
+            "packet": 45,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "647f7ec3fcdfaba83a3bdfbc1944a7e5a497622cbf72e1d3990add26a15640fa",
+            "round": 5,
+            "symbol": "gamma",
+            "world_hash": "d6a6cb6f034d958d10bd927e1393b06fc857c6ec8b2091c657d7bc82be592049"
+          },
+          {
+            "event_hash": "5b30db94c274ae3dbccafe9aba5d15563c52b7c56aaa18514f3ed7897be2900b",
+            "kind": "native_rewrite",
+            "locations_hash": "282c2544bfcc3148e3d0bf4988bdfbab40a57e452bd5f6ab253f162bce5374aa",
+            "pair": [
+              23,
+              45
+            ],
+            "previous_event_hash": "63ae12ed1301b2a30cdd478219755a626ecfff7df5ba97e18004a1464aad16c6",
+            "round": 5,
+            "rule": "gamma-gamma",
+            "world_hash": "0c20de7d19e39615371a6db5eba9d0228cd2bb409a6b209b77e177bcbf8c9aa3"
+          },
+          {
+            "event_hash": "0fedeba9597fde099215e09f5d1104c7d05fbf299fc5d6fcef7d03f0bb405720",
+            "kind": "native_rewrite",
+            "locations_hash": "31d3c986f22a429ea33b879e50dcb85c4d4023c53c9451db461f355ad637b7ed",
+            "pair": [
+              10,
+              11
+            ],
+            "previous_event_hash": "5b30db94c274ae3dbccafe9aba5d15563c52b7c56aaa18514f3ed7897be2900b",
+            "round": 5,
+            "rule": "gamma-gamma",
+            "world_hash": "cd269b3c95373ae5c2ebfa7f9216ee817a048275b9dcf0e627cdf60e0022c44e"
+          },
+          {
+            "event_hash": "390be84e98d4a6957aa3b74a70a91188f59f441bddad0ebea670037576205d44",
+            "kind": "native_rewrite",
+            "locations_hash": "efe2758ac5d55e972365d00b5d4e0e3f44a18667608bb465709330dfb6863be9",
+            "pair": [
+              35,
+              36
+            ],
+            "previous_event_hash": "0fedeba9597fde099215e09f5d1104c7d05fbf299fc5d6fcef7d03f0bb405720",
+            "round": 5,
+            "rule": "gamma-gamma",
+            "world_hash": "faa30fcccfd75f08fd57894530aeca781268ec99ec93b21f279886181c07e6b9"
+          },
+          {
+            "event_hash": "7d31c6c3669dd3b19657186d1745fc9fc48cc3adaf5a7d19e5d2c3ff13e534a3",
+            "gate": 24,
+            "kind": "external_spatial_packet",
+            "locations_hash": "001068357d2fc8a9be6bee81b4248402039c51b276ce187c8fbf7515d99dc182",
+            "loop": true,
+            "packet": 46,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "390be84e98d4a6957aa3b74a70a91188f59f441bddad0ebea670037576205d44",
+            "round": 6,
+            "symbol": "delta",
+            "world_hash": "a76996f46d4686d0ee6573b990da2cbe6072cf8a3f30a6ba254d4c427b5b385b"
+          },
+          {
+            "event_hash": "ea1ea2bd5325853c8df0c506848bbe66cb4578899c9f2cb64f7000dbc79c1838",
+            "kind": "native_rewrite",
+            "locations_hash": "4f8d29b99ea7ff8e5adf3f698b256251f54ee443ce5d232bbb03822c1046d1a8",
+            "pair": [
+              24,
+              46
+            ],
+            "previous_event_hash": "7d31c6c3669dd3b19657186d1745fc9fc48cc3adaf5a7d19e5d2c3ff13e534a3",
+            "round": 6,
+            "rule": "delta-delta",
+            "world_hash": "c6a0e80905408d6ac2d5fc4c27cdd21feb8cc35fa59ecb5213d18b6dce475c64"
+          },
+          {
+            "event_hash": "9ad9da22bb6d553668e340eb1a443266751cfe494c7a2f6405860a8190f2b4c3",
+            "kind": "native_rewrite",
+            "locations_hash": "369aea3022363c84de3999638166b49d9fc64c3145151b1f86411782b7924ad9",
+            "pair": [
+              12,
+              13
+            ],
+            "previous_event_hash": "ea1ea2bd5325853c8df0c506848bbe66cb4578899c9f2cb64f7000dbc79c1838",
+            "round": 6,
+            "rule": "delta-delta",
+            "world_hash": "04322de5066c96a271671a1b9df2a54f878d51e49182796a68b02207d003c392"
+          },
+          {
+            "event_hash": "c775a097e4357b576ead03c144ee69b9385c5ef3cf0f5950c081d7fe199b8c97",
+            "kind": "native_rewrite",
+            "locations_hash": "098fe2b7d42167e004918dfb8a2c4ac6d59cc758a64e351b3ca70a8dc8c05b11",
+            "pair": [
+              37,
+              38
+            ],
+            "previous_event_hash": "9ad9da22bb6d553668e340eb1a443266751cfe494c7a2f6405860a8190f2b4c3",
+            "round": 6,
+            "rule": "gamma-gamma",
+            "world_hash": "a5ec4360e68b65956722c908ce40e0a7dadeb8fe3ac472ad0369c0095b774aa8"
+          },
+          {
+            "event_hash": "cc18cf1a223117ba61a56880e93270c2530124d131a4579f351bd5767ae2510b",
+            "gate": 25,
+            "kind": "external_spatial_packet",
+            "locations_hash": "43002db0c543a9eb805f428922a0e850f9e1491869e1ca19c713f862571c8c61",
+            "loop": true,
+            "packet": 47,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "c775a097e4357b576ead03c144ee69b9385c5ef3cf0f5950c081d7fe199b8c97",
+            "round": 7,
+            "symbol": "gamma",
+            "world_hash": "58f7a59622772b47d1b87ecc733d5cf241f2013674f1971d90339dd3f43a888b"
+          },
+          {
+            "event_hash": "d3005b111e0ee9dcfc4f6c514351781a861b1d3fe318414c73790fafb46e8efa",
+            "kind": "native_rewrite",
+            "locations_hash": "32304ecb818766c3518cb3afb4178983a5d23262e31dc782eebb1f9ee5c959d2",
+            "pair": [
+              25,
+              47
+            ],
+            "previous_event_hash": "cc18cf1a223117ba61a56880e93270c2530124d131a4579f351bd5767ae2510b",
+            "round": 7,
+            "rule": "gamma-gamma",
+            "world_hash": "43974509500de1f7e9dc1a3d591887a8b2bb22d4c5085930326424d597bbef28"
+          },
+          {
+            "event_hash": "fcda9b00f0696fb447f4e7009faa8128e4fa1c5d3b2d02c7873248aa70c12638",
+            "kind": "native_rewrite",
+            "locations_hash": "470c3c205095fc3488c3c816074c0c58f360dd7ac97e8b7a3d18183c41bf9c46",
+            "pair": [
+              14,
+              15
+            ],
+            "previous_event_hash": "d3005b111e0ee9dcfc4f6c514351781a861b1d3fe318414c73790fafb46e8efa",
+            "round": 7,
+            "rule": "gamma-gamma",
+            "world_hash": "5257349806cacd8805a69e8d90a3fff86598560f8bb616cafc9311cea1b5ceab"
+          },
+          {
+            "event_hash": "e3fdeb5dd323cafdfe99921be8713e468292250c9b21f8471f45107c22536a11",
+            "kind": "native_rewrite",
+            "locations_hash": "386eb95f91cc77db21587a2f0734866b605372fa9a8c6c2652bfcab36241c3db",
+            "pair": [
+              39,
+              40
+            ],
+            "previous_event_hash": "fcda9b00f0696fb447f4e7009faa8128e4fa1c5d3b2d02c7873248aa70c12638",
+            "round": 7,
+            "rule": "gamma-gamma",
+            "world_hash": "d7d9335cc312552139cf86e9bd6c941ecd8de22153f6914c24b352e05d04eb98"
+          }
+        ],
+        "experiment": "G-024",
+        "external_packets": 7,
+        "final_hash": "d7d9335cc312552139cf86e9bd6c941ecd8de22153f6914c24b352e05d04eb98",
+        "final_locations": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            16,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            17,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            26,
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "final_locations_hash": "386eb95f91cc77db21587a2f0734866b605372fa9a8c6c2652bfcab36241c3db",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 491,
+          "next_id": 48,
+          "tick": 21,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ]
+          ]
+        },
+        "first_symbol": "gamma",
+        "future_contact_slots": 1,
+        "halt": null,
+        "initial_hash": "cb048e7e5f33afbd97fbfa25030d3044a48371482289e8580f3525d75bc82738",
+        "initial_locations": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            3,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            4,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            5,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            6,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            7,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            8,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            9,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            10,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            11,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            12,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            13,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            14,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            15,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            16,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            17,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            24,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            25,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            26,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            27,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            28,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            29,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            30,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            31,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            32,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            33,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            34,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            35,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            36,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            37,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            38,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            39,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            40,
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "initial_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "gamma"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "gamma"
+            ],
+            [
+              11,
+              "gamma"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              19,
+              "gamma"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              21,
+              "gamma"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ],
+            [
+              27,
+              "gamma"
+            ],
+            [
+              28,
+              "gamma"
+            ],
+            [
+              29,
+              "gamma"
+            ],
+            [
+              30,
+              "gamma"
+            ],
+            [
+              31,
+              "gamma"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "gamma"
+            ],
+            [
+              34,
+              "gamma"
+            ],
+            [
+              35,
+              "gamma"
+            ],
+            [
+              36,
+              "gamma"
+            ],
+            [
+              37,
+              "gamma"
+            ],
+            [
+              38,
+              "gamma"
+            ],
+            [
+              39,
+              "gamma"
+            ],
+            [
+              40,
+              "gamma"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 512,
+          "next_id": 41,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                27,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                28,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                29,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                31,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                1
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ],
+              [
+                33,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                34,
+                0
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                35,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                36,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                2
+              ],
+              [
+                37,
+                0
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                38,
+                0
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ],
+              [
+                39,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                20,
+                0
+              ],
+              [
+                27,
+                1
+              ]
+            ],
+            [
+              [
+                21,
+                0
+              ],
+              [
+                29,
+                1
+              ]
+            ],
+            [
+              [
+                22,
+                0
+              ],
+              [
+                31,
+                1
+              ]
+            ],
+            [
+              [
+                23,
+                0
+              ],
+              [
+                33,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                0
+              ],
+              [
+                35,
+                1
+              ]
+            ],
+            [
+              [
+                25,
+                0
+              ],
+              [
+                37,
+                1
+              ]
+            ],
+            [
+              [
+                26,
+                0
+              ],
+              [
+                39,
+                1
+              ]
+            ]
+          ]
+        },
+        "last_event_hash": "e3fdeb5dd323cafdfe99921be8713e468292250c9b21f8471f45107c22536a11",
+        "native_rewrites": 21,
+        "pattern": "alternating",
+        "processed": 7,
+        "receiver": 1,
+        "receiver_mutable": true,
+        "receiver_survives": true,
+        "rows": [
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "contact_gate": 19,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "gamma-gamma",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "packet": 41,
+            "packet_symbol": "gamma",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 35,
+            "round": 1,
+            "world_hash": "0d6ee4eb66ea3a0364e25f0e1355bbde50114d3075fcf0618b15dbf54bc22588"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "contact_gate": 20,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "packet": 42,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 30,
+            "round": 2,
+            "world_hash": "f641b2bc1ae70dafed0b5c5939fd4c54c80ad0e4c595a6c2ef7b416b28a0d32d"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "contact_gate": 21,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "gamma-gamma",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "packet": 43,
+            "packet_symbol": "gamma",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 25,
+            "round": 3,
+            "world_hash": "0b59ce102c553b2224a3f0db19ec508be65331889d65bc1ab41a13a82ccd8b9b"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "contact_gate": 22,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "packet": 44,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 20,
+            "round": 4,
+            "world_hash": "59fac7f91a6f16e3525db5142f62af4185319f10d8793d90becf45775e7badb3"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "contact_gate": 23,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "gamma-gamma",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "packet": 45,
+            "packet_symbol": "gamma",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 15,
+            "round": 5,
+            "world_hash": "faa30fcccfd75f08fd57894530aeca781268ec99ec93b21f279886181c07e6b9"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "contact_gate": 24,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "packet": 46,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 10,
+            "round": 6,
+            "world_hash": "a5ec4360e68b65956722c908ce40e0a7dadeb8fe3ac472ad0369c0095b774aa8"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "contact_gate": 25,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "gamma-gamma",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "packet": 47,
+            "packet_symbol": "gamma",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 5,
+            "round": 7,
+            "world_hash": "d7d9335cc312552139cf86e9bd6c941ecd8de22153f6914c24b352e05d04eb98"
+          }
+        ],
+        "stages": 8,
+        "word": [
+          "gamma",
+          "delta",
+          "gamma",
+          "delta",
+          "gamma",
+          "delta",
+          "gamma"
+        ]
+      },
+      "name": "matched_alternating"
+    },
+    {
+      "history": {
+        "all_processed": true,
+        "changed_rounds": 1,
+        "dock_contact_cell": [
+          0,
+          0
+        ],
+        "events": [
+          {
+            "event_hash": "26067bbdad3a1c188465a02412b78d755cfc3395495c534f4df3d39fdfc0666c",
+            "gate": 19,
+            "kind": "external_spatial_packet",
+            "locations_hash": "09680d9438fe72c91a68b66e2559ffd27f7f84b61e470ec46da27ae16d4b71e3",
+            "loop": true,
+            "packet": 41,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "9bce03a271f947b3f7ad60b075965328cc9010966296224d1a28a59cb147b136",
+            "round": 1,
+            "symbol": "delta",
+            "world_hash": "3fc9a64154428e48fafee63d178ca73a2b173ab60894690ebefd314d401c65e0"
+          },
+          {
+            "event_hash": "cbde4ece3ba248122eeb6ac7d7de99bf6aaceaf4159ff1b9bee6a5f574e3ddf8",
+            "kind": "native_rewrite",
+            "locations_hash": "115149d6c1fc7439beb8915d36304f537e0f3f07141e8e692fa43e2a57ff29df",
+            "pair": [
+              19,
+              41
+            ],
+            "previous_event_hash": "26067bbdad3a1c188465a02412b78d755cfc3395495c534f4df3d39fdfc0666c",
+            "round": 1,
+            "rule": "gamma-delta",
+            "world_hash": "d59b9dd06d87e4ac4202919a2491af7437625dd0638eeea29932f593ac7c60ae"
+          },
+          {
+            "event_hash": "e20c0b6f296cdfe4d69adb529bce1463a6c699e3dd575217d75547b22e493370",
+            "kind": "native_rewrite",
+            "locations_hash": "62e50ed4f31e183d988a502edb1fa7c13cf8093a047a7f2b71c996b2a883b963",
+            "pair": [
+              2,
+              42
+            ],
+            "previous_event_hash": "cbde4ece3ba248122eeb6ac7d7de99bf6aaceaf4159ff1b9bee6a5f574e3ddf8",
+            "round": 1,
+            "rule": "gamma-delta",
+            "world_hash": "fe13b50af470f1c5f658073e6111c7cf880e46b7832862408420c6dc6475e8b6"
+          },
+          {
+            "event_hash": "69d087762da3c8e61cbeeb17801d1c2d276beb87911cc3e39b6cecffb5a5a599",
+            "kind": "native_rewrite",
+            "locations_hash": "b0a64ebdff5ffadfa2d6ca2c3e98edab383525add8932a4ccb4e18df62696009",
+            "pair": [
+              3,
+              43
+            ],
+            "previous_event_hash": "e20c0b6f296cdfe4d69adb529bce1463a6c699e3dd575217d75547b22e493370",
+            "round": 1,
+            "rule": "gamma-delta",
+            "world_hash": "6f8d83d67dcce5a0a8481dbc0350b612b7f162a8b0dc7a2100e714fbedb582db"
+          },
+          {
+            "event_hash": "3da1d2b2f0fac8ead02055e254950b957ca7bae29cabbc67db2aeb78a2897bf4",
+            "kind": "native_rewrite",
+            "locations_hash": "98d2e6bb454e3fa42983c0ef2f0ac4e1bd2a7d8a8b7d8ab7773085c77445c4ec",
+            "pair": [
+              27,
+              47
+            ],
+            "previous_event_hash": "69d087762da3c8e61cbeeb17801d1c2d276beb87911cc3e39b6cecffb5a5a599",
+            "round": 1,
+            "rule": "gamma-delta",
+            "world_hash": "1606f9edf386c5505a17a33b2d00ac127ddd2c46857fd674fbf7379295fc2e41"
+          },
+          {
+            "event_hash": "538d1d069d9e7c0398ee64214891a21cf427d5e02d443bb0a6b5301f94d1f145",
+            "kind": "native_rewrite",
+            "locations_hash": "2017e8d47aecc2035fe3e0a14141ef3ea038cb697b8c2dd7108b9348e0338fa6",
+            "pair": [
+              20,
+              54
+            ],
+            "previous_event_hash": "3da1d2b2f0fac8ead02055e254950b957ca7bae29cabbc67db2aeb78a2897bf4",
+            "round": 1,
+            "rule": "delta-delta",
+            "world_hash": "05ec2849a141345dc3fbb04410ed6ece33335dca4b1d13d052f62d6f183e4eb0"
+          },
+          {
+            "event_hash": "1e72006e8bb72f820ba8b6185fe443e31470b9a79b7611f5dc626e49704e05a9",
+            "kind": "native_rewrite",
+            "locations_hash": "bb36e9184f4b72c46b3c718245570e9b94936f58941806d290cc3e84ffe334a9",
+            "pair": [
+              28,
+              50
+            ],
+            "previous_event_hash": "538d1d069d9e7c0398ee64214891a21cf427d5e02d443bb0a6b5301f94d1f145",
+            "round": 1,
+            "rule": "gamma-delta",
+            "world_hash": "ee33603a7ea5de7bd29cf474e9a88519ec178a975c1a2cfba5654b3d76a188a8"
+          },
+          {
+            "event_hash": "271b770733db33e8b05a3ddd699be7b1e7ee7d3157b37b587093238826a00cc7",
+            "kind": "native_rewrite",
+            "locations_hash": "71820a6bc31cd3669d8f4f6357a8a121b64d8d760305cff47b197884f1c99fa3",
+            "pair": [
+              44,
+              45
+            ],
+            "previous_event_hash": "1e72006e8bb72f820ba8b6185fe443e31470b9a79b7611f5dc626e49704e05a9",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "3cbbcc5199ba22ae8a96c1555c235cb279cccbc21ee0add194564d2c677b27f3"
+          },
+          {
+            "event_hash": "b741c90b8e42e9315f101262f17f6c410578c4c906995c2191cab4be922a7e5d",
+            "kind": "native_rewrite",
+            "locations_hash": "c9c2f433d1c80bb0a6583416567b955e2e40400aa8428b0c57fd3a43a2982b32",
+            "pair": [
+              48,
+              53
+            ],
+            "previous_event_hash": "271b770733db33e8b05a3ddd699be7b1e7ee7d3157b37b587093238826a00cc7",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "a8461850057d5770766188b61ec3ed55226d057ecf2f6cae1cebaac7b7817e95"
+          },
+          {
+            "event_hash": "6e6bea18038f4d6ba148e67b987ac3a3e848eed06ddac50c7749b755f0d62c8f",
+            "kind": "native_rewrite",
+            "locations_hash": "0f2a6219fe5654eacb19fc6c35c3aeb8fa061e95dabf9a4f61be97083fb0092b",
+            "pair": [
+              49,
+              52
+            ],
+            "previous_event_hash": "b741c90b8e42e9315f101262f17f6c410578c4c906995c2191cab4be922a7e5d",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "b21a09d2ce81813dd498fc435fa5f7d34c9e28defd7bdab7d90a29c55501de6e"
+          },
+          {
+            "event_hash": "11311ed5646974ac1cb4a50fd01afb456a0b84c20620b92f135c92324b0929f4",
+            "kind": "native_rewrite",
+            "locations_hash": "afa173647c39a08bbf1e1c1959191a07b9f5016229029606ba3b3c81be2cbde8",
+            "pair": [
+              56,
+              61
+            ],
+            "previous_event_hash": "6e6bea18038f4d6ba148e67b987ac3a3e848eed06ddac50c7749b755f0d62c8f",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "63f2ce4abbed0c9c7a36c5c8c9ffd3e1062fd0f704b220bcd84a163a95221883"
+          },
+          {
+            "event_hash": "1ecb3e8a31c36965ba7c9d2c6e49f31085481af4ccbd65a8467de5922afb697f",
+            "kind": "native_rewrite",
+            "locations_hash": "2cd33ccb1df01132968ecbf970f9dc580fc95fa74892233d634b341da66f61ae",
+            "pair": [
+              57,
+              60
+            ],
+            "previous_event_hash": "11311ed5646974ac1cb4a50fd01afb456a0b84c20620b92f135c92324b0929f4",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "5df7f38c99f2b974803c8a2345f81901f53af284b774615f2fd0f95a7a7442eb"
+          }
+        ],
+        "experiment": "G-024",
+        "external_packets": 1,
+        "final_hash": "5df7f38c99f2b974803c8a2345f81901f53af284b774615f2fd0f95a7a7442eb",
+        "final_locations": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            4,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            5,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            6,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            7,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            8,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            9,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            10,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            11,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            12,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            13,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            14,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            15,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            16,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            17,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            24,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            25,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            26,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            29,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            30,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            31,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            32,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            33,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            34,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            35,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            36,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            37,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            38,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            39,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            40,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            46,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            51,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            55,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            58,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            59,
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "final_locations_hash": "2cd33ccb1df01132968ecbf970f9dc580fc95fa74892233d634b341da66f61ae",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "gamma"
+            ],
+            [
+              11,
+              "gamma"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              21,
+              "gamma"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ],
+            [
+              29,
+              "gamma"
+            ],
+            [
+              30,
+              "gamma"
+            ],
+            [
+              31,
+              "gamma"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "gamma"
+            ],
+            [
+              34,
+              "gamma"
+            ],
+            [
+              35,
+              "gamma"
+            ],
+            [
+              36,
+              "gamma"
+            ],
+            [
+              37,
+              "gamma"
+            ],
+            [
+              38,
+              "gamma"
+            ],
+            [
+              39,
+              "gamma"
+            ],
+            [
+              40,
+              "gamma"
+            ],
+            [
+              46,
+              "delta"
+            ],
+            [
+              51,
+              "delta"
+            ],
+            [
+              55,
+              "delta"
+            ],
+            [
+              58,
+              "delta"
+            ],
+            [
+              59,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 501,
+          "next_id": 62,
+          "tick": 11,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                46,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                59,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                1
+              ],
+              [
+                51,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                29,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                59,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                31,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                1
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ],
+              [
+                33,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                34,
+                0
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                35,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                36,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                2
+              ],
+              [
+                37,
+                0
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                38,
+                0
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ],
+              [
+                39,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                21,
+                0
+              ],
+              [
+                29,
+                1
+              ]
+            ],
+            [
+              [
+                22,
+                0
+              ],
+              [
+                31,
+                1
+              ]
+            ],
+            [
+              [
+                23,
+                0
+              ],
+              [
+                33,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                0
+              ],
+              [
+                35,
+                1
+              ]
+            ],
+            [
+              [
+                25,
+                0
+              ],
+              [
+                37,
+                1
+              ]
+            ],
+            [
+              [
+                26,
+                0
+              ],
+              [
+                39,
+                1
+              ]
+            ],
+            [
+              [
+                46,
+                1
+              ],
+              [
+                51,
+                2
+              ]
+            ],
+            [
+              [
+                46,
+                2
+              ],
+              [
+                51,
+                1
+              ]
+            ],
+            [
+              [
+                55,
+                1
+              ],
+              [
+                58,
+                2
+              ]
+            ],
+            [
+              [
+                55,
+                2
+              ],
+              [
+                58,
+                1
+              ]
+            ]
+          ]
+        },
+        "first_symbol": "gamma",
+        "future_contact_slots": 0,
+        "halt": "receiver_absorbed_or_lost",
+        "initial_hash": "cb048e7e5f33afbd97fbfa25030d3044a48371482289e8580f3525d75bc82738",
+        "initial_locations": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            3,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            4,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            5,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            6,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            7,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            8,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            9,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            10,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            11,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            12,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            13,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            14,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            15,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            16,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            17,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            24,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            25,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            26,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            27,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            28,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            29,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            30,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            31,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            32,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            33,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            34,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            35,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            36,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            37,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            38,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            39,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            40,
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "initial_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "gamma"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "gamma"
+            ],
+            [
+              11,
+              "gamma"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              19,
+              "gamma"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              21,
+              "gamma"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ],
+            [
+              27,
+              "gamma"
+            ],
+            [
+              28,
+              "gamma"
+            ],
+            [
+              29,
+              "gamma"
+            ],
+            [
+              30,
+              "gamma"
+            ],
+            [
+              31,
+              "gamma"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "gamma"
+            ],
+            [
+              34,
+              "gamma"
+            ],
+            [
+              35,
+              "gamma"
+            ],
+            [
+              36,
+              "gamma"
+            ],
+            [
+              37,
+              "gamma"
+            ],
+            [
+              38,
+              "gamma"
+            ],
+            [
+              39,
+              "gamma"
+            ],
+            [
+              40,
+              "gamma"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 512,
+          "next_id": 41,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                27,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                28,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                29,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                31,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                1
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ],
+              [
+                33,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                34,
+                0
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                35,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                36,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                2
+              ],
+              [
+                37,
+                0
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                38,
+                0
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ],
+              [
+                39,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                20,
+                0
+              ],
+              [
+                27,
+                1
+              ]
+            ],
+            [
+              [
+                21,
+                0
+              ],
+              [
+                29,
+                1
+              ]
+            ],
+            [
+              [
+                22,
+                0
+              ],
+              [
+                31,
+                1
+              ]
+            ],
+            [
+              [
+                23,
+                0
+              ],
+              [
+                33,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                0
+              ],
+              [
+                35,
+                1
+              ]
+            ],
+            [
+              [
+                25,
+                0
+              ],
+              [
+                37,
+                1
+              ]
+            ],
+            [
+              [
+                26,
+                0
+              ],
+              [
+                39,
+                1
+              ]
+            ]
+          ]
+        },
+        "last_event_hash": "1ecb3e8a31c36965ba7c9d2c6e49f31085481af4ccbd65a8467de5922afb697f",
+        "native_rewrites": 11,
+        "pattern": "alternating",
+        "processed": 1,
+        "receiver": 1,
+        "receiver_mutable": false,
+        "receiver_survives": true,
+        "rows": [
+          {
+            "after": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "contact_gate": 19,
+            "dock_free_principal_count": 0,
+            "native_rules": [
+              "gamma-delta",
+              "gamma-delta",
+              "gamma-delta",
+              "gamma-delta",
+              "delta-delta",
+              "gamma-delta",
+              "gamma-gamma",
+              "gamma-gamma",
+              "gamma-gamma",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "packet": 41,
+            "packet_symbol": "delta",
+            "receiver_mutable": false,
+            "receiver_survives": true,
+            "remaining_agents": 39,
+            "round": 1,
+            "world_hash": "5df7f38c99f2b974803c8a2345f81901f53af284b774615f2fd0f95a7a7442eb"
+          }
+        ],
+        "stages": 8,
+        "word": [
+          "delta"
+        ]
+      },
+      "name": "first_mismatch"
+    },
+    {
+      "history": {
+        "all_processed": true,
+        "changed_rounds": 2,
+        "dock_contact_cell": [
+          0,
+          0
+        ],
+        "events": [
+          {
+            "event_hash": "d5841d4e99a58dd4ccacb880b5b878a98ab71f7617629cf2f91838d1ee12f273",
+            "gate": 19,
+            "kind": "external_spatial_packet",
+            "locations_hash": "09680d9438fe72c91a68b66e2559ffd27f7f84b61e470ec46da27ae16d4b71e3",
+            "loop": true,
+            "packet": 41,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "9bce03a271f947b3f7ad60b075965328cc9010966296224d1a28a59cb147b136",
+            "round": 1,
+            "symbol": "gamma",
+            "world_hash": "54f01702c52b3cf8be0c4c56481efb60161709cf9bc3949b4dbadbbcb72e3d15"
+          },
+          {
+            "event_hash": "2662b49b526572623347acf6ba8668b3f5e7bfb1a717c6c412b9f0fb12177984",
+            "kind": "native_rewrite",
+            "locations_hash": "b12240ff4bb2d06fc88488e729838de91a59f17b69d3b53240dcaf5a619f74d3",
+            "pair": [
+              19,
+              41
+            ],
+            "previous_event_hash": "d5841d4e99a58dd4ccacb880b5b878a98ab71f7617629cf2f91838d1ee12f273",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "493ddd6da8145537261899b2a1e1d1329e2270c24b63123dc30a5e8872adf9eb"
+          },
+          {
+            "event_hash": "fb2dbae519405c65dc45a71e42c35dbb70cf308bcd338bee88dbe0a06002e7fb",
+            "kind": "native_rewrite",
+            "locations_hash": "e635758aa73ac888adcb4d1510a555b2b0572de9f7fcabc53813e3580fa4ea87",
+            "pair": [
+              2,
+              3
+            ],
+            "previous_event_hash": "2662b49b526572623347acf6ba8668b3f5e7bfb1a717c6c412b9f0fb12177984",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "14ce931618912e6d2693da252f75d640204d0459f499c4ec4455e02296a8dc55"
+          },
+          {
+            "event_hash": "6777c6e7eb0fbf6ee6333caa4b5ea3656d306a2e12a4ff440215348dc1df1066",
+            "kind": "native_rewrite",
+            "locations_hash": "712faf09c63117031cf40d6ab3054e8c6221baae80221fbc2d07d939409089d1",
+            "pair": [
+              27,
+              28
+            ],
+            "previous_event_hash": "fb2dbae519405c65dc45a71e42c35dbb70cf308bcd338bee88dbe0a06002e7fb",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "0d6ee4eb66ea3a0364e25f0e1355bbde50114d3075fcf0618b15dbf54bc22588"
+          },
+          {
+            "event_hash": "3399275839ff07ac073ad927b72ba47eaa0a02e47747082248895e3d1e71fac0",
+            "gate": 20,
+            "kind": "external_spatial_packet",
+            "locations_hash": "b6e65b17c60d617988c5e032f4c100f37d8937cdff27ea59f97b383b97ef352f",
+            "loop": true,
+            "packet": 42,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "6777c6e7eb0fbf6ee6333caa4b5ea3656d306a2e12a4ff440215348dc1df1066",
+            "round": 2,
+            "symbol": "gamma",
+            "world_hash": "b4937e7c8c0c60812375c2b12d19de684fc944af5c483d3212bfb834b5251fc9"
+          },
+          {
+            "event_hash": "87c0cbc06a289b6d308d1a8f0b9da1839b4012ebc1c92e473e2f16f4fe2115a2",
+            "kind": "native_rewrite",
+            "locations_hash": "8d5f034a3417954155551a4aeaef577a54e7441e90fe790feceaa5496c0407da",
+            "pair": [
+              20,
+              42
+            ],
+            "previous_event_hash": "3399275839ff07ac073ad927b72ba47eaa0a02e47747082248895e3d1e71fac0",
+            "round": 2,
+            "rule": "gamma-delta",
+            "world_hash": "cc2ac1e65d35a9ce4d7b8f7d8dc1963a1218d469c79118c40cb61c0920a71ce5"
+          },
+          {
+            "event_hash": "5cedca8246fcdf25625b8339c77529fd1d813fe6e67e406403c4308728f81874",
+            "kind": "native_rewrite",
+            "locations_hash": "e873365fd9c983b665e0b0c23ed6899773972073fc53d5e598a918fcbe32955e",
+            "pair": [
+              4,
+              45
+            ],
+            "previous_event_hash": "87c0cbc06a289b6d308d1a8f0b9da1839b4012ebc1c92e473e2f16f4fe2115a2",
+            "round": 2,
+            "rule": "gamma-delta",
+            "world_hash": "f43d1ef8ac3e054045c3b91b787540c3504da6faba0a8bde3cfe7f467b95b5ed"
+          },
+          {
+            "event_hash": "f61a89a92034532275bebcd40653cbfcd188b47fc7da306d1b442d00838e7452",
+            "kind": "native_rewrite",
+            "locations_hash": "1ab97e59873bf44ee10a3b215eb86a37416b9028e0e355196f4878e0c523ed30",
+            "pair": [
+              5,
+              46
+            ],
+            "previous_event_hash": "5cedca8246fcdf25625b8339c77529fd1d813fe6e67e406403c4308728f81874",
+            "round": 2,
+            "rule": "gamma-delta",
+            "world_hash": "130cce0253b6e49694762e987240ef12275278ab5c8507a52c7c17dd8a3f03a6"
+          },
+          {
+            "event_hash": "5a0ef8d1acdbb22241d2bb363847407af61c6d00f44f45d85082041451fa614c",
+            "kind": "native_rewrite",
+            "locations_hash": "444d398f72e810a9ad14ff2901d07e0c7cdd7d472cc9c6313f8671639b0358fc",
+            "pair": [
+              29,
+              50
+            ],
+            "previous_event_hash": "f61a89a92034532275bebcd40653cbfcd188b47fc7da306d1b442d00838e7452",
+            "round": 2,
+            "rule": "gamma-gamma",
+            "world_hash": "b0b4441e8229501c31a8a15c8a7fdd6e86e08e61b2ad7b360b5a92c9a61415bb"
+          },
+          {
+            "event_hash": "e4931e0cc32bc47b0c3dfdedf92ee3af7cbfb34a98bb14fcc5f7c31ab5d9d3d6",
+            "kind": "native_rewrite",
+            "locations_hash": "8fa5ea99f748622e529a63f011dd3102b3ce458d082aebd10033a01be408e1d1",
+            "pair": [
+              30,
+              54
+            ],
+            "previous_event_hash": "5a0ef8d1acdbb22241d2bb363847407af61c6d00f44f45d85082041451fa614c",
+            "round": 2,
+            "rule": "gamma-gamma",
+            "world_hash": "66b28cca2badd7edd5d6411e993fa519b2cd3816f18aeccf96c76b727a35dd3d"
+          },
+          {
+            "event_hash": "fdb7baf24b68bbbb5fc62359458a8c7f7a01b14d5332b62fd59fdae2b57ce519",
+            "kind": "native_rewrite",
+            "locations_hash": "4cc9a7bbcd0d7d50bc1eab05fb87aa7baf0c5a8d8353add5336ed839cef27b33",
+            "pair": [
+              43,
+              44
+            ],
+            "previous_event_hash": "e4931e0cc32bc47b0c3dfdedf92ee3af7cbfb34a98bb14fcc5f7c31ab5d9d3d6",
+            "round": 2,
+            "rule": "delta-delta",
+            "world_hash": "a6a6a9d3bc2ba957bc4fd800269b0fdd9d1c4aea23dec8862ed3436455684fd1"
+          },
+          {
+            "event_hash": "db5c0ed1adfd8af78e82eea9df483fc0e10f512714606beabf93d38c7f3869df",
+            "kind": "native_rewrite",
+            "locations_hash": "188d492900759c9e2640ce66ce0b7fcc644bd372515d672b626df9965f09369a",
+            "pair": [
+              47,
+              48
+            ],
+            "previous_event_hash": "fdb7baf24b68bbbb5fc62359458a8c7f7a01b14d5332b62fd59fdae2b57ce519",
+            "round": 2,
+            "rule": "delta-delta",
+            "world_hash": "1c947aa642462978b9ecd9d656125daccc6079ba98487feccb497f387ef72019"
+          },
+          {
+            "event_hash": "422de6a116922a46afd3f17883ae58b1683acc66d51670dcefa36e9134e95bae",
+            "kind": "native_rewrite",
+            "locations_hash": "2ee56bd3a4adce079a422aa2845142a1f68dd2a8596a4aa15a3e5234dd13b1ab",
+            "pair": [
+              51,
+              52
+            ],
+            "previous_event_hash": "db5c0ed1adfd8af78e82eea9df483fc0e10f512714606beabf93d38c7f3869df",
+            "round": 2,
+            "rule": "delta-delta",
+            "world_hash": "3cade357cd6bd3b9e915804fac02147ac2db8d2f4a43687c46cb22768d72ff16"
+          }
+        ],
+        "experiment": "G-024",
+        "external_packets": 2,
+        "final_hash": "3cade357cd6bd3b9e915804fac02147ac2db8d2f4a43687c46cb22768d72ff16",
+        "final_locations": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            6,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            7,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            8,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            9,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            10,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            11,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            12,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            13,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            14,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            15,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            16,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            17,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            24,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            25,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            26,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            31,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            32,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            33,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            34,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            35,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            36,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            37,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            38,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            39,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            40,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            49,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            53,
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "final_locations_hash": "2ee56bd3a4adce079a422aa2845142a1f68dd2a8596a4aa15a3e5234dd13b1ab",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "gamma"
+            ],
+            [
+              11,
+              "gamma"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              21,
+              "gamma"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ],
+            [
+              31,
+              "gamma"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "gamma"
+            ],
+            [
+              34,
+              "gamma"
+            ],
+            [
+              35,
+              "gamma"
+            ],
+            [
+              36,
+              "gamma"
+            ],
+            [
+              37,
+              "gamma"
+            ],
+            [
+              38,
+              "gamma"
+            ],
+            [
+              39,
+              "gamma"
+            ],
+            [
+              40,
+              "gamma"
+            ],
+            [
+              49,
+              "gamma"
+            ],
+            [
+              53,
+              "gamma"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 501,
+          "next_id": 55,
+          "tick": 11,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                49,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                53,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                31,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                1
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ],
+              [
+                33,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                34,
+                0
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                35,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                36,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                2
+              ],
+              [
+                37,
+                0
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                38,
+                0
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ],
+              [
+                39,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                22,
+                0
+              ],
+              [
+                31,
+                1
+              ]
+            ],
+            [
+              [
+                23,
+                0
+              ],
+              [
+                33,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                0
+              ],
+              [
+                35,
+                1
+              ]
+            ],
+            [
+              [
+                25,
+                0
+              ],
+              [
+                37,
+                1
+              ]
+            ],
+            [
+              [
+                26,
+                0
+              ],
+              [
+                39,
+                1
+              ]
+            ],
+            [
+              [
+                49,
+                1
+              ],
+              [
+                49,
+                2
+              ]
+            ],
+            [
+              [
+                53,
+                1
+              ],
+              [
+                53,
+                2
+              ]
+            ]
+          ]
+        },
+        "first_symbol": "gamma",
+        "future_contact_slots": 1,
+        "halt": "receiver_absorbed_or_lost",
+        "initial_hash": "cb048e7e5f33afbd97fbfa25030d3044a48371482289e8580f3525d75bc82738",
+        "initial_locations": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            3,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            4,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            5,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            6,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            7,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            8,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            9,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            10,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            11,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            12,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            13,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            14,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            15,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            16,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            17,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            24,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            25,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            26,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            27,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            28,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            29,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            30,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            31,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            32,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            33,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            34,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            35,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            36,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            37,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            38,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            39,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            40,
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "initial_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "gamma"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "gamma"
+            ],
+            [
+              11,
+              "gamma"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              19,
+              "gamma"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              21,
+              "gamma"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ],
+            [
+              27,
+              "gamma"
+            ],
+            [
+              28,
+              "gamma"
+            ],
+            [
+              29,
+              "gamma"
+            ],
+            [
+              30,
+              "gamma"
+            ],
+            [
+              31,
+              "gamma"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "gamma"
+            ],
+            [
+              34,
+              "gamma"
+            ],
+            [
+              35,
+              "gamma"
+            ],
+            [
+              36,
+              "gamma"
+            ],
+            [
+              37,
+              "gamma"
+            ],
+            [
+              38,
+              "gamma"
+            ],
+            [
+              39,
+              "gamma"
+            ],
+            [
+              40,
+              "gamma"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 512,
+          "next_id": 41,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                27,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                28,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                29,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                31,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                1
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ],
+              [
+                33,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                34,
+                0
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                35,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                36,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                2
+              ],
+              [
+                37,
+                0
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                38,
+                0
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ],
+              [
+                39,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                20,
+                0
+              ],
+              [
+                27,
+                1
+              ]
+            ],
+            [
+              [
+                21,
+                0
+              ],
+              [
+                29,
+                1
+              ]
+            ],
+            [
+              [
+                22,
+                0
+              ],
+              [
+                31,
+                1
+              ]
+            ],
+            [
+              [
+                23,
+                0
+              ],
+              [
+                33,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                0
+              ],
+              [
+                35,
+                1
+              ]
+            ],
+            [
+              [
+                25,
+                0
+              ],
+              [
+                37,
+                1
+              ]
+            ],
+            [
+              [
+                26,
+                0
+              ],
+              [
+                39,
+                1
+              ]
+            ]
+          ]
+        },
+        "last_event_hash": "422de6a116922a46afd3f17883ae58b1683acc66d51670dcefa36e9134e95bae",
+        "native_rewrites": 11,
+        "pattern": "alternating",
+        "processed": 2,
+        "receiver": 1,
+        "receiver_mutable": false,
+        "receiver_survives": true,
+        "rows": [
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "contact_gate": 19,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "gamma-gamma",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "packet": 41,
+            "packet_symbol": "gamma",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 35,
+            "round": 1,
+            "world_hash": "0d6ee4eb66ea3a0364e25f0e1355bbde50114d3075fcf0618b15dbf54bc22588"
+          },
+          {
+            "after": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "contact_gate": 20,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "gamma-delta",
+              "gamma-delta",
+              "gamma-delta",
+              "gamma-gamma",
+              "gamma-gamma",
+              "delta-delta",
+              "delta-delta",
+              "delta-delta"
+            ],
+            "packet": 42,
+            "packet_symbol": "gamma",
+            "receiver_mutable": false,
+            "receiver_survives": true,
+            "remaining_agents": 32,
+            "round": 2,
+            "world_hash": "3cade357cd6bd3b9e915804fac02147ac2db8d2f4a43687c46cb22768d72ff16"
+          }
+        ],
+        "stages": 8,
+        "word": [
+          "gamma",
+          "gamma"
+        ]
+      },
+      "name": "second_mismatch"
+    },
+    {
+      "history": {
+        "all_processed": true,
+        "changed_rounds": 7,
+        "dock_contact_cell": [
+          0,
+          0
+        ],
+        "events": [
+          {
+            "event_hash": "fbd1935db91a20adaf2bec05605cfd14e5c18b60cfa02a22c6d422a0c4c2fa26",
+            "gate": 19,
+            "kind": "external_spatial_packet",
+            "locations_hash": "09680d9438fe72c91a68b66e2559ffd27f7f84b61e470ec46da27ae16d4b71e3",
+            "loop": true,
+            "packet": 41,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "b0cedd761498b8994e8fc60bcbdb263511e9e7d6e6d99170579a6e65d8431689",
+            "round": 1,
+            "symbol": "delta",
+            "world_hash": "8ef02e16877f54e01c345deb570cc395a2a4b979eb774416b525ee0becaf4252"
+          },
+          {
+            "event_hash": "57156e3ec17261019b494793270f94d298f407d8ecdff81adedbfc23e50b454a",
+            "kind": "native_rewrite",
+            "locations_hash": "b12240ff4bb2d06fc88488e729838de91a59f17b69d3b53240dcaf5a619f74d3",
+            "pair": [
+              19,
+              41
+            ],
+            "previous_event_hash": "fbd1935db91a20adaf2bec05605cfd14e5c18b60cfa02a22c6d422a0c4c2fa26",
+            "round": 1,
+            "rule": "delta-delta",
+            "world_hash": "4d8a108187325ac897ab64ef718317fe9aa8c11c4c485cce6c6cff3ca22cb7a5"
+          },
+          {
+            "event_hash": "64648346186bcaf9b1c1ffbe064746369f1cc92cdbb2df56e72a9385b89380ee",
+            "kind": "native_rewrite",
+            "locations_hash": "e635758aa73ac888adcb4d1510a555b2b0572de9f7fcabc53813e3580fa4ea87",
+            "pair": [
+              2,
+              3
+            ],
+            "previous_event_hash": "57156e3ec17261019b494793270f94d298f407d8ecdff81adedbfc23e50b454a",
+            "round": 1,
+            "rule": "delta-delta",
+            "world_hash": "04cbd147690903c172d1fd721a458b4ae7852c92b74c3c9ca2b9032d1dc72255"
+          },
+          {
+            "event_hash": "39d4fdd84a51df298f26973a72608238a5c127e2364bc1a9d0f02b43a99c47ca",
+            "kind": "native_rewrite",
+            "locations_hash": "712faf09c63117031cf40d6ab3054e8c6221baae80221fbc2d07d939409089d1",
+            "pair": [
+              27,
+              28
+            ],
+            "previous_event_hash": "64648346186bcaf9b1c1ffbe064746369f1cc92cdbb2df56e72a9385b89380ee",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "world_hash": "e5d95aa4a59dcbd5ac8160c4f619e625175410b112df6fa2495f551a83e7b02c"
+          },
+          {
+            "event_hash": "4e9860b55040d99964ed44e0c78f5d05b66b24a79f4cc49fe3c5c44871518582",
+            "gate": 20,
+            "kind": "external_spatial_packet",
+            "locations_hash": "b6e65b17c60d617988c5e032f4c100f37d8937cdff27ea59f97b383b97ef352f",
+            "loop": true,
+            "packet": 42,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "39d4fdd84a51df298f26973a72608238a5c127e2364bc1a9d0f02b43a99c47ca",
+            "round": 2,
+            "symbol": "delta",
+            "world_hash": "8f5de5e99f6dfb39b5bbaf4bc3b8adefbba939855c7d265d1d2ba220270267fc"
+          },
+          {
+            "event_hash": "6ebfd35d1fdfdad08157ace4c7cc69b6810d6c0737b4a3b892eaea2e1c78f986",
+            "kind": "native_rewrite",
+            "locations_hash": "8805dd03e668420c87db7328d4a4e8ac9379b5cd9f1c704051ba75d83752c34d",
+            "pair": [
+              20,
+              42
+            ],
+            "previous_event_hash": "4e9860b55040d99964ed44e0c78f5d05b66b24a79f4cc49fe3c5c44871518582",
+            "round": 2,
+            "rule": "delta-delta",
+            "world_hash": "106feef7534df857ab7ef43f29e5ab6b9c758f344016c536b6bea870838eabee"
+          },
+          {
+            "event_hash": "e546de819d61294ddc84572882aad8996e82c3421c30476e8e93885708831254",
+            "kind": "native_rewrite",
+            "locations_hash": "77dddb065ad8d7823a5e44ca6dca74bdd6aeb11b1614c59a6a9b05c56e7f85d3",
+            "pair": [
+              4,
+              5
+            ],
+            "previous_event_hash": "6ebfd35d1fdfdad08157ace4c7cc69b6810d6c0737b4a3b892eaea2e1c78f986",
+            "round": 2,
+            "rule": "gamma-gamma",
+            "world_hash": "dace0880184f9cef808724bd1c0f17afde9d32e1027da8bc1eb52c1e7c1acc68"
+          },
+          {
+            "event_hash": "5798f61b6ed58ddb597bbd9537e830d29d01e79e8687237261449b907e01e848",
+            "kind": "native_rewrite",
+            "locations_hash": "d58dcb051fd77460ca99325e14ef1df2d0b96b4990bf2c715a03f8c7c0942823",
+            "pair": [
+              29,
+              30
+            ],
+            "previous_event_hash": "e546de819d61294ddc84572882aad8996e82c3421c30476e8e93885708831254",
+            "round": 2,
+            "rule": "gamma-gamma",
+            "world_hash": "b738ee8b544b6b6f090d9c81303b0f678e6699c5442ee8d3c31ecb495ddae63f"
+          },
+          {
+            "event_hash": "acbf7d6d01bf554d4c404e6f94f77a2225334b9f954ad13bbbe149572b6fed91",
+            "gate": 21,
+            "kind": "external_spatial_packet",
+            "locations_hash": "66fa092ea6ba9c936a2967ff0a26f36e8eb9662b1fd2774b3ca1fd415b5c84c3",
+            "loop": true,
+            "packet": 43,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "5798f61b6ed58ddb597bbd9537e830d29d01e79e8687237261449b907e01e848",
+            "round": 3,
+            "symbol": "delta",
+            "world_hash": "bce3511185bdc0614dfedfee8b7182e840f1379dcdc86a6470b4649226441efd"
+          },
+          {
+            "event_hash": "f4149ce2e68566ca52612538d98a466a797caf76c1c81260deac9a3c469f5e1a",
+            "kind": "native_rewrite",
+            "locations_hash": "06c79b7dae8f341b2871f428e0f47417bb02d163f00fb4eba358e8bfc4b2be95",
+            "pair": [
+              21,
+              43
+            ],
+            "previous_event_hash": "acbf7d6d01bf554d4c404e6f94f77a2225334b9f954ad13bbbe149572b6fed91",
+            "round": 3,
+            "rule": "delta-delta",
+            "world_hash": "597fcdb6d2f2ea1a057d8f788d7575af28e700b152c60ec187b8459e40f26a40"
+          },
+          {
+            "event_hash": "69c07c437e08a1bdb6802b2fbe2a6149f2f274fb67b53b4bf26c30a74c34ba33",
+            "kind": "native_rewrite",
+            "locations_hash": "43289696fc95a27f2e2e7a11bbf06555235654d947ec73faca57bbacbf0dcea2",
+            "pair": [
+              6,
+              7
+            ],
+            "previous_event_hash": "f4149ce2e68566ca52612538d98a466a797caf76c1c81260deac9a3c469f5e1a",
+            "round": 3,
+            "rule": "delta-delta",
+            "world_hash": "119f5cbc7e203adb11aaba414e87f9601492d40c1dd4ff4e5307ab81768a10fa"
+          },
+          {
+            "event_hash": "56a487cc15cae1a108d07022b7fd5617d4887d818df2319ec7ee3d666031471e",
+            "kind": "native_rewrite",
+            "locations_hash": "8510f4647e4ebdbb75d76284c2693630ee37d285fa0d435a0eeff08976cb1c76",
+            "pair": [
+              31,
+              32
+            ],
+            "previous_event_hash": "69c07c437e08a1bdb6802b2fbe2a6149f2f274fb67b53b4bf26c30a74c34ba33",
+            "round": 3,
+            "rule": "gamma-gamma",
+            "world_hash": "89e66fd0fec98156ecb067fe508ce12a5c7ffcdf401a279ad6bea5979787217c"
+          },
+          {
+            "event_hash": "7be603eb8432def767cf5ec44dcd8c81c16e02c4dae45ff9f1b45dcf3056507e",
+            "gate": 22,
+            "kind": "external_spatial_packet",
+            "locations_hash": "e82fda8ce69d20bc7bd0ceff305ec741505fe1899e2082e31c3935a46c5b9874",
+            "loop": true,
+            "packet": 44,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "56a487cc15cae1a108d07022b7fd5617d4887d818df2319ec7ee3d666031471e",
+            "round": 4,
+            "symbol": "delta",
+            "world_hash": "6f818f545dae1e52353edd0ac4e976cf281e8037e9a2710b100283804dd97bee"
+          },
+          {
+            "event_hash": "04cd3851d61750000ac5c3d831e4cd94cff05a7c14ae9910ca2809383e870668",
+            "kind": "native_rewrite",
+            "locations_hash": "7a6978305a5153a7076be4b8f652328259ebe1c2ef8139aeec13bbd7837384b2",
+            "pair": [
+              22,
+              44
+            ],
+            "previous_event_hash": "7be603eb8432def767cf5ec44dcd8c81c16e02c4dae45ff9f1b45dcf3056507e",
+            "round": 4,
+            "rule": "delta-delta",
+            "world_hash": "716b4c120be6709f1d8c090590267da178556dd67f6e87a941e435dc617739ba"
+          },
+          {
+            "event_hash": "ead665bb35c5883901312f6563f6dbd94fb5c2ee0d42f8058fa16b01a684bdb3",
+            "kind": "native_rewrite",
+            "locations_hash": "e7bae4b0738adfbb11a1110bec8e0806700b4e74789db2b3d7659f7ac6baf02e",
+            "pair": [
+              8,
+              9
+            ],
+            "previous_event_hash": "04cd3851d61750000ac5c3d831e4cd94cff05a7c14ae9910ca2809383e870668",
+            "round": 4,
+            "rule": "gamma-gamma",
+            "world_hash": "9edb341fe99e380dce3a38b3426f1f8fb76915ccefa5f95a274e6464dc83239a"
+          },
+          {
+            "event_hash": "ebe1a637bec24406634da6adfc671b36970afd4ae81e0944d59874de9e8172ec",
+            "kind": "native_rewrite",
+            "locations_hash": "3f7f55a6222363cde8b508c68e6c039358cb9d13d297fbe464f1b52cb318ea72",
+            "pair": [
+              33,
+              34
+            ],
+            "previous_event_hash": "ead665bb35c5883901312f6563f6dbd94fb5c2ee0d42f8058fa16b01a684bdb3",
+            "round": 4,
+            "rule": "gamma-gamma",
+            "world_hash": "78f20cec939cc9c38882f75fdd0ce81cee3702d6fefe1aec207579303b69a350"
+          },
+          {
+            "event_hash": "02a9f70500eff2bd487cefe6c48c9f5a3e2c3b5b301cd26b9368706ebac89b5b",
+            "gate": 23,
+            "kind": "external_spatial_packet",
+            "locations_hash": "8433dce390797ff73597951d24d434f6bbbd09ca2107f3c89d7d1e82a8ce66a5",
+            "loop": true,
+            "packet": 45,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "ebe1a637bec24406634da6adfc671b36970afd4ae81e0944d59874de9e8172ec",
+            "round": 5,
+            "symbol": "delta",
+            "world_hash": "8695ef2047b0f2bd477133adc1ac42a42b19ce2594818a6b49ded555e6c40a6e"
+          },
+          {
+            "event_hash": "81bcec53447bd0f23fb72dd5b1a3ea704e07887291b5532200732b7a71d3810e",
+            "kind": "native_rewrite",
+            "locations_hash": "282c2544bfcc3148e3d0bf4988bdfbab40a57e452bd5f6ab253f162bce5374aa",
+            "pair": [
+              23,
+              45
+            ],
+            "previous_event_hash": "02a9f70500eff2bd487cefe6c48c9f5a3e2c3b5b301cd26b9368706ebac89b5b",
+            "round": 5,
+            "rule": "delta-delta",
+            "world_hash": "a7c7349a6ee526435f83eee97dacc07ddc75b5c8b808c64aba63c6030085e320"
+          },
+          {
+            "event_hash": "4d6c7fee592655b108b27de94ba97aac0571c070b36ecd8f500547fd0f5bfacc",
+            "kind": "native_rewrite",
+            "locations_hash": "31d3c986f22a429ea33b879e50dcb85c4d4023c53c9451db461f355ad637b7ed",
+            "pair": [
+              10,
+              11
+            ],
+            "previous_event_hash": "81bcec53447bd0f23fb72dd5b1a3ea704e07887291b5532200732b7a71d3810e",
+            "round": 5,
+            "rule": "delta-delta",
+            "world_hash": "cc41f373fe71d5a86a8619deca5606ffa841e801219bfa875e0f3bbb384897a4"
+          },
+          {
+            "event_hash": "2afe9e211b40cd18a8ff864be65e0b5b8ed533da262ce1ebad3a94d3dfe6649b",
+            "kind": "native_rewrite",
+            "locations_hash": "efe2758ac5d55e972365d00b5d4e0e3f44a18667608bb465709330dfb6863be9",
+            "pair": [
+              35,
+              36
+            ],
+            "previous_event_hash": "4d6c7fee592655b108b27de94ba97aac0571c070b36ecd8f500547fd0f5bfacc",
+            "round": 5,
+            "rule": "gamma-gamma",
+            "world_hash": "8969145147daa77069255444c425b6068a284a72620150593036d75af5423440"
+          },
+          {
+            "event_hash": "444926a26b9c1936e5db18f74159afd896544fe1ba8664b02c88e90999121eb9",
+            "gate": 24,
+            "kind": "external_spatial_packet",
+            "locations_hash": "001068357d2fc8a9be6bee81b4248402039c51b276ce187c8fbf7515d99dc182",
+            "loop": true,
+            "packet": 46,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "2afe9e211b40cd18a8ff864be65e0b5b8ed533da262ce1ebad3a94d3dfe6649b",
+            "round": 6,
+            "symbol": "delta",
+            "world_hash": "0593b40c3991ae7b252437677834f2e8cf9915e36a095f12eb5856e0aa750bed"
+          },
+          {
+            "event_hash": "4b2548d3d4edeae61f55507ab90892cdd9f8f8f4d47e4d8f3b66c5f8aed43a3a",
+            "kind": "native_rewrite",
+            "locations_hash": "4f8d29b99ea7ff8e5adf3f698b256251f54ee443ce5d232bbb03822c1046d1a8",
+            "pair": [
+              24,
+              46
+            ],
+            "previous_event_hash": "444926a26b9c1936e5db18f74159afd896544fe1ba8664b02c88e90999121eb9",
+            "round": 6,
+            "rule": "delta-delta",
+            "world_hash": "4767cbedba60d8608339fc3b2a177a358751fbd670711d05320727d306c2d545"
+          },
+          {
+            "event_hash": "3cf7d3a2109f232927f9babd0b4f9e94914ec813273899224a9279351b38e6d5",
+            "kind": "native_rewrite",
+            "locations_hash": "369aea3022363c84de3999638166b49d9fc64c3145151b1f86411782b7924ad9",
+            "pair": [
+              12,
+              13
+            ],
+            "previous_event_hash": "4b2548d3d4edeae61f55507ab90892cdd9f8f8f4d47e4d8f3b66c5f8aed43a3a",
+            "round": 6,
+            "rule": "gamma-gamma",
+            "world_hash": "39e5ea12c5c9b096af00dbd722b18829e01815c9f120b63b9f027f50670ad1c7"
+          },
+          {
+            "event_hash": "55e8ed8b01334e0038f58262479ae877218c4f38b58f8477730ddb6fab30f590",
+            "kind": "native_rewrite",
+            "locations_hash": "098fe2b7d42167e004918dfb8a2c4ac6d59cc758a64e351b3ca70a8dc8c05b11",
+            "pair": [
+              37,
+              38
+            ],
+            "previous_event_hash": "3cf7d3a2109f232927f9babd0b4f9e94914ec813273899224a9279351b38e6d5",
+            "round": 6,
+            "rule": "gamma-gamma",
+            "world_hash": "7f76ea405b339b0b4070c976d6ed9ed12f413b4c4aaf55daa32e3f723fafda4b"
+          },
+          {
+            "event_hash": "b7527439f01acb865bf9965a2a5b99aac91b2b6022f2331abb191056a15e3576",
+            "gate": 25,
+            "kind": "external_spatial_packet",
+            "locations_hash": "43002db0c543a9eb805f428922a0e850f9e1491869e1ca19c713f862571c8c61",
+            "loop": true,
+            "packet": 47,
+            "position": [
+              0,
+              0
+            ],
+            "previous_event_hash": "55e8ed8b01334e0038f58262479ae877218c4f38b58f8477730ddb6fab30f590",
+            "round": 7,
+            "symbol": "delta",
+            "world_hash": "87c74f46460f73355dd7217114f232dddc7cfee1cd7471fbfeb7b1dd680fc199"
+          },
+          {
+            "event_hash": "58034fdd7567862f9d1107f34e16f3d098f127e2acaed311e71b1d7bb96ca95e",
+            "kind": "native_rewrite",
+            "locations_hash": "32304ecb818766c3518cb3afb4178983a5d23262e31dc782eebb1f9ee5c959d2",
+            "pair": [
+              25,
+              47
+            ],
+            "previous_event_hash": "b7527439f01acb865bf9965a2a5b99aac91b2b6022f2331abb191056a15e3576",
+            "round": 7,
+            "rule": "delta-delta",
+            "world_hash": "87f182677d3c678377df1d7ccffea4537e8424ed9ed6080be94c20bf51dbdc6c"
+          },
+          {
+            "event_hash": "5068ee5ee42a96f0fe922c9433b7865c8fec1a8827296e562f5a26d43a32ed19",
+            "kind": "native_rewrite",
+            "locations_hash": "470c3c205095fc3488c3c816074c0c58f360dd7ac97e8b7a3d18183c41bf9c46",
+            "pair": [
+              14,
+              15
+            ],
+            "previous_event_hash": "58034fdd7567862f9d1107f34e16f3d098f127e2acaed311e71b1d7bb96ca95e",
+            "round": 7,
+            "rule": "delta-delta",
+            "world_hash": "7a41a4d394f314b77128d5d250bc3b6f5b3cf9c9b5d13d763a3f82f75130bb83"
+          },
+          {
+            "event_hash": "2a4f1dafad45ace72ee746b87fd65a3fd6b189db05f07a5d947c327f167afb7a",
+            "kind": "native_rewrite",
+            "locations_hash": "386eb95f91cc77db21587a2f0734866b605372fa9a8c6c2652bfcab36241c3db",
+            "pair": [
+              39,
+              40
+            ],
+            "previous_event_hash": "5068ee5ee42a96f0fe922c9433b7865c8fec1a8827296e562f5a26d43a32ed19",
+            "round": 7,
+            "rule": "gamma-gamma",
+            "world_hash": "06c634150bda8f0f83d76024e7d38ee2e7c1ea20f01454ec6685d60809621408"
+          }
+        ],
+        "experiment": "G-024",
+        "external_packets": 7,
+        "final_hash": "06c634150bda8f0f83d76024e7d38ee2e7c1ea20f01454ec6685d60809621408",
+        "final_locations": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            16,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            17,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            26,
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "final_locations_hash": "386eb95f91cc77db21587a2f0734866b605372fa9a8c6c2652bfcab36241c3db",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              26,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 491,
+          "next_id": 48,
+          "tick": 21,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                2
+              ],
+              [
+                18,
+                1
+              ]
+            ]
+          ]
+        },
+        "first_symbol": "delta",
+        "future_contact_slots": 1,
+        "halt": null,
+        "initial_hash": "14a1e26e1add0368831190670b339774fb158d26412aeaa166fc0c1f106a6512",
+        "initial_locations": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            3,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            4,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            5,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            6,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            7,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            8,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            9,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            10,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            11,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            12,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            13,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            14,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            15,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            16,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            17,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            24,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            25,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            26,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            27,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            28,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            29,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            30,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            31,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            32,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            33,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            34,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            35,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            36,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            37,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            38,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            39,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            40,
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "initial_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "delta"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              5,
+              "gamma"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "delta"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "delta"
+            ],
+            [
+              12,
+              "gamma"
+            ],
+            [
+              13,
+              "gamma"
+            ],
+            [
+              14,
+              "delta"
+            ],
+            [
+              15,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              19,
+              "delta"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              21,
+              "delta"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "delta"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "delta"
+            ],
+            [
+              26,
+              "delta"
+            ],
+            [
+              27,
+              "gamma"
+            ],
+            [
+              28,
+              "gamma"
+            ],
+            [
+              29,
+              "gamma"
+            ],
+            [
+              30,
+              "gamma"
+            ],
+            [
+              31,
+              "gamma"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "gamma"
+            ],
+            [
+              34,
+              "gamma"
+            ],
+            [
+              35,
+              "gamma"
+            ],
+            [
+              36,
+              "gamma"
+            ],
+            [
+              37,
+              "gamma"
+            ],
+            [
+              38,
+              "gamma"
+            ],
+            [
+              39,
+              "gamma"
+            ],
+            [
+              40,
+              "gamma"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 512,
+          "next_id": 41,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                27,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                28,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                29,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                31,
+                0
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                7,
+                2
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ],
+              [
+                33,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                34,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                35,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                36,
+                0
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                2
+              ],
+              [
+                37,
+                0
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                1
+              ],
+              [
+                38,
+                0
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ],
+              [
+                39,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                2
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                20,
+                0
+              ],
+              [
+                27,
+                1
+              ]
+            ],
+            [
+              [
+                21,
+                0
+              ],
+              [
+                29,
+                1
+              ]
+            ],
+            [
+              [
+                22,
+                0
+              ],
+              [
+                31,
+                1
+              ]
+            ],
+            [
+              [
+                23,
+                0
+              ],
+              [
+                33,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                0
+              ],
+              [
+                35,
+                1
+              ]
+            ],
+            [
+              [
+                25,
+                0
+              ],
+              [
+                37,
+                1
+              ]
+            ],
+            [
+              [
+                26,
+                0
+              ],
+              [
+                39,
+                1
+              ]
+            ]
+          ]
+        },
+        "last_event_hash": "2a4f1dafad45ace72ee746b87fd65a3fd6b189db05f07a5d947c327f167afb7a",
+        "native_rewrites": 21,
+        "pattern": "uniform",
+        "processed": 7,
+        "receiver": 1,
+        "receiver_mutable": true,
+        "receiver_survives": true,
+        "rows": [
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "contact_gate": 19,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "packet": 41,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 35,
+            "round": 1,
+            "world_hash": "e5d95aa4a59dcbd5ac8160c4f619e625175410b112df6fa2495f551a83e7b02c"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "contact_gate": 20,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "packet": 42,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 30,
+            "round": 2,
+            "world_hash": "b738ee8b544b6b6f090d9c81303b0f678e6699c5442ee8d3c31ecb495ddae63f"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "contact_gate": 21,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "packet": 43,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 25,
+            "round": 3,
+            "world_hash": "89e66fd0fec98156ecb067fe508ce12a5c7ffcdf401a279ad6bea5979787217c"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "contact_gate": 22,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "packet": 44,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 20,
+            "round": 4,
+            "world_hash": "78f20cec939cc9c38882f75fdd0ce81cee3702d6fefe1aec207579303b69a350"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "contact_gate": 23,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "packet": 45,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 15,
+            "round": 5,
+            "world_hash": "8969145147daa77069255444c425b6068a284a72620150593036d75af5423440"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "contact_gate": 24,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "packet": 46,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 10,
+            "round": 6,
+            "world_hash": "7f76ea405b339b0b4070c976d6ed9ed12f413b4c4aaf55daa32e3f723fafda4b"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "contact_gate": 25,
+            "dock_free_principal_count": 1,
+            "native_rules": [
+              "delta-delta",
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "packet": 47,
+            "packet_symbol": "delta",
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "remaining_agents": 5,
+            "round": 7,
+            "world_hash": "06c634150bda8f0f83d76024e7d38ee2e7c1ea20f01454ec6685d60809621408"
+          }
+        ],
+        "stages": 8,
+        "word": [
+          "delta",
+          "delta",
+          "delta",
+          "delta",
+          "delta",
+          "delta",
+          "delta"
+        ]
+      },
+      "name": "matched_uniform_delta"
+    }
+  ]
+}

@@ -1,0 +1,1630 @@
+{
+  "stats": {
+    "contradiction_principal": 6049,
+    "iterations": 6050,
+    "strand_steps": 43312,
+    "independent_rechecks": 6050,
+    "contradiction_daughter": 1
+  },
+  "rows": [
+    {
+      "M": 12,
+      "partitions": 35,
+      "stats": {
+        "contradiction_principal": 1750,
+        "iterations": 1750,
+        "strand_steps": 11052,
+        "independent_rechecks": 1750
+      },
+      "rows": [
+        {
+          "partition": 0,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 322,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 1,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 318,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 2,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 311,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 3,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 286,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 4,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 326,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 5,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 323,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 6,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 305,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 7,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 290,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 8,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 303,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 9,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 328,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 10,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 305,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 11,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 299,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 12,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 283,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 13,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 338,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 14,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 285,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 15,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 309,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 16,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 326,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 17,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 355,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 18,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 313,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 19,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 325,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 20,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 313,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 21,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 317,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 22,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 326,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 23,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 299,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 24,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 320,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 25,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 301,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 26,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 307,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 27,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 321,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 28,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 333,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 29,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 316,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 30,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 333,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 31,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 348,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 32,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 309,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 33,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 305,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 34,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 354,
+            "independent_rechecks": 50
+          }
+        }
+      ]
+    },
+    {
+      "M": 14,
+      "partitions": 86,
+      "stats": {
+        "contradiction_principal": 4299,
+        "iterations": 4300,
+        "strand_steps": 32260,
+        "independent_rechecks": 4300,
+        "contradiction_daughter": 1
+      },
+      "rows": [
+        {
+          "partition": 0,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 364,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 1,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 338,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 2,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 346,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 3,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 382,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 4,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 349,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 5,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 359,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 6,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 311,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 7,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 378,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 8,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 329,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 9,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 359,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 10,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 404,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 11,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 383,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 12,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 410,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 13,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 370,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 14,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 412,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 15,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 353,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 16,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 387,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 17,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 414,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 18,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 320,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 19,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 357,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 20,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 338,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 21,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 342,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 22,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 322,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 23,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 370,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 24,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 372,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 25,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 399,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 26,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 397,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 27,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 377,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 28,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 378,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 29,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 413,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 30,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 368,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 31,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 327,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 32,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 323,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 33,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 346,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 34,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 370,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 35,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 347,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 36,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 375,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 37,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 411,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 38,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 407,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 39,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 414,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 40,
+          "stats": {
+            "contradiction_principal": 49,
+            "iterations": 50,
+            "strand_steps": 403,
+            "independent_rechecks": 50,
+            "contradiction_daughter": 1
+          }
+        },
+        {
+          "partition": 41,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 345,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 42,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 408,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 43,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 358,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 44,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 359,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 45,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 374,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 46,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 426,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 47,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 379,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 48,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 349,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 49,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 424,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 50,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 363,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 51,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 403,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 52,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 420,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 53,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 373,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 54,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 374,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 55,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 349,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 56,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 376,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 57,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 402,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 58,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 377,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 59,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 379,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 60,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 385,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 61,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 401,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 62,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 397,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 63,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 383,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 64,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 366,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 65,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 398,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 66,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 361,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 67,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 365,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 68,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 381,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 69,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 382,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 70,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 384,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 71,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 363,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 72,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 382,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 73,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 361,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 74,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 410,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 75,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 349,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 76,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 368,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 77,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 345,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 78,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 403,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 79,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 367,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 80,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 378,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 81,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 354,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 82,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 414,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 83,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 422,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 84,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 380,
+            "independent_rechecks": 50
+          }
+        },
+        {
+          "partition": 85,
+          "stats": {
+            "contradiction_principal": 50,
+            "iterations": 50,
+            "strand_steps": 399,
+            "independent_rechecks": 50
+          }
+        }
+      ]
+    }
+  ],
+  "examples": {
+    "contradiction_principal": {
+      "M": 12,
+      "partition": 0,
+      "order": [
+        "M",
+        "M",
+        "M",
+        "M",
+        "M",
+        "M",
+        "M",
+        "M",
+        "G",
+        "D",
+        "M",
+        "M",
+        "M",
+        "D",
+        "M",
+        "D",
+        "D",
+        "G"
+      ],
+      "assign": {
+        "gamma": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            12,
+            3
+          ]
+        ],
+        "delta": [
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "daughter_slots": {
+        "141": [
+          1,
+          2
+        ],
+        "145": [
+          14,
+          2
+        ],
+        "169": [
+          10,
+          2
+        ],
+        "146": [
+          10,
+          3
+        ],
+        "148": [
+          5,
+          1
+        ],
+        "153": [
+          2,
+          2
+        ],
+        "157": [
+          7,
+          2
+        ],
+        "160": [
+          6,
+          1
+        ],
+        "161": [
+          6,
+          2
+        ],
+        "163": [
+          12,
+          0
+        ],
+        "164": [
+          12,
+          1
+        ],
+        "165": [
+          12,
+          2
+        ]
+      },
+      "result": {
+        "status": "contradiction_principal",
+        "iteration": 0,
+        "event": 9,
+        "stats": {
+          "iterations": 1,
+          "strand_steps": 9
+        }
+      }
+    },
+    "contradiction_daughter": {
+      "M": 14,
+      "partition": 40,
+      "order": [
+        "M",
+        "M",
+        "M",
+        "M",
+        "M",
+        "M",
+        "G",
+        "M",
+        "M",
+        "M",
+        "M",
+        "M",
+        "D",
+        "D",
+        "G",
+        "M",
+        "D",
+        "D",
+        "M",
+        "D",
+        "M",
+        "G"
+      ],
+      "assign": {
+        "gamma": [
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "delta": [
+          [
+            11,
+            0
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "daughter_slots": {
+        "141": [
+          7,
+          2
+        ],
+        "145": [
+          1,
+          2
+        ],
+        "146": [
+          8,
+          3
+        ],
+        "148": [
+          3,
+          0
+        ],
+        "153": [
+          4,
+          2
+        ],
+        "169": [
+          2,
+          2
+        ],
+        "157": [
+          2,
+          3
+        ],
+        "160": [
+          0,
+          1
+        ],
+        "161": [
+          0,
+          2
+        ],
+        "163": [
+          20,
+          0
+        ],
+        "164": [
+          20,
+          1
+        ],
+        "165": [
+          20,
+          2
+        ]
+      },
+      "result": {
+        "status": "contradiction_daughter",
+        "iteration": 0,
+        "stats": {
+          "iterations": 1,
+          "strand_steps": 22
+        }
+      }
+    }
+  },
+  "noncontradictions": []
+}

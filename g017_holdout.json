@@ -1,0 +1,8916 @@
+{
+  "counts": {
+    "eligible": 346,
+    "ever_changed": 167,
+    "fully_three_pulses": 312,
+    "terminal_locked_final": 126,
+    "three_changes": 0,
+    "trials": 512,
+    "two_changes": 1
+  },
+  "parameters": {
+    "base_seed": 50000,
+    "input_policy": "farthest_connected_free_gamma",
+    "n": 512,
+    "n_agents": 9,
+    "prestabilization_steps": 48,
+    "pulse_count": 3,
+    "pulse_symbol": "delta",
+    "receiver_policy": "first_aux_to_aux_port",
+    "start": 2048
+  },
+  "rows": [
+    {
+      "anchor": [
+        7,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2048,
+      "initial_hash": "2ebbe7f469275f7a2ce4893835cf56dbc56fc0d490f9090463189c932b31584b",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2049,
+      "initial_hash": "1aae11b08150a248eaa2f4d014c0944621ce359789c3f53d9de9aa712b970ad4",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2050,
+      "initial_hash": "5c7c03f80fd1a2b85edc9b85ec031d497bcb78ebf5d8fb6767fe1885292c5b47",
+      "native_rewrites": 8,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2051,
+      "initial_hash": "a65570649630c47b4fb1315fc0eab26cb1b64704eb4f309e320fa4287efd0aee",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2052
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2053,
+      "initial_hash": "82c1dd14eabdd27207a945eb67c4748ff8c7706be67d63ab71b5a4d06e57530f",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2054,
+      "initial_hash": "460be1d9f26375a576117b0ff09f9364ad4ec775665b31e78214b137a443f067",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2055
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2056,
+      "initial_hash": "0325d0559b67354ed6da4cd9df4c733ff5a793767e151ef3347b6e3e4b9669a3",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2057
+    },
+    {
+      "eligible": false,
+      "index": 2058
+    },
+    {
+      "anchor": [
+        14,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2059,
+      "initial_hash": "95ee3221e7ebdcec8f8b5749833bc557aeef173d940af1870afe78bb3cd19587",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2060
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2061,
+      "initial_hash": "78179f617c3fe72bd61d6fe7ff24c06afbecd667c062af01dc71ee9c57df7864",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2062,
+      "initial_hash": "e4b463a8c5f67a0c35631e7db004d846a5861b7347d0120a34a11a82c11e3a1c",
+      "native_rewrites": 8,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2063,
+      "initial_hash": "fc1f8f9cf7bf53052c06611ea5ceeea07d56aba012c274a47eb7dcfa95670b02",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2064
+    },
+    {
+      "anchor": [
+        11,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2065,
+      "initial_hash": "711c88ccb8cf979bd25766950e09e3b9f878a2ba21005c0218b257521bff4fa3",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2066,
+      "initial_hash": "59a0ca70d64f994e97fc49b1b88f60d9ba69ebff216cfde4c26c0a21d3b11640",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2067,
+      "initial_hash": "b6ff4e826f2e8bfdc690c1b2b3b2af3f8069211ded2d44e247e3687785ebc112",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2068,
+      "initial_hash": "9103b7381a88e5fe9cf66bfa24d76e64cdc7b5de4d7e10613a44784058d4eb0f",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        8,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2069,
+      "initial_hash": "59312450844ea65cff48c5e50429dc78613d1762d85a4814a2e237e6d49e7844",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2070
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2071,
+      "initial_hash": "d2d367bbda29d1e9a8b29bca230ed47f19804acac16231ca4da54e1c69408e72",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2072
+    },
+    {
+      "eligible": false,
+      "index": 2073
+    },
+    {
+      "anchor": [
+        5,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2074,
+      "initial_hash": "f53c2da07759ada4128b42cd286d0b14a1b84a555793c8beb1fa1c121d1e3be7",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2075
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2076,
+      "initial_hash": "5b791494a487b0f3c251e11440e35a56351d8fa912e2be329220f7cb4b3915ca",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2077
+    },
+    {
+      "anchor": [
+        5,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2078,
+      "initial_hash": "40479417bc2d2a505c5382cf787bc9244534acaccdde1b902d7f02fee4433924",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2079,
+      "initial_hash": "a6fee0759282cd31d31769ade93c6736e568eca093586a60f28eb948f3afd0d3",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2080
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2081,
+      "initial_hash": "8d08dcdce7222d0fa5bb0e9198cd32a2600fcfdcf345acc2454c42cb2ee51fef",
+      "native_rewrites": 7,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2082
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2083,
+      "initial_hash": "b2b72576f87cd47e6f62778fa2fcfecf60dff468c6f61d54f524c5cb6611a56f",
+      "native_rewrites": 5,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2084,
+      "initial_hash": "9d2f6de6b6ee9e43fd9962048a0bd073d42a802b87224805ee424b2ebe06147f",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2085,
+      "initial_hash": "5f9d3fc489e7c6d4a3e994c6569ae428ec39ef7f347552a5704387d3efa09b8b",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2086,
+      "initial_hash": "ebf66516b36ab3b31e08d28915cc67d78e829d84462713a123cefe281c282b50",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2087,
+      "initial_hash": "10a13a5f6a816d4e319cf9bf80465efd2b9ffa0f48e32254d96ad52a565bacb7",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2088,
+      "initial_hash": "f25383c878b4954e84ba29cfc08d15fa5007a1176f2e8c18de42f47b44fa4349",
+      "native_rewrites": 7,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2089
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2090,
+      "initial_hash": "624b8e598eb6a094f632632b033a9451fd87bbbed5f34a0f5b13b542e32b129a",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2091,
+      "initial_hash": "1832e0f64fc3f23f0100dff6c642e4da03a480b23748a0d32c6eb7d2f41fc37c",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        8,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2092,
+      "initial_hash": "9f9c13ea095ee540f135ddef708d39d97513790c7db48d80c06a058a0a5e0529",
+      "native_rewrites": 7,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2093,
+      "initial_hash": "df242564eb80089835e6fa235b254d7fd8c9cc2d215441b1e216dda0ed6c07f3",
+      "native_rewrites": 12,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2094,
+      "initial_hash": "89076424dd878291da36824463f5773eb95476f50783057984e70cbad130d2a5",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2095,
+      "initial_hash": "2025c55864ca276a7150068fa5ce4f724fd4b7ff0d627146f5cd3d956a8bceb5",
+      "native_rewrites": 7,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2096,
+      "initial_hash": "3fcc195e0f36634ed5f1c62cee4e15b03386ed4c57000e98d8390781c6ed4070",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2097,
+      "initial_hash": "6d18641a50f3804c57af1fc6ae591cf8a0dd49cf50c5c1dd8fa682eaf146d102",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2098
+    },
+    {
+      "eligible": false,
+      "index": 2099
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2100,
+      "initial_hash": "60826169fb1a9206654e3d1641cbc98d6328f0601d68b5ddbba11f65a8fbc631",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        7,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2101,
+      "initial_hash": "1c3da01ca5ce9080400d2a8b2451a1853bea0ccb152d98ce87f64d4833cd9ab3",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        6,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2102,
+      "initial_hash": "ff966dc00188c88b81bf4451d0b169309eb9319348955f336c0088168204c8aa",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        15,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2103,
+      "initial_hash": "ae89e68e9ee0a9ac452be33d3304937516c160141230e4be02ac943c038fa75e",
+      "native_rewrites": 12,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2104
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2105,
+      "initial_hash": "06ec706059ab00a4e410266cec86f163719b883edb5f795e7a8b8d70f8485fdf",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2106
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2107,
+      "initial_hash": "5e1e0550e62cf5575df30fd91ee4e487a6afeedbdddf9e917172da9cd6d41d16",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2108
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2109,
+      "initial_hash": "2dac5f5e6fc2e35c928382e50a9176b559988edbae0af0c75acd78ccdeac6e4d",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2110
+    },
+    {
+      "eligible": false,
+      "index": 2111
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2112,
+      "initial_hash": "01104e0da1ee7678dea6358e0acfcded69ed02ad3fb4d0694fceadcdf244fadc",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2113
+    },
+    {
+      "anchor": [
+        8,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2114,
+      "initial_hash": "b675dc1ad8a5fc5aa2c8b69a2d2acf537f7abcd27dee19e5be81daedd4db3b97",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2115,
+      "initial_hash": "dd3e4f9de870b1683d82710ec21873396232148ec52bd4605d6735c8e0a43667",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2116
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2117,
+      "initial_hash": "15b38f92d94802e1918b291429092ef7da62832c4dce62b01edfe06e86bc59c6",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2118,
+      "initial_hash": "5ab89c4e89da0cec4d1459289b2994f10cb69aaf954186014a5a8641353b7096",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2119
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2120,
+      "initial_hash": "94f254bcdda85f031b5e3c5e8a8e408fd41b26d922b94b02d1f5afca4a1e4207",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2121
+    },
+    {
+      "eligible": false,
+      "index": 2122
+    },
+    {
+      "eligible": false,
+      "index": 2123
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2124,
+      "initial_hash": "d9893fc4fcd309ceac10b6fd2b20a3510834bbf216138bf2aab72508ec93c2df",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        7,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2125,
+      "initial_hash": "7cf7c6d184582c651ecdc357a978b40a1a6c7cb5608001151e9e81b983759499",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2126
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2127,
+      "initial_hash": "54abd26b117625222413fd7d86c86fd375c91bd27d14294f3456c8e1d8daaf2a",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2128,
+      "initial_hash": "454ed9f68a240b59faca4952c4793eb34be91ba5062f673a2172bc6bd96e5344",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2129
+    },
+    {
+      "anchor": [
+        18,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2130,
+      "initial_hash": "c3fb904fee2c974c0cce6eb3b18abe75e45092cf5810ea31024fc3637225a3e0",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2131,
+      "initial_hash": "3e198b113d81c14812bdb79949a0b31aabc40b92cd521778bb7242e0001726b5",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2132,
+      "initial_hash": "54aa6e3a416b5b2bcfd108e687d1ed1e33e533d3a35165d10fc1e193e6da676d",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2133,
+      "initial_hash": "fed3a4b23dc459ed6fe8dfc0ab08e3718d385fd5b9a3024f3e3a3e4015194bcf",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2134
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2135,
+      "initial_hash": "b14efa796e254c5ca51cf7b8bfd71eb6b354a52e2dfb6ab03f6cb6d6ac5042cd",
+      "native_rewrites": 12,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2136,
+      "initial_hash": "7524b602dc89db0969b6b12dd2f5406e1ee514df53f381cca99dd9b1403b9db2",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2137
+    },
+    {
+      "eligible": false,
+      "index": 2138
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2139,
+      "initial_hash": "26ef81db1a0a1db64019ce19d7ddd1c7f85d8e6adac1a60fdd2b8523f6b14bfe",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2140,
+      "initial_hash": "944933b2c7ef6da240d9e58ef420e2c48d6300b2b903b8e1e71847b8ccb03e63",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2141
+    },
+    {
+      "eligible": false,
+      "index": 2142
+    },
+    {
+      "eligible": false,
+      "index": 2143
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2144,
+      "initial_hash": "dbc0fcc75dc29a295f4cf1cd83b7d87a9670666b4e57714b3dd389c3eb52eada",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2145
+    },
+    {
+      "anchor": [
+        12,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2146,
+      "initial_hash": "296f0e40af3a04922b7b616665a5d2463919948d18e597bc001f6fac1778989f",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2147
+    },
+    {
+      "anchor": [
+        8,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2148,
+      "initial_hash": "c12dbe06a093e4ea138832ef17dce1ef2c64aaeaaa04481dace1445a7b1f9f49",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2149
+    },
+    {
+      "eligible": false,
+      "index": 2150
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2151,
+      "initial_hash": "cf61104fd170e2c36ba3979b7a27a3b35233712c9c17e544bcedc0a8c7f1c65a",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2152,
+      "initial_hash": "227f36938df77e815886c61fdf444eb8ee6dcaa482329acd5b3680e4b5aa5a86",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2153,
+      "initial_hash": "d6c56a544de7ebcff4d0a7f7836217e9cb291906051de3613dcc3e23d94cd26a",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        true,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2154,
+      "initial_hash": "acaeab296ac625815061d7ef45f8a5abe4b2ca6340a249659cfc7307bbcf9862",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2155,
+      "initial_hash": "7a3fc99d71720a8bfc140b93ccbca98cb0f026d8ddcee3d047903136215300ed",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2156
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2157,
+      "initial_hash": "cc1a7c86615eb9754afe72884f66c962b82c16fdc9f38128c08b332a01922952",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2158
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2159,
+      "initial_hash": "df93962928efa8c0148663ea22a02b2da5426691bc2f52a31859df7bd4898dae",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2160,
+      "initial_hash": "a6c57f7683180994e97194a9e65e1164cca13a401216110443b8f76147dcbd4a",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2161
+    },
+    {
+      "eligible": false,
+      "index": 2162
+    },
+    {
+      "eligible": false,
+      "index": 2163
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2164,
+      "initial_hash": "0ed04af1aa6ca94cc4fd728eb6aba4a69193fba822b51f5f94557e898b5eb63c",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        24,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2165,
+      "initial_hash": "798dc500e42e2072abfbd59cf0301a0148874ab3aa87c29c770bead5df442c70",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2166
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2167,
+      "initial_hash": "03313e1c2f36d9796f7f53c1e9180ab01ae0cfae1aae9c8af535bf78de405aed",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2168,
+      "initial_hash": "58ca506803518e6d0ab888491da00a2323693d562bcf58e562ae72a6bb2c4900",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        12,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2169,
+      "initial_hash": "899cd5707d4f30f2b2d5e122094de9603f486e545e54efd620a3f17eb301c4ae",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2170
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2171,
+      "initial_hash": "bdbdf1e63ca92bd3f3ceeda6337e4afded3b2570271b41c8054c24083bd293cc",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2172,
+      "initial_hash": "1e5de2d5fedba3696ae2740836cad7200a4b1d1ab277878bb9a2ee75300734f5",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2173
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2174,
+      "initial_hash": "2733d9f19185d0c4aa468023a4bcb65dcc49eb548d49d74d43fb7cd3ea431434",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2175,
+      "initial_hash": "2049636f73dc47af6ccb987ea93629a43681280adb161bef2288eccbff6e6a89",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2176,
+      "initial_hash": "b1ac6c32fb62bc61cb7cce41839df611dc6707bc9592ecd1c6f40631a410ab1e",
+      "native_rewrites": 15,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2177,
+      "initial_hash": "c057132c8efb070debcb776e53637ff519926516e14404f2da5624919e042b09",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2178,
+      "initial_hash": "9809bd8bf6218cc9358b413cea8877485744df65c9a0676f12f1d409524cd9f9",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2179,
+      "initial_hash": "d2e628cc4033bdeb15b8670c0c5b7426c0bfd89ce8ef926a19776169e6886ef4",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2180,
+      "initial_hash": "881941c3ef85b80b7dcb9a764afd7437f82ddddd497e770b0c1cdeb9fbff6991",
+      "native_rewrites": 5,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        false,
+        true,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2181,
+      "initial_hash": "1281124f75950fba4c1b3aec290fa7c815c2f5f07d95fa7a560033bebfb45274",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2182,
+      "initial_hash": "194d653c827fcaf8453206271009f8b72879c49b99179f0e350d12f9f0bb7a89",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2183
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2184,
+      "initial_hash": "23d1a95fea78c4bf1c032155562125e31f0444d4e605724bc0f39b27d57b92f5",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2185,
+      "initial_hash": "83f00c1ea034e35545b4f2565f033b2626f658eb4c1fb18c3f3802654cd471c9",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2186
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2187,
+      "initial_hash": "09c27c25d8b265c0e5c29613bdbefa89ab0a9a6818ba5286d6690a0725982ba1",
+      "native_rewrites": 15,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        5,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2188,
+      "initial_hash": "62e4878038b1aa6c6b08eb5dbf73948afbf41e5dbfa02bfb4a178fd42ab51747",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2189,
+      "initial_hash": "03e9da663b979ecbc1686876c108da3762b2cc7511de5dc5f0dd2993f302c0ae",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2190
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2191,
+      "initial_hash": "147a7fc1b39298e300b0e085308bc56eba1946ccd9bdaeb3047f32d811a464f9",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2192,
+      "initial_hash": "2875d15d80249fdb66296a48190528cc8c11d112f73cf53d200797befb24e88d",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2193,
+      "initial_hash": "a11bac3f08a114d9e23c4ae28d6d2ac12a896d9d11efee75bff3d4f7324bb1dd",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        13,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2194,
+      "initial_hash": "2c507c727ea96e6c80458e005332a5413fd783ae5b6e70ff0ba8f03d321b18cf",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2195,
+      "initial_hash": "36d9cae30551998a0a10e57422e02b406db786fe09c65230e591b67dbf721f1e",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        12,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2196,
+      "initial_hash": "7a3127f24bfc98f9f9445efa760fec7a1eb86039943538f03d3e56ffbd63a5c6",
+      "native_rewrites": 8,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        15,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2197,
+      "initial_hash": "49f726d9dca7cc1fd971b200e5599973885ed4b886656aec31d8683a7ab2adf2",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2198,
+      "initial_hash": "4153083305e741486878ce2b553d6aa65385c85b08330ce4003a62c4400bf6f6",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2199,
+      "initial_hash": "20cacd3a73f99b39aa6944fcb13ce6baab101d8963ca69bbab21d2e729ed97ac",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2200,
+      "initial_hash": "6e32aa7342dfb381fa291e0b6fcea141682f40a6d2d79134663d5c1d313081d6",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2201,
+      "initial_hash": "602a16d2fbe837b2b99ccf27aa56daf21dded8e4114dffcb984cf1ae22b80708",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        7,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2202,
+      "initial_hash": "c30e10fb1ebaf3d92f6cc6242af76f73103d91691f91a625ae6b90fed5b0185f",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        12,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2203,
+      "initial_hash": "b285b47c3f69207f3303640fd01c624e90a979d92a04639931d0de05784012c0",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2204,
+      "initial_hash": "c68af1bccce4f0d89e6501a2d503be25323371c42935cbd596f67bfa7f64c97c",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2205,
+      "initial_hash": "851a2c8db033198d8e26ce25d8bc6370d01311276be74eb709642084c2d16960",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        9,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2206,
+      "initial_hash": "5de96852dafcd4c070605c7ef1c6c68f69638c5850ad96f0b79c57805192ad93",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2207
+    },
+    {
+      "eligible": false,
+      "index": 2208
+    },
+    {
+      "anchor": [
+        9,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2209,
+      "initial_hash": "60683e9f7eb39a22d303d69b341eaf35e6e7364cec2ed15d2e7557206349d9ec",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2210,
+      "initial_hash": "60e3cbe8ce6b2148c981b215ae98eae911c452e8467c27070bca01990af83471",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        5,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2211,
+      "initial_hash": "e41a6b21d6922c5bb14b2bfc034d781fdf3db9ea5f5803e2d22b660418a64649",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2212,
+      "initial_hash": "e814252394a7464557830dc325dc327a3245cf2890c3eb75ddc078b96c2d7b81",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2213,
+      "initial_hash": "0e0405620ccf48b39c882063dd867f235c08dadb485acae6383a66eb6935caeb",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2214,
+      "initial_hash": "6f7785fa0aefe9f02f6576fd64c62ea9c5e857afc95d31888072c9a5e465c180",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2215
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2216,
+      "initial_hash": "3148cd2687a47f24dbda547fc006b00317fec8e64fe92fac81ed44deb5393b49",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2217
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        false,
+        true,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2218,
+      "initial_hash": "d46b671c5f7aab68bdf599e9765f08e463e76ac96fbd81b48c52910cc725de73",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2219
+    },
+    {
+      "eligible": false,
+      "index": 2220
+    },
+    {
+      "eligible": false,
+      "index": 2221
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2222,
+      "initial_hash": "d46ea8f51c57c07b8cec067bb3479dc7e1b9c6efacae680330cc1fc209fb2cd3",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2223,
+      "initial_hash": "074b2fdd9380fdf20dd5ba7e56f4e648673616713ce38be9aa023f8f34f182d7",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2224
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2225,
+      "initial_hash": "7c9d78e8519d9309565267cda8615666f930016bf9ef2fdf24e8953d81df8c67",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2226,
+      "initial_hash": "27472e149eacd825ebf5e41dafc44ea3c15c7b2d7106e8198ff85266018a019e",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2227,
+      "initial_hash": "f9fd5a6de51ec007ee44306dbe30f5e62ac9e83fac388724ab6f9e0fa28d7091",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        12,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2228,
+      "initial_hash": "a2f6be472dccf4ef7de3a6ac337d9a084181404617e5fb15aead43e8e6a18544",
+      "native_rewrites": 5,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2229
+    },
+    {
+      "eligible": false,
+      "index": 2230
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2231,
+      "initial_hash": "14946b351fa286dbf368a4c8dd45b38525a09c2cbfd32f70dac8b86d9126ebb3",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2232,
+      "initial_hash": "a4f3b0c19f481929b02c128d1454d9d2b6e1e7e77b766e797a1c09c298a3bf53",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2233
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2234,
+      "initial_hash": "070d29c543f08da1ee8eb6904970f48fd92219f5dffaecafe5639211721f60c0",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2235
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2236,
+      "initial_hash": "e4e6ca8caa6d04fc52ec376805e0bba7ed6dbf4925f09710404faa8107fc9e79",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2237,
+      "initial_hash": "adccfa2591224cc35cc49735d0a75ab63964b5d6b73d7cd6f210da9fc2de00b2",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2238,
+      "initial_hash": "b0698d493f66734581c503fce08d7724d2c1a5be98f85e3aa8cf99115f30be7f",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2239,
+      "initial_hash": "407cc0b1bc5e3f49b9f224e17117455da058c207350d52afe493d137425ab85d",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2240,
+      "initial_hash": "c211dd11492fe7e3aca86ec3c8684fc5a50fc5a835ba0a60abdab64cf091beae",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2241,
+      "initial_hash": "0cee6bd234624fe8d968f3009f1fa1470ca81482247b78972a1b9f0cd9e4a68d",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        7,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2242,
+      "initial_hash": "b923d68ffb70450afa0574d06d5487429ba5d72c043fe2b58da82ff10afbf5b9",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2243,
+      "initial_hash": "ae79abb374e3a3eeba269eb36dfc8fbab62b0f40067c2087610eeffaef6f4f15",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2244
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2245,
+      "initial_hash": "c86dc39dabc6f864dcd174e0e8edc78486f49489ba9c9f49c6fe43689f384142",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2246
+    },
+    {
+      "eligible": false,
+      "index": 2247
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2248,
+      "initial_hash": "991aff5f8d5a62f18e41d91bbf71e5348d509ec39718151f12d19196694de812",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2249,
+      "initial_hash": "d5a130fe209ded85dabf8ddb0ad127f2770dc97cd260ecb2e5bbd3a67a9f4dc3",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2250
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2251,
+      "initial_hash": "7bfd80622a886fb2e4ffd3bdcfc9518dc4f96e57c426f99b20b07efb536f9b05",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2252,
+      "initial_hash": "0caf1be19a3f7a08807a19e5dd0696bdae702a6776bdce36a24007a685a3db0c",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2253,
+      "initial_hash": "137c31f83a592cf6a23558d90d116654e8d59e88ec78e637e699182676607b98",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2254,
+      "initial_hash": "72e95e30b5dceafd83cdb08c479dfbc1d1a4e62334b2edaa67514ee29646031e",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2255,
+      "initial_hash": "f2bc48c6391e6f1646f515cadd4de5baf0677bf41b98a17acacb0d0ca1e0a51b",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        6,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2256,
+      "initial_hash": "6067272b3c259bbd0746a6401bb517d289d084974602794fb06fd79ec4949841",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2257,
+      "initial_hash": "57af557044b23a6000d3c852b99eece0fae416bf5ed24dd91b0c20cc0f8a2782",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2258
+    },
+    {
+      "eligible": false,
+      "index": 2259
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2260,
+      "initial_hash": "1c1c0785ee8d9d3f7be0982089623387adacea4a76a2dca0a4c629314fcb0ffa",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        11,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2261,
+      "initial_hash": "ce221978b6af3487aba67254b7ea62f9300062db6e67f195648db3aa54af85c6",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2262,
+      "initial_hash": "cb3518db2e18db27b986989794613cdac65d1c367d4e4e1a9106371569c87f91",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        15,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2263,
+      "initial_hash": "7b43496f2e7dc09b6156a09e4b82ea2deeab7a2fbd1500e7ee65f67715852a1e",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2264,
+      "initial_hash": "82e26950f03956291da4d58e9bdec23b2d04f61cbc6bdc551ee91a0f010cb8a9",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2265,
+      "initial_hash": "cd0b6dd1f7b05b55fbfb7ab55b7e7760443aff194386d8d365e1384f87033460",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2266
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2267,
+      "initial_hash": "516095b7bfa066454a8653e0e8e1aea595f9bf4f09b862dfb997faadc2fb1089",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2268,
+      "initial_hash": "de6523eba5bd75f9a8a5adc8d703e075c0bd6bf42b0956cd6b308fe3eb1bfd78",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2269,
+      "initial_hash": "310dcf6015d5ee3a007f153c05df20efc2bf538022f103bad548e0941fd8f0af",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2270
+    },
+    {
+      "anchor": [
+        6,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2271,
+      "initial_hash": "c77fe9c150705e850fc73e3201c51e58521eed53a665e6f0a7865264536a9087",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2272,
+      "initial_hash": "afad482c1a871d81eab4ce8d78978735710f00ff29b25e71cbd88d28bc7742c6",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2273
+    },
+    {
+      "eligible": false,
+      "index": 2274
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2275,
+      "initial_hash": "d74b358d7df5a3c8705fe4218dafb495ea11d3b5d7145418a4a3bd30dc523760",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2276,
+      "initial_hash": "e0d6b70b46db100317f59a209cefe27e4a21539ef62ab3d93e796d0ade8a3e39",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2277
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2278,
+      "initial_hash": "9496c02ae574245220e19daade650092abbe16a1217279d6d87c5e5e483a30e1",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2279
+    },
+    {
+      "eligible": false,
+      "index": 2280
+    },
+    {
+      "eligible": false,
+      "index": 2281
+    },
+    {
+      "eligible": false,
+      "index": 2282
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2283,
+      "initial_hash": "c357f00b5dd757bf3196087d278916baf5d9125de9a2e5cc0aefabc78fdd5e60",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2284
+    },
+    {
+      "eligible": false,
+      "index": 2285
+    },
+    {
+      "anchor": [
+        11,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2286,
+      "initial_hash": "d7734758088b2b8757d31682a775d77d6a2310c6bbf2e3f728efe066a9a9b717",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2287,
+      "initial_hash": "810c56532a2cd2e7ee9832de1fba4d71fa692c4fef092c57041c3f82373995d3",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2288,
+      "initial_hash": "7c27485ea68c92fd0c53b6e7168c76b01064e02d1edcde28fb55ead25276ef3b",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2289,
+      "initial_hash": "e23216268401033a9001c000f7c28124816d1190265ae2cd750f536404fb823b",
+      "native_rewrites": 8,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        7,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2290,
+      "initial_hash": "ff9cf49f31f01ef4f0ebc08e723a1108c8e404ce7b1dbca0cf1d0ee1d77277ab",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2291,
+      "initial_hash": "f4c230c6d0dc228071439ddeeb29a6bf52c07f776f93246597fe7d9bb05d8e89",
+      "native_rewrites": 15,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2292,
+      "initial_hash": "847f344aedf349797d10eb339af43080c9e1931508b5993c91654cd43a43a8a1",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2293,
+      "initial_hash": "94153a6507aa46e87e5f294bae5b368eb23c6b861a4c489847f372716571b9d9",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2294,
+      "initial_hash": "abc8e09399fc0f500a5842aa49e822282c722f4cd5d5e0baa3a018d6c5e0fbb9",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2295,
+      "initial_hash": "7f506f0b8362b8e99944118401e5bbce4fc9db938ec1ef0392ef68fb84b1d4af",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2296,
+      "initial_hash": "bdf4926abffde095154ffedcf76981865427a46c603e71bf448392aff72afe02",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2297
+    },
+    {
+      "anchor": [
+        6,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2298,
+      "initial_hash": "44f2c69645f0b5e1e2de86afdc3142e8af5b170c426e78fc69799ceabfbe6774",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        18,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2299,
+      "initial_hash": "6c85e0cda3609b4552f6b3e01db618fbd9141d3d14f86e3c40776fffb83a43b8",
+      "native_rewrites": 15,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        7,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2300,
+      "initial_hash": "3d68d66a0bdd77e3f28255b800166ec5ceedab06768164fa1d462f53d9f5124f",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        14,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2301,
+      "initial_hash": "4344a0109d2ca3200eefabf9638af69060910a7d5b8d848567fd13ae7f5f4f98",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        8,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2302,
+      "initial_hash": "32a4bd33601e5f8453e56250e6503e31ec417cc9218c0a6df84c2383d6d6aa1b",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2303,
+      "initial_hash": "39b5cf204057505f1e182976b28ddae2230c8eeb102618683543fd4b71c2c725",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2304,
+      "initial_hash": "bf4eb316e5ada188c53043df9c993c32aa54c79bb131cddb62ae6c6bf61a846f",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2305,
+      "initial_hash": "421318eb5581d87b2d68e906ef0beaa2a22109d384ddd2ac5734bd243d3f618d",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2306,
+      "initial_hash": "e1c037aa844bb567906d17cb099e2f2403ccc64f196ada4292822f2c195152e2",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2307
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2308,
+      "initial_hash": "fe09386486ac20c3ca382ec048d30507528452c85ab5ce10e46a643c7c390ad6",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2309,
+      "initial_hash": "06f491f89ede90a41c48cad7ef4be67b3c437b2e8dac0c9361163c033ca3424e",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        8,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2310,
+      "initial_hash": "fb1259efe7f5e11dbb0b292e71df64d5503a4c1ecfa09ab5c2a0973fe090eec7",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2311,
+      "initial_hash": "d7306ea6813ff9111318ce3e3fd548562e8c26d0fba95ca26cee7916b81cfc78",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2312
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2313,
+      "initial_hash": "08eba5f55b79dff2da2c47108a803cb8b9fc8a96ebf92b28d8eb5b769975345c",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2314,
+      "initial_hash": "1b35b0e706a834dc3252b35764d1f515a4d36c5d3bec82440fd7479fb2d32294",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2315
+    },
+    {
+      "anchor": [
+        11,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2316,
+      "initial_hash": "edd205201b46ad574eefffdd68d811869d65ea54934ae92f159fce5c9c2569c3",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2317,
+      "initial_hash": "6562171e81845ea1d51c27a6f85a29e926d9b74366003fd461fa86f3c3580d19",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2318,
+      "initial_hash": "ee570dc2679443e499fd2c97a83b17de59ae7e6b3f4a493a3ea93a38c2c0301a",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2319,
+      "initial_hash": "4dec654e50e50936c606bc7480c01ab8e07c2932f26a008cdbccdadfa885796b",
+      "native_rewrites": 12,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2320,
+      "initial_hash": "7b457e1915eab281e99649105b30d778414409107738233438de8c39b1431bdc",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2321,
+      "initial_hash": "b6c91679d3270b8853274ed50a406adc945c17dd9c9986b4a85f6e4753203486",
+      "native_rewrites": 12,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2322
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2323,
+      "initial_hash": "10c2dea1f025ef8e6a09ca9d550e5066ce968f9103e7d73b43ecaa24de613d8f",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2324
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2325,
+      "initial_hash": "782971b2e1870c858748ecac0bdbe91fbcf0be4b0740bc2674ec1080ec2ba268",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2326,
+      "initial_hash": "7bc92ccbb3a54effff43aac4a50f3f09b50ebbca2d9a53d853c79d4a8a6d5966",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2327
+    },
+    {
+      "eligible": false,
+      "index": 2328
+    },
+    {
+      "anchor": [
+        5,
+        2
+      ],
+      "changes": [
+        false,
+        true,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2329,
+      "initial_hash": "adbbc8feef4d888a45bdb88bcf5983b429fe4535e9e800245d09401cae426231",
+      "native_rewrites": 12,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2330,
+      "initial_hash": "800b7534ca4ad17299feec71c0a53a6da5cd3073c83db33c8029aa455525bd2a",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2331,
+      "initial_hash": "8d6ddc44a3c9b30f5e113465ef5bcfe77e2fffd113e867b61744bfaa5547b84e",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        13,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2332,
+      "initial_hash": "5290efec9a2695079b0e52022b7f78733b2017c1a333539d70baea225f24d7f4",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2333,
+      "initial_hash": "e350ca7a8e26c15226feb9df185cb5fb0bd4d1fe8d639321880345b67330729d",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2334,
+      "initial_hash": "5ae8d918eafadb29fa82f909bd96a1c4ffa611aba641663c457e1ed02ac33c00",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2335
+    },
+    {
+      "eligible": false,
+      "index": 2336
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2337,
+      "initial_hash": "09beb9e0e889a507c3243ef1d8391ca1923878134d9c2048548af0f3b401b88d",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2338,
+      "initial_hash": "eb4d5783b076d4323fd8371219edb6448d6bf3f2f17725bd3cc7e9f2bf6b1b4b",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2339
+    },
+    {
+      "eligible": false,
+      "index": 2340
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2341,
+      "initial_hash": "2218272bcb3de218eb6049ccf67c7b56ce293d8b399dbae0325938921ce95af8",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2342
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2343,
+      "initial_hash": "c93af14d355f3ce019777a7e3517c1865331bd795760315cce9690579eb021bf",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2344,
+      "initial_hash": "4b91fbb73419b8f3e6b0385cff23108c4603ece3904ba7d9a07bf23b0bf5eac5",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2345
+    },
+    {
+      "anchor": [
+        9,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2346,
+      "initial_hash": "dbe8777d30daf368a3010a9c5c8aa2d2aa09bc4e37efb0488971d632e085b539",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2347,
+      "initial_hash": "03f093aa5ce008b1cdca4013fc81bd828c6008e91c1a20ae42c2816c1f99bdea",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2348
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2349,
+      "initial_hash": "1505d55a6cbf9c8fac2bee317623c6f98409f0c66983514602911d1d80328eef",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2350
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2351,
+      "initial_hash": "b29e8b491a4a942db76a39fc038f90fb23ea6e68b2dd32bd76abd0a68e7f6a7f",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2352,
+      "initial_hash": "d337a355587e4197473b784f664b250dff1e22682ae8807beb8dc4a479a87c3d",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2353
+    },
+    {
+      "anchor": [
+        13,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2354,
+      "initial_hash": "e997f67ca26e237688988ae844457a5dd1d4741efcd629a9660b2f5cf933aba5",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2355,
+      "initial_hash": "c247545cf29ecc39572b0879c10fd1028869bf1a7fc0706081ac7f2d5caf20b9",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2356,
+      "initial_hash": "57344f59d0eeb14c3acabd0558d0419707f68d1b2093f5472a51d9e721f56938",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2357
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2358,
+      "initial_hash": "854ad34c98ee4e3d1e669f7a291b70039710d59cd66d70d30da0463a5808ed61",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2359,
+      "initial_hash": "79e07d1777d6b799646eee665ac865087193e5b2a908a6f48b78c89b4d54dca1",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2360,
+      "initial_hash": "5027ff136edd027dfc349b9f54c3c9e416ad36466e9837aa1da3db1b7dad21bf",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2361
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2362,
+      "initial_hash": "4c0eed234c6e3605a1f4d73d47891a3f935eeb7e60c5b1be122bc786403647cf",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        8,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2363,
+      "initial_hash": "dc3352b01f4180229807f3c29b92e159ae707553cfec882b356bfb2aaedadc25",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2364,
+      "initial_hash": "1390c753c32792b80e4257fd987d548a616bfc7c43e3151479896042b18c2291",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2365,
+      "initial_hash": "adb3d8aa52c6449c66d916a51087fdda44244059191e28d8f98f02db89b4c4df",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2366,
+      "initial_hash": "a42c8c215f687186da5a430b1be4f71181edd9fd2512bac479c050f89a315bd2",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2367,
+      "initial_hash": "f5b0cafc3c6a852715bede67492f0ca31e7c268aafdd53ef758db3f5db2d4e64",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2368,
+      "initial_hash": "8abdb8a2c57dfb07950311109878a75bffe65226591676d3ba6fa32b4d374bb3",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2369,
+      "initial_hash": "fb6cd1e171890876b772be5cc53e2a2f11d7476a85a4f8dcce10f4a0586285bd",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2370,
+      "initial_hash": "561a1454ea7ccf8c9e175832b2ba9038ffdfe96d7c1503cdb07d2548ec550528",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2371,
+      "initial_hash": "a24ae3f791158eb7779934df04ceddb346ae51119a6edc14ebc681111bfb121e",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2372
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2373,
+      "initial_hash": "10b4f796671fc48c255dc3bef9e036ec3601fceb35fb940bddebbb8d8badd49f",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2374,
+      "initial_hash": "a711fedfaddfeb35011dd3899d1a4ec2ce1ffa1b96bfce5d8baaca4b6e72ce74",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2375,
+      "initial_hash": "ac7769291771c9b3fd2207b1bd6b8de1cf4a0dc2bcab5567b286607df76f7947",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2376,
+      "initial_hash": "d94d5236380e46d511aa4c3bf461bfeba7e5f11e77e98d5465a106550bcd4d48",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2377
+    },
+    {
+      "anchor": [
+        9,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2378,
+      "initial_hash": "80c43cc0d1b94d14fa1e551a8450eda6e5995f452c16182b6f520799c4c24f22",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2379,
+      "initial_hash": "701de75dfa7edc138fb6a97dc309b955f0f2dd2f1db0f3b6538cffd9ce8de28b",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2380,
+      "initial_hash": "10e76cc4299c53480336aa7cfa1cd08c89cc43b8ab498ca73c3bb38c3086a2a4",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2381
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2382,
+      "initial_hash": "f921dec6952ebee9ff329b5a015b886d312988ed7c358bb43353b811a16a7eef",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        13,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2383,
+      "initial_hash": "50dbe9852001195fb9089f5501595de72407c239c45145def97f96703423ad09",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2384,
+      "initial_hash": "db84e1697745d7c979ba97f82c7334b4c7ebce9b46221233a6db1d259d529c04",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2385,
+      "initial_hash": "cc5a5c82197227c93967cdc036226b9ae30250cc97ccbd03588ce49e5ccc5df8",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2386,
+      "initial_hash": "b8ad78bbd30195fadd443cf79ff2cb009a5919187231a7bdbe1e51c89e016d8c",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2387
+    },
+    {
+      "eligible": false,
+      "index": 2388
+    },
+    {
+      "eligible": false,
+      "index": 2389
+    },
+    {
+      "eligible": false,
+      "index": 2390
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        true,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2391,
+      "initial_hash": "4fe8c44cdf0412486831a3a4f06828bc564ed0d7bf4109a86fe8112d1beb3432",
+      "native_rewrites": 5,
+      "receiver_changes": 2,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        14,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2392,
+      "initial_hash": "c5ce8424e0def267e5b0937771022eea34cc3ee33b33fd95a19e57a422f23a8d",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2393,
+      "initial_hash": "f51b7b31be90d01f2c4d53cfd697ef68595f4e7385f4885205a03effd91e1154",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2394
+    },
+    {
+      "anchor": [
+        11,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2395,
+      "initial_hash": "3017af9fa4c9e95c333731c26213971f64eb569f88f352c5383a34f90c3461dd",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2396
+    },
+    {
+      "anchor": [
+        5,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2397,
+      "initial_hash": "808d17190531ebb6ffb94f744df781529cfd922183a0a23ab68adea5a0148cfb",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        6,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2398,
+      "initial_hash": "8158b33fdf5729e34bfac77981efaa633f246f841334893b42c946690dac6ea7",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2399,
+      "initial_hash": "36835cfa7962f83b6743069dfb36e1531e0df0f1db9835d38f91ae565f898ed7",
+      "native_rewrites": 5,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2400,
+      "initial_hash": "add437e3ddb2a4afcc4e9dc3b6e6e7a17c62d9646c00de69e309198ac9f5b515",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2401
+    },
+    {
+      "anchor": [
+        17,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2402,
+      "initial_hash": "4a77b29672e1d268368b6c428f034590f7748b2341ba4fbc95eda7422dd8c09b",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2403
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2404,
+      "initial_hash": "7d02f57d09ddbd8a6b07870e2d2d2c4f9b19e5c5702de46bc2eecd6aab0b39fa",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2405,
+      "initial_hash": "9b483a81f760b27993ccc34f8c286495ce8c39c7ca34c1021e35f3b44d61fac0",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2406
+    },
+    {
+      "anchor": [
+        6,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2407,
+      "initial_hash": "92de6678001a27376b89859b1e11f113662dbdcca860f276fb180cc4dcad4d9f",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2408,
+      "initial_hash": "e82c2bbd55a1dcd70fd51c49d39e5ffad4f6aed6cd1e331bc963ee2ee4a63533",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2409
+    },
+    {
+      "eligible": false,
+      "index": 2410
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2411,
+      "initial_hash": "2b6ec5f46decbaa4c984190927bd4120eabb6d0d99477e4d9f15ce40eb7b4a58",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        9,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2412,
+      "initial_hash": "58761384a59ff4f15a62a316635d7a0b391b70ef0a2ec542eca70d1c5b9c4b33",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2413
+    },
+    {
+      "eligible": false,
+      "index": 2414
+    },
+    {
+      "eligible": false,
+      "index": 2415
+    },
+    {
+      "eligible": false,
+      "index": 2416
+    },
+    {
+      "anchor": [
+        6,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2417,
+      "initial_hash": "fda2e4442ca16d4b2db27e88e3782720f32fed69c9cc738c514d23a2e0dfce62",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2418
+    },
+    {
+      "eligible": false,
+      "index": 2419
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2420,
+      "initial_hash": "ec6e96f43da318d7bfe5109dc279d913d00b4bac3676a04c73c8c941570e60e1",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2421
+    },
+    {
+      "eligible": false,
+      "index": 2422
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2423,
+      "initial_hash": "02e2a3542b94ba06035b818b6dc983cd54a59ebe30186eb3b2db13563641e3da",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2424
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2425,
+      "initial_hash": "6819e5932998b2dbb09627abd12c9808782f1a81be41957ea06b528217c56ee2",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2426
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2427,
+      "initial_hash": "a2e875c44132db41b7e88752abd72176c577a65c887f34352bc18721b4a9df69",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2428,
+      "initial_hash": "6fe2d40574b5245ea07255b57744825c0a783c6847b69cddc2a328d4fc069602",
+      "native_rewrites": 8,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2429,
+      "initial_hash": "82c7e2cc3938ea802760c1f5ea7d0b1297e6f543155992c302809a34cc8fea90",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2430
+    },
+    {
+      "eligible": false,
+      "index": 2431
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2432,
+      "initial_hash": "a295344194ec113f71a14d54ba49046c779712da4836b92245340de1c2d052e2",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2433,
+      "initial_hash": "9b5a4952c8e06cbd70a43bad5388c93cc12a2aea44f21146e8ebc834fb928071",
+      "native_rewrites": 12,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2434,
+      "initial_hash": "e2e963a766530916eb21a856f30ee840c3305e2a13269e0e5168518102f7729d",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2435,
+      "initial_hash": "4469db3cc498b413834a08d13952fac7bd715f14a16223350c8c809d5c121d71",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2436,
+      "initial_hash": "b2f437adf8a2b84cee5fe599ca9df775b6a9ebb84ebd278bf4aeb48d4ae5fdc2",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2437
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2438,
+      "initial_hash": "6edd4855f9ae11ec06376714526caa5bb4bb8b403c1675b6477ab078b572402a",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2439,
+      "initial_hash": "e3a18ea7ac1d3eb40bc112539030f89c3633260e1d3c676da8381da0a35e2e04",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2440,
+      "initial_hash": "02331dd26562c1648f8c2dae8dd5dbeda3ae1fe95d2f8f4af697afd032cafee3",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        7,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2441,
+      "initial_hash": "c5dec06e0fb1db130fa392cdb9833b4b3993ba305f02cda8f5be664fee747bd0",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2442
+    },
+    {
+      "anchor": [
+        6,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2443,
+      "initial_hash": "893d125081011ed38649cfe6f3080d61add47e0aef750d577b35d3eb3b057bd9",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2444
+    },
+    {
+      "eligible": false,
+      "index": 2445
+    },
+    {
+      "eligible": false,
+      "index": 2446
+    },
+    {
+      "anchor": [
+        12,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2447,
+      "initial_hash": "2a8ea217ad0bb82c752ee961f40102fecc3d8db50b7e5d833b45d6931f2355b9",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2448,
+      "initial_hash": "0be8282e62413a5275291b1f92b56a195ce8c3dbf2ceeaa12c8c46be075f0b36",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2449
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2450,
+      "initial_hash": "ba391eaf2dc4669f0fea63dc20c144417181348b9216f034f9949d2b6d758340",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2451,
+      "initial_hash": "f030d656bcf51166203526b848b8c3ec3668d4b010371245df806a3ca92fa3e8",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2452
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2453,
+      "initial_hash": "f06d454092cedb59f255cd016e522a3389f4b289d5a8ca481c360c8899686596",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2454,
+      "initial_hash": "541f7ffecd97b00bfb32c6d61fa0b688909c8c866dc1691488cdf8f012e88b52",
+      "native_rewrites": 12,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        22,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2455,
+      "initial_hash": "1e799e8312a2b36e4bb5bce32b6c4fd48f496f17a2ff61f72e49f3cd8b40806a",
+      "native_rewrites": 30,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2456,
+      "initial_hash": "99cd747a9a3a3e32f7ef988b87ab34974b575ee65f7d1354911a5d11b86dbe13",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2457,
+      "initial_hash": "4f9f9ad4777191a08cedfa6e60318b7ff1e148b35aa8a0ce3fc20310b34d2c33",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2458,
+      "initial_hash": "6341f833ae040990c8d1f6ea0cec61b18317845fcd1646d0997bc9b32b093bd9",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2459
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2460,
+      "initial_hash": "1a410976c9d98cf74bea1ec6c1c2f31ce071fca6de74c8a6609af12392b3623c",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2461,
+      "initial_hash": "49e232204bb85b3a13a4678313ff1250ad2ae33327ef8e93e2c4c57b6c7c0545",
+      "native_rewrites": 7,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        12,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2462,
+      "initial_hash": "468afaa3704098e857983936085c8661203f7b24dce9b56d3438785f8318873d",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2463
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2464,
+      "initial_hash": "d6ddf8af5633303a445dbbf5fc44fdf780d99434184fabeaf25841477e1a2eb1",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2465
+    },
+    {
+      "anchor": [
+        11,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2466,
+      "initial_hash": "9762e404e6d4c452a831ff2288a651a13f6814887af6a0fe91653a0506d43476",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2467,
+      "initial_hash": "dd1257a59fd01f0af4f7cc86ede6f4d0a5047d308a64cbb5563b9bdf56de75cc",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2468
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2469,
+      "initial_hash": "069aa846fca69ed29acd85c477401c52db9a443be233f73ce7198552bbfc6f30",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2470,
+      "initial_hash": "98b2b3330bb1b925051dcddcba634194c758cbaf603ce51af6b8fa7976d9271e",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2471,
+      "initial_hash": "fa4f720d0895933e66e9adedffe02f7415bbe0979596af83f7b4a7b94f831fa9",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        11,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2472,
+      "initial_hash": "ca8d100a9888423fdc5541ea1967580e0ae756a14e80d0e9d79b239e25075499",
+      "native_rewrites": 12,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2473
+    },
+    {
+      "anchor": [
+        7,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2474,
+      "initial_hash": "2ed5e78851291ce001779490aa0aec5657aeefcd1a4f3f6c988c88e3f90de331",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        5,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2475,
+      "initial_hash": "c6842e4c5b93f76f2d472dd5d722969f74e7dfe96879f604d8a20594dd9a69d1",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2476,
+      "initial_hash": "523016419111345e8888f5965bf41641679f2fe4e82c4a4ed866d9f08e46387c",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2477
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2478,
+      "initial_hash": "eeeed1d297746657807ba735a760b31382478f8e4a51a3c3cf6edfb3a6f0a539",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2479
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2480,
+      "initial_hash": "d63d692fe08753434986fb7fe6b5f033b0928b462be7b9fec68f37cfd227567e",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2481,
+      "initial_hash": "68abf9ca99723847a0acf0cfb8e076a8ee608c7617e3345975cbf6910f161f66",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2482,
+      "initial_hash": "00098a164d64034f2557d9229bbb2425b9c8a70498dfdb4f3315c5d3b78472ce",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        11,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2483,
+      "initial_hash": "c38087b91f0f6aad2c337678ffcaad3d7bf5bfedbedaf4dbc2e7b1c68672e2d5",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2484
+    },
+    {
+      "eligible": false,
+      "index": 2485
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2486,
+      "initial_hash": "c0af7b7b5fcae999e462d682e9c778c41d3f89ee31758dfb7cbaf6322ef51a82",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        3,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2487,
+      "initial_hash": "08bc0edccb928f25ea1b5570ceef9d0b742956ec319a7cfcd1062af22fd417f6",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2488,
+      "initial_hash": "4c45f95dbd82fe1c13e1c374ccbdbbf5c510ba00e5d0132ec2b81db5789727c2",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2489,
+      "initial_hash": "75789aa0610af0dc48230d54f2d90f5cdecbfae30744170e7adfe71152c700b3",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2490,
+      "initial_hash": "51c630bf860cb0be8762548acb2b934f1b4874f17dbe5dac18e3cdf8922f3b55",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        4,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2491,
+      "initial_hash": "fe15591a9dce308e9a403f888a4bea14318d77fb3eef15b3b35958d70085770b",
+      "native_rewrites": 7,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2492,
+      "initial_hash": "52ea8f1c6778cb521065adef616598a72c8c1e7afa52a7e227d7b381f67e4fb5",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2493,
+      "initial_hash": "dcd5fe45d63a940f08b530ce68d1ca2773b5d324ec39b0f3c34a38e056c478a0",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        18,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2494,
+      "initial_hash": "aaa2509abcee0fc8241ef50069d8680dcddee77f27555c43b759fba9d0cdeba4",
+      "native_rewrites": 12,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        14,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2495,
+      "initial_hash": "9980ebfaa2d313f47256ce48f22fe98a17eacaf67df45e7a5f26b6f5d9be901c",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2496,
+      "initial_hash": "310047f788de48793395309632a6de111bf95a9305945c2fdc7acdfef6c9ee36",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        12,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2497,
+      "initial_hash": "53effdad54dc69392e68c1a6ae7773e4a47d494b759cb4ecd6b65c4aa9efb820",
+      "native_rewrites": 12,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2498
+    },
+    {
+      "eligible": false,
+      "index": 2499
+    },
+    {
+      "anchor": [
+        18,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2500,
+      "initial_hash": "4555b9e8b5b8bf5305cd6c0f8ce03a98f08750050a51ada25e7510678e62c0f6",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2501,
+      "initial_hash": "9005337125681779c72c3e7420d89f4ddbdb9a7879a11a2d22a7b6b4e5990aa5",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2502,
+      "initial_hash": "207444f78f7cb0df1870cca7ea9fc55ce6fb70db4366c2b83fb43800327567e9",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        8,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2503,
+      "initial_hash": "2249f142645799eca9eab635b7ef24803e5d983532647ab50f67597e8b485b34",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        14,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2504,
+      "initial_hash": "4a36d987b160099c5b83738b1acfdba42bf416b5891f19b9bd992a0b32e13c22",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2505,
+      "initial_hash": "29f9b135e561b97c709599868e2924a356fa579e79939d13fff25865fb787cd5",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2506
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2507,
+      "initial_hash": "fdb324d0fa3fdedf68d47dc3aceeeea0ea1abd44bb656c410e9a2a8c720f742c",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2508,
+      "initial_hash": "7a52bfcacd4320444f00412fbd41c0bffd657a76f64cb96a44e4cf320175939f",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        12,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2509,
+      "initial_hash": "959de3e33d31b9b499ebfbb5f2c2994c0925b037c5beed7c9bbc784930f3f1e4",
+      "native_rewrites": 9,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2510
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2511,
+      "initial_hash": "64ee15c10fba893f15813cb582e6c30b844e0cc217ddb0a3e7a76ad4b218d45a",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        3,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2512,
+      "initial_hash": "9aa835a0e3e94caa0a01bf428e42ff7a117e68660bd464ade937cccf4b8237bd",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2513
+    },
+    {
+      "eligible": false,
+      "index": 2514
+    },
+    {
+      "eligible": false,
+      "index": 2515
+    },
+    {
+      "eligible": false,
+      "index": 2516
+    },
+    {
+      "anchor": [
+        6,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2517,
+      "initial_hash": "79fda50ac9de8dc0bfa4f662e0e58ac1b6da3198ed469b499f0928ec982409ea",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2518
+    },
+    {
+      "anchor": [
+        4,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2519,
+      "initial_hash": "c9bb1e17679c3db338513fb012fa23706ac7fbb7766807027e3599331981f1a6",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2520,
+      "initial_hash": "08b539b38dd43ab3be3c6a3a6a24bb279d108d2d7a054e03274bdadd31440e56",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2521,
+      "initial_hash": "6aa9b321b7ab686c3954be70d2b196ec19626a2694f2c818f01212ff6ed64f63",
+      "native_rewrites": 9,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2522
+    },
+    {
+      "eligible": false,
+      "index": 2523
+    },
+    {
+      "anchor": [
+        13,
+        2
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2524,
+      "initial_hash": "1c96356e859344e4ac994142d05c9e4badd28f4862f8dd34a67c946e00cebf12",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        5,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2525,
+      "initial_hash": "0e6007c2ea2386405f657a40e2f2023e31106b2501015f6e0bf3b0523a8818dd",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        14,
+        1
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2526,
+      "initial_hash": "1d60db6b2f8881ce4cbcb237c720b9f70be936370f834afd04517781f755ac7e",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2527
+    },
+    {
+      "eligible": false,
+      "index": 2528
+    },
+    {
+      "eligible": false,
+      "index": 2529
+    },
+    {
+      "eligible": false,
+      "index": 2530
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2531,
+      "initial_hash": "cc9b5a293b9214125d5217ec47ee7527b458833c6720420ae24624836078984a",
+      "native_rewrites": 7,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2532,
+      "initial_hash": "e7c732faaf948966b9ae973be0eae106e10e2b6e83a574ac682d4442d349b010",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2533
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2534,
+      "initial_hash": "aafe579a1520f94ec4a750230be960851db699fcd5e398f114339b1b004793c0",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2535
+    },
+    {
+      "anchor": [
+        1,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2536,
+      "initial_hash": "fe5134f3e0e3ec804c1931e64fcb8f718a0d27ba504843bf63f04a3880ef1b48",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2537,
+      "initial_hash": "c4d0f3238c5289972904afd158f08ca7c93ea61be6c196c9e6498e2debba29ca",
+      "native_rewrites": 4,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2538,
+      "initial_hash": "fe18bc69a434e69a65de38e7a4ca7ffc360c214bbc1596307427c48c866b7025",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        2,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 2,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2539,
+      "initial_hash": "06abe35af2e8ee5133ba2f3add23a80ad6a29a7d6a735f4a4a0c66d013fc6f98",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "eligible": false,
+      "index": 2540
+    },
+    {
+      "eligible": false,
+      "index": 2541
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        true,
+        false
+      ],
+      "completed": 1,
+      "eligible": true,
+      "final_token": {
+        "status": "lost"
+      },
+      "index": 2542,
+      "initial_hash": "2aaade9b82eab42ce679f6528113689e3c246b76a142469ae9ff5a9e3ae3c270",
+      "native_rewrites": 2,
+      "receiver_changes": 1,
+      "receiver_survives": false,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        9,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2543,
+      "initial_hash": "948363c4abc0c1071e39375e85305a7c8d35f1b6ea2b5f863e3acd90c03d1639",
+      "native_rewrites": 3,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        10,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2544,
+      "initial_hash": "a2f4c638fe2fc0100e285f65eede4deea8f60e6873d27519bbd4de7a9152db92",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        20,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2545,
+      "initial_hash": "583eef2f430697c877e6206a3959d9969baa8457d580a5be85cfbe0dbe2d9978",
+      "native_rewrites": 30,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2546
+    },
+    {
+      "eligible": false,
+      "index": 2547
+    },
+    {
+      "eligible": false,
+      "index": 2548
+    },
+    {
+      "anchor": [
+        2,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2549,
+      "initial_hash": "c6806e88a712a8b46c42f784c9145f9887ba66af1b996b95c6150fb260922c48",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2550
+    },
+    {
+      "anchor": [
+        1,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2551,
+      "initial_hash": "75ecf9f8d96bc12e82dd37dfebcc7847245ad8b8c31b1490e7676c4e39361732",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2552,
+      "initial_hash": "be5e39e37a2dc7abb9d8f9ed2aa310290dca4224fdb30619cbf516b78fd4478b",
+      "native_rewrites": 4,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        8,
+        1
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2553,
+      "initial_hash": "29710b2b487cee572889560654a7d28389c854e3a4be244b4ae93b2f9696bdf8",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2554
+    },
+    {
+      "anchor": [
+        5,
+        1
+      ],
+      "changes": [
+        false,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "index": 2555,
+      "initial_hash": "2bb7080f7a9c12b868d324a7aff640d12420e0184b495e915df4c3a4a2a50299",
+      "native_rewrites": 6,
+      "receiver_changes": 0,
+      "receiver_survives": true,
+      "terminal_locked_final": false
+    },
+    {
+      "anchor": [
+        16,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2556,
+      "initial_hash": "6ea3503c7bb8d9c9dc57035fb4d4f0791a7b2ace694a97dfc0d3801eaa717881",
+      "native_rewrites": 3,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    },
+    {
+      "eligible": false,
+      "index": 2557
+    },
+    {
+      "eligible": false,
+      "index": 2558
+    },
+    {
+      "anchor": [
+        13,
+        2
+      ],
+      "changes": [
+        true,
+        false,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2559,
+      "initial_hash": "397ed4c2edec5c88b6d780e772ac9f62077b4280906b13f3ca2d0702a505015f",
+      "native_rewrites": 6,
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    }
+  ],
+  "two_change_witnesses": [
+    {
+      "anchor": [
+        10,
+        1
+      ],
+      "changes": [
+        true,
+        true,
+        false
+      ],
+      "completed": 3,
+      "eligible": true,
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "index": 2391,
+      "initial_hash": "4fe8c44cdf0412486831a3a4f06828bc564ed0d7bf4109a86fe8112d1beb3432",
+      "native_rewrites": 5,
+      "receiver_changes": 2,
+      "receiver_survives": true,
+      "terminal_locked_final": true
+    }
+  ]
+}

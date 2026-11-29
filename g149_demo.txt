@@ -1,0 +1,101 @@
+{
+  "parent": "264",
+  "degree": 3,
+  "period": 48,
+  "arrival_matrix": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "return_permutations": 6,
+  "cycles": [
+    {
+      "source": 0,
+      "cycles": [
+        {
+          "withheld_steps": 132,
+          "release_steps": 108,
+          "peak": 94,
+          "exact_restoration": true
+        },
+        {
+          "withheld_steps": 132,
+          "release_steps": 108,
+          "peak": 92,
+          "exact_restoration": true
+        },
+        {
+          "withheld_steps": 132,
+          "release_steps": 108,
+          "peak": 104,
+          "exact_restoration": true
+        }
+      ]
+    },
+    {
+      "source": 1,
+      "cycles": [
+        {
+          "withheld_steps": 132,
+          "release_steps": 108,
+          "peak": 92,
+          "exact_restoration": true
+        },
+        {
+          "withheld_steps": 132,
+          "release_steps": 108,
+          "peak": 98,
+          "exact_restoration": true
+        },
+        {
+          "withheld_steps": 132,
+          "release_steps": 108,
+          "peak": 102,
+          "exact_restoration": true
+        }
+      ]
+    },
+    {
+      "source": 2,
+      "cycles": [
+        {
+          "withheld_steps": 131,
+          "release_steps": 61,
+          "peak": 94,
+          "exact_restoration": true
+        },
+        {
+          "withheld_steps": 131,
+          "release_steps": 61,
+          "peak": 104,
+          "exact_restoration": true
+        },
+        {
+          "withheld_steps": 131,
+          "release_steps": 61,
+          "peak": 98,
+          "exact_restoration": true
+        }
+      ]
+    }
+  ],
+  "pulse": {
+    "kind": "latent_gamma",
+    "steps": 160,
+    "peak": 88,
+    "bound": 162,
+    "exact_replay": true
+  }
+}

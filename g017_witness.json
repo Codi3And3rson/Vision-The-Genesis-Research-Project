@@ -1,0 +1,203 @@
+{
+  "protocol": "g017-state-replay-v1",
+  "worlds": {
+    "candidate_2391": {
+      "event_chain_head": "62a6275b53aa81a566b3b78bde36ac6718f009455a6cf22260474e08be1f2ab8",
+      "events": 12,
+      "final_hash": "bad36e3d261eb441e86f178b020a78ca5e1fe89bf328c530d2e8b3bc7f7d2679",
+      "initial_hash": "aaf739db5746d52764f2ae19389039f912323d62fa82f965e0ec289fe1ea7baa",
+      "parameters": {
+        "candidate_index": 2391,
+        "capacity": 128,
+        "fuel": 200,
+        "material": "delta",
+        "pulses": 3
+      },
+      "summary": {
+        "completed_pulses": 3,
+        "final_agent_count": 10,
+        "final_receiver": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "final_state_hash": "bad36e3d261eb441e86f178b020a78ca5e1fe89bf328c530d2e8b3bc7f7d2679",
+        "free_gamma_final": 4,
+        "fuel_remaining": 195,
+        "initial_state_hash": "aaf739db5746d52764f2ae19389039f912323d62fa82f965e0ec289fe1ea7baa",
+        "input": "delta",
+        "receiver_changes": 2,
+        "receiver_survives": true,
+        "requested_pulses": 3,
+        "scheduler": "min",
+        "status": "quiescent",
+        "terminal_locked": true,
+        "total_native_rewrites": 5
+      }
+    },
+    "candidate_63": {
+      "event_chain_head": "0a2b9638b0f1c5794eecb98e49db0719d7b33b63027216c22d50d4b5f5973cac",
+      "events": 12,
+      "final_hash": "ff868df2918c7a3f553356ad171ae2fc7fb8b380eb3717eb852017af25558ebf",
+      "initial_hash": "a910142d5ca3958551b3cb0ede19f2a74f7aef818c4575053f77a3883dea63cc",
+      "parameters": {
+        "candidate_index": 63,
+        "capacity": 128,
+        "fuel": 200,
+        "material": "delta",
+        "pulses": 3
+      },
+      "summary": {
+        "completed_pulses": 3,
+        "final_agent_count": 14,
+        "final_receiver": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "final_state_hash": "ff868df2918c7a3f553356ad171ae2fc7fb8b380eb3717eb852017af25558ebf",
+        "free_gamma_final": 3,
+        "fuel_remaining": 195,
+        "initial_state_hash": "a910142d5ca3958551b3cb0ede19f2a74f7aef818c4575053f77a3883dea63cc",
+        "input": "delta",
+        "receiver_changes": 2,
+        "receiver_survives": true,
+        "requested_pulses": 3,
+        "scheduler": "min",
+        "status": "quiescent",
+        "terminal_locked": true,
+        "total_native_rewrites": 5
+      }
+    },
+    "delta_16": {
+      "event_chain_head": "90baefeb6a676934c55aae6897194b58699f62814cc64d2451523a1705343498",
+      "events": 97,
+      "final_hash": "7e16e67d10ead6d25e753c64bb452936c439656c7e6a71eb7e1a58e5f270f15c",
+      "initial_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+      "parameters": {
+        "capacity": 512,
+        "fuel": 1000,
+        "material": "delta",
+        "pulses": 16
+      },
+      "summary": {
+        "completed_pulses": 16,
+        "final_agent_count": 149,
+        "final_receiver": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "final_state_hash": "7e16e67d10ead6d25e753c64bb452936c439656c7e6a71eb7e1a58e5f270f15c",
+        "free_gamma_final": 17,
+        "fuel_remaining": 936,
+        "initial_state_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+        "input": "delta",
+        "receiver_changes": 1,
+        "receiver_survives": true,
+        "requested_pulses": 16,
+        "scheduler": "min",
+        "status": "quiescent",
+        "terminal_locked": true,
+        "total_native_rewrites": 64
+      }
+    },
+    "delta_32": {
+      "event_chain_head": "d5b8b686614bd2599d7060dd95b62eb9a33173ec6e5b6c954b01773d58ebd4a1",
+      "events": 193,
+      "final_hash": "668df8da4479e8b2dca1549426a2d3a8d87ca82238d0bb9c8b4911ebd6f3fd0d",
+      "initial_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+      "parameters": {
+        "capacity": 512,
+        "fuel": 1000,
+        "material": "delta",
+        "pulses": 32
+      },
+      "summary": {
+        "completed_pulses": 32,
+        "final_agent_count": 293,
+        "final_receiver": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "final_state_hash": "668df8da4479e8b2dca1549426a2d3a8d87ca82238d0bb9c8b4911ebd6f3fd0d",
+        "free_gamma_final": 33,
+        "fuel_remaining": 872,
+        "initial_state_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+        "input": "delta",
+        "receiver_changes": 1,
+        "receiver_survives": true,
+        "requested_pulses": 32,
+        "scheduler": "min",
+        "status": "quiescent",
+        "terminal_locked": true,
+        "total_native_rewrites": 128
+      }
+    },
+    "epsilon": {
+      "event_chain_head": "82eb1d974d12891d914c024dde18d406904718d1e7119131f6bc176fdb0254b7",
+      "events": 7,
+      "final_hash": "8284c4298cc2dbd2fad667f3614255ead877162a3d80019ba956c45c4ec51095",
+      "initial_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+      "parameters": {
+        "capacity": 512,
+        "fuel": 1000,
+        "material": "epsilon",
+        "pulses": 3
+      },
+      "summary": {
+        "completed_pulses": 1,
+        "final_agent_count": 6,
+        "final_receiver": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "epsilon"
+        },
+        "final_state_hash": "8284c4298cc2dbd2fad667f3614255ead877162a3d80019ba956c45c4ec51095",
+        "free_gamma_final": 0,
+        "fuel_remaining": 996,
+        "initial_state_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+        "input": "epsilon",
+        "receiver_changes": 1,
+        "receiver_survives": true,
+        "requested_pulses": 3,
+        "scheduler": "min",
+        "status": "no_connected_free_gamma_source",
+        "terminal_locked": true,
+        "total_native_rewrites": 4
+      }
+    },
+    "gamma": {
+      "event_chain_head": "8461b6e76e60706fc8417cc6c9481fa97a654e0f61b68acad7675c119ad165fd",
+      "events": 13,
+      "final_hash": "e9ad809448f2159b9151a3b32713f58ecdfecfad08d6b0e5cfa75ecacfc19d98",
+      "initial_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+      "parameters": {
+        "capacity": 512,
+        "fuel": 1000,
+        "material": "gamma",
+        "pulses": 6
+      },
+      "summary": {
+        "completed_pulses": 4,
+        "final_agent_count": 1,
+        "final_receiver": {
+          "status": "free"
+        },
+        "final_state_hash": "e9ad809448f2159b9151a3b32713f58ecdfecfad08d6b0e5cfa75ecacfc19d98",
+        "free_gamma_final": 0,
+        "fuel_remaining": 996,
+        "initial_state_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+        "input": "gamma",
+        "receiver_changes": 1,
+        "receiver_survives": true,
+        "requested_pulses": 6,
+        "scheduler": "min",
+        "status": "no_connected_free_gamma_source",
+        "terminal_locked": false,
+        "total_native_rewrites": 4
+      }
+    }
+  }
+}

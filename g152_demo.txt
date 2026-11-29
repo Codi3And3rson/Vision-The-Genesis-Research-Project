@@ -1,0 +1,176 @@
+{
+  "six_stage_matched": [
+    {
+      "kind": "matched_copy",
+      "stages": 6,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 612,
+      "signal_completion": [
+        42,
+        122,
+        184,
+        282,
+        226,
+        244
+      ],
+      "first_tap": [
+        3,
+        28,
+        132,
+        183,
+        197,
+        210
+      ],
+      "extinction": [
+        396,
+        392,
+        472,
+        474,
+        455,
+        484
+      ],
+      "finish": 484,
+      "peak": 258,
+      "bound": 466,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 290,
+      "native_completion_checks": 55
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 6,
+      "branches": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_steps": 633,
+      "signal_completion": [
+        156,
+        233,
+        265,
+        323,
+        335,
+        347
+      ],
+      "first_tap": [
+        2,
+        15,
+        27,
+        43,
+        120,
+        183
+      ],
+      "extinction": [
+        285,
+        388,
+        380,
+        505,
+        495,
+        413
+      ],
+      "finish": 505,
+      "peak": 262,
+      "bound": 496,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 309,
+      "native_completion_checks": 56
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 6,
+      "branches": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "native_steps": 610,
+      "signal_completion": [
+        85,
+        197,
+        223,
+        268,
+        287,
+        314
+      ],
+      "first_tap": [
+        48,
+        65,
+        131,
+        206,
+        229,
+        294
+      ],
+      "extinction": [
+        252,
+        337,
+        456,
+        438,
+        482,
+        458
+      ],
+      "finish": 482,
+      "peak": 262,
+      "bound": 510,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 278,
+      "native_completion_checks": 56
+    }
+  ],
+  "four_stage_recurrent_templates": {
+    "kind": "recurrent_template_chain",
+    "stages": 4,
+    "branches": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "native_steps": 482,
+    "signal_completion": [
+      44,
+      82,
+      122,
+      211
+    ],
+    "first_tap": [
+      5,
+      8,
+      53,
+      61
+    ],
+    "extinction": [
+      350,
+      354,
+      316,
+      347
+    ],
+    "finish": 354,
+    "peak": 172,
+    "bound": 362,
+    "resource_recurrent_ceiling": 128,
+    "remaining_retiring_agents": 0,
+    "resource_steps": 263,
+    "native_completion_checks": 40
+  }
+}

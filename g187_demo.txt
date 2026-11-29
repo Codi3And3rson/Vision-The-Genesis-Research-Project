@@ -1,0 +1,14 @@
+{
+  "source": "completed construction and separate audit runs",
+  "trials": 12,
+  "outputs": 34,
+  "output_agents": 306,
+  "construction_steps": 23481,
+  "daughter_steps": 4352,
+  "subsequent_emitter_steps": 19656,
+  "sterile_controls": 19,
+  "sterile_periods": 78,
+  "sterile_cycle_events": 20316,
+  "sterile_residual_events": 19868,
+  "augmented_parent_returns": 0
+}

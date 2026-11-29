@@ -1,0 +1,1407 @@
+{
+  "delta_max": {
+    "parameters": {
+      "capacity": 512,
+      "fuel": 1000,
+      "material": "delta",
+      "pulses": 16,
+      "schedule_seed": 0,
+      "scheduler": "max"
+    },
+    "rounds": [
+      {
+        "active_pairs": 0,
+        "agent_count": 14,
+        "free_gamma_after": 2,
+        "free_gamma_before": 1,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_changed": true,
+        "receiver_survives": true,
+        "round": 1,
+        "source_consumed": true,
+        "source_distance": 4,
+        "state_hash": "5a109e6152cd1d4553a49f87ddee777e0c9972005c0ff8440fd65c10401cb445",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 23,
+        "free_gamma_after": 3,
+        "free_gamma_before": 2,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 2,
+        "source_consumed": true,
+        "source_distance": 5,
+        "state_hash": "47cc6a4ddb8a5ae14b9ed58fb975cb1ec55877054929edff353ecb664cf6bc84",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 32,
+        "free_gamma_after": 4,
+        "free_gamma_before": 3,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 3,
+        "source_consumed": true,
+        "source_distance": 6,
+        "state_hash": "4993b12bf3fdadb054d4fe12dc2fc4d4d4fab8f6d2c9a16c7fb9b1a0426ec256",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 41,
+        "free_gamma_after": 5,
+        "free_gamma_before": 4,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 4,
+        "source_consumed": true,
+        "source_distance": 7,
+        "state_hash": "380641afd01d8b9e866559d623ac6600b6c3c4ea4008a283452cfdc19cb21dfc",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 50,
+        "free_gamma_after": 6,
+        "free_gamma_before": 5,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 5,
+        "source_consumed": true,
+        "source_distance": 8,
+        "state_hash": "2df3d22b159d2622f749d84f7b4eebae1f7c058654c6cdf70c804fcb30156909",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 59,
+        "free_gamma_after": 7,
+        "free_gamma_before": 6,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 6,
+        "source_consumed": true,
+        "source_distance": 9,
+        "state_hash": "dd6ced7073f512c5abf26435f3907cea4814bcd03a28e0eff67ec03d15f2d7cf",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 68,
+        "free_gamma_after": 8,
+        "free_gamma_before": 7,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 7,
+        "source_consumed": true,
+        "source_distance": 10,
+        "state_hash": "fb83e19b198059b28a9e0baa2c00a7d9ea92247838b98c6a6dcef3c1b61098bd",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 77,
+        "free_gamma_after": 9,
+        "free_gamma_before": 8,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 8,
+        "source_consumed": true,
+        "source_distance": 11,
+        "state_hash": "7e6e4ff662846cb909302186d70b7d8564d896e461214a00ad02c46a71771acc",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 86,
+        "free_gamma_after": 10,
+        "free_gamma_before": 9,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 9,
+        "source_consumed": true,
+        "source_distance": 12,
+        "state_hash": "57e69dd28fdc065d037e272a045b375039205f6e1e0f6e569aa0b99e03c115d5",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 95,
+        "free_gamma_after": 11,
+        "free_gamma_before": 10,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 10,
+        "source_consumed": true,
+        "source_distance": 13,
+        "state_hash": "bbaf6056c5403d563108097bde0672af92b0c8f70be8cb1fcd12e029a143dfca",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 104,
+        "free_gamma_after": 12,
+        "free_gamma_before": 11,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 11,
+        "source_consumed": true,
+        "source_distance": 14,
+        "state_hash": "a43494aa37b6062e5adf410e4434adbbca9dd828bba42c4ef16ac56d017e0064",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 113,
+        "free_gamma_after": 13,
+        "free_gamma_before": 12,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 12,
+        "source_consumed": true,
+        "source_distance": 15,
+        "state_hash": "075859779b568f2735b1c443ea4eb17c71a81de65e584ae5e00b68f51b7adb81",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 122,
+        "free_gamma_after": 14,
+        "free_gamma_before": 13,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 13,
+        "source_consumed": true,
+        "source_distance": 16,
+        "state_hash": "b9e094276167d17b23c54c95491fb9aff13fa178f1e2f8d39a73b5b032a5992c",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 131,
+        "free_gamma_after": 15,
+        "free_gamma_before": 14,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 14,
+        "source_consumed": true,
+        "source_distance": 17,
+        "state_hash": "ac2ba74a81d4737cbae533cbca46b4a0982256f1e8b6e2159d88e699e24abeb9",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 140,
+        "free_gamma_after": 16,
+        "free_gamma_before": 15,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 15,
+        "source_consumed": true,
+        "source_distance": 18,
+        "state_hash": "c75a49c7e99109ff9c5bfe9be27b30288035ae9442d208215523b5f92e483d26",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 149,
+        "free_gamma_after": 17,
+        "free_gamma_before": 16,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 16,
+        "source_consumed": true,
+        "source_distance": 19,
+        "state_hash": "7e16e67d10ead6d25e753c64bb452936c439656c7e6a71eb7e1a58e5f270f15c",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      }
+    ],
+    "summary": {
+      "completed_pulses": 16,
+      "final_agent_count": 149,
+      "final_receiver": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "final_state_hash": "7e16e67d10ead6d25e753c64bb452936c439656c7e6a71eb7e1a58e5f270f15c",
+      "free_gamma_final": 17,
+      "fuel_remaining": 936,
+      "initial_state_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+      "input": "delta",
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "requested_pulses": 16,
+      "scheduler": "max",
+      "status": "quiescent",
+      "terminal_locked": true,
+      "total_native_rewrites": 64
+    }
+  },
+  "delta_min": {
+    "parameters": {
+      "capacity": 512,
+      "fuel": 1000,
+      "material": "delta",
+      "pulses": 16,
+      "schedule_seed": 0,
+      "scheduler": "min"
+    },
+    "rounds": [
+      {
+        "active_pairs": 0,
+        "agent_count": 14,
+        "free_gamma_after": 2,
+        "free_gamma_before": 1,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_changed": true,
+        "receiver_survives": true,
+        "round": 1,
+        "source_consumed": true,
+        "source_distance": 4,
+        "state_hash": "5a109e6152cd1d4553a49f87ddee777e0c9972005c0ff8440fd65c10401cb445",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 23,
+        "free_gamma_after": 3,
+        "free_gamma_before": 2,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 2,
+        "source_consumed": true,
+        "source_distance": 5,
+        "state_hash": "47cc6a4ddb8a5ae14b9ed58fb975cb1ec55877054929edff353ecb664cf6bc84",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 32,
+        "free_gamma_after": 4,
+        "free_gamma_before": 3,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 3,
+        "source_consumed": true,
+        "source_distance": 6,
+        "state_hash": "4993b12bf3fdadb054d4fe12dc2fc4d4d4fab8f6d2c9a16c7fb9b1a0426ec256",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 41,
+        "free_gamma_after": 5,
+        "free_gamma_before": 4,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 4,
+        "source_consumed": true,
+        "source_distance": 7,
+        "state_hash": "380641afd01d8b9e866559d623ac6600b6c3c4ea4008a283452cfdc19cb21dfc",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 50,
+        "free_gamma_after": 6,
+        "free_gamma_before": 5,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 5,
+        "source_consumed": true,
+        "source_distance": 8,
+        "state_hash": "2df3d22b159d2622f749d84f7b4eebae1f7c058654c6cdf70c804fcb30156909",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 59,
+        "free_gamma_after": 7,
+        "free_gamma_before": 6,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 6,
+        "source_consumed": true,
+        "source_distance": 9,
+        "state_hash": "dd6ced7073f512c5abf26435f3907cea4814bcd03a28e0eff67ec03d15f2d7cf",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 68,
+        "free_gamma_after": 8,
+        "free_gamma_before": 7,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 7,
+        "source_consumed": true,
+        "source_distance": 10,
+        "state_hash": "fb83e19b198059b28a9e0baa2c00a7d9ea92247838b98c6a6dcef3c1b61098bd",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 77,
+        "free_gamma_after": 9,
+        "free_gamma_before": 8,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 8,
+        "source_consumed": true,
+        "source_distance": 11,
+        "state_hash": "7e6e4ff662846cb909302186d70b7d8564d896e461214a00ad02c46a71771acc",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 86,
+        "free_gamma_after": 10,
+        "free_gamma_before": 9,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 9,
+        "source_consumed": true,
+        "source_distance": 12,
+        "state_hash": "57e69dd28fdc065d037e272a045b375039205f6e1e0f6e569aa0b99e03c115d5",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 95,
+        "free_gamma_after": 11,
+        "free_gamma_before": 10,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 10,
+        "source_consumed": true,
+        "source_distance": 13,
+        "state_hash": "bbaf6056c5403d563108097bde0672af92b0c8f70be8cb1fcd12e029a143dfca",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 104,
+        "free_gamma_after": 12,
+        "free_gamma_before": 11,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 11,
+        "source_consumed": true,
+        "source_distance": 14,
+        "state_hash": "a43494aa37b6062e5adf410e4434adbbca9dd828bba42c4ef16ac56d017e0064",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 113,
+        "free_gamma_after": 13,
+        "free_gamma_before": 12,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 12,
+        "source_consumed": true,
+        "source_distance": 15,
+        "state_hash": "075859779b568f2735b1c443ea4eb17c71a81de65e584ae5e00b68f51b7adb81",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 122,
+        "free_gamma_after": 14,
+        "free_gamma_before": 13,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 13,
+        "source_consumed": true,
+        "source_distance": 16,
+        "state_hash": "b9e094276167d17b23c54c95491fb9aff13fa178f1e2f8d39a73b5b032a5992c",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 131,
+        "free_gamma_after": 15,
+        "free_gamma_before": 14,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 14,
+        "source_consumed": true,
+        "source_distance": 17,
+        "state_hash": "ac2ba74a81d4737cbae533cbca46b4a0982256f1e8b6e2159d88e699e24abeb9",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 140,
+        "free_gamma_after": 16,
+        "free_gamma_before": 15,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 15,
+        "source_consumed": true,
+        "source_distance": 18,
+        "state_hash": "c75a49c7e99109ff9c5bfe9be27b30288035ae9442d208215523b5f92e483d26",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 149,
+        "free_gamma_after": 17,
+        "free_gamma_before": 16,
+        "input": "delta",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta",
+          "gamma-delta"
+        ],
+        "new_agents_from_native": 16,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_before": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 16,
+        "source_consumed": true,
+        "source_distance": 19,
+        "state_hash": "7e16e67d10ead6d25e753c64bb452936c439656c7e6a71eb7e1a58e5f270f15c",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      }
+    ],
+    "summary": {
+      "completed_pulses": 16,
+      "final_agent_count": 149,
+      "final_receiver": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "final_state_hash": "7e16e67d10ead6d25e753c64bb452936c439656c7e6a71eb7e1a58e5f270f15c",
+      "free_gamma_final": 17,
+      "fuel_remaining": 936,
+      "initial_state_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+      "input": "delta",
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "requested_pulses": 16,
+      "scheduler": "min",
+      "status": "quiescent",
+      "terminal_locked": true,
+      "total_native_rewrites": 64
+    }
+  },
+  "epsilon": {
+    "parameters": {
+      "capacity": 512,
+      "fuel": 1000,
+      "material": "epsilon",
+      "pulses": 16,
+      "schedule_seed": 0,
+      "scheduler": "min"
+    },
+    "rounds": [
+      {
+        "active_pairs": 0,
+        "agent_count": 6,
+        "free_gamma_after": 0,
+        "free_gamma_before": 1,
+        "input": "epsilon",
+        "native_rewrites": 4,
+        "native_rules": [
+          "gamma-epsilon",
+          "gamma-epsilon",
+          "gamma-epsilon",
+          "gamma-epsilon"
+        ],
+        "new_agents_from_native": 8,
+        "receiver_after": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "epsilon"
+        },
+        "receiver_before": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_changed": true,
+        "receiver_survives": true,
+        "round": 1,
+        "source_consumed": true,
+        "source_distance": 4,
+        "state_hash": "8284c4298cc2dbd2fad667f3614255ead877162a3d80019ba956c45c4ec51095",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": true
+      },
+      {
+        "receiver": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "epsilon"
+        },
+        "round": 2,
+        "state_hash": "8284c4298cc2dbd2fad667f3614255ead877162a3d80019ba956c45c4ec51095",
+        "stop": "no_connected_free_gamma_source"
+      }
+    ],
+    "summary": {
+      "completed_pulses": 1,
+      "final_agent_count": 6,
+      "final_receiver": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "epsilon"
+      },
+      "final_state_hash": "8284c4298cc2dbd2fad667f3614255ead877162a3d80019ba956c45c4ec51095",
+      "free_gamma_final": 0,
+      "fuel_remaining": 996,
+      "initial_state_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+      "input": "epsilon",
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "requested_pulses": 16,
+      "scheduler": "min",
+      "status": "no_connected_free_gamma_source",
+      "terminal_locked": true,
+      "total_native_rewrites": 4
+    }
+  },
+  "gamma": {
+    "parameters": {
+      "capacity": 512,
+      "fuel": 1000,
+      "material": "gamma",
+      "pulses": 16,
+      "schedule_seed": 0,
+      "scheduler": "min"
+    },
+    "rounds": [
+      {
+        "active_pairs": 0,
+        "agent_count": 4,
+        "free_gamma_after": 1,
+        "free_gamma_before": 1,
+        "input": "gamma",
+        "native_rewrites": 1,
+        "native_rules": [
+          "gamma-gamma"
+        ],
+        "new_agents_from_native": 0,
+        "receiver_after": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_before": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 1,
+        "source_consumed": true,
+        "source_distance": 4,
+        "state_hash": "90928bb199eee3d8dbc7f71d7f4be70f49c7e2a3953e431b5aaf4bf5bd0a1203",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": false
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 3,
+        "free_gamma_after": 1,
+        "free_gamma_before": 1,
+        "input": "gamma",
+        "native_rewrites": 1,
+        "native_rules": [
+          "gamma-gamma"
+        ],
+        "new_agents_from_native": 0,
+        "receiver_after": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_before": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 2,
+        "source_consumed": true,
+        "source_distance": 3,
+        "state_hash": "75215a319b16d9cd15a2da2ff482e771d9087413ed216cdd4323924960f222e0",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": false
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 2,
+        "free_gamma_after": 1,
+        "free_gamma_before": 1,
+        "input": "gamma",
+        "native_rewrites": 1,
+        "native_rules": [
+          "gamma-gamma"
+        ],
+        "new_agents_from_native": 0,
+        "receiver_after": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_before": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_changed": false,
+        "receiver_survives": true,
+        "round": 3,
+        "source_consumed": true,
+        "source_distance": 2,
+        "state_hash": "3576bf40aefb8a23df3e7bfca7408dd2be73a8184c1bf725d1b93847837b9a07",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": false
+      },
+      {
+        "active_pairs": 0,
+        "agent_count": 1,
+        "free_gamma_after": 0,
+        "free_gamma_before": 1,
+        "input": "gamma",
+        "native_rewrites": 1,
+        "native_rules": [
+          "gamma-gamma"
+        ],
+        "new_agents_from_native": 0,
+        "receiver_after": {
+          "status": "free"
+        },
+        "receiver_before": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "receiver_changed": true,
+        "receiver_survives": true,
+        "round": 4,
+        "source_consumed": true,
+        "source_distance": 1,
+        "state_hash": "e9ad809448f2159b9151a3b32713f58ecdfecfad08d6b0e5cfa75ecacfc19d98",
+        "stop": "quiescent",
+        "supplied_node_consumed": true,
+        "terminal_locked": false
+      },
+      {
+        "receiver": {
+          "status": "free"
+        },
+        "round": 5,
+        "state_hash": "e9ad809448f2159b9151a3b32713f58ecdfecfad08d6b0e5cfa75ecacfc19d98",
+        "stop": "no_connected_free_gamma_source"
+      }
+    ],
+    "summary": {
+      "completed_pulses": 4,
+      "final_agent_count": 1,
+      "final_receiver": {
+        "status": "free"
+      },
+      "final_state_hash": "e9ad809448f2159b9151a3b32713f58ecdfecfad08d6b0e5cfa75ecacfc19d98",
+      "free_gamma_final": 0,
+      "fuel_remaining": 996,
+      "initial_state_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+      "input": "gamma",
+      "receiver_changes": 1,
+      "receiver_survives": true,
+      "requested_pulses": 16,
+      "scheduler": "min",
+      "status": "no_connected_free_gamma_source",
+      "terminal_locked": false,
+      "total_native_rewrites": 4
+    }
+  },
+  "no_input": {
+    "epochs": 16,
+    "final_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+    "initial_hash": "5b97394fa998f0fb2ae2c3d24fd1314f50b25a7235037a6b0aece77ff7293dd3",
+    "input_sites_final": 1,
+    "input_sites_initial": 1,
+    "native_rewrites": 0,
+    "receiver": {
+      "peer_port": 1,
+      "status": "linked",
+      "symbol": "gamma"
+    }
+  }
+}

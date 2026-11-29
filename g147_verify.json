@@ -1,0 +1,167 @@
+{
+  "stable": [
+    {
+      "id": "parent",
+      "native_sweeps": 256,
+      "native_steps": 8192,
+      "nonzero": 255,
+      "transient_samples": {
+        "0": 64
+      },
+      "strand_checks": 528
+    },
+    {
+      "id": "72",
+      "native_sweeps": 256,
+      "native_steps": 16384,
+      "nonzero": 255,
+      "transient_samples": {
+        "1": 63,
+        "0": 1
+      },
+      "strand_checks": 1350
+    },
+    {
+      "id": "264",
+      "native_sweeps": 64,
+      "native_steps": 2048,
+      "nonzero": 63,
+      "transient_samples": {
+        "2": 18,
+        "3": 26,
+        "1": 20
+      },
+      "strand_checks": 558
+    },
+    {
+      "id": "278",
+      "native_sweeps": 256,
+      "native_steps": 24576,
+      "nonzero": 255,
+      "transient_samples": {
+        "1": 64
+      },
+      "strand_checks": 2088
+    },
+    {
+      "id": "371",
+      "native_sweeps": 256,
+      "native_steps": 16384,
+      "nonzero": 255,
+      "transient_samples": {
+        "1": 64
+      },
+      "strand_checks": 1344
+    }
+  ],
+  "asynchronous": [
+    {
+      "id": "parent",
+      "voltage_period": 1,
+      "random_steps": 1024,
+      "aggregated_inequalities": 61440,
+      "initial_agents_all_consumed_at": 35,
+      "completion_steps": 32,
+      "completed_periods": 33
+    },
+    {
+      "id": "parent",
+      "voltage_period": 2,
+      "random_steps": 1024,
+      "aggregated_inequalities": 61440,
+      "initial_agents_all_consumed_at": 36,
+      "completion_steps": 64,
+      "completed_periods": 17
+    },
+    {
+      "id": "parent",
+      "voltage_period": 3,
+      "random_steps": 1024,
+      "aggregated_inequalities": 61440,
+      "initial_agents_all_consumed_at": 38,
+      "completion_steps": 128,
+      "completed_periods": 12
+    },
+    {
+      "id": "parent",
+      "voltage_period": 6,
+      "random_steps": 1024,
+      "aggregated_inequalities": 61440,
+      "initial_agents_all_consumed_at": 49,
+      "completion_steps": 128,
+      "completed_periods": 6
+    },
+    {
+      "id": "72",
+      "voltage_period": 1,
+      "random_steps": 1024,
+      "aggregated_inequalities": 163840,
+      "initial_agents_all_consumed_at": 91,
+      "completion_steps": 64,
+      "completed_periods": 17
+    },
+    {
+      "id": "72",
+      "voltage_period": 3,
+      "random_steps": 1024,
+      "aggregated_inequalities": 163840,
+      "initial_agents_all_consumed_at": 80,
+      "completion_steps": 128,
+      "completed_periods": 6
+    },
+    {
+      "id": "264",
+      "voltage_period": 1,
+      "random_steps": 1024,
+      "aggregated_inequalities": 61440,
+      "initial_agents_all_consumed_at": 65,
+      "completion_steps": 64,
+      "completed_periods": 34
+    },
+    {
+      "id": "264",
+      "voltage_period": 2,
+      "random_steps": 1024,
+      "aggregated_inequalities": 61440,
+      "initial_agents_all_consumed_at": 52,
+      "completion_steps": 64,
+      "completed_periods": 17
+    },
+    {
+      "id": "278",
+      "voltage_period": 1,
+      "random_steps": 1024,
+      "aggregated_inequalities": 242688,
+      "initial_agents_all_consumed_at": 96,
+      "completion_steps": 32,
+      "completed_periods": 11
+    },
+    {
+      "id": "278",
+      "voltage_period": 2,
+      "random_steps": 1024,
+      "aggregated_inequalities": 242688,
+      "initial_agents_all_consumed_at": 70,
+      "completion_steps": 128,
+      "completed_periods": 6
+    },
+    {
+      "id": "371",
+      "voltage_period": 1,
+      "random_steps": 1024,
+      "aggregated_inequalities": 163840,
+      "initial_agents_all_consumed_at": 73,
+      "completion_steps": 64,
+      "completed_periods": 17
+    },
+    {
+      "id": "371",
+      "voltage_period": 3,
+      "random_steps": 1024,
+      "aggregated_inequalities": 163840,
+      "initial_agents_all_consumed_at": 61,
+      "completion_steps": 128,
+      "completed_periods": 6
+    }
+  ]
+}

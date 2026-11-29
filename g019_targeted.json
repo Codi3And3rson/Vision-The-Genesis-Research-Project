@@ -1,0 +1,634 @@
+{
+  "actual_iterations": 12000,
+  "best_run": {
+    "completed": 9,
+    "final_hash": "f850834f9c4b0601c58f15818f4864004af012091f4e019ab2a807de8c31b8b2",
+    "initial_hash": "f4bf360ba102b088517c0c8816b5decd70b695f8d209156a9339967579cde3e7",
+    "last_output": {
+      "port1": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "port2": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      }
+    },
+    "receiver": [
+      3,
+      1
+    ],
+    "rounds": [
+      {
+        "after": {
+          "port1": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "after_attachment": {
+          "port1": {
+            "peer_port": 2,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "before": {
+          "port1": {
+            "peer_port": 2,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "input": "d",
+        "native_output_changes": 1,
+        "native_rewrites": 3,
+        "qualified": true,
+        "receiver_survives": true,
+        "round": 1,
+        "rules": {
+          "delta-delta": 2,
+          "gamma-delta": 1
+        },
+        "source_distance": 2,
+        "state_hash": "966497cb6d371eb7f53186294fe3cfc49f8cd1258af6b69672dff80fa8c23b81",
+        "stop": "quiescent"
+      },
+      {
+        "after": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "after_attachment": {
+          "port1": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "before": {
+          "port1": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "input": "d",
+        "native_output_changes": 1,
+        "native_rewrites": 2,
+        "qualified": true,
+        "receiver_survives": true,
+        "round": 2,
+        "rules": {
+          "delta-epsilon": 1,
+          "gamma-delta": 1
+        },
+        "source_distance": 1,
+        "state_hash": "dcce5922fa9e203bf91f1efb818025a47a7541435424b8906f59bbafd9521ea7",
+        "stop": "quiescent"
+      },
+      {
+        "after": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          }
+        },
+        "after_attachment": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "before": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "input": "d",
+        "native_output_changes": 1,
+        "native_rewrites": 2,
+        "qualified": true,
+        "receiver_survives": true,
+        "round": 3,
+        "rules": {
+          "delta-delta": 1,
+          "gamma-delta": 1
+        },
+        "source_distance": 2,
+        "state_hash": "beef8a7113a8bf2fd8f0e5d8666ecf267203d1ea6ccdb718ce477a98d0e36e55",
+        "stop": "quiescent"
+      },
+      {
+        "after": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "after_attachment": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          }
+        },
+        "before": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          }
+        },
+        "input": "d",
+        "native_output_changes": 1,
+        "native_rewrites": 1,
+        "qualified": true,
+        "receiver_survives": true,
+        "round": 4,
+        "rules": {
+          "gamma-delta": 1
+        },
+        "source_distance": 1,
+        "state_hash": "0db6fac07e5649f91fefebdf137448132c7266bdc14c90c10358a8b8060a2f83",
+        "stop": "quiescent"
+      },
+      {
+        "after": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "after_attachment": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "before": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "input": "d",
+        "native_output_changes": 0,
+        "native_rewrites": 2,
+        "qualified": false,
+        "receiver_survives": true,
+        "round": 5,
+        "rules": {
+          "delta-epsilon": 1,
+          "gamma-delta": 1
+        },
+        "source_distance": 2,
+        "state_hash": "fd01576e74b8b7bd45f9aa5d2439b54b6eab8bdec64d3822d3b24b36a103d6b0",
+        "stop": "quiescent"
+      },
+      {
+        "after": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "after_attachment": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "before": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "input": "d",
+        "native_output_changes": 0,
+        "native_rewrites": 1,
+        "qualified": false,
+        "receiver_survives": true,
+        "round": 6,
+        "rules": {
+          "gamma-delta": 1
+        },
+        "source_distance": 2,
+        "state_hash": "d78c55ed5b97db5e20c4620b1c2da65dc5dd26652c81bcb27cc1e789dc68d796",
+        "stop": "quiescent"
+      },
+      {
+        "after": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "after_attachment": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "before": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "input": "d",
+        "native_output_changes": 0,
+        "native_rewrites": 2,
+        "qualified": false,
+        "receiver_survives": true,
+        "round": 7,
+        "rules": {
+          "delta-epsilon": 1,
+          "gamma-delta": 1
+        },
+        "source_distance": 2,
+        "state_hash": "9c533e5704db9490dafb70e8d1641e6aa57cce57d85a3f03c19be85eccb1c9fb",
+        "stop": "quiescent"
+      },
+      {
+        "after": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "after_attachment": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "before": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "input": "d",
+        "native_output_changes": 0,
+        "native_rewrites": 1,
+        "qualified": false,
+        "receiver_survives": true,
+        "round": 8,
+        "rules": {
+          "gamma-delta": 1
+        },
+        "source_distance": 2,
+        "state_hash": "1b763d40667bde9a503efcb34dfbba02afd5b08ae08e32240eafb711093ba9a3",
+        "stop": "quiescent"
+      },
+      {
+        "after": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "after_attachment": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "before": {
+          "port1": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "port2": {
+            "peer_port": 0,
+            "status": "linked",
+            "symbol": "delta"
+          }
+        },
+        "input": "d",
+        "native_output_changes": 0,
+        "native_rewrites": 1,
+        "qualified": false,
+        "receiver_survives": true,
+        "round": 9,
+        "rules": {
+          "gamma-delta": 1
+        },
+        "source_distance": 3,
+        "state_hash": "f850834f9c4b0601c58f15818f4864004af012091f4e019ab2a807de8c31b8b2",
+        "stop": "quiescent"
+      }
+    ],
+    "sequence": "ddddddddd",
+    "streak": 4
+  },
+  "best_streak": 4,
+  "best_world": {
+    "agents": [
+      [
+        1,
+        "gamma"
+      ],
+      [
+        3,
+        "gamma"
+      ],
+      [
+        4,
+        "delta"
+      ],
+      [
+        5,
+        "delta"
+      ],
+      [
+        7,
+        "gamma"
+      ],
+      [
+        8,
+        "gamma"
+      ],
+      [
+        10,
+        "delta"
+      ],
+      [
+        14,
+        "epsilon"
+      ],
+      [
+        15,
+        "epsilon"
+      ]
+    ],
+    "capacity": 256,
+    "format": "genesis-ic-0.1",
+    "fuel": 247,
+    "next_id": 16,
+    "tick": 3,
+    "wires": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      [
+        [
+          3,
+          2
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      [
+        [
+          5,
+          2
+        ],
+        [
+          15,
+          0
+        ]
+      ],
+      [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          0
+        ]
+      ]
+    ]
+  },
+  "node_id_checks": {
+    "failed": [],
+    "passed": 32,
+    "tested": 32
+  },
+  "parameters": {
+    "base": 37726,
+    "mutation_attempt_budget": 12000,
+    "receiver": [
+      3,
+      1
+    ],
+    "seed": 197019,
+    "size": 13
+  },
+  "score_counts": {
+    "0": 130,
+    "1": 476,
+    "2": 4112,
+    "3": 3807,
+    "4": 2220
+  },
+  "valid_mutations": 10745
+}

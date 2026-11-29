@@ -1,0 +1,475 @@
+{
+  "best": [],
+  "both_changed_mutable": 1184,
+  "both_dock_ready": 703,
+  "both_ready_and_payload_participation": 44,
+  "causal_examples": [
+    {
+      "gate": "delta",
+      "header": "gamma",
+      "helper": "gamma",
+      "results": {
+        "delta": {
+          "changed": true,
+          "native_rewrites": 4,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "delta-delta"
+          ],
+          "valid": true
+        },
+        "gamma": {
+          "changed": true,
+          "native_rewrites": 5,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "gamma-delta",
+            "gamma-gamma"
+          ],
+          "valid": true
+        }
+      },
+      "shape": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "gate": "delta",
+      "header": "gamma",
+      "helper": "gamma",
+      "results": {
+        "delta": {
+          "changed": true,
+          "native_rewrites": 4,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "delta-delta"
+          ],
+          "valid": true
+        },
+        "gamma": {
+          "changed": true,
+          "native_rewrites": 5,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "gamma-delta",
+            "gamma-gamma"
+          ],
+          "valid": true
+        }
+      },
+      "shape": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "gate": "delta",
+      "header": "gamma",
+      "helper": "gamma",
+      "results": {
+        "delta": {
+          "changed": true,
+          "native_rewrites": 4,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "delta-delta"
+          ],
+          "valid": true
+        },
+        "gamma": {
+          "changed": true,
+          "native_rewrites": 5,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "gamma-delta",
+            "gamma-gamma"
+          ],
+          "valid": true
+        }
+      },
+      "shape": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "gate": "delta",
+      "header": "gamma",
+      "helper": "gamma",
+      "results": {
+        "delta": {
+          "changed": true,
+          "native_rewrites": 4,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "delta-delta"
+          ],
+          "valid": true
+        },
+        "gamma": {
+          "changed": true,
+          "native_rewrites": 12,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-delta",
+            "gamma-delta",
+            "gamma-delta",
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "gamma-gamma"
+          ],
+          "valid": true
+        }
+      },
+      "shape": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "gate": "delta",
+      "header": "gamma",
+      "helper": "gamma",
+      "results": {
+        "delta": {
+          "changed": true,
+          "native_rewrites": 4,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "delta-delta"
+          ],
+          "valid": true
+        },
+        "gamma": {
+          "changed": true,
+          "native_rewrites": 5,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "gamma-delta",
+            "gamma-gamma"
+          ],
+          "valid": true
+        }
+      },
+      "shape": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "gate": "delta",
+      "header": "gamma",
+      "helper": "gamma",
+      "results": {
+        "delta": {
+          "changed": true,
+          "native_rewrites": 4,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "delta-delta"
+          ],
+          "valid": true
+        },
+        "gamma": {
+          "changed": true,
+          "native_rewrites": 5,
+          "one_dock_gate": true,
+          "payload_native_participation": true,
+          "readout": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "readout_two_port": [
+            {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            {
+              "status": "free"
+            }
+          ],
+          "receiver_mutable": true,
+          "rules": [
+            "gamma-delta",
+            "gamma-gamma",
+            "gamma-gamma",
+            "gamma-delta",
+            "gamma-gamma"
+          ],
+          "valid": true
+        }
+      },
+      "shape": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          7
+        ]
+      ]
+    }
+  ],
+  "errors": {
+    "('RuntimeError', None)": 14,
+    "(None, 'RuntimeError')": 2
+  },
+  "native_readout_decoders": 0,
+  "shapes": 764,
+  "tested": 5504,
+  "two_port_decoders": 0
+}

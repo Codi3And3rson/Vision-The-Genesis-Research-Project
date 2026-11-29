@@ -1,0 +1,14 @@
+test_audit_reproduce (test_g066.ExchangeTests.test_audit_reproduce) ... ok
+test_cuts (test_g066.ExchangeTests.test_cuts) ... ok
+test_material_and_strictness (test_g066.ExchangeTests.test_material_and_strictness) ... ok
+test_replay_all_examples (test_g066.ExchangeTests.test_replay_all_examples) ... ok
+test_small_screen (test_g066.ExchangeTests.test_small_screen) ... {'n': 1, 'boundary_cores': 2, 'designs': 4, 'quiescent': 4}
+{'n': 2, 'boundary_cores': 62, 'designs': 124, 'quiescent': 124}
+{'n': 3, 'boundary_cores': 1720, 'designs': 3440, 'quiescent': 3424, 'population_bound': 16}
+ok
+test_two_step_replacement (test_g066.ExchangeTests.test_two_step_replacement) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 8.381s
+
+OK

@@ -1,0 +1,22 @@
+test_baselines (test_g075.TestG075.test_baselines) ... ok
+test_controls (test_g075.TestG075.test_controls) ... ok
+test_cuts (test_g075.TestG075.test_cuts) ... ok
+test_literal (test_g075.TestG075.test_literal) ... ok
+test_topology_comparison (test_g075.TestG075.test_topology_comparison) ... ok
+test_trace_replay (test_g075.TestG075.test_trace_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.112s
+
+OK
+test_baseline (test_g074.TestG074.test_baseline) ... ok
+test_controls (test_g074.TestG074.test_controls) ... ok
+test_cuts (test_g074.TestG074.test_cuts) ... ok
+test_literal (test_g074.TestG074.test_literal) ... ok
+test_relays (test_g074.TestG074.test_relays) ... ok
+test_trace_replay (test_g074.TestG074.test_trace_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 7.542s
+
+OK

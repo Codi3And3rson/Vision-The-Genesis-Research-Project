@@ -1,0 +1,29 @@
+test_kernel (test_g107.G107.test_kernel) ... ok
+test_local (test_g107.G107.test_local) ... ok
+test_inverse (test_g107.G107.test_inverse) ... 4 1 1 {'inverse_comm_roundtrips': 1, 'mixed_predecessors': 1, 'ann_labelled': 126, 'verified_macro': 28, 'duplicate': 28, 'not_mixed_normal': 70}
+6 1 16 {'inverse_comm_roundtrips': 16, 'mixed_predecessors': 16, 'ann_labelled': 7672, 'not_mixed_normal': 5832, 'verified_macro': 920, 'duplicate': 920}
+8 1 16 {'inverse_comm_roundtrips': 16, 'mixed_predecessors': 16, 'ann_labelled': 13104, 'not_mixed_normal': 10640, 'verified_macro': 1232, 'duplicate': 1232}
+8 2 16 {'inverse_comm_roundtrips': 56, 'mixed_predecessors': 40, 'ann_labelled': 31560, 'not_mixed_normal': 27240, 'verified_macro': 2136, 'duplicate': 2184}
+10 2 12 {'inverse_comm_roundtrips': 48, 'mixed_predecessors': 36, 'ann_labelled': 48960, 'not_mixed_normal': 43616, 'verified_macro': 2672, 'duplicate': 2672}
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 12.024s
+
+OK
+test_classification (test_g107.G107.test_classification) ... ok
+test_frozen (test_g107.G107.test_frozen) ... ok
+test_replay (test_g107.G107.test_replay) ... ok
+test_closures (test_g107.G107.test_closures) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 15.543s
+
+OK
+test_g093 (test_g107.G107.test_g093) ... ok
+test_g086 (test_g107.G107.test_g086) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.785s
+
+OK

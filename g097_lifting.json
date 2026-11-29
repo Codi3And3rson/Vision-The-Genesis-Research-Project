@@ -1,0 +1,74 @@
+[
+  {
+    "status": "growth",
+    "n": 2,
+    "increment": 2,
+    "rounds": 2
+  },
+  {
+    "status": "growth",
+    "n": 2,
+    "increment": 2,
+    "rounds": 2
+  },
+  {
+    "status": "growth",
+    "n": 2,
+    "increment": 2,
+    "rounds": 2
+  },
+  {
+    "status": "growth",
+    "n": 2,
+    "increment": 2,
+    "rounds": 2
+  },
+  {
+    "status": "growth",
+    "n": 2,
+    "increment": 2,
+    "rounds": 2
+  },
+  {
+    "status": "growth",
+    "n": 2,
+    "increment": 2,
+    "rounds": 2
+  },
+  {
+    "status": "overflow",
+    "n": 3,
+    "increment": 4,
+    "rounds": 2
+  },
+  {
+    "status": "overflow",
+    "n": 3,
+    "increment": 2,
+    "rounds": 2
+  },
+  {
+    "status": "overflow",
+    "n": 3,
+    "increment": 4,
+    "rounds": 2
+  },
+  {
+    "status": "overflow",
+    "n": 3,
+    "increment": 4,
+    "rounds": 2
+  },
+  {
+    "status": "overflow",
+    "n": 3,
+    "increment": 2,
+    "rounds": 2
+  },
+  {
+    "status": "overflow",
+    "n": 3,
+    "increment": 2,
+    "rounds": 2
+  }
+]

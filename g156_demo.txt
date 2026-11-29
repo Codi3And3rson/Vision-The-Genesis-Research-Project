@@ -1,0 +1,58 @@
+{
+  "bounds": [
+    {
+      "id": "parent",
+      "birth_groups": 7,
+      "minimum_mixed": 14,
+      "minimum_events": 21
+    },
+    {
+      "id": "72",
+      "birth_groups": 7,
+      "minimum_mixed": 14,
+      "minimum_events": 21
+    },
+    {
+      "id": "264",
+      "birth_groups": 6,
+      "minimum_mixed": 12,
+      "minimum_events": 18
+    },
+    {
+      "id": "278",
+      "birth_groups": 7,
+      "minimum_mixed": 14,
+      "minimum_events": 21
+    },
+    {
+      "id": "371",
+      "birth_groups": 7,
+      "minimum_mixed": 14,
+      "minimum_events": 21
+    }
+  ],
+  "native_recurrence_control": {
+    "status": "native_witness",
+    "period": 16,
+    "population": 14,
+    "daughter_count": 0
+  },
+  "native_fission_control": {
+    "native_steps": 36,
+    "persistent_principal_traps": 2,
+    "mandatory_sibling_consumptions": 48,
+    "sibling_annihilations": 48,
+    "output_birth_groups": 24,
+    "all_born_components": 2
+  },
+  "rejected_skeleton": {
+    "status": "contradiction_principal",
+    "iteration": 0,
+    "event": 6,
+    "stats": {
+      "iterations": 1,
+      "strand_steps": 6
+    }
+  },
+  "productive_emitter_found": false
+}

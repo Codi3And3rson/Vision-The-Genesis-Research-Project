@@ -1,0 +1,94 @@
+test_closure_reproduction (test_g124.G124.test_closure_reproduction) ... 1 periodic 0 node_limited {'options': 502, 'excluded': 86, 'node_cut': 34, 'nodes': 144, 'edges': 382, 'expanded': 144, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 381}
+2 periodic 3 complete_window {'options': 126, 'excluded': 12, 'nodes': 42, 'edges': 114, 'expanded': 42, 'sccs': 1, 'cyclic_sccs': 1, 'recurrent_edges': 114}
+3 periodic 6 complete_window {'options': 262, 'excluded': 26, 'nodes': 90, 'edges': 236, 'expanded': 90, 'sccs': 1, 'cyclic_sccs': 1, 'recurrent_edges': 236}
+4 periodic 14 complete_window {'options': 32, 'excluded': 14, 'nodes': 12, 'edges': 18, 'expanded': 12, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 16}
+5 periodic 21 complete_window {'options': 35, 'excluded': 12, 'nodes': 14, 'edges': 23, 'expanded': 14, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 22}
+6 periodic 28 complete_window {'options': 32, 'excluded': 14, 'nodes': 12, 'edges': 18, 'expanded': 12, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 16}
+7 periodic 35 complete_window {'options': 32, 'excluded': 14, 'nodes': 12, 'edges': 18, 'expanded': 12, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 16}
+8 periodic 42 complete_window {'options': 35, 'excluded': 12, 'nodes': 14, 'edges': 23, 'expanded': 14, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 22}
+9 periodic 49 complete_window {'options': 50, 'excluded': 20, 'nodes': 18, 'edges': 30, 'expanded': 18, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 28}
+10 periodic 56 complete_window {'options': 50, 'excluded': 20, 'nodes': 18, 'edges': 30, 'expanded': 18, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 28}
+11 periodic 63 complete_window {'options': 35, 'excluded': 12, 'nodes': 14, 'edges': 23, 'expanded': 14, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 22}
+12 periodic 70 node_limited {'options': 491, 'excluded': 92, 'node_cut': 17, 'nodes': 144, 'edges': 382, 'expanded': 144, 'sccs': 4, 'cyclic_sccs': 1, 'recurrent_edges': 379}
+13 periodic 75 complete_window {'options': 200, 'excluded': 56, 'nodes': 65, 'edges': 144, 'expanded': 65, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 142, 'directed_starts': 33, 'product_states': 189, 'product_edges': 426}
+14 periodic 77 node_limited {'options': 475, 'excluded': 80, 'node_cut': 3, 'nodes': 144, 'edges': 392, 'expanded': 144, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 390}
+15 periodic 81 complete_window {'options': 122, 'excluded': 44, 'nodes': 42, 'edges': 78, 'expanded': 42, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 76, 'directed_starts': 18, 'product_states': 137, 'product_edges': 261}
+16 periodic 84 complete_window {'options': 350, 'excluded': 52, 'nodes': 112, 'edges': 298, 'expanded': 112, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 297}
+17 periodic 91 complete_window {'options': 68, 'excluded': 18, 'nodes': 25, 'edges': 50, 'expanded': 25, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 49, 'directed_starts': 7, 'product_states': 39, 'product_edges': 77}
+18 periodic 98 complete_window {'options': 35, 'excluded': 12, 'nodes': 14, 'edges': 23, 'expanded': 14, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 22, 'directed_starts': 4, 'product_states': 16, 'product_edges': 27}
+19 periodic 99 complete_window {'options': 50, 'excluded': 20, 'nodes': 18, 'edges': 30, 'expanded': 18, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 28, 'directed_starts': 6, 'product_states': 21, 'product_edges': 37}
+20 periodic 105 complete_window {'options': 114, 'excluded': 36, 'nodes': 38, 'edges': 78, 'expanded': 38, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 76}
+21 periodic 106 complete_window {'options': 35, 'excluded': 12, 'nodes': 14, 'edges': 23, 'expanded': 14, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 22, 'directed_starts': 4, 'product_states': 16, 'product_edges': 27}
+22 periodic 119 complete_window {'options': 22, 'excluded': 8, 'nodes': 8, 'edges': 14, 'expanded': 8, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 13}
+23 periodic 126 complete_window {'options': 32, 'excluded': 14, 'nodes': 12, 'edges': 18, 'expanded': 12, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 16}
+24 periodic 133 complete_window {'options': 22, 'excluded': 8, 'nodes': 8, 'edges': 14, 'expanded': 8, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 13}
+25 periodic 140 complete_window {'options': 35, 'excluded': 12, 'nodes': 14, 'edges': 23, 'expanded': 14, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 22}
+26 periodic 147 complete_window {'options': 35, 'excluded': 12, 'nodes': 14, 'edges': 23, 'expanded': 14, 'sccs': 2, 'cyclic_sccs': 1, 'recurrent_edges': 22}
+27 periodic 154 complete_window {'options': 50, 'excluded': 20, 'nodes': 18, 'edges': 30, 'expanded': 18, 'sccs': 3, 'cyclic_sccs': 1, 'recurrent_edges': 28}
+28 g118 3 complete_window {'options': 6, 'nodes': 6, 'edges': 6, 'expanded': 6, 'sccs': 6, 'cyclic_sccs': 0}
+29 g118 11 complete_window {'options': 6, 'nodes': 6, 'edges': 6, 'expanded': 6, 'sccs': 6, 'cyclic_sccs': 0}
+30 g118 82 complete_window {'options': 31, 'nodes': 16, 'edges': 31, 'expanded': 16, 'sccs': 16, 'cyclic_sccs': 0}
+31 g118 150 complete_window {'options': 15, 'excluded': 6, 'nodes': 8, 'edges': 9, 'expanded': 8, 'sccs': 8, 'cyclic_sccs': 0}
+32 g118 7 complete_window {'options': 29, 'nodes': 15, 'edges': 29, 'expanded': 15, 'sccs': 15, 'cyclic_sccs': 0}
+33 g118 10 complete_window {'options': 13, 'nodes': 10, 'edges': 13, 'expanded': 10, 'sccs': 10, 'cyclic_sccs': 0}
+34 g118 30 complete_window {'options': 36, 'nodes': 18, 'edges': 36, 'expanded': 18, 'sccs': 18, 'cyclic_sccs': 0}
+35 g118 33 complete_window {'options': 33, 'nodes': 17, 'edges': 33, 'expanded': 17, 'sccs': 17, 'cyclic_sccs': 0}
+36 g118 43 complete_window {'options': 12, 'excluded': 2, 'nodes': 9, 'edges': 10, 'expanded': 9, 'sccs': 9, 'cyclic_sccs': 0}
+37 g118 48 complete_window {'options': 3, 'excluded': 1, 'nodes': 3, 'edges': 2, 'expanded': 3, 'sccs': 3, 'cyclic_sccs': 0}
+38 g118 53 complete_window {'options': 36, 'nodes': 18, 'edges': 36, 'expanded': 18, 'sccs': 18, 'cyclic_sccs': 0}
+39 g118 56 complete_window {'options': 25, 'nodes': 16, 'edges': 25, 'expanded': 16, 'sccs': 16, 'cyclic_sccs': 0}
+40 g118 59 complete_window {'options': 4, 'excluded': 2, 'nodes': 3, 'edges': 2, 'expanded': 3, 'sccs': 3, 'cyclic_sccs': 0}
+41 g118 61 complete_window {'options': 3, 'excluded': 1, 'nodes': 3, 'edges': 2, 'expanded': 3, 'sccs': 3, 'cyclic_sccs': 0}
+42 g118 71 complete_window {'options': 6, 'nodes': 6, 'edges': 6, 'expanded': 6, 'sccs': 6, 'cyclic_sccs': 0}
+43 g118 77 complete_window {'options': 13, 'nodes': 10, 'edges': 13, 'expanded': 10, 'sccs': 10, 'cyclic_sccs': 0}
+44 g118 79 complete_window {'options': 36, 'nodes': 18, 'edges': 36, 'expanded': 18, 'sccs': 18, 'cyclic_sccs': 0}
+45 g118 89 complete_window {'options': 48, 'nodes': 24, 'edges': 48, 'expanded': 24, 'sccs': 24, 'cyclic_sccs': 0}
+46 g118 100 complete_window {'options': 25, 'nodes': 16, 'edges': 25, 'expanded': 16, 'sccs': 16, 'cyclic_sccs': 0}
+47 g118 102 complete_window {'options': 30, 'nodes': 16, 'edges': 30, 'expanded': 16, 'sccs': 16, 'cyclic_sccs': 0}
+48 g118 110 complete_window {'options': 4, 'excluded': 2, 'nodes': 3, 'edges': 2, 'expanded': 3, 'sccs': 3, 'cyclic_sccs': 0}
+49 g118 114 complete_window {'options': 31, 'nodes': 16, 'edges': 31, 'expanded': 16, 'sccs': 16, 'cyclic_sccs': 0}
+50 g118 120 complete_window {'options': 29, 'nodes': 15, 'edges': 29, 'expanded': 15, 'sccs': 15, 'cyclic_sccs': 0}
+51 g118 123 complete_window {'options': 6, 'excluded': 2, 'nodes': 5, 'edges': 4, 'expanded': 5, 'sccs': 5, 'cyclic_sccs': 0}
+52 g120 14 complete_window {'options': 14, 'nodes': 11, 'edges': 14, 'expanded': 11, 'sccs': 11, 'cyclic_sccs': 0}
+53 g120 3 complete_window {'options': 11, 'excluded': 2, 'nodes': 8, 'edges': 9, 'expanded': 8, 'sccs': 8, 'cyclic_sccs': 0}
+54 g120 22 complete_window {'options': 31, 'excluded': 2, 'nodes': 17, 'edges': 29, 'expanded': 17, 'sccs': 17, 'cyclic_sccs': 0}
+55 g120 44 complete_window {'options': 314, 'excluded': 21, 'nodes': 120, 'edges': 293, 'expanded': 120, 'sccs': 120, 'cyclic_sccs': 0}
+56 g120 68 complete_window {'options': 85, 'nodes': 40, 'edges': 85, 'expanded': 40, 'sccs': 40, 'cyclic_sccs': 0}
+57 g120 43 complete_window {'options': 3, 'excluded': 1, 'nodes': 3, 'edges': 2, 'expanded': 3, 'sccs': 3, 'cyclic_sccs': 0}
+58 g120 64 complete_window {'options': 8, 'excluded': 2, 'nodes': 6, 'edges': 6, 'expanded': 6, 'sccs': 6, 'cyclic_sccs': 0}
+59 g120 73 complete_window {'options': 17, 'excluded': 2, 'nodes': 10, 'edges': 15, 'expanded': 10, 'sccs': 10, 'cyclic_sccs': 0}
+60 g120 103 node_limited {'options': 562, 'node_cut': 154, 'excluded': 3, 'nodes': 144, 'edges': 405, 'expanded': 144, 'sccs': 144, 'cyclic_sccs': 0}
+61 g120 113 node_limited {'options': 540, 'excluded': 52, 'node_cut': 146, 'nodes': 144, 'edges': 342, 'expanded': 144, 'sccs': 144, 'cyclic_sccs': 0}
+62 g120 87 node_limited {'options': 513, 'excluded': 63, 'node_cut': 122, 'nodes': 144, 'edges': 328, 'expanded': 144, 'sccs': 144, 'cyclic_sccs': 0}
+63 g120 108 complete_window {'options': 12, 'excluded': 4, 'nodes': 8, 'edges': 8, 'expanded': 8, 'sccs': 8, 'cyclic_sccs': 0}
+64 g120 91 complete_window {'options': 10, 'excluded': 2, 'nodes': 8, 'edges': 8, 'expanded': 8, 'sccs': 8, 'cyclic_sccs': 0}
+65 g120 99 complete_window {'options': 62, 'excluded': 15, 'nodes': 27, 'edges': 47, 'expanded': 27, 'sccs': 27, 'cyclic_sccs': 0}
+66 g120 125 complete_window {'options': 60, 'excluded': 16, 'nodes': 26, 'edges': 44, 'expanded': 26, 'sccs': 26, 'cyclic_sccs': 0}
+67 g120 93 complete_window {'options': 128, 'excluded': 45, 'nodes': 42, 'edges': 83, 'expanded': 42, 'sccs': 42, 'cyclic_sccs': 0}
+68 g120 94 complete_window {'options': 94, 'excluded': 20, 'nodes': 43, 'edges': 74, 'expanded': 43, 'sccs': 43, 'cyclic_sccs': 0}
+69 g120 101 complete_window {'options': 59, 'excluded': 6, 'nodes': 31, 'edges': 53, 'expanded': 31, 'sccs': 31, 'cyclic_sccs': 0}
+70 g120 123 complete_window {'options': 3, 'excluded': 1, 'nodes': 3, 'edges': 2, 'expanded': 3, 'sccs': 3, 'cyclic_sccs': 0}
+71 g120 126 node_limited {'options': 592, 'excluded': 45, 'node_cut': 195, 'nodes': 144, 'edges': 352, 'expanded': 144, 'sccs': 144, 'cyclic_sccs': 0}
+72 g120 131 node_limited {'options': 435, 'excluded': 34, 'node_cut': 41, 'nodes': 144, 'edges': 360, 'expanded': 144, 'sccs': 144, 'cyclic_sccs': 0}
+73 g120 147 node_limited {'options': 503, 'excluded': 5, 'node_cut': 119, 'nodes': 144, 'edges': 379, 'expanded': 144, 'sccs': 144, 'cyclic_sccs': 0}
+74 g120 164 complete_window {'options': 261, 'excluded': 105, 'nodes': 82, 'edges': 156, 'expanded': 82, 'sccs': 82, 'cyclic_sccs': 0}
+75 g120 187 node_limited {'options': 459, 'excluded': 7, 'node_cut': 102, 'nodes': 144, 'edges': 350, 'expanded': 144, 'sccs': 144, 'cyclic_sccs': 0}
+ok
+test_closure_scope (test_g124.G124.test_closure_scope) ... ok
+test_complete_small_finite_window (test_g124.G124.test_complete_small_finite_window) ... ok
+test_finite_counterexample (test_g124.G124.test_finite_counterexample) ... ok
+test_kernel (test_g124.G124.test_kernel) ... ok
+test_local_exhaustion (test_g124.G124.test_local_exhaustion) ... ok
+test_periodic_budget (test_g124.G124.test_periodic_budget) ... ok
+test_route_replay (test_g124.G124.test_route_replay) ... periodic {'events': 1172, 'gamma-delta': 586, 'output_mixed': 4181, 'gamma-gamma': 293, 'output_ann': 930, 'ann_directed_loss': 1758, 'ann_components': 1088, 'ann_directed_events': 4, 'delta-delta': 293, 'gain': 1172, 'mixed_source_sccs': 241, 'unfed_source_sccs': 241, 'uncompensated_mixed_phases': 586, 'directly_fed_mixed_phases': 0, 'roots': 155, 'roots_with_return': 0, 'roots_with_clean_return': 0, 'directed_ann_outputs': 4}
+g118 {'events': 9564, 'delta-delta': 3449, 'output_ann': 11511, 'directed_ann_outputs': 4324, 'ann_directed_loss': 10143, 'ann_components': 12813, 'ann_directed_events': 3299, 'roots': 1402, 'roots_with_return': 464, 'roots_with_clean_return': 281, 'gamma-gamma': 3355, 'gamma-delta': 2760, 'output_mixed': 20950, 'ann_output_to_mixed': 872, 'clean_ann_output_to_mixed': 480, 'directed_ann_output_to_mixed': 760}
+g120 {'events': 3241, 'gamma-delta': 1309, 'output_mixed': 10417, 'gamma-gamma': 970, 'output_ann': 3724, 'directed_ann_outputs': 1697, 'ann_directed_loss': 3452, 'ann_components': 3767, 'ann_directed_events': 1258, 'delta-delta': 962, 'roots': 340, 'roots_with_return': 148, 'roots_with_clean_return': 116, 'ann_output_to_mixed': 471, 'directed_ann_output_to_mixed': 362, 'clean_ann_output_to_mixed': 342}
+ok
+test_transport_cycle (test_g123.G123.test_transport_cycle) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 16.432s
+
+OK

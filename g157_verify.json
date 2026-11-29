@@ -1,0 +1,15 @@
+{
+  "independent": {
+    "partitions": 106816,
+    "admitted": 35,
+    "matching_cache": 6854
+  },
+  "audit": {
+    "native_steps": 7812,
+    "ann_slots": 1595,
+    "all_born_components": 120,
+    "mixed_slots": 954,
+    "paired_marked_annihilations": 273,
+    "direct_splices": 321
+  }
+}

@@ -1,0 +1,18 @@
+test_algebra_survey (test_g113.G113.test_algebra_survey) ... ok
+test_cooperative_closures (test_g113.G113.test_cooperative_closures) ... ok
+test_families (test_g113.G113.test_families) ... ok
+test_g086 (test_g113.G113.test_g086) ... ok
+test_g093 (test_g113.G113.test_g093) ... ok
+test_g112_traps (test_g113.G113.test_g112_traps) ... ok
+test_kernel (test_g113.G113.test_kernel) ... ok
+test_large_families (test_g113.G113.test_large_families) ... ok
+test_minimal_examples (test_g113.G113.test_minimal_examples) ... ok
+test_native_classification (test_g113.G113.test_native_classification) ... independent classification replay: {'steps': 600, 'terminal': 52, 'extensions': 160, 'flow_growth': 20}
+ok
+test_rank (test_g113.G113.test_rank) ... ok
+test_successive (test_g113.G113.test_successive) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 21.548s
+
+OK

@@ -1,0 +1,24 @@
+test_envelope (test_g116.G116.test_envelope) ... 0 complete_window {'expanded': 138, 'options': 456, 'retained': 362, 'exit_population': 94, 'returnable': 136, 'outside': 2, 'max_return_distance': 21, 'returnable_edges': 360, 'core_exit': 92}
+1 complete_window {'expanded': 33, 'options': 97, 'retained': 87, 'exit_population': 10, 'returnable': 33, 'outside': 0, 'max_return_distance': 14, 'returnable_edges': 87, 'core_exit': 10}
+2 complete_window {'expanded': 68, 'options': 194, 'retained': 172, 'exit_population': 22, 'returnable': 68, 'outside': 0, 'max_return_distance': 18, 'returnable_edges': 172, 'core_exit': 22}
+ok
+test_envelope_arcs (test_g116.G116.test_envelope_arcs) ... ok
+test_mutations (test_g116.G116.test_mutations) ... 0 {'raw': 121, 'connected': 119, 'auxiliary_switch': 71, 'initial_growth': 116, 'flow_growth': 118, 'growth_steps': 944, 'terminal': 1, 'replay': 8, 'disconnected': 1, 'species_swap': 48, 'duplicate': 1}
+1 {'raw': 226, 'connected': 224, 'auxiliary_switch': 143, 'initial_growth': 188, 'flow_growth': 222, 'growth_steps': 1776, 'terminal': 2, 'replay': 130, 'disconnected': 1, 'species_swap': 81, 'duplicate': 1}
+2 {'raw': 331, 'connected': 329, 'auxiliary_switch': 215, 'initial_growth': 260, 'flow_growth': 326, 'growth_steps': 2608, 'terminal': 3, 'replay': 251, 'disconnected': 1, 'species_swap': 114, 'duplicate': 1}
+ok
+test_policy (test_g116.G116.test_policy) ... ok
+test_priority (test_g116.G116.test_priority) ... 0 population_exit 154 {'expanded': 148, 'options': 225}
+1 closed_active 9 {'expanded': 9, 'options': 11, 'scc': 5, 'cyclic_scc': 1, 'peak': 14}
+2 closed_active 10 {'expanded': 10, 'options': 12, 'scc': 5, 'cyclic_scc': 1, 'peak': 14}
+ok
+test_radius (test_g116.G116.test_radius) ... ok
+test_renaming (test_g116.G116.test_renaming) ... ok
+test_kernel (test_g115.G115.test_kernel) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 6.032s
+
+OK

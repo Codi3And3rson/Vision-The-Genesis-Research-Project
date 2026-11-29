@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "all_changed": 5886,
+    "any_third_gate": 92,
+    "dormant_shapes": 27836,
+    "four_changed_unique": 1364,
+    "four_unique": 19500,
+    "max_mutable": 3,
+    "packet_internally_active": 7860,
+    "second_distinct": 23508,
+    "shapes_total": 35696,
+    "valid_all_four": 27836
+  },
+  "helper_symbols": [
+    "gamma",
+    "delta",
+    "delta"
+  ],
+  "scope": "Complete all labeled partial-matchings of 11 noncontact ports for one helper triple; no internal active pair before contact.",
+  "success_examples": []
+}

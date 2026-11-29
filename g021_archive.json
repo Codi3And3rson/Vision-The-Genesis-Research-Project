@@ -1,0 +1,2986 @@
+{
+  "histories": [
+    {
+      "events": [
+        {
+          "event_hash": "1d41fc2e722c191e868937d695378921e83c4879a4fb1bad5902a87be19e0e09",
+          "pair": [
+            2,
+            3
+          ],
+          "previous_event_hash": "92486067a6f1d8e76d2da7984b2cf3d43e7459d861a171a8eb7f0bf61a7d546f",
+          "rule": "gamma-gamma",
+          "stage": 1,
+          "state_hash": "2bfde50d7fcb2d0da49e2c53fec695013e7a66e6c76cd9b85dcf78fe58b9071a",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "eaeb1834798fedbe5b26cc1ec5f196f3446e959ad712db9e57f8c9a67058524f",
+          "pair": [
+            4,
+            5
+          ],
+          "previous_event_hash": "1d41fc2e722c191e868937d695378921e83c4879a4fb1bad5902a87be19e0e09",
+          "rule": "delta-delta",
+          "stage": 2,
+          "state_hash": "8c0a1ba7f11bbb8d8f99d259e952c19411b88c081687a84d2e8bee2588aeacde",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "cae388fcffaf17837070038dec15f6c79d264988c7ae6e159c7ee7912528ba7a",
+          "pair": [
+            6,
+            7
+          ],
+          "previous_event_hash": "eaeb1834798fedbe5b26cc1ec5f196f3446e959ad712db9e57f8c9a67058524f",
+          "rule": "gamma-gamma",
+          "stage": 3,
+          "state_hash": "6dcaa0ca8d046eb3d49f16228fc28680aee68df0e774c906312a1dfe13181372",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "0c8e3800f54ef9442de07549cea8c3706b77398077787011fe16651eea4ce823",
+          "pair": [
+            8,
+            9
+          ],
+          "previous_event_hash": "cae388fcffaf17837070038dec15f6c79d264988c7ae6e159c7ee7912528ba7a",
+          "rule": "delta-delta",
+          "stage": 4,
+          "state_hash": "7ee5d7c7f20c35b8030cd7156c9bf775b3eb9c413dd6cfa5968a0ce757b99dcc",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "53fde826e668f2f482d90dd5c73f4b3411f0c58994e60adc6cc6f1880974d234",
+          "pair": [
+            10,
+            11
+          ],
+          "previous_event_hash": "0c8e3800f54ef9442de07549cea8c3706b77398077787011fe16651eea4ce823",
+          "rule": "gamma-gamma",
+          "stage": 5,
+          "state_hash": "20475896e1c9526f8599bf7297f3209549d833d98e3c5c3d2a7ddac19fb9d343",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "6a4d19c2eff0527d2e87b9b1620ea4982e1b05472aadc3e53b68853215229cd7",
+          "pair": [
+            12,
+            13
+          ],
+          "previous_event_hash": "53fde826e668f2f482d90dd5c73f4b3411f0c58994e60adc6cc6f1880974d234",
+          "rule": "delta-delta",
+          "stage": 6,
+          "state_hash": "ad4a579feac56d2ce3bd757a59d75b8706c94f1fb9f8bdd51ffc65d544c2180a",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "34eb27910eb2c91377eb81acd26ae71b191b913e3cfe4e76dbd9f412d6f8b93c",
+          "pair": [
+            14,
+            15
+          ],
+          "previous_event_hash": "6a4d19c2eff0527d2e87b9b1620ea4982e1b05472aadc3e53b68853215229cd7",
+          "rule": "gamma-gamma",
+          "stage": 7,
+          "state_hash": "13ae19ac2169a7248b2dc33f27c7aaf48e694c3f3259abfaf76b370dd60083b4",
+          "type": "native_rewrite"
+        }
+      ],
+      "external_contacts": 0,
+      "final_agents": 2,
+      "final_hash": "13ae19ac2169a7248b2dc33f27c7aaf48e694c3f3259abfaf76b370dd60083b4",
+      "final_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            16,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 249,
+        "next_id": 17,
+        "tick": 7,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              16,
+              1
+            ]
+          ]
+        ]
+      },
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "first_symbol": "gamma",
+      "initial_active_pairs": 1,
+      "initial_hash": "e28422d4521e2cb73bbb246f3dacc446174ee764e1525d38ef0080c1f03e27bd",
+      "initial_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "gamma"
+          ],
+          [
+            4,
+            "delta"
+          ],
+          [
+            5,
+            "delta"
+          ],
+          [
+            6,
+            "gamma"
+          ],
+          [
+            7,
+            "gamma"
+          ],
+          [
+            8,
+            "delta"
+          ],
+          [
+            9,
+            "delta"
+          ],
+          [
+            10,
+            "gamma"
+          ],
+          [
+            11,
+            "gamma"
+          ],
+          [
+            12,
+            "delta"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "gamma"
+          ],
+          [
+            15,
+            "gamma"
+          ],
+          [
+            16,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 256,
+        "next_id": 17,
+        "tick": 0,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          [
+            [
+              7,
+              1
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              15,
+              2
+            ],
+            [
+              16,
+              1
+            ]
+          ]
+        ]
+      },
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "last_event_hash": "34eb27910eb2c91377eb81acd26ae71b191b913e3cfe4e76dbd9f412d6f8b93c",
+      "mode": "native",
+      "native_rewrites": 7,
+      "observable_changes": 7,
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "receiver": 1,
+      "receiver_survives": true,
+      "records": [
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 14,
+          "rule": "gamma-gamma",
+          "stage": 1,
+          "state_hash": "2bfde50d7fcb2d0da49e2c53fec695013e7a66e6c76cd9b85dcf78fe58b9071a"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 12,
+          "rule": "delta-delta",
+          "stage": 2,
+          "state_hash": "8c0a1ba7f11bbb8d8f99d259e952c19411b88c081687a84d2e8bee2588aeacde"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 10,
+          "rule": "gamma-gamma",
+          "stage": 3,
+          "state_hash": "6dcaa0ca8d046eb3d49f16228fc28680aee68df0e774c906312a1dfe13181372"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 8,
+          "rule": "delta-delta",
+          "stage": 4,
+          "state_hash": "7ee5d7c7f20c35b8030cd7156c9bf775b3eb9c413dd6cfa5968a0ce757b99dcc"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 6,
+          "rule": "gamma-gamma",
+          "stage": 5,
+          "state_hash": "20475896e1c9526f8599bf7297f3209549d833d98e3c5c3d2a7ddac19fb9d343"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 4,
+          "rule": "delta-delta",
+          "stage": 6,
+          "state_hash": "ad4a579feac56d2ce3bd757a59d75b8706c94f1fb9f8bdd51ffc65d544c2180a"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 2,
+          "rule": "gamma-gamma",
+          "stage": 7,
+          "state_hash": "13ae19ac2169a7248b2dc33f27c7aaf48e694c3f3259abfaf76b370dd60083b4"
+        }
+      ],
+      "remaining_mutable": true,
+      "scheduler": "min",
+      "stages": 7,
+      "terminal": 16
+    },
+    {
+      "events": [
+        {
+          "event_hash": "52e627a27e77763dd4401054be22bf37cdb648fb7d75ce769514c494417bceb0",
+          "pair": [
+            2,
+            3
+          ],
+          "previous_event_hash": "2901569ba9920278e15572e304365433ece4a08ee68cdeaae70020c0699d4ea2",
+          "rule": "delta-delta",
+          "stage": 1,
+          "state_hash": "bb6008dc1e81f841c46bb78dc86404889914fe30e519388584c4edba6dd8f00e",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "be21814ac2c39fd345867b0a8e2709f957afe6ad15bdd91f72ded75d8f166acb",
+          "pair": [
+            4,
+            5
+          ],
+          "previous_event_hash": "52e627a27e77763dd4401054be22bf37cdb648fb7d75ce769514c494417bceb0",
+          "rule": "gamma-gamma",
+          "stage": 2,
+          "state_hash": "a4155157bb32fcd424d6bc96fd56df3358da89266480c4ea6e16686326136d58",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "1e0e3580a6ecac13163eabe7e99514295cf396b18556c72acadd2c1fd2fad3de",
+          "pair": [
+            6,
+            7
+          ],
+          "previous_event_hash": "be21814ac2c39fd345867b0a8e2709f957afe6ad15bdd91f72ded75d8f166acb",
+          "rule": "delta-delta",
+          "stage": 3,
+          "state_hash": "d2f305f0b835a4048ccd238f6d0c651391903142b752981f38204c545ba1a7f9",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "321bb23032a3193e2f23a803fcae37a7908de47ee3fd0cde71208a404c95375b",
+          "pair": [
+            8,
+            9
+          ],
+          "previous_event_hash": "1e0e3580a6ecac13163eabe7e99514295cf396b18556c72acadd2c1fd2fad3de",
+          "rule": "gamma-gamma",
+          "stage": 4,
+          "state_hash": "936ce7cb68c056155bedebd8d0847229c05661a4e19efcbf1eb7c9eb6441cd29",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "88724143b2eae65a8b0d52d8dfae0e0913c71fbe7cd4841d4bac94db1ef00a33",
+          "pair": [
+            10,
+            11
+          ],
+          "previous_event_hash": "321bb23032a3193e2f23a803fcae37a7908de47ee3fd0cde71208a404c95375b",
+          "rule": "delta-delta",
+          "stage": 5,
+          "state_hash": "b7bafffc9f730664d0e18f9786e4734c8c62c375891bffb34c8258bdab636c5d",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "aab889bae0c6b4abf70a23efd5e9a5d622298ae9430b1db9746fab2f52ed9b9b",
+          "pair": [
+            12,
+            13
+          ],
+          "previous_event_hash": "88724143b2eae65a8b0d52d8dfae0e0913c71fbe7cd4841d4bac94db1ef00a33",
+          "rule": "gamma-gamma",
+          "stage": 6,
+          "state_hash": "0ae41597069208a95875b61d2989a5c8f8fa39101eb4272f48009739f6b45b13",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "a2617a8e5a8fae8af57ee8333a2aff28c5a4e9455775192103cb1ec8e208864c",
+          "pair": [
+            14,
+            15
+          ],
+          "previous_event_hash": "aab889bae0c6b4abf70a23efd5e9a5d622298ae9430b1db9746fab2f52ed9b9b",
+          "rule": "delta-delta",
+          "stage": 7,
+          "state_hash": "d4c8436897c03fffff5277c6119fc1d06b42f9ec55692d8e7bb78de1d742ff6e",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "fa27dc32292c51d3048b9b98d49b554cce12101a6cb47fa7def5f6090274384a",
+          "pair": [
+            16,
+            17
+          ],
+          "previous_event_hash": "a2617a8e5a8fae8af57ee8333a2aff28c5a4e9455775192103cb1ec8e208864c",
+          "rule": "gamma-gamma",
+          "stage": 8,
+          "state_hash": "3959a844b09a90e365b460422f0993125c0997e58c0015d77dd99bb375f0bc5d",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "4195e4e752886fd5a01757c8d0c196a7de39fac66b6d19d4d0598e82a3f2af11",
+          "pair": [
+            18,
+            19
+          ],
+          "previous_event_hash": "fa27dc32292c51d3048b9b98d49b554cce12101a6cb47fa7def5f6090274384a",
+          "rule": "delta-delta",
+          "stage": 9,
+          "state_hash": "bb50a730b122ec21b7a56b10b50f0121128bfd2fa3520f082b9ecb8e2614d402",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "c3e34c1a707de50481fa6a878ec7dc6cb12560d11e484a3dbd8244e3197da26d",
+          "pair": [
+            20,
+            21
+          ],
+          "previous_event_hash": "4195e4e752886fd5a01757c8d0c196a7de39fac66b6d19d4d0598e82a3f2af11",
+          "rule": "gamma-gamma",
+          "stage": 10,
+          "state_hash": "ef9a4e3656c1c12e7a8c7bac6e6d8958c7bb69782c29fb16a7b55e2c5d84495b",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "7233287ef699a05502501e7b2f16f31a64f2b3b7a8cef368a5b210e8d7a5ac83",
+          "pair": [
+            22,
+            23
+          ],
+          "previous_event_hash": "c3e34c1a707de50481fa6a878ec7dc6cb12560d11e484a3dbd8244e3197da26d",
+          "rule": "delta-delta",
+          "stage": 11,
+          "state_hash": "90f1b4735ef107f7effe9c7f5cb7aee16a4960e23cbdbe994e3aff9333e19d22",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "f6679ba2e3ee9f004c6cf1d91fa64397906760eed62dd3eb53356bc362d02374",
+          "pair": [
+            24,
+            25
+          ],
+          "previous_event_hash": "7233287ef699a05502501e7b2f16f31a64f2b3b7a8cef368a5b210e8d7a5ac83",
+          "rule": "gamma-gamma",
+          "stage": 12,
+          "state_hash": "ddb3731146a099a3cdb00f80e66e76c7c38b3fc343d5999fcdce9765303ceeef",
+          "type": "native_rewrite"
+        }
+      ],
+      "external_contacts": 0,
+      "final_agents": 2,
+      "final_hash": "ddb3731146a099a3cdb00f80e66e76c7c38b3fc343d5999fcdce9765303ceeef",
+      "final_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            26,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 244,
+        "next_id": 27,
+        "tick": 12,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              26,
+              1
+            ]
+          ]
+        ]
+      },
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "first_symbol": "delta",
+      "initial_active_pairs": 1,
+      "initial_hash": "ccdc114cd31e6bc8fae47f93eeb1a50d9f5636f05ff618aa1a5c5646827bb363",
+      "initial_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            2,
+            "delta"
+          ],
+          [
+            3,
+            "delta"
+          ],
+          [
+            4,
+            "gamma"
+          ],
+          [
+            5,
+            "gamma"
+          ],
+          [
+            6,
+            "delta"
+          ],
+          [
+            7,
+            "delta"
+          ],
+          [
+            8,
+            "gamma"
+          ],
+          [
+            9,
+            "gamma"
+          ],
+          [
+            10,
+            "delta"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "gamma"
+          ],
+          [
+            13,
+            "gamma"
+          ],
+          [
+            14,
+            "delta"
+          ],
+          [
+            15,
+            "delta"
+          ],
+          [
+            16,
+            "gamma"
+          ],
+          [
+            17,
+            "gamma"
+          ],
+          [
+            18,
+            "delta"
+          ],
+          [
+            19,
+            "delta"
+          ],
+          [
+            20,
+            "gamma"
+          ],
+          [
+            21,
+            "gamma"
+          ],
+          [
+            22,
+            "delta"
+          ],
+          [
+            23,
+            "delta"
+          ],
+          [
+            24,
+            "gamma"
+          ],
+          [
+            25,
+            "gamma"
+          ],
+          [
+            26,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 256,
+        "next_id": 27,
+        "tick": 0,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          [
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              1
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          [
+            [
+              14,
+              2
+            ],
+            [
+              16,
+              0
+            ]
+          ],
+          [
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              1
+            ]
+          ],
+          [
+            [
+              15,
+              2
+            ],
+            [
+              17,
+              0
+            ]
+          ],
+          [
+            [
+              16,
+              2
+            ],
+            [
+              18,
+              0
+            ]
+          ],
+          [
+            [
+              17,
+              1
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              17,
+              2
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            [
+              18,
+              2
+            ],
+            [
+              20,
+              0
+            ]
+          ],
+          [
+            [
+              19,
+              1
+            ],
+            [
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              19,
+              2
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          [
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              0
+            ]
+          ],
+          [
+            [
+              21,
+              2
+            ],
+            [
+              22,
+              1
+            ]
+          ],
+          [
+            [
+              22,
+              2
+            ],
+            [
+              24,
+              0
+            ]
+          ],
+          [
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ]
+          ],
+          [
+            [
+              23,
+              2
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          [
+            [
+              25,
+              2
+            ],
+            [
+              26,
+              1
+            ]
+          ]
+        ]
+      },
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "last_event_hash": "f6679ba2e3ee9f004c6cf1d91fa64397906760eed62dd3eb53356bc362d02374",
+      "mode": "native",
+      "native_rewrites": 12,
+      "observable_changes": 12,
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "receiver": 1,
+      "receiver_survives": true,
+      "records": [
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 24,
+          "rule": "delta-delta",
+          "stage": 1,
+          "state_hash": "bb6008dc1e81f841c46bb78dc86404889914fe30e519388584c4edba6dd8f00e"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 22,
+          "rule": "gamma-gamma",
+          "stage": 2,
+          "state_hash": "a4155157bb32fcd424d6bc96fd56df3358da89266480c4ea6e16686326136d58"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 20,
+          "rule": "delta-delta",
+          "stage": 3,
+          "state_hash": "d2f305f0b835a4048ccd238f6d0c651391903142b752981f38204c545ba1a7f9"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 18,
+          "rule": "gamma-gamma",
+          "stage": 4,
+          "state_hash": "936ce7cb68c056155bedebd8d0847229c05661a4e19efcbf1eb7c9eb6441cd29"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 16,
+          "rule": "delta-delta",
+          "stage": 5,
+          "state_hash": "b7bafffc9f730664d0e18f9786e4734c8c62c375891bffb34c8258bdab636c5d"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 14,
+          "rule": "gamma-gamma",
+          "stage": 6,
+          "state_hash": "0ae41597069208a95875b61d2989a5c8f8fa39101eb4272f48009739f6b45b13"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 12,
+          "rule": "delta-delta",
+          "stage": 7,
+          "state_hash": "d4c8436897c03fffff5277c6119fc1d06b42f9ec55692d8e7bb78de1d742ff6e"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 10,
+          "rule": "gamma-gamma",
+          "stage": 8,
+          "state_hash": "3959a844b09a90e365b460422f0993125c0997e58c0015d77dd99bb375f0bc5d"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 8,
+          "rule": "delta-delta",
+          "stage": 9,
+          "state_hash": "bb50a730b122ec21b7a56b10b50f0121128bfd2fa3520f082b9ecb8e2614d402"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 6,
+          "rule": "gamma-gamma",
+          "stage": 10,
+          "state_hash": "ef9a4e3656c1c12e7a8c7bac6e6d8958c7bb69782c29fb16a7b55e2c5d84495b"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 4,
+          "rule": "delta-delta",
+          "stage": 11,
+          "state_hash": "90f1b4735ef107f7effe9c7f5cb7aee16a4960e23cbdbe994e3aff9333e19d22"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 2,
+          "rule": "gamma-gamma",
+          "stage": 12,
+          "state_hash": "ddb3731146a099a3cdb00f80e66e76c7c38b3fc343d5999fcdce9765303ceeef"
+        }
+      ],
+      "remaining_mutable": true,
+      "scheduler": "min",
+      "stages": 12,
+      "terminal": 26
+    },
+    {
+      "events": [
+        {
+          "event_hash": "74ad4f5a5b979e81cb989c49cf0c82c107c806ff46d8991c06a6e6f63925ae4e",
+          "pair": [
+            2,
+            3
+          ],
+          "previous_event_hash": "8f49a0005502bc04e7cd742bf75acccf4774ad9ab79ae2fa21e368305b9e9101",
+          "stage": 1,
+          "state_hash": "41e6b871c28f2b4e13db57debd552a77af1ebb8e090fbddf71f4a4cb9c8d00dc",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "aa56e323b261595b15593fdcb26a7d80a9e1b4179f75814e5bdd6e806800dc96",
+          "pair": [
+            2,
+            3
+          ],
+          "previous_event_hash": "74ad4f5a5b979e81cb989c49cf0c82c107c806ff46d8991c06a6e6f63925ae4e",
+          "rule": "gamma-gamma",
+          "stage": 1,
+          "state_hash": "f2ca056087f77c68e41670a522763ec5b64b03c305cd50da17d37bb81b43eb8c",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "fa6a8d7d5e9a55f6f8d6b535980184eb1ccaf8b4958368a2ff6be307f83555ac",
+          "pair": [
+            4,
+            5
+          ],
+          "previous_event_hash": "aa56e323b261595b15593fdcb26a7d80a9e1b4179f75814e5bdd6e806800dc96",
+          "stage": 2,
+          "state_hash": "90f1114864a8690a8a85cea16f588037fc696abfb67be6a1b01ab59f00e5287d",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "441dcc32550c0efd5162747a05b31d1368ade9dd2e061169df0e1a3fe2aa85f1",
+          "pair": [
+            4,
+            5
+          ],
+          "previous_event_hash": "fa6a8d7d5e9a55f6f8d6b535980184eb1ccaf8b4958368a2ff6be307f83555ac",
+          "rule": "delta-delta",
+          "stage": 2,
+          "state_hash": "1438d42d3196a6f603e7e71236d0167f30336bb671d4e71bff2e3f71e7d4a281",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "207e7c43db9e507f98800f3e09b4bdc72b8b5a6cdb9b0497baed6c3ea9a5abc8",
+          "pair": [
+            6,
+            7
+          ],
+          "previous_event_hash": "441dcc32550c0efd5162747a05b31d1368ade9dd2e061169df0e1a3fe2aa85f1",
+          "stage": 3,
+          "state_hash": "470e5ade1b803311754781c0e21afda12fc20dcecc38e94f44db25d55c1218dc",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "b269d811e769b3352fbe95dac62c948d528e70a7c74e714bf49cc6e14e603ccf",
+          "pair": [
+            6,
+            7
+          ],
+          "previous_event_hash": "207e7c43db9e507f98800f3e09b4bdc72b8b5a6cdb9b0497baed6c3ea9a5abc8",
+          "rule": "gamma-gamma",
+          "stage": 3,
+          "state_hash": "d63d52fb9b7034078d11cf6dff04782faa8c35f145e926489bd967b5a74f35af",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "bb5a968bc531e59d61980dea40130c2e79880865e9c01280c96f59d35c95f6d9",
+          "pair": [
+            8,
+            9
+          ],
+          "previous_event_hash": "b269d811e769b3352fbe95dac62c948d528e70a7c74e714bf49cc6e14e603ccf",
+          "stage": 4,
+          "state_hash": "f832e1186e3ab4a64be3e45c688f45f09ea51769641f1c32e2ddd91197fc6bea",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "acaf03f8081dad8c890f5252efd8cfb787b7697b114d59027467ba741b7299f7",
+          "pair": [
+            8,
+            9
+          ],
+          "previous_event_hash": "bb5a968bc531e59d61980dea40130c2e79880865e9c01280c96f59d35c95f6d9",
+          "rule": "delta-delta",
+          "stage": 4,
+          "state_hash": "b3cb26718dd693d481d13a0113d3a3d1c53d3e76f55e486379daefc9b24560e7",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "b417b7d8bdcacb807e7476ad84236e95010d5db14cc80f1dfcb9643ad1d35339",
+          "pair": [
+            10,
+            11
+          ],
+          "previous_event_hash": "acaf03f8081dad8c890f5252efd8cfb787b7697b114d59027467ba741b7299f7",
+          "stage": 5,
+          "state_hash": "3c8509bd1d30173846520338ee56cd174b9e611fc2ecee06f3ccd97d3cb19ec4",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "d1b67c2558d276d92bee0b9a9de771e822a6f6ef4976b3c4a4aa150547f95c4d",
+          "pair": [
+            10,
+            11
+          ],
+          "previous_event_hash": "b417b7d8bdcacb807e7476ad84236e95010d5db14cc80f1dfcb9643ad1d35339",
+          "rule": "gamma-gamma",
+          "stage": 5,
+          "state_hash": "c4a89e19cc81aea0f4097a7a813bbba1582a8762a462ab8a0c7460d1a9d26889",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "850d09dbd362a941542d3894460eb901f4a16811e915aa543d6aa3969cd6acd5",
+          "pair": [
+            12,
+            13
+          ],
+          "previous_event_hash": "d1b67c2558d276d92bee0b9a9de771e822a6f6ef4976b3c4a4aa150547f95c4d",
+          "stage": 6,
+          "state_hash": "c40d026f799d33b854efc35933cfa3282150b5e3a2e3288e23965b52b76a7403",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "1c61de1c3e218fd780f5c004689ac57d6e4ee88cc67db3dc9e014a7eaf13d382",
+          "pair": [
+            12,
+            13
+          ],
+          "previous_event_hash": "850d09dbd362a941542d3894460eb901f4a16811e915aa543d6aa3969cd6acd5",
+          "rule": "delta-delta",
+          "stage": 6,
+          "state_hash": "dc37f0a0218add6314c725c3f88efcad4b57bf422cee0ce5e8c946ab93fbbe3f",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "1573978bddba455331317af66776dd00ceeb5f71eff0014dfad32d2c4686d0ab",
+          "pair": [
+            14,
+            15
+          ],
+          "previous_event_hash": "1c61de1c3e218fd780f5c004689ac57d6e4ee88cc67db3dc9e014a7eaf13d382",
+          "stage": 7,
+          "state_hash": "ad4a579feac56d2ce3bd757a59d75b8706c94f1fb9f8bdd51ffc65d544c2180a",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "a61b069dd9cc8cb42d78cbcb378cd9fe29b1e3f8333286189119900d684daf9e",
+          "pair": [
+            14,
+            15
+          ],
+          "previous_event_hash": "1573978bddba455331317af66776dd00ceeb5f71eff0014dfad32d2c4686d0ab",
+          "rule": "gamma-gamma",
+          "stage": 7,
+          "state_hash": "13ae19ac2169a7248b2dc33f27c7aaf48e694c3f3259abfaf76b370dd60083b4",
+          "type": "native_rewrite"
+        }
+      ],
+      "external_contacts": 7,
+      "final_agents": 2,
+      "final_hash": "13ae19ac2169a7248b2dc33f27c7aaf48e694c3f3259abfaf76b370dd60083b4",
+      "final_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            16,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 249,
+        "next_id": 17,
+        "tick": 7,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              16,
+              1
+            ]
+          ]
+        ]
+      },
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "first_symbol": "gamma",
+      "initial_active_pairs": 0,
+      "initial_hash": "b57ee535c5f1c866cd8ca9cc97dc3e8d37c91bf27a87a158bcd1091fe1267baf",
+      "initial_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "gamma"
+          ],
+          [
+            4,
+            "delta"
+          ],
+          [
+            5,
+            "delta"
+          ],
+          [
+            6,
+            "gamma"
+          ],
+          [
+            7,
+            "gamma"
+          ],
+          [
+            8,
+            "delta"
+          ],
+          [
+            9,
+            "delta"
+          ],
+          [
+            10,
+            "gamma"
+          ],
+          [
+            11,
+            "gamma"
+          ],
+          [
+            12,
+            "delta"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "gamma"
+          ],
+          [
+            15,
+            "gamma"
+          ],
+          [
+            16,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 256,
+        "next_id": 17,
+        "tick": 0,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          [
+            [
+              15,
+              2
+            ],
+            [
+              16,
+              1
+            ]
+          ]
+        ]
+      },
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "last_event_hash": "a61b069dd9cc8cb42d78cbcb378cd9fe29b1e3f8333286189119900d684daf9e",
+      "mode": "contact",
+      "native_rewrites": 7,
+      "observable_changes": 7,
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "receiver": 1,
+      "receiver_survives": true,
+      "records": [
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 14,
+          "rule": "gamma-gamma",
+          "stage": 1,
+          "state_hash": "f2ca056087f77c68e41670a522763ec5b64b03c305cd50da17d37bb81b43eb8c"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 12,
+          "rule": "delta-delta",
+          "stage": 2,
+          "state_hash": "1438d42d3196a6f603e7e71236d0167f30336bb671d4e71bff2e3f71e7d4a281"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 10,
+          "rule": "gamma-gamma",
+          "stage": 3,
+          "state_hash": "d63d52fb9b7034078d11cf6dff04782faa8c35f145e926489bd967b5a74f35af"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 8,
+          "rule": "delta-delta",
+          "stage": 4,
+          "state_hash": "b3cb26718dd693d481d13a0113d3a3d1c53d3e76f55e486379daefc9b24560e7"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 6,
+          "rule": "gamma-gamma",
+          "stage": 5,
+          "state_hash": "c4a89e19cc81aea0f4097a7a813bbba1582a8762a462ab8a0c7460d1a9d26889"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 4,
+          "rule": "delta-delta",
+          "stage": 6,
+          "state_hash": "dc37f0a0218add6314c725c3f88efcad4b57bf422cee0ce5e8c946ab93fbbe3f"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 2,
+          "rule": "gamma-gamma",
+          "stage": 7,
+          "state_hash": "13ae19ac2169a7248b2dc33f27c7aaf48e694c3f3259abfaf76b370dd60083b4"
+        }
+      ],
+      "remaining_mutable": true,
+      "scheduler": "min",
+      "stages": 7,
+      "terminal": 16
+    },
+    {
+      "events": [
+        {
+          "event_hash": "5a02faae161e145c09dd007d41e0eb64b589d4cb123be45ddf012469db68cfc7",
+          "pair": [
+            2,
+            3
+          ],
+          "previous_event_hash": "08de2fb35c17791cb2339634d29a4a021271310f689a7a4b76c5eb36c07a5634",
+          "stage": 1,
+          "state_hash": "4d5f2cb09c04e2137de56c7195b9eae0c986e6d54a59f5bb69a9dc7b261a4c88",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "33d08e0f95e7f76924bcd387d48faf84c1a794e18a530eed6dfe02beaad2d412",
+          "pair": [
+            2,
+            3
+          ],
+          "previous_event_hash": "5a02faae161e145c09dd007d41e0eb64b589d4cb123be45ddf012469db68cfc7",
+          "rule": "delta-delta",
+          "stage": 1,
+          "state_hash": "c4e98b5b4721d3d8976de66eaa86dae4135c52e7abd4f33c40f8ec0e7127d890",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "64884599342afb4fe647ae729c68e420c24deec49158859fa27f5c5bb42098dd",
+          "pair": [
+            4,
+            5
+          ],
+          "previous_event_hash": "33d08e0f95e7f76924bcd387d48faf84c1a794e18a530eed6dfe02beaad2d412",
+          "stage": 2,
+          "state_hash": "ada4984ecf8e2ca44bd3a280ff616778a94cb4f182a9ded69a686bb559ee16ea",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "6193de8caca847fb163ceda8245bbce9f04af162a2f9078331a1480994218ab6",
+          "pair": [
+            4,
+            5
+          ],
+          "previous_event_hash": "64884599342afb4fe647ae729c68e420c24deec49158859fa27f5c5bb42098dd",
+          "rule": "gamma-gamma",
+          "stage": 2,
+          "state_hash": "0d0251d5bee5afcee763b32cf217234474b5b33f52623e65678cf19ac6d54435",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "f26c683805b377d67e04167272cd1a1484cc583967fb579d3a2e92a87a73801d",
+          "pair": [
+            6,
+            7
+          ],
+          "previous_event_hash": "6193de8caca847fb163ceda8245bbce9f04af162a2f9078331a1480994218ab6",
+          "stage": 3,
+          "state_hash": "7a64e612ff2bca18894c55f486c25feb55ce8fd52ee491ce86467446ffaf5633",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "c8e29f03fde7702f0b62685da02e74405e5c21c917cfed9ccfad4d3c473124a5",
+          "pair": [
+            6,
+            7
+          ],
+          "previous_event_hash": "f26c683805b377d67e04167272cd1a1484cc583967fb579d3a2e92a87a73801d",
+          "rule": "delta-delta",
+          "stage": 3,
+          "state_hash": "6c87bf02ebb046432b7eaca307ff80c69542079b4028ae5b1bb4d97762d32700",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "38265a2a14f9e861818b53abf64f992e81395a5efc0c45f39acb5e0269f7974b",
+          "pair": [
+            8,
+            9
+          ],
+          "previous_event_hash": "c8e29f03fde7702f0b62685da02e74405e5c21c917cfed9ccfad4d3c473124a5",
+          "stage": 4,
+          "state_hash": "8019e3b6c195fce51a1389d9e4e84a7091a79dfdc94640832f1bea87b24c50d0",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "fa72ea2e57830b20e0474d278150e3feac621f6def77108b3a52671bedee5ef3",
+          "pair": [
+            8,
+            9
+          ],
+          "previous_event_hash": "38265a2a14f9e861818b53abf64f992e81395a5efc0c45f39acb5e0269f7974b",
+          "rule": "gamma-gamma",
+          "stage": 4,
+          "state_hash": "034fc88f06247af3524b4fc4873d1c0b59af9f21f04a587a5ac383782b3bbe6e",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "7f8b5b252e0dbe59c4fca172cd868168d2838a61ec71c998a6940338402e0316",
+          "pair": [
+            10,
+            11
+          ],
+          "previous_event_hash": "fa72ea2e57830b20e0474d278150e3feac621f6def77108b3a52671bedee5ef3",
+          "stage": 5,
+          "state_hash": "6c863c111e7b8f9986f72cb3dad642b55ba5599bee8d3f9629507f64cabcc0ba",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "36691666a8f6400f7a5df61e9010f2762b43bdd399976d5f03d27b3405d53092",
+          "pair": [
+            10,
+            11
+          ],
+          "previous_event_hash": "7f8b5b252e0dbe59c4fca172cd868168d2838a61ec71c998a6940338402e0316",
+          "rule": "delta-delta",
+          "stage": 5,
+          "state_hash": "90e7eb49fdce2cfca32317fe4d1665457ac19a630b49890572cd0ebb9bb65e6b",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "342ad8a655a125f28dd15d89ceedfa491cbd63fc3919889579d5cabdfcb21a3e",
+          "pair": [
+            12,
+            13
+          ],
+          "previous_event_hash": "36691666a8f6400f7a5df61e9010f2762b43bdd399976d5f03d27b3405d53092",
+          "stage": 6,
+          "state_hash": "270e785e72928c4105619bdc24992b1aa91736d1ee719fef3a8f86830ac69631",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "f3f68323e0fd6fbf472bebfc883d0d49fd5939187c432a4b6a215ce2de8b4995",
+          "pair": [
+            12,
+            13
+          ],
+          "previous_event_hash": "342ad8a655a125f28dd15d89ceedfa491cbd63fc3919889579d5cabdfcb21a3e",
+          "rule": "gamma-gamma",
+          "stage": 6,
+          "state_hash": "1965b976fc1de65a0d6fde821dca2bf03fbfe00268da1f00ee7ae5a2bc729647",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "e12d882cb190cc0fcd04dbac50e0e3bc9f23e21b7c0783e7dc9481945efdd8a5",
+          "pair": [
+            14,
+            15
+          ],
+          "previous_event_hash": "f3f68323e0fd6fbf472bebfc883d0d49fd5939187c432a4b6a215ce2de8b4995",
+          "stage": 7,
+          "state_hash": "ca1bab281e7cf2f7efe4145a3bea2ca6240f0709a84ced1ad4d4b6b8cc896e45",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "11888bfc9f1a761245e7f963345d844153249bc724c558a2458b2c8c002ee76a",
+          "pair": [
+            14,
+            15
+          ],
+          "previous_event_hash": "e12d882cb190cc0fcd04dbac50e0e3bc9f23e21b7c0783e7dc9481945efdd8a5",
+          "rule": "delta-delta",
+          "stage": 7,
+          "state_hash": "00def13d75dba1b651868f2e777371cd0ad636e2267db137b844aadeca5d6989",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "53b2ab915f16e53d05a9cbd6a713a6463a564f4aa0166721b7cacea545b27892",
+          "pair": [
+            16,
+            17
+          ],
+          "previous_event_hash": "11888bfc9f1a761245e7f963345d844153249bc724c558a2458b2c8c002ee76a",
+          "stage": 8,
+          "state_hash": "063a4d5b82a876bc72e85410fb968d89396d2583715c869747d6e8614851ed22",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "0a41bc96866ef1ffe4393f7bf0f0288fb103011b73916c384710e77918d0a0f2",
+          "pair": [
+            16,
+            17
+          ],
+          "previous_event_hash": "53b2ab915f16e53d05a9cbd6a713a6463a564f4aa0166721b7cacea545b27892",
+          "rule": "gamma-gamma",
+          "stage": 8,
+          "state_hash": "99d76dbe55602a3f8e98f093221ec15eb6ca7e9c80b59a901fcd1a663fe91d4f",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "0977048aed42d8ead42f5a1caba9b87f56d4fd096240ab9a3ea923b7ad90ccfb",
+          "pair": [
+            18,
+            19
+          ],
+          "previous_event_hash": "0a41bc96866ef1ffe4393f7bf0f0288fb103011b73916c384710e77918d0a0f2",
+          "stage": 9,
+          "state_hash": "bd039e0365b5116f16004569b72fcabbdb02afe1bd946b2baefcccad4cca758f",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "9c3cab4013927c5f6c179ff724be68e88ee551bdc179c325f700b0e5d82ee951",
+          "pair": [
+            18,
+            19
+          ],
+          "previous_event_hash": "0977048aed42d8ead42f5a1caba9b87f56d4fd096240ab9a3ea923b7ad90ccfb",
+          "rule": "delta-delta",
+          "stage": 9,
+          "state_hash": "0551d9e968ba4633a65631859f973a0ba00f44bd2ea5a3728ac25b458159def7",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "de1bff7af7f4cc74d00b37a50b0e4f97eb6f6a9399c049c74071d519f934bc49",
+          "pair": [
+            20,
+            21
+          ],
+          "previous_event_hash": "9c3cab4013927c5f6c179ff724be68e88ee551bdc179c325f700b0e5d82ee951",
+          "stage": 10,
+          "state_hash": "1f5cf80fbac19598db68443572f113565b947f029710b51f8cab65fc79286e36",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "585f4711bd82ea673218511953ec8924cf07f6a83ef5a231e771a7f734f61834",
+          "pair": [
+            20,
+            21
+          ],
+          "previous_event_hash": "de1bff7af7f4cc74d00b37a50b0e4f97eb6f6a9399c049c74071d519f934bc49",
+          "rule": "gamma-gamma",
+          "stage": 10,
+          "state_hash": "d34bbb56d37bab47daa0bd718e65e950457695758c21f8ad5a880d82b75b13c1",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "e2f8d3cebd251736d4a12ddb4c41fdcff4f686691234b46b5812d3973e3e46bf",
+          "pair": [
+            22,
+            23
+          ],
+          "previous_event_hash": "585f4711bd82ea673218511953ec8924cf07f6a83ef5a231e771a7f734f61834",
+          "stage": 11,
+          "state_hash": "8edb598635f5dbf54fc110494a66ebc4163fd5e2c9c83de76b84a9fb88209c30",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "d22e51ee812ce3f93e618277f1fc417fbd24f046981960f6f406cbfaf345e2df",
+          "pair": [
+            22,
+            23
+          ],
+          "previous_event_hash": "e2f8d3cebd251736d4a12ddb4c41fdcff4f686691234b46b5812d3973e3e46bf",
+          "rule": "delta-delta",
+          "stage": 11,
+          "state_hash": "bc0d694c47dfecdae7750c57eaece0d12982f7d26e6fa9098a697c3102fe4d7c",
+          "type": "native_rewrite"
+        },
+        {
+          "event_hash": "f0185616fd897a41e8c63fda68ed20b7cc69b6a883d4a7fa79cb8001ae22ad79",
+          "pair": [
+            24,
+            25
+          ],
+          "previous_event_hash": "d22e51ee812ce3f93e618277f1fc417fbd24f046981960f6f406cbfaf345e2df",
+          "stage": 12,
+          "state_hash": "90f1b4735ef107f7effe9c7f5cb7aee16a4960e23cbdbe994e3aff9333e19d22",
+          "type": "external_contact"
+        },
+        {
+          "event_hash": "956361d3a889c1cb744853aeb5c9beb6dd79f783e729e03e576beb251e63c817",
+          "pair": [
+            24,
+            25
+          ],
+          "previous_event_hash": "f0185616fd897a41e8c63fda68ed20b7cc69b6a883d4a7fa79cb8001ae22ad79",
+          "rule": "gamma-gamma",
+          "stage": 12,
+          "state_hash": "ddb3731146a099a3cdb00f80e66e76c7c38b3fc343d5999fcdce9765303ceeef",
+          "type": "native_rewrite"
+        }
+      ],
+      "external_contacts": 12,
+      "final_agents": 2,
+      "final_hash": "ddb3731146a099a3cdb00f80e66e76c7c38b3fc343d5999fcdce9765303ceeef",
+      "final_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            26,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 244,
+        "next_id": 27,
+        "tick": 12,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              26,
+              1
+            ]
+          ]
+        ]
+      },
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "first_symbol": "delta",
+      "initial_active_pairs": 0,
+      "initial_hash": "5fbd1df63bede4cd18133a89d6b093b44f32fd23c7f4860cceaebaaeb45788e4",
+      "initial_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            2,
+            "delta"
+          ],
+          [
+            3,
+            "delta"
+          ],
+          [
+            4,
+            "gamma"
+          ],
+          [
+            5,
+            "gamma"
+          ],
+          [
+            6,
+            "delta"
+          ],
+          [
+            7,
+            "delta"
+          ],
+          [
+            8,
+            "gamma"
+          ],
+          [
+            9,
+            "gamma"
+          ],
+          [
+            10,
+            "delta"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "gamma"
+          ],
+          [
+            13,
+            "gamma"
+          ],
+          [
+            14,
+            "delta"
+          ],
+          [
+            15,
+            "delta"
+          ],
+          [
+            16,
+            "gamma"
+          ],
+          [
+            17,
+            "gamma"
+          ],
+          [
+            18,
+            "delta"
+          ],
+          [
+            19,
+            "delta"
+          ],
+          [
+            20,
+            "gamma"
+          ],
+          [
+            21,
+            "gamma"
+          ],
+          [
+            22,
+            "delta"
+          ],
+          [
+            23,
+            "delta"
+          ],
+          [
+            24,
+            "gamma"
+          ],
+          [
+            25,
+            "gamma"
+          ],
+          [
+            26,
+            "delta"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 256,
+        "next_id": 27,
+        "tick": 0,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          [
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              1
+            ]
+          ],
+          [
+            [
+              17,
+              2
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            [
+              19,
+              1
+            ],
+            [
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              21,
+              2
+            ],
+            [
+              22,
+              1
+            ]
+          ],
+          [
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ]
+          ],
+          [
+            [
+              25,
+              2
+            ],
+            [
+              26,
+              1
+            ]
+          ]
+        ]
+      },
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "last_event_hash": "956361d3a889c1cb744853aeb5c9beb6dd79f783e729e03e576beb251e63c817",
+      "mode": "contact",
+      "native_rewrites": 12,
+      "observable_changes": 12,
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "receiver": 1,
+      "receiver_survives": true,
+      "records": [
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 24,
+          "rule": "delta-delta",
+          "stage": 1,
+          "state_hash": "c4e98b5b4721d3d8976de66eaa86dae4135c52e7abd4f33c40f8ec0e7127d890"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 22,
+          "rule": "gamma-gamma",
+          "stage": 2,
+          "state_hash": "0d0251d5bee5afcee763b32cf217234474b5b33f52623e65678cf19ac6d54435"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 20,
+          "rule": "delta-delta",
+          "stage": 3,
+          "state_hash": "6c87bf02ebb046432b7eaca307ff80c69542079b4028ae5b1bb4d97762d32700"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 18,
+          "rule": "gamma-gamma",
+          "stage": 4,
+          "state_hash": "034fc88f06247af3524b4fc4873d1c0b59af9f21f04a587a5ac383782b3bbe6e"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 16,
+          "rule": "delta-delta",
+          "stage": 5,
+          "state_hash": "90e7eb49fdce2cfca32317fe4d1665457ac19a630b49890572cd0ebb9bb65e6b"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 14,
+          "rule": "gamma-gamma",
+          "stage": 6,
+          "state_hash": "1965b976fc1de65a0d6fde821dca2bf03fbfe00268da1f00ee7ae5a2bc729647"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 12,
+          "rule": "delta-delta",
+          "stage": 7,
+          "state_hash": "00def13d75dba1b651868f2e777371cd0ad636e2267db137b844aadeca5d6989"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 10,
+          "rule": "gamma-gamma",
+          "stage": 8,
+          "state_hash": "99d76dbe55602a3f8e98f093221ec15eb6ca7e9c80b59a901fcd1a663fe91d4f"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 8,
+          "rule": "delta-delta",
+          "stage": 9,
+          "state_hash": "0551d9e968ba4633a65631859f973a0ba00f44bd2ea5a3728ac25b458159def7"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 6,
+          "rule": "gamma-gamma",
+          "stage": 10,
+          "state_hash": "d34bbb56d37bab47daa0bd718e65e950457695758c21f8ad5a880d82b75b13c1"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 4,
+          "rule": "delta-delta",
+          "stage": 11,
+          "state_hash": "bc0d694c47dfecdae7750c57eaece0d12982f7d26e6fa9098a697c3102fe4d7c"
+        },
+        {
+          "after": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "delta"
+          },
+          "after_class": "mutable_auxiliary",
+          "before": {
+            "peer_port": 1,
+            "status": "linked",
+            "symbol": "gamma"
+          },
+          "before_class": "mutable_auxiliary",
+          "receiver_survives": true,
+          "remaining_agents": 2,
+          "rule": "gamma-gamma",
+          "stage": 12,
+          "state_hash": "ddb3731146a099a3cdb00f80e66e76c7c38b3fc343d5999fcdce9765303ceeef"
+        }
+      ],
+      "remaining_mutable": true,
+      "scheduler": "min",
+      "stages": 12,
+      "terminal": 26
+    }
+  ],
+  "purpose": "native-only vs externally gated constructed cascades",
+  "self_checks": [
+    {
+      "events": 7,
+      "external_contacts": 0,
+      "final_hash": "13ae19ac2169a7248b2dc33f27c7aaf48e694c3f3259abfaf76b370dd60083b4",
+      "native_rewrites": 7,
+      "verified": true
+    },
+    {
+      "events": 12,
+      "external_contacts": 0,
+      "final_hash": "ddb3731146a099a3cdb00f80e66e76c7c38b3fc343d5999fcdce9765303ceeef",
+      "native_rewrites": 12,
+      "verified": true
+    },
+    {
+      "events": 14,
+      "external_contacts": 7,
+      "final_hash": "13ae19ac2169a7248b2dc33f27c7aaf48e694c3f3259abfaf76b370dd60083b4",
+      "native_rewrites": 7,
+      "verified": true
+    },
+    {
+      "events": 24,
+      "external_contacts": 12,
+      "final_hash": "ddb3731146a099a3cdb00f80e66e76c7c38b3fc343d5999fcdce9765303ceeef",
+      "native_rewrites": 12,
+      "verified": true
+    }
+  ]
+}

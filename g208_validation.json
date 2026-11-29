@@ -1,0 +1,24 @@
+{
+  "artifact_sha256": {
+    "README_G208.md": "d32fa2ba2c36d3ad098390f51e8b9e3775244d6b7f089ab677435050a689c814",
+    "g208_probe.json": "b86bd9755bab61689c464ab96f2875e1c9314421ec5f7b41f2add3cdd9079ba5",
+    "g208_probe.py": "d2bdfdd134b4ec7c92f0c5e50811da1e33fd01d44835d96e388716c979e6efc5",
+    "genesis_2_08_report.md": "1404606ddf3b76a3511ee55d9756d19add3212602d27f7da0fb7ec8326cca4e1",
+    "test_g208_probe.py": "bbd25b5b875f7277a44f798344821c363f8e54371a2425b3206f4e8816b1c1ae"
+  },
+  "evidence_regeneration_byte_identical": true,
+  "existing_kernel_archive_tests": 11,
+  "focused_probe_tests": 5,
+  "inherited_bytes_unchanged": true,
+  "inherited_entries_verified": 2942,
+  "inherited_manifest": "G207_FILE_MANIFEST.json",
+  "inherited_manifest_sha256": "36310448846691bd4ec9ddb000fd7451919f24087371d1eaf2232211fc5e36d0",
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "kernel_unchanged": true,
+  "python": "3.14.4",
+  "schema": "genesis-g208-validation-v1",
+  "scope": "Small readiness/material probe; not an equal-packet interface restoration certificate.",
+  "test_command": "python -S -m unittest -v test_g208_probe test_genesis",
+  "test_exit_code": 0,
+  "tests_run": 16
+}

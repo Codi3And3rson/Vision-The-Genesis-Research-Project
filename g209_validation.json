@@ -1,0 +1,38 @@
+{
+  "artifact_sha256": {
+    "README_G209.md": "15cd4562ecfcaaafd0ea470cf7764dceb19102952a5b1967f541a797043bfcb8",
+    "g209_probe.json": "c694d0a16e416957a6a2d53fed99947c24e6ffd4c5ca54988fcbec8b1310dc33",
+    "g209_probe.py": "9ae30c8ba35a5be1314c72e308812296d7aa92c4bb5cf35f8481286e7d167640",
+    "g209_tests.txt": "01c86b2915adf651bc3d18436327b56093e9a48f0edee4c452838a30df39d19a",
+    "genesis_2_09_report.md": "83368dd9cdfa3d8df4dcfa491c7dbd0f30ea34df9eadd5649e507081cdd2c094",
+    "test_g209_probe.py": "649b8bedae0716b03e50e7a21950d04b50a28f2f4ca906ff56462cf0575a9a3a"
+  },
+  "errors": 0,
+  "evidence_regenerations_byte_identical": true,
+  "existing_kernel_archive_tests": 11,
+  "failures": 0,
+  "focused_probe_tests": 7,
+  "inherited_checks": {
+    "all_recorded_hashes_match": true,
+    "g207_file_entries_verified": 2942,
+    "g207_manifest_sha256": "36310448846691bd4ec9ddb000fd7451919f24087371d1eaf2232211fc5e36d0",
+    "g208_artifact_entries_verified": 5,
+    "g208_validation_sha256": "18f329b4c00a98cef41954b6e54cf05ef3c9aa0b1cba516d0ad9c432c54d3486"
+  },
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "kernel_unchanged": true,
+  "python": "3.14.4",
+  "schema": "genesis-g209-validation-v1",
+  "summary": {
+    "candidate_complete_paths": 8,
+    "candidate_core_ready_paths": 8,
+    "candidate_event_records": 72,
+    "candidate_strict_whole_protector_renewal_paths": 0,
+    "candidate_two_ready_reuses": 8,
+    "identical_input_core_readiness_supported": true,
+    "self_renewing_whole_protection_demonstrated": false,
+    "total_retained_event_records": 78
+  },
+  "test_command": "python -S -m unittest -v test_g209_probe test_genesis",
+  "tests_run": 18
+}

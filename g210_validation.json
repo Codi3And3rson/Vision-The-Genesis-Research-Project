@@ -1,0 +1,47 @@
+{
+  "artifact_sha256": {
+    "README_G210.md": "d23d926072cbfbcc5585c7dee20d538109385e42f2338bdec925e8c9cf36071a",
+    "g210_probe.json": "bdd2137ad708ce91395113cb53f1ede526c1b6ea83a29e2648bc15c8e1f76742",
+    "g210_probe.py": "dfd2e17fad4f9eb96bf0d5dd8990cf4b4133078b8c6566eab36f399073415b4b",
+    "g210_tests.txt": "8bb2540e5052487f30e0f022763527cc6276f0be8ba9533a0d2f9ba6aad856f2",
+    "genesis_2_10_report.md": "73c214ede8b81a5fbeba600dd702cc33bd9f912146c3e6240b9068d41ca961d7",
+    "test_g210_probe.py": "6873b0231db80463719e32a7062208e2af8d16e7d372ad7b0eceed34705398d3"
+  },
+  "client_date": "2026-11-28",
+  "errors": 0,
+  "evidence_regenerations_byte_identical": true,
+  "existing_kernel_archive_tests": 11,
+  "failures": 0,
+  "focused_probe_tests": 7,
+  "inherited_checks": {
+    "all_recorded_hashes_match": true,
+    "g207_file_entries_verified": 2942,
+    "g207_manifest_sha256": "36310448846691bd4ec9ddb000fd7451919f24087371d1eaf2232211fc5e36d0",
+    "g208_artifact_entries_verified": 5,
+    "g208_validation_sha256": "18f329b4c00a98cef41954b6e54cf05ef3c9aa0b1cba516d0ad9c432c54d3486",
+    "g209_artifact_entries_verified": 6,
+    "g209_validation_sha256": "b4c0e9417e2c92672d010227c4696af8cf75a9ef2aa284c7cbb868245bb379c9"
+  },
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "kernel_unchanged": true,
+  "python": "3.14.4",
+  "schema": "genesis-g210-validation-v1",
+  "summary": {
+    "delayed_witness_has_premature_enabled_states": true,
+    "delayed_witness_restoration_events": [
+      5,
+      10,
+      15
+    ],
+    "first_release_prefixes": 5,
+    "helper_disabled_release_prefixes": 2,
+    "isolated_complete_paths": 8,
+    "isolated_native_whole_module_returns": 8,
+    "native_two_role_regeneration_demonstrated": true,
+    "protected_helper_renewal_demonstrated": false,
+    "ready_first_release_prefixes": 0,
+    "total_retained_event_records": 76
+  },
+  "test_command": "python -S -m unittest -v test_g210_probe test_genesis",
+  "tests_run": 18
+}

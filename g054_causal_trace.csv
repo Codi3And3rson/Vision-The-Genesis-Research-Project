@@ -1,0 +1,18 @@
+mode,bit,event,pair,symbols_before,rule,activation_parent,born_ids,new_active_pairs,before_sha256,after_sha256
+clean,G,0,"[1, 2]","['gamma', 'delta']",gamma-delta,,"[8, 9, 10, 11]","[[3, 8], [4, 9]]",d1adcd4a69217671e937158159968b5c904f8c09a1202313662ccd03855876fd,6fcbf0164573f08273bb7044f410e77aade635097c337291415386e95a64324b
+clean,G,1,"[3, 8]","['delta', 'delta']",delta-delta,0,[],[],6fcbf0164573f08273bb7044f410e77aade635097c337291415386e95a64324b,40a7638007c2d8d3df18a3f862829df83bf95774aa3d175f00e97ff9c4c21e59
+clean,G,2,"[4, 9]","['delta', 'delta']",delta-delta,0,[],[],40a7638007c2d8d3df18a3f862829df83bf95774aa3d175f00e97ff9c4c21e59,542bf0a14dd0906045d714dac3094aa7b288f8b0e0480ea1e04cb53a1c95fa1d
+clean,D,0,"[1, 2]","['gamma', 'delta']",gamma-delta,,"[8, 9, 10, 11]","[[5, 10], [6, 11]]",c6df65ed82c72e0a2293a39871c5531b76f6f420c52cb84d4044d07e1eac086c,1b69e827dea3a3c6f4bb0008a6ef1a0dc1a78ff01afd6069cc35324b56c2f0ae
+clean,D,1,"[5, 10]","['gamma', 'gamma']",gamma-gamma,0,[],[],1b69e827dea3a3c6f4bb0008a6ef1a0dc1a78ff01afd6069cc35324b56c2f0ae,8a07966bd08912a8241cc03b64b9225cf8097c0a092018e68717016d8258b8a5
+clean,D,2,"[6, 11]","['gamma', 'gamma']",gamma-gamma,0,[],[],8a07966bd08912a8241cc03b64b9225cf8097c0a092018e68717016d8258b8a5,81daca0af7caca18c525fb02b621e880fd50a91491ad94d77d5dd5481f35c5cb
+identity,G,0,"[1, 2]","['gamma', 'gamma']",gamma-gamma,,[],"[[4, 5]]",c1799733f19e913161dff294f648c70bede0bbf410079b6467c820c36f927e8b,88c0bf0906133b8bebae139ef806ed8b2b6840033adcf55f8cc9b05f03641f7d
+identity,G,1,"[4, 5]","['delta', 'gamma']",gamma-delta,0,"[8, 9, 10, 11]","[[6, 8], [7, 9]]",88c0bf0906133b8bebae139ef806ed8b2b6840033adcf55f8cc9b05f03641f7d,56b043b2aa3b65507982768c0dcdee5c1ac9f7d923e14fedb99c25962bd4255c
+identity,G,2,"[6, 8]","['delta', 'delta']",delta-delta,1,[],[],56b043b2aa3b65507982768c0dcdee5c1ac9f7d923e14fedb99c25962bd4255c,69d234c1c1f86fa5d53ba67932029e160334459601da556debafd4aee25b9a6b
+identity,G,3,"[7, 9]","['delta', 'delta']",delta-delta,1,[],[],69d234c1c1f86fa5d53ba67932029e160334459601da556debafd4aee25b9a6b,af9624a8dffda8de9cb3a6db6e9f68524411910673c9611c3cf6cef4006f3ac0
+identity,D,0,"[1, 2]","['gamma', 'delta']",gamma-delta,,"[8, 9, 10, 11]","[[4, 10], [5, 9]]",4b9ed41d189df97ea3663d0ab3c520099a33f898129969e3def1c0196d6782f7,50d79c802c1d79f2b081f8521cb17ebb5b88ceda9c01ca9b44f2ee6cf32f7f2e
+identity,D,1,"[4, 10]","['delta', 'gamma']",gamma-delta,0,"[12, 13, 14, 15]","[[11, 14]]",50d79c802c1d79f2b081f8521cb17ebb5b88ceda9c01ca9b44f2ee6cf32f7f2e,fc7fec3ae36d29b9c4b46f9fe192a11f9de452b9016b92eabf14879b175a4ec5
+identity,D,2,"[5, 9]","['gamma', 'delta']",gamma-delta,0,"[16, 17, 18, 19]","[[6, 16], [7, 17], [13, 18]]",fc7fec3ae36d29b9c4b46f9fe192a11f9de452b9016b92eabf14879b175a4ec5,9990525dcf9f7fbcc204b022f11b2e4a78234d79dd57d12c1e5d05857db895f8
+identity,D,3,"[6, 16]","['delta', 'delta']",delta-delta,2,[],[],9990525dcf9f7fbcc204b022f11b2e4a78234d79dd57d12c1e5d05857db895f8,2462f0889f84de1c42b6875f9fcfda296246ae9beedaf915b2ad00a902cf54b4
+identity,D,4,"[7, 17]","['delta', 'delta']",delta-delta,2,[],[],2462f0889f84de1c42b6875f9fcfda296246ae9beedaf915b2ad00a902cf54b4,9cfb681cfd00e28b7710ad30b2cb77f713f63c0ca84f930bc0cdc5fce1388a30
+identity,D,5,"[11, 14]","['gamma', 'gamma']",gamma-gamma,1,[],[],9cfb681cfd00e28b7710ad30b2cb77f713f63c0ca84f930bc0cdc5fce1388a30,e4fb9949b3ad1a59eb8cd74bf971c765f3c07e78dc0173efc72b2d5de6179f09
+identity,D,6,"[13, 18]","['delta', 'gamma']",gamma-delta,2,"[20, 21, 22, 23]",[],e4fb9949b3ad1a59eb8cd74bf971c765f3c07e78dc0173efc72b2d5de6179f09,7640109fd9713eff2aa3c1a9a4b4dc44e46029ce70b91d86ca4f3d7b01ff8582

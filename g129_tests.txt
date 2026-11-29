@@ -1,0 +1,17 @@
+test_abstract (test_g129.G129.test_abstract) ... ok
+test_inherited_integrity (test_g129.G129.test_inherited_integrity) ... ok
+test_kernel (test_g129.G129.test_kernel) ... ok
+test_lineage (test_g129.G129.test_lineage) ... ok
+test_local (test_g129.G129.test_local) ... ok
+test_native_record_scope (test_g129.G129.test_native_record_scope) ... ok
+test_pinned (test_g129.G129.test_pinned) ... ok
+test_positive_return (test_g129.G129.test_positive_return) ... ok
+test_solver_sample (test_g129.G129.test_solver_sample) ... ok
+test_two_return (test_g129.G129.test_two_return) ... ok
+test_wrong_slack_class (test_g129.G129.test_wrong_slack_class) ... ok
+test_zero_excess (test_g129.G129.test_zero_excess) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 16.155s
+
+OK

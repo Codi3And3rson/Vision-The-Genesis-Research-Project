@@ -1,0 +1,26 @@
+test_abstract_independent (test_g120.G120.test_abstract_independent) ... ok
+test_abstract_serial (test_g120.G120.test_abstract_serial) ... ok
+test_compensation_reproduce (test_g120.G120.test_compensation_reproduce) ... ok
+test_controls (test_g120.G120.test_controls) ... ok
+test_kernel (test_g120.G120.test_kernel) ... /tmp/g120/test_g120.py:52: ResourceWarning: unclosed file <_io.BufferedReader name='genesis_kernel.py'>
+  def test_kernel(self):self.assertEqual(hashlib.sha256(open('genesis_kernel.py','rb').read()).hexdigest(),'67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_native_replay (test_g120.G120.test_native_replay) ... Independent causal replay: {'frontiers': 6482, 'frontier_options': 51154, 'reordered_events': 6482, 'orders': 680, 'events': 3241, 'direct_arcs': 3842, 'ancestor_arcs': 10985, 'multi_parent': 896}
+ok
+test_native_reproduce (test_g120.G120.test_native_reproduce) ... 6 {'generated': 99, 'double_gate': 92, 'qualified': 32, 'terminal': 31, 'events': 163, 'growth_steps': 8, 'direct_supports': 201, 'clean_alternating4': 1, 'clean_alternating6': 0, 'longest_clean_chain': 4, 'unsafe_compensation': 60, 'initial_growth': 7, 'newborn_release': 3, 'clean_release': 2, 'growth': 1}
+8 {'generated': 198, 'double_gate': 175, 'qualified': 82, 'terminal': 70, 'events': 455, 'growth_steps': 96, 'direct_supports': 537, 'clean_alternating4': 3, 'clean_alternating6': 0, 'longest_clean_chain': 4, 'unsafe_compensation': 93, 'initial_growth': 23, 'newborn_release': 4, 'clean_release': 3, 'growth': 12}
+12 {'generated': 298, 'double_gate': 262, 'qualified': 138, 'terminal': 109, 'events': 882, 'growth_steps': 232, 'direct_supports': 1151, 'clean_alternating4': 13, 'clean_alternating6': 1, 'longest_clean_chain': 6, 'unsafe_compensation': 124, 'initial_growth': 36, 'newborn_release': 12, 'clean_release': 9, 'growth': 29}
+16 {'generated': 398, 'double_gate': 354, 'qualified': 201, 'terminal': 145, 'events': 1481, 'growth_steps': 448, 'direct_supports': 2021, 'clean_alternating4': 20, 'clean_alternating6': 2, 'longest_clean_chain': 6, 'unsafe_compensation': 153, 'initial_growth': 44, 'newborn_release': 19, 'clean_release': 12, 'growth': 56}
+20 {'generated': 497, 'double_gate': 446, 'qualified': 268, 'terminal': 184, 'events': 2273, 'growth_steps': 672, 'direct_supports': 3389, 'clean_alternating4': 38, 'clean_alternating6': 5, 'longest_clean_chain': 8, 'unsafe_compensation': 178, 'initial_growth': 51, 'newborn_release': 45, 'clean_release': 29, 'growth': 84}
+24 {'generated': 597, 'double_gate': 538, 'qualified': 340, 'terminal': 224, 'events': 3241, 'growth_steps': 928, 'direct_supports': 5047, 'clean_alternating4': 55, 'clean_alternating6': 7, 'longest_clean_chain': 8, 'unsafe_compensation': 198, 'initial_growth': 59, 'newborn_release': 59, 'clean_release': 33, 'growth': 116}
+ok
+test_prefix_ideal (test_g120.G120.test_prefix_ideal) ... Abstract attained prefix ideals: 117
+ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 18.677s
+
+OK

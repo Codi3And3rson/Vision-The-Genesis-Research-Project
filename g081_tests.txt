@@ -1,0 +1,17 @@
+test_calibration_and_baseline (test_g081.TestG081.test_calibration_and_baseline) ... ok
+test_chain_literal (test_g081.TestG081.test_chain_literal) ... ok
+test_chain_replay (test_g081.TestG081.test_chain_replay) ... ok
+test_sample_replay (test_g081.TestG081.test_sample_replay) ... ok
+test_three_packet_search (test_g081.TestG081.test_three_packet_search) ... ok
+test_two_role_search (test_g081.TestG081.test_two_role_search) ... ok
+test_active_counterexample (test_g080.TestG080.test_active_counterexample) ... ok
+test_archived_counts (test_g080.TestG080.test_archived_counts) ... ok
+test_calibration (test_g080.TestG080.test_calibration) ... ok
+test_delta_native_turnover (test_g080.TestG080.test_delta_native_turnover) ... ok
+test_inherited_baseline (test_g080.TestG080.test_inherited_baseline) ... ok
+test_replay_stratified (test_g080.TestG080.test_replay_stratified) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 9.486s
+
+OK

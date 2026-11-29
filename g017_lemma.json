@@ -1,0 +1,96 @@
+{
+  "cases": [
+    {
+      "rule": "gamma-gamma",
+      "terminal": "gamma",
+      "unchanged": true
+    },
+    {
+      "rule": "gamma-delta",
+      "terminal": "gamma",
+      "unchanged": true
+    },
+    {
+      "rule": "gamma-epsilon",
+      "terminal": "gamma",
+      "unchanged": true
+    },
+    {
+      "rule": "delta-delta",
+      "terminal": "gamma",
+      "unchanged": true
+    },
+    {
+      "rule": "delta-epsilon",
+      "terminal": "gamma",
+      "unchanged": true
+    },
+    {
+      "rule": "epsilon-epsilon",
+      "terminal": "gamma",
+      "unchanged": true
+    },
+    {
+      "rule": "gamma-gamma",
+      "terminal": "delta",
+      "unchanged": true
+    },
+    {
+      "rule": "gamma-delta",
+      "terminal": "delta",
+      "unchanged": true
+    },
+    {
+      "rule": "gamma-epsilon",
+      "terminal": "delta",
+      "unchanged": true
+    },
+    {
+      "rule": "delta-delta",
+      "terminal": "delta",
+      "unchanged": true
+    },
+    {
+      "rule": "delta-epsilon",
+      "terminal": "delta",
+      "unchanged": true
+    },
+    {
+      "rule": "epsilon-epsilon",
+      "terminal": "delta",
+      "unchanged": true
+    },
+    {
+      "rule": "gamma-gamma",
+      "terminal": "epsilon",
+      "unchanged": true
+    },
+    {
+      "rule": "gamma-delta",
+      "terminal": "epsilon",
+      "unchanged": true
+    },
+    {
+      "rule": "gamma-epsilon",
+      "terminal": "epsilon",
+      "unchanged": true
+    },
+    {
+      "rule": "delta-delta",
+      "terminal": "epsilon",
+      "unchanged": true
+    },
+    {
+      "rule": "delta-epsilon",
+      "terminal": "epsilon",
+      "unchanged": true
+    },
+    {
+      "rule": "epsilon-epsilon",
+      "terminal": "epsilon",
+      "unchanged": true
+    }
+  ],
+  "passed": 18,
+  "tested": 18
+}

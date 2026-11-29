@@ -1,0 +1,36 @@
+{
+  "experiment": {
+    "fair_trials": 48,
+    "fair_steps": 25194,
+    "fair_residual": 666,
+    "fair_rounds": 444,
+    "fair_exact_boundaries": 12,
+    "prefix_trials": 18,
+    "prefix_steps": 10050,
+    "prefix_already_complete": 12,
+    "prefix_extra": 30,
+    "prefix_residual": 4050,
+    "chain_trials": 12,
+    "chain_outputs": 24,
+    "chain_reference_steps": 12552,
+    "chain_fair_steps": 13020,
+    "chain_residual": 468,
+    "retained_quotes": 12,
+    "consumed_copiers": 24
+  },
+  "replay": {
+    "native_replays": 78,
+    "replay_steps": 48294,
+    "chain_replays": 12,
+    "chain_reference_steps": 12552
+  },
+  "commutation": {
+    "trials": 630,
+    "steps": 2520
+  },
+  "full_regeneration": false,
+  "native_global_completion_signal": false,
+  "template_retention": true,
+  "controller_renewal": false,
+  "exact_reproduction": false
+}

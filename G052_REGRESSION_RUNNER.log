@@ -1,0 +1,28 @@
+STARTED [('early', 17388), ('middle', 17389), ('recent_A', 17390), ('recent_B', 17391), ('recent_C', 17392)]
+early exit 0 count 391 status llocation traceback
+----------------------------------------------------------------------
+Ran 391 tests in 34.462s
+
+OK
+
+middle exit 0 count 132 status ----------------------------------------------------------------------
+Ran 132 tests in 4.260s
+
+OK
+
+recent_A exit 0 count 158 status ----------------------------------------------------------------------
+Ran 158 tests in 6.668s
+
+OK
+
+recent_B exit 0 count 205 status ----------------------------------------------------------------------
+Ran 205 tests in 31.768s
+
+OK
+
+recent_C exit 0 count 514 status ----------------------------------------------------------------------
+Ran 514 tests in 15.048s
+
+OK
+foundation exit 0 count 47 status Ran 47 tests in 4.063s; OK
+COMPLETE 1447 tests passed across six disjoint groups

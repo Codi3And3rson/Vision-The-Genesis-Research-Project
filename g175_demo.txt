@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "relaxations": 73,
+    "minimal_cores": 26,
+    "score_exact": 50,
+    "endpoint_negative": 105,
+    "endpoint_nodes": 509,
+    "heldout": 33,
+    "independent_panel": 33,
+    "selection_overlap": 6,
+    "new_phases": 18,
+    "additional_endpoints": 54,
+    "score_capped": 1
+  },
+  "comparison": {
+    "guided": {
+      "selected": 12,
+      "probe_zero": 7,
+      "panel_zero": 12,
+      "propagation_pass": 5,
+      "endpoint_witness": 0,
+      "endpoint_nodes": 66
+    },
+    "baseline": {
+      "selected": 12,
+      "probe_zero": 3,
+      "panel_zero": 12,
+      "propagation_pass": 5,
+      "endpoint_witness": 0,
+      "endpoint_nodes": 52
+    }
+  },
+  "returning_constructor": false
+}

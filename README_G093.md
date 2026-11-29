@@ -1,0 +1,2 @@
+# G093 — finite resource-funded feedback
+Run `python g093_experiment.py` to reproduce the results; `python -m unittest -v test_g093` for the full new suite and selected inherited regressions; `python g093_verify_package.py` to verify archive integrity before regenerating artifacts. See `genesis_0_93_report.md` for exact wiring, scope, evidence and limitations. `g093_results.json` contains the raw audits and selected native traces. All runtime transformations use the original kernel.

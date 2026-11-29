@@ -1,0 +1,277 @@
+{
+  "cases": 22,
+  "siblings": {
+    "renewing": 21,
+    "nonempty_normal": 1
+  },
+  "fair_rounds": 413,
+  "fair_steps": 5490,
+  "causal_exclusions": [
+    {
+      "profile": 183,
+      "through": 33
+    },
+    {
+      "profile": 185,
+      "through": 6
+    },
+    {
+      "profile": 188,
+      "through": 34
+    },
+    {
+      "profile": 197,
+      "through": 6
+    },
+    {
+      "profile": 199,
+      "through": 4
+    },
+    {
+      "profile": 221,
+      "through": 35
+    },
+    {
+      "profile": 222,
+      "through": 5
+    },
+    {
+      "profile": 223,
+      "through": 34
+    },
+    {
+      "profile": 229,
+      "through": 6
+    },
+    {
+      "profile": 233,
+      "through": 6
+    },
+    {
+      "profile": 244,
+      "through": 34
+    },
+    {
+      "profile": 247,
+      "through": 7
+    },
+    {
+      "profile": 252,
+      "through": 33
+    },
+    {
+      "profile": 257,
+      "through": 2
+    },
+    {
+      "profile": 270,
+      "through": 34
+    },
+    {
+      "profile": 292,
+      "through": 6
+    },
+    {
+      "profile": 306,
+      "through": 32
+    },
+    {
+      "profile": 317,
+      "through": 1
+    },
+    {
+      "profile": 325,
+      "through": 5
+    },
+    {
+      "profile": 326,
+      "through": 6
+    },
+    {
+      "profile": 337,
+      "through": 30
+    },
+    {
+      "profile": 341,
+      "through": 6
+    }
+  ],
+  "searches": [
+    {
+      "mode": "population",
+      "outcomes": {
+        "bounded_negative": 16,
+        "capped": 6
+      },
+      "states": 3242,
+      "stats": {
+        "expanded": 3242,
+        "native_trials": 16179,
+        "pruned": 7183,
+        "omitted": 1518
+      }
+    },
+    {
+      "mode": "component",
+      "outcomes": {
+        "bounded_negative": 18,
+        "capped": 4
+      },
+      "states": 2370,
+      "stats": {
+        "expanded": 2370,
+        "native_trials": 10702,
+        "pruned": 4445,
+        "omitted": 942
+      }
+    }
+  ],
+  "inverse": {
+    "descriptions": 50354,
+    "native_verified": 50354,
+    "gamma-gamma": 25176,
+    "delta-delta": 25176,
+    "unique": 25124,
+    "inventory_admitted": 11019,
+    "inventory_rejected": 14105,
+    "second_sampled": 408,
+    "second_eligible": 10001,
+    "gamma-delta": 2,
+    "second_verified": 49
+  },
+  "expanded_12": [
+    {
+      "profile": 199,
+      "search": {
+        "mode": "component",
+        "depth": 12,
+        "cap": 2000,
+        "states": 351,
+        "stats": {
+          "expanded": 351,
+          "native_trials": 1926,
+          "pruned": 1020
+        },
+        "status": "bounded_negative",
+        "hit": null
+      }
+    },
+    {
+      "profile": 247,
+      "search": {
+        "mode": "component",
+        "depth": 12,
+        "cap": 2000,
+        "states": 245,
+        "stats": {
+          "expanded": 245,
+          "native_trials": 1116,
+          "pruned": 542
+        },
+        "status": "bounded_negative",
+        "hit": null
+      }
+    },
+    {
+      "profile": 257,
+      "search": {
+        "mode": "component",
+        "depth": 12,
+        "cap": 2000,
+        "states": 472,
+        "stats": {
+          "expanded": 472,
+          "native_trials": 2690,
+          "pruned": 1395
+        },
+        "status": "bounded_negative",
+        "hit": null
+      }
+    }
+  ],
+  "expanded_16": [
+    {
+      "profile": 183,
+      "result": {
+        "mode": "component",
+        "depth": 16,
+        "cap": 500,
+        "states": 61,
+        "stats": {
+          "expanded": 61,
+          "native_trials": 149,
+          "pruned": 30
+        },
+        "status": "bounded_negative",
+        "hit": null
+      }
+    },
+    {
+      "profile": 185,
+      "result": {
+        "mode": "component",
+        "depth": 16,
+        "cap": 500,
+        "states": 500,
+        "stats": {
+          "expanded": 500,
+          "native_trials": 2691,
+          "omitted": 863,
+          "pruned": 474
+        },
+        "status": "capped",
+        "hit": null
+      }
+    },
+    {
+      "profile": 188,
+      "result": {
+        "mode": "component",
+        "depth": 16,
+        "cap": 500,
+        "states": 19,
+        "stats": {
+          "expanded": 19,
+          "native_trials": 28,
+          "pruned": 2
+        },
+        "status": "bounded_negative",
+        "hit": null
+      }
+    },
+    {
+      "profile": 197,
+      "result": {
+        "mode": "component",
+        "depth": 16,
+        "cap": 500,
+        "states": 300,
+        "stats": {
+          "expanded": 300,
+          "native_trials": 1375,
+          "pruned": 678
+        },
+        "status": "bounded_negative",
+        "hit": null
+      }
+    }
+  ],
+  "audit": {
+    "split_steps": 225,
+    "sibling_steps": 234,
+    "recurrence_steps": 96,
+    "fair_steps": 5490,
+    "causal_controls": 44,
+    "causal_steps": 556,
+    "recovery_regenerated": 22,
+    "recovery_trials": 16434,
+    "expanded_regenerated": 3
+  },
+  "control_outcomes": {
+    "hit": 22,
+    "bounded_negative": 14
+  },
+  "graph_closed": 21,
+  "all_12_excluded": true,
+  "autonomous_reproduction": false
+}

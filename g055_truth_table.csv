@@ -1,0 +1,5 @@
+bit,schedule,terminal_symbol,native_born,clean_aux1,clean_aux2,clean,first_clean_relay_step,first_docked_step,rewrites,host_graph_mutations
+G,late,gamma,True,True,True,True,2,3,4,0
+D,late,delta,True,True,True,True,2,3,4,0
+G,early,gamma,True,True,True,True,,1,4,0
+D,early,delta,True,True,True,True,,1,4,0

@@ -1,0 +1,8648 @@
+{
+  "commutating_repair": {
+    "initial": {
+      "agents": [
+        [
+          1,
+          "gamma"
+        ],
+        [
+          2,
+          "gamma"
+        ],
+        [
+          3,
+          "delta"
+        ],
+        [
+          4,
+          "delta"
+        ],
+        [
+          5,
+          "delta"
+        ],
+        [
+          6,
+          "delta"
+        ],
+        [
+          7,
+          "delta"
+        ],
+        [
+          8,
+          "delta"
+        ],
+        [
+          9,
+          "delta"
+        ],
+        [
+          10,
+          "delta"
+        ],
+        [
+          11,
+          "delta"
+        ],
+        [
+          12,
+          "gamma"
+        ],
+        [
+          13,
+          "gamma"
+        ],
+        [
+          14,
+          "gamma"
+        ]
+      ],
+      "capacity": 80,
+      "format": "genesis-ic-0.1",
+      "fuel": 80,
+      "next_id": 15,
+      "tick": 0,
+      "wires": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        [
+          [
+            9,
+            2
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        [
+          [
+            10,
+            2
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        [
+          [
+            11,
+            2
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        [
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            2
+          ]
+        ],
+        [
+          [
+            13,
+            0
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        [
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            2
+          ]
+        ]
+      ]
+    },
+    "path": {
+      "checkpoints": [
+        {
+          "after": 0,
+          "handoff": {
+            "future_packet_untouched": true,
+            "gate_candidate_auxiliary_wires": {
+              "1": [
+                3,
+                0
+              ],
+              "2": [
+                11,
+                1
+              ]
+            },
+            "gate_topology_ready": false,
+            "next_input_enabled": false,
+            "original_gate_consumed": false,
+            "pair": null,
+            "remaining_material_outside_proposed_roles": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "required_gate_auxiliary_targets": {
+              "1": [
+                9,
+                2
+              ],
+              "2": [
+                12,
+                1
+              ]
+            },
+            "role_loops_ready": {
+              "core": false,
+              "gate_signal": false,
+              "helper": false
+            },
+            "role_newborn": {
+              "core": false,
+              "gate_signal": false,
+              "helper": false
+            },
+            "role_ports": {
+              "core": [
+                3,
+                2
+              ],
+              "gate_signal": [
+                7,
+                2
+              ],
+              "helper": [
+                6,
+                2
+              ]
+            },
+            "strict_native_gate_renewal": false,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 1,
+          "handoff": {
+            "future_packet_untouched": true,
+            "gate_candidate_auxiliary_wires": {
+              "1": [
+                3,
+                0
+              ],
+              "2": [
+                11,
+                1
+              ]
+            },
+            "gate_topology_ready": false,
+            "next_input_enabled": false,
+            "original_gate_consumed": false,
+            "pair": null,
+            "remaining_material_outside_proposed_roles": [
+              2,
+              5,
+              15,
+              16,
+              17,
+              18
+            ],
+            "required_gate_auxiliary_targets": {
+              "1": [
+                9,
+                2
+              ],
+              "2": [
+                12,
+                1
+              ]
+            },
+            "role_loops_ready": {
+              "core": false,
+              "gate_signal": false,
+              "helper": false
+            },
+            "role_newborn": {
+              "core": false,
+              "gate_signal": false,
+              "helper": false
+            },
+            "role_ports": {
+              "core": [
+                3,
+                2
+              ],
+              "gate_signal": [
+                7,
+                2
+              ],
+              "helper": [
+                6,
+                2
+              ]
+            },
+            "strict_native_gate_renewal": false,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 2,
+          "handoff": {
+            "future_packet_untouched": true,
+            "gate_candidate_auxiliary_wires": {
+              "1": [
+                3,
+                0
+              ],
+              "2": [
+                11,
+                1
+              ]
+            },
+            "gate_topology_ready": false,
+            "next_input_enabled": false,
+            "original_gate_consumed": false,
+            "pair": null,
+            "remaining_material_outside_proposed_roles": [
+              2,
+              15,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22
+            ],
+            "required_gate_auxiliary_targets": {
+              "1": [
+                9,
+                2
+              ],
+              "2": [
+                12,
+                1
+              ]
+            },
+            "role_loops_ready": {
+              "core": false,
+              "gate_signal": false,
+              "helper": false
+            },
+            "role_newborn": {
+              "core": false,
+              "gate_signal": false,
+              "helper": false
+            },
+            "role_ports": {
+              "core": [
+                3,
+                2
+              ],
+              "gate_signal": [
+                7,
+                2
+              ],
+              "helper": [
+                6,
+                2
+              ]
+            },
+            "strict_native_gate_renewal": false,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 3,
+          "handoff": {
+            "future_packet_untouched": true,
+            "gate_candidate_auxiliary_wires": {
+              "1": [
+                3,
+                0
+              ],
+              "2": [
+                11,
+                1
+              ]
+            },
+            "gate_topology_ready": false,
+            "next_input_enabled": false,
+            "original_gate_consumed": false,
+            "pair": null,
+            "remaining_material_outside_proposed_roles": [
+              2,
+              15,
+              16,
+              17,
+              19,
+              20,
+              22,
+              23,
+              24,
+              25
+            ],
+            "required_gate_auxiliary_targets": {
+              "1": [
+                9,
+                2
+              ],
+              "2": [
+                12,
+                1
+              ]
+            },
+            "role_loops_ready": {
+              "core": false,
+              "gate_signal": false,
+              "helper": false
+            },
+            "role_newborn": {
+              "core": false,
+              "gate_signal": false,
+              "helper": true
+            },
+            "role_ports": {
+              "core": [
+                3,
+                2
+              ],
+              "gate_signal": [
+                7,
+                2
+              ],
+              "helper": [
+                26,
+                0
+              ]
+            },
+            "strict_native_gate_renewal": false,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 4,
+          "handoff": {
+            "future_packet_untouched": true,
+            "gate_candidate_auxiliary_wires": {
+              "1": [
+                27,
+                2
+              ],
+              "2": [
+                28,
+                2
+              ]
+            },
+            "gate_topology_ready": false,
+            "next_input_enabled": false,
+            "original_gate_consumed": false,
+            "pair": null,
+            "remaining_material_outside_proposed_roles": [
+              2,
+              15,
+              16,
+              17,
+              19,
+              20,
+              22,
+              23,
+              24,
+              27,
+              28,
+              29
+            ],
+            "required_gate_auxiliary_targets": {
+              "1": [
+                9,
+                2
+              ],
+              "2": [
+                12,
+                1
+              ]
+            },
+            "role_loops_ready": {
+              "core": false,
+              "gate_signal": false,
+              "helper": false
+            },
+            "role_newborn": {
+              "core": false,
+              "gate_signal": true,
+              "helper": true
+            },
+            "role_ports": {
+              "core": [
+                3,
+                2
+              ],
+              "gate_signal": [
+                30,
+                0
+              ],
+              "helper": [
+                26,
+                0
+              ]
+            },
+            "strict_native_gate_renewal": false,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 5,
+          "handoff": {
+            "future_packet_untouched": true,
+            "gate_candidate_auxiliary_wires": {
+              "1": [
+                27,
+                2
+              ],
+              "2": [
+                28,
+                2
+              ]
+            },
+            "gate_topology_ready": false,
+            "next_input_enabled": true,
+            "original_gate_consumed": true,
+            "pair": [
+              8,
+              34
+            ],
+            "remaining_material_outside_proposed_roles": [
+              2,
+              15,
+              16,
+              17,
+              19,
+              20,
+              22,
+              23,
+              24,
+              27,
+              28,
+              31,
+              32,
+              33
+            ],
+            "required_gate_auxiliary_targets": {
+              "1": [
+                9,
+                2
+              ],
+              "2": [
+                12,
+                1
+              ]
+            },
+            "role_loops_ready": {
+              "core": false,
+              "gate_signal": false,
+              "helper": false
+            },
+            "role_newborn": {
+              "core": true,
+              "gate_signal": true,
+              "helper": true
+            },
+            "role_ports": {
+              "core": [
+                34,
+                0
+              ],
+              "gate_signal": [
+                30,
+                0
+              ],
+              "helper": [
+                26,
+                0
+              ]
+            },
+            "strict_native_gate_renewal": false,
+            "whole_module_map": null
+          }
+        }
+      ],
+      "events": [
+        {
+          "born": [
+            15,
+            16,
+            17,
+            18
+          ],
+          "consumed": [
+            1,
+            4
+          ],
+          "pair": [
+            1,
+            4
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            19,
+            20,
+            21,
+            22
+          ],
+          "consumed": [
+            5,
+            18
+          ],
+          "pair": [
+            5,
+            18
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            23,
+            24,
+            25,
+            26
+          ],
+          "consumed": [
+            6,
+            21
+          ],
+          "pair": [
+            6,
+            21
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "consumed": [
+            7,
+            25
+          ],
+          "pair": [
+            7,
+            25
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            31,
+            32,
+            33,
+            34
+          ],
+          "consumed": [
+            3,
+            29
+          ],
+          "pair": [
+            3,
+            29
+          ],
+          "rule": "gamma-delta"
+        }
+      ],
+      "final": {
+        "agents": [
+          [
+            2,
+            "gamma"
+          ],
+          [
+            8,
+            "delta"
+          ],
+          [
+            9,
+            "delta"
+          ],
+          [
+            10,
+            "delta"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "gamma"
+          ],
+          [
+            13,
+            "gamma"
+          ],
+          [
+            14,
+            "gamma"
+          ],
+          [
+            15,
+            "delta"
+          ],
+          [
+            16,
+            "delta"
+          ],
+          [
+            17,
+            "gamma"
+          ],
+          [
+            19,
+            "delta"
+          ],
+          [
+            20,
+            "delta"
+          ],
+          [
+            22,
+            "gamma"
+          ],
+          [
+            23,
+            "delta"
+          ],
+          [
+            24,
+            "delta"
+          ],
+          [
+            26,
+            "gamma"
+          ],
+          [
+            27,
+            "delta"
+          ],
+          [
+            28,
+            "delta"
+          ],
+          [
+            30,
+            "gamma"
+          ],
+          [
+            31,
+            "delta"
+          ],
+          [
+            32,
+            "delta"
+          ],
+          [
+            33,
+            "gamma"
+          ],
+          [
+            34,
+            "gamma"
+          ]
+        ],
+        "capacity": 80,
+        "format": "genesis-ic-0.1",
+        "fuel": 75,
+        "next_id": 35,
+        "tick": 5,
+        "wires": [
+          [
+            [
+              2,
+              0
+            ],
+            [
+              17,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              0
+            ],
+            [
+              34,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              26,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              13,
+              1
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              30,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              2
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          [
+            [
+              14,
+              0
+            ],
+            [
+              14,
+              2
+            ]
+          ],
+          [
+            [
+              15,
+              0
+            ],
+            [
+              16,
+              0
+            ]
+          ],
+          [
+            [
+              15,
+              1
+            ],
+            [
+              17,
+              1
+            ]
+          ],
+          [
+            [
+              15,
+              2
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              16,
+              1
+            ],
+            [
+              17,
+              2
+            ]
+          ],
+          [
+            [
+              16,
+              2
+            ],
+            [
+              20,
+              0
+            ]
+          ],
+          [
+            [
+              19,
+              1
+            ],
+            [
+              23,
+              0
+            ]
+          ],
+          [
+            [
+              19,
+              2
+            ],
+            [
+              22,
+              1
+            ]
+          ],
+          [
+            [
+              20,
+              1
+            ],
+            [
+              24,
+              0
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              22,
+              2
+            ]
+          ],
+          [
+            [
+              22,
+              0
+            ],
+            [
+              33,
+              0
+            ]
+          ],
+          [
+            [
+              23,
+              1
+            ],
+            [
+              27,
+              0
+            ]
+          ],
+          [
+            [
+              23,
+              2
+            ],
+            [
+              26,
+              1
+            ]
+          ],
+          [
+            [
+              24,
+              1
+            ],
+            [
+              28,
+              0
+            ]
+          ],
+          [
+            [
+              24,
+              2
+            ],
+            [
+              26,
+              2
+            ]
+          ],
+          [
+            [
+              27,
+              1
+            ],
+            [
+              31,
+              0
+            ]
+          ],
+          [
+            [
+              27,
+              2
+            ],
+            [
+              30,
+              1
+            ]
+          ],
+          [
+            [
+              28,
+              1
+            ],
+            [
+              32,
+              0
+            ]
+          ],
+          [
+            [
+              28,
+              2
+            ],
+            [
+              30,
+              2
+            ]
+          ],
+          [
+            [
+              31,
+              1
+            ],
+            [
+              33,
+              1
+            ]
+          ],
+          [
+            [
+              31,
+              2
+            ],
+            [
+              34,
+              1
+            ]
+          ],
+          [
+            [
+              32,
+              1
+            ],
+            [
+              33,
+              2
+            ]
+          ],
+          [
+            [
+              32,
+              2
+            ],
+            [
+              34,
+              2
+            ]
+          ]
+        ]
+      },
+      "ledger": {
+        "births": 20,
+        "consumptions": 10,
+        "final_agents": 24,
+        "initial_agents": 14
+      },
+      "outcome": "premature_release",
+      "terminal": false
+    },
+    "roles": {
+      "anchors": {
+        "core_tail": 12,
+        "gate_tail": 14,
+        "helper_tail": 13
+      },
+      "core": 1,
+      "gate": 3,
+      "gate_species": "delta",
+      "helper": 2,
+      "module_template": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "delta"
+          ]
+        ],
+        "internal_wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ],
+        "schema": "genesis-g207-open-template-v1",
+        "slots": {
+          "core": [
+            1,
+            0
+          ],
+          "gate_core": [
+            3,
+            1
+          ],
+          "gate_next": [
+            3,
+            2
+          ],
+          "gate_signal": [
+            3,
+            0
+          ],
+          "helper": [
+            2,
+            0
+          ]
+        }
+      },
+      "packet_codes": [
+        {
+          "internal_wires": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          ],
+          "slots": {
+            "core_in": [
+              0,
+              0
+            ],
+            "core_out": [
+              1,
+              2
+            ],
+            "gate_out": [
+              3,
+              2
+            ],
+            "gate_signal": [
+              3,
+              1
+            ],
+            "helper_in": [
+              0,
+              1
+            ],
+            "helper_out": [
+              2,
+              2
+            ]
+          },
+          "species": [
+            "delta",
+            "delta",
+            "delta",
+            "delta"
+          ]
+        },
+        {
+          "internal_wires": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          ],
+          "slots": {
+            "core_in": [
+              0,
+              0
+            ],
+            "core_out": [
+              1,
+              2
+            ],
+            "gate_out": [
+              3,
+              2
+            ],
+            "gate_signal": [
+              3,
+              1
+            ],
+            "helper_in": [
+              0,
+              1
+            ],
+            "helper_out": [
+              2,
+              2
+            ]
+          },
+          "species": [
+            "delta",
+            "delta",
+            "delta",
+            "delta"
+          ]
+        }
+      ],
+      "packets": [
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ]
+      ]
+    }
+  },
+  "contract": {
+    "identical_inputs": "Each architecture repeats one raw-delta packet constructor with exact species, indexed internal edges, and named cuts. The two architectures have different packet protocols.",
+    "module": "Include core, helper, and every port of the gate in the labelled module template; require native replacement and a complete agent partition.",
+    "readiness": "Any principal interaction involving the next packet counts as input activity. The copied-gate candidate has multiple entry lanes; checking only its main D header would hide early R entry.",
+    "scope": "The four-delta attempt is exhaustively checked to its first main-header release or quiescence. The six-delta candidate has two local gate-copy witnesses, one exact whole-module return, and one decisive early-entry counterexample; its full schedule space is not enumerated."
+  },
+  "copied_gate_candidate": {
+    "copy_witnesses": [
+      {
+        "checkpoints": [
+          {
+            "after": 0,
+            "state": {
+              "both_gate_copies_native": false,
+              "current_gate_copy_map": null,
+              "exact_native_module_return": false,
+              "future_packet_active_pairs": [],
+              "future_packet_untouched": true,
+              "main_header_enabled": false,
+              "next_gate_copy_map": null,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 1,
+            "state": {
+              "both_gate_copies_native": false,
+              "current_gate_copy_map": null,
+              "exact_native_module_return": false,
+              "future_packet_active_pairs": [
+                [
+                  13,
+                  24
+                ]
+              ],
+              "future_packet_untouched": true,
+              "main_header_enabled": false,
+              "next_gate_copy_map": null,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 2,
+            "state": {
+              "both_gate_copies_native": false,
+              "current_gate_copy_map": null,
+              "exact_native_module_return": false,
+              "future_packet_active_pairs": [
+                [
+                  13,
+                  24
+                ]
+              ],
+              "future_packet_untouched": true,
+              "main_header_enabled": false,
+              "next_gate_copy_map": null,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 3,
+            "state": {
+              "both_gate_copies_native": true,
+              "current_gate_copy_map": {
+                "3": 23
+              },
+              "exact_native_module_return": false,
+              "future_packet_active_pairs": [
+                [
+                  13,
+                  24
+                ]
+              ],
+              "future_packet_untouched": true,
+              "main_header_enabled": false,
+              "next_gate_copy_map": {
+                "3": 24
+              },
+              "whole_module_map": null
+            }
+          }
+        ],
+        "events": [
+          {
+            "born": [
+              21,
+              22,
+              23,
+              24
+            ],
+            "consumed": [
+              3,
+              7
+            ],
+            "pair": [
+              3,
+              7
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              8,
+              21
+            ],
+            "pair": [
+              8,
+              21
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              9,
+              22
+            ],
+            "pair": [
+              9,
+              22
+            ],
+            "rule": "delta-delta"
+          }
+        ],
+        "final": {
+          "agents": [
+            [
+              1,
+              "gamma"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "delta"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "delta"
+            ],
+            [
+              15,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              19,
+              "gamma"
+            ],
+            [
+              20,
+              "gamma"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "gamma"
+            ]
+          ],
+          "capacity": 80,
+          "format": "genesis-ic-0.1",
+          "fuel": 77,
+          "next_id": 25,
+          "tick": 3,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                23,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                1
+              ],
+              [
+                13,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                2
+              ],
+              [
+                17,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                0
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                16,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                17,
+                2
+              ]
+            ],
+            [
+              [
+                18,
+                0
+              ],
+              [
+                18,
+                2
+              ]
+            ],
+            [
+              [
+                19,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                20,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ]
+          ]
+        },
+        "ledger": {
+          "births": 4,
+          "consumptions": 6,
+          "final_agents": 18,
+          "initial_agents": 20
+        },
+        "premature_future_entry_events": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "checkpoints": [
+          {
+            "after": 0,
+            "state": {
+              "both_gate_copies_native": false,
+              "current_gate_copy_map": null,
+              "exact_native_module_return": false,
+              "future_packet_active_pairs": [],
+              "future_packet_untouched": true,
+              "main_header_enabled": false,
+              "next_gate_copy_map": null,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 1,
+            "state": {
+              "both_gate_copies_native": false,
+              "current_gate_copy_map": null,
+              "exact_native_module_return": false,
+              "future_packet_active_pairs": [
+                [
+                  13,
+                  24
+                ]
+              ],
+              "future_packet_untouched": true,
+              "main_header_enabled": false,
+              "next_gate_copy_map": null,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 2,
+            "state": {
+              "both_gate_copies_native": false,
+              "current_gate_copy_map": null,
+              "exact_native_module_return": false,
+              "future_packet_active_pairs": [
+                [
+                  13,
+                  24
+                ]
+              ],
+              "future_packet_untouched": true,
+              "main_header_enabled": false,
+              "next_gate_copy_map": null,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 3,
+            "state": {
+              "both_gate_copies_native": true,
+              "current_gate_copy_map": {
+                "3": 23
+              },
+              "exact_native_module_return": false,
+              "future_packet_active_pairs": [
+                [
+                  13,
+                  24
+                ]
+              ],
+              "future_packet_untouched": true,
+              "main_header_enabled": false,
+              "next_gate_copy_map": {
+                "3": 24
+              },
+              "whole_module_map": null
+            }
+          }
+        ],
+        "events": [
+          {
+            "born": [
+              21,
+              22,
+              23,
+              24
+            ],
+            "consumed": [
+              3,
+              7
+            ],
+            "pair": [
+              3,
+              7
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              9,
+              22
+            ],
+            "pair": [
+              9,
+              22
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              8,
+              21
+            ],
+            "pair": [
+              8,
+              21
+            ],
+            "rule": "delta-delta"
+          }
+        ],
+        "final": {
+          "agents": [
+            [
+              1,
+              "gamma"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "delta"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "delta"
+            ],
+            [
+              15,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              19,
+              "gamma"
+            ],
+            [
+              20,
+              "gamma"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "gamma"
+            ]
+          ],
+          "capacity": 80,
+          "format": "genesis-ic-0.1",
+          "fuel": 77,
+          "next_id": 25,
+          "tick": 3,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                23,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                2
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                12,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                1
+              ],
+              [
+                13,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                2
+              ],
+              [
+                17,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                0
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                2
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                16,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                17,
+                2
+              ]
+            ],
+            [
+              [
+                18,
+                0
+              ],
+              [
+                18,
+                2
+              ]
+            ],
+            [
+              [
+                19,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                20,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ]
+          ]
+        },
+        "ledger": {
+          "births": 4,
+          "consumptions": 6,
+          "final_agents": 18,
+          "initial_agents": 20
+        },
+        "premature_future_entry_events": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "counterexample": {
+      "checkpoints": [
+        {
+          "after": 0,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": null,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 1,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [
+              [
+                13,
+                24
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": null,
+            "whole_module_map": null
+          }
+        }
+      ],
+      "events": [
+        {
+          "born": [
+            21,
+            22,
+            23,
+            24
+          ],
+          "consumed": [
+            3,
+            7
+          ],
+          "pair": [
+            3,
+            7
+          ],
+          "rule": "gamma-delta"
+        }
+      ],
+      "final": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            4,
+            "delta"
+          ],
+          [
+            5,
+            "delta"
+          ],
+          [
+            6,
+            "delta"
+          ],
+          [
+            8,
+            "delta"
+          ],
+          [
+            9,
+            "delta"
+          ],
+          [
+            10,
+            "delta"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "delta"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "delta"
+          ],
+          [
+            15,
+            "delta"
+          ],
+          [
+            16,
+            "gamma"
+          ],
+          [
+            17,
+            "gamma"
+          ],
+          [
+            18,
+            "gamma"
+          ],
+          [
+            19,
+            "gamma"
+          ],
+          [
+            20,
+            "gamma"
+          ],
+          [
+            21,
+            "delta"
+          ],
+          [
+            22,
+            "delta"
+          ],
+          [
+            23,
+            "gamma"
+          ],
+          [
+            24,
+            "gamma"
+          ]
+        ],
+        "capacity": 80,
+        "format": "genesis-ic-0.1",
+        "fuel": 79,
+        "next_id": 25,
+        "tick": 1,
+        "wires": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              6,
+              1
+            ],
+            [
+              23,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              0
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              0
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              17,
+              1
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            [
+              14,
+              2
+            ],
+            [
+              19,
+              1
+            ]
+          ],
+          [
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              1
+            ]
+          ],
+          [
+            [
+              15,
+              2
+            ],
+            [
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              2
+            ]
+          ],
+          [
+            [
+              17,
+              0
+            ],
+            [
+              17,
+              2
+            ]
+          ],
+          [
+            [
+              18,
+              0
+            ],
+            [
+              18,
+              2
+            ]
+          ],
+          [
+            [
+              19,
+              0
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          [
+            [
+              20,
+              0
+            ],
+            [
+              20,
+              2
+            ]
+          ],
+          [
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              1
+            ]
+          ],
+          [
+            [
+              21,
+              2
+            ],
+            [
+              24,
+              1
+            ]
+          ],
+          [
+            [
+              22,
+              1
+            ],
+            [
+              23,
+              2
+            ]
+          ],
+          [
+            [
+              22,
+              2
+            ],
+            [
+              24,
+              2
+            ]
+          ]
+        ]
+      },
+      "ledger": {
+        "births": 4,
+        "consumptions": 2,
+        "final_agents": 22,
+        "initial_agents": 20
+      },
+      "premature_future_entry_events": [
+        1
+      ]
+    },
+    "initial": {
+      "agents": [
+        [
+          1,
+          "gamma"
+        ],
+        [
+          2,
+          "gamma"
+        ],
+        [
+          3,
+          "gamma"
+        ],
+        [
+          4,
+          "delta"
+        ],
+        [
+          5,
+          "delta"
+        ],
+        [
+          6,
+          "delta"
+        ],
+        [
+          7,
+          "delta"
+        ],
+        [
+          8,
+          "delta"
+        ],
+        [
+          9,
+          "delta"
+        ],
+        [
+          10,
+          "delta"
+        ],
+        [
+          11,
+          "delta"
+        ],
+        [
+          12,
+          "delta"
+        ],
+        [
+          13,
+          "delta"
+        ],
+        [
+          14,
+          "delta"
+        ],
+        [
+          15,
+          "delta"
+        ],
+        [
+          16,
+          "gamma"
+        ],
+        [
+          17,
+          "gamma"
+        ],
+        [
+          18,
+          "gamma"
+        ],
+        [
+          19,
+          "gamma"
+        ],
+        [
+          20,
+          "gamma"
+        ]
+      ],
+      "capacity": 80,
+      "format": "genesis-ic-0.1",
+      "fuel": 80,
+      "next_id": 21,
+      "tick": 0,
+      "wires": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            13,
+            0
+          ]
+        ],
+        [
+          [
+            8,
+            2
+          ],
+          [
+            14,
+            0
+          ]
+        ],
+        [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        [
+          [
+            9,
+            2
+          ],
+          [
+            15,
+            0
+          ]
+        ],
+        [
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        [
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            0
+          ]
+        ],
+        [
+          [
+            11,
+            2
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        [
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        [
+          [
+            12,
+            2
+          ],
+          [
+            17,
+            1
+          ]
+        ],
+        [
+          [
+            13,
+            2
+          ],
+          [
+            18,
+            1
+          ]
+        ],
+        [
+          [
+            14,
+            2
+          ],
+          [
+            19,
+            1
+          ]
+        ],
+        [
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ]
+        ],
+        [
+          [
+            15,
+            2
+          ],
+          [
+            20,
+            1
+          ]
+        ],
+        [
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            2
+          ]
+        ],
+        [
+          [
+            17,
+            0
+          ],
+          [
+            17,
+            2
+          ]
+        ],
+        [
+          [
+            18,
+            0
+          ],
+          [
+            18,
+            2
+          ]
+        ],
+        [
+          [
+            19,
+            0
+          ],
+          [
+            19,
+            2
+          ]
+        ],
+        [
+          [
+            20,
+            0
+          ],
+          [
+            20,
+            2
+          ]
+        ]
+      ]
+    },
+    "roles": {
+      "anchors": {
+        "core": 16,
+        "gate0": 18,
+        "gate1": 19,
+        "gate2": 20,
+        "helper": 17
+      },
+      "core": 1,
+      "entries": [
+        {
+          "core": [
+            4,
+            0
+          ],
+          "gate0": [
+            7,
+            0
+          ],
+          "gate1": [
+            8,
+            0
+          ],
+          "gate2": [
+            9,
+            0
+          ],
+          "helper": [
+            4,
+            1
+          ]
+        },
+        {
+          "core": [
+            10,
+            0
+          ],
+          "gate0": [
+            13,
+            0
+          ],
+          "gate1": [
+            14,
+            0
+          ],
+          "gate2": [
+            15,
+            0
+          ],
+          "helper": [
+            10,
+            1
+          ]
+        }
+      ],
+      "exits": [
+        {
+          "core": [
+            9,
+            1
+          ],
+          "gate0": [
+            7,
+            2
+          ],
+          "gate1": [
+            8,
+            2
+          ],
+          "gate2": [
+            9,
+            2
+          ],
+          "helper": [
+            6,
+            2
+          ]
+        },
+        {
+          "core": [
+            15,
+            1
+          ],
+          "gate0": [
+            13,
+            2
+          ],
+          "gate1": [
+            14,
+            2
+          ],
+          "gate2": [
+            15,
+            2
+          ],
+          "helper": [
+            12,
+            2
+          ]
+        }
+      ],
+      "gate": 3,
+      "gate_template": {
+        "agents": [
+          [
+            3,
+            "gamma"
+          ]
+        ],
+        "internal_wires": [],
+        "schema": "genesis-g207-open-template-v1",
+        "slots": {
+          "gate0": [
+            3,
+            0
+          ],
+          "gate1": [
+            3,
+            1
+          ],
+          "gate2": [
+            3,
+            2
+          ]
+        }
+      },
+      "helper": 2,
+      "module_template": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "gamma"
+          ]
+        ],
+        "internal_wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ],
+        "schema": "genesis-g207-open-template-v1",
+        "slots": {
+          "core": [
+            1,
+            0
+          ],
+          "gate0": [
+            3,
+            0
+          ],
+          "gate1": [
+            3,
+            1
+          ],
+          "gate2": [
+            3,
+            2
+          ],
+          "helper": [
+            2,
+            0
+          ]
+        }
+      },
+      "packet_codes": [
+        {
+          "internal_wires": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          ],
+          "slots": {
+            "in_core": [
+              0,
+              0
+            ],
+            "in_gate0": [
+              3,
+              0
+            ],
+            "in_gate1": [
+              4,
+              0
+            ],
+            "in_gate2": [
+              5,
+              0
+            ],
+            "in_helper": [
+              0,
+              1
+            ],
+            "out_core": [
+              5,
+              1
+            ],
+            "out_gate0": [
+              3,
+              2
+            ],
+            "out_gate1": [
+              4,
+              2
+            ],
+            "out_gate2": [
+              5,
+              2
+            ],
+            "out_helper": [
+              2,
+              2
+            ]
+          },
+          "species": [
+            "delta",
+            "delta",
+            "delta",
+            "delta",
+            "delta",
+            "delta"
+          ]
+        },
+        {
+          "internal_wires": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          ],
+          "slots": {
+            "in_core": [
+              0,
+              0
+            ],
+            "in_gate0": [
+              3,
+              0
+            ],
+            "in_gate1": [
+              4,
+              0
+            ],
+            "in_gate2": [
+              5,
+              0
+            ],
+            "in_helper": [
+              0,
+              1
+            ],
+            "out_core": [
+              5,
+              1
+            ],
+            "out_gate0": [
+              3,
+              2
+            ],
+            "out_gate1": [
+              4,
+              2
+            ],
+            "out_gate2": [
+              5,
+              2
+            ],
+            "out_helper": [
+              2,
+              2
+            ]
+          },
+          "species": [
+            "delta",
+            "delta",
+            "delta",
+            "delta",
+            "delta",
+            "delta"
+          ]
+        }
+      ],
+      "packets": [
+        [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ]
+    },
+    "scope": "The full five-cut module interface repeats with identical six-delta packets. Each packet has two connected components. All future-packet principal interactions count as input activity, including its gate-copy entry; main-header gating alone is insufficient.",
+    "summary": {
+      "earliest_retained_premature_entry_events": 1,
+      "exact_gate_copy_witnesses": 2,
+      "protected_all_entry_handoff": false,
+      "retained_event_records": 18,
+      "whole_native_module_return": true,
+      "whole_native_module_return_events": 11
+    },
+    "whole_return_witness": {
+      "checkpoints": [
+        {
+          "after": 0,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": null,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 1,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": null,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 2,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": null,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 3,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [
+              [
+                13,
+                28
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": null,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 4,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [
+              [
+                13,
+                28
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": null,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 5,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [
+              [
+                13,
+                28
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": null,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 6,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [
+              [
+                13,
+                28
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": null,
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 7,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [
+              [
+                13,
+                28
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": {
+              "3": 28
+            },
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 8,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [
+              [
+                13,
+                28
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": {
+              "3": 28
+            },
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 9,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [
+              [
+                13,
+                28
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": {
+              "3": 28
+            },
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 10,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": false,
+            "future_packet_active_pairs": [
+              [
+                13,
+                28
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": false,
+            "next_gate_copy_map": {
+              "3": 28
+            },
+            "whole_module_map": null
+          }
+        },
+        {
+          "after": 11,
+          "state": {
+            "both_gate_copies_native": false,
+            "current_gate_copy_map": null,
+            "exact_native_module_return": true,
+            "future_packet_active_pairs": [
+              [
+                10,
+                32
+              ],
+              [
+                13,
+                28
+              ]
+            ],
+            "future_packet_untouched": true,
+            "main_header_enabled": true,
+            "next_gate_copy_map": {
+              "3": 28
+            },
+            "whole_module_map": {
+              "1": 32,
+              "2": 36,
+              "3": 28
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "born": [
+            21,
+            22,
+            23,
+            24
+          ],
+          "consumed": [
+            1,
+            4
+          ],
+          "pair": [
+            1,
+            4
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            2,
+            23
+          ],
+          "pair": [
+            2,
+            23
+          ],
+          "rule": "gamma-gamma"
+        },
+        {
+          "born": [
+            25,
+            26,
+            27,
+            28
+          ],
+          "consumed": [
+            3,
+            7
+          ],
+          "pair": [
+            3,
+            7
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            29,
+            30,
+            31,
+            32
+          ],
+          "consumed": [
+            5,
+            24
+          ],
+          "pair": [
+            5,
+            24
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            33,
+            34,
+            35,
+            36
+          ],
+          "consumed": [
+            6,
+            31
+          ],
+          "pair": [
+            6,
+            31
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            8,
+            25
+          ],
+          "pair": [
+            8,
+            25
+          ],
+          "rule": "delta-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            9,
+            26
+          ],
+          "pair": [
+            9,
+            26
+          ],
+          "rule": "delta-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            21,
+            22
+          ],
+          "pair": [
+            21,
+            22
+          ],
+          "rule": "delta-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            27,
+            35
+          ],
+          "pair": [
+            27,
+            35
+          ],
+          "rule": "gamma-gamma"
+        },
+        {
+          "born": [],
+          "consumed": [
+            29,
+            30
+          ],
+          "pair": [
+            29,
+            30
+          ],
+          "rule": "delta-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            33,
+            34
+          ],
+          "pair": [
+            33,
+            34
+          ],
+          "rule": "delta-delta"
+        }
+      ],
+      "final": {
+        "agents": [
+          [
+            10,
+            "delta"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "delta"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "delta"
+          ],
+          [
+            15,
+            "delta"
+          ],
+          [
+            16,
+            "gamma"
+          ],
+          [
+            17,
+            "gamma"
+          ],
+          [
+            18,
+            "gamma"
+          ],
+          [
+            19,
+            "gamma"
+          ],
+          [
+            20,
+            "gamma"
+          ],
+          [
+            28,
+            "gamma"
+          ],
+          [
+            32,
+            "gamma"
+          ],
+          [
+            36,
+            "gamma"
+          ]
+        ],
+        "capacity": 80,
+        "format": "genesis-ic-0.1",
+        "fuel": 69,
+        "next_id": 37,
+        "tick": 11,
+        "wires": [
+          [
+            [
+              10,
+              0
+            ],
+            [
+              32,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              36,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              17,
+              1
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              28,
+              0
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            [
+              14,
+              0
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          [
+            [
+              14,
+              2
+            ],
+            [
+              19,
+              1
+            ]
+          ],
+          [
+            [
+              15,
+              0
+            ],
+            [
+              28,
+              2
+            ]
+          ],
+          [
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              1
+            ]
+          ],
+          [
+            [
+              15,
+              2
+            ],
+            [
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              2
+            ]
+          ],
+          [
+            [
+              17,
+              0
+            ],
+            [
+              17,
+              2
+            ]
+          ],
+          [
+            [
+              18,
+              0
+            ],
+            [
+              18,
+              2
+            ]
+          ],
+          [
+            [
+              19,
+              0
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          [
+            [
+              20,
+              0
+            ],
+            [
+              20,
+              2
+            ]
+          ],
+          [
+            [
+              32,
+              1
+            ],
+            [
+              32,
+              2
+            ]
+          ],
+          [
+            [
+              36,
+              1
+            ],
+            [
+              36,
+              2
+            ]
+          ]
+        ]
+      },
+      "ledger": {
+        "births": 16,
+        "consumptions": 22,
+        "final_agents": 14,
+        "initial_agents": 20
+      },
+      "premature_future_entry_events": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  },
+  "gate_blocked": {
+    "initial": {
+      "agents": [
+        [
+          1,
+          "gamma"
+        ],
+        [
+          2,
+          "gamma"
+        ],
+        [
+          3,
+          "gamma"
+        ],
+        [
+          4,
+          "delta"
+        ],
+        [
+          5,
+          "delta"
+        ],
+        [
+          6,
+          "delta"
+        ],
+        [
+          7,
+          "delta"
+        ],
+        [
+          8,
+          "delta"
+        ],
+        [
+          9,
+          "delta"
+        ],
+        [
+          10,
+          "delta"
+        ],
+        [
+          11,
+          "delta"
+        ],
+        [
+          12,
+          "gamma"
+        ],
+        [
+          13,
+          "gamma"
+        ],
+        [
+          14,
+          "gamma"
+        ],
+        [
+          15,
+          "gamma"
+        ],
+        [
+          16,
+          "gamma"
+        ]
+      ],
+      "capacity": 80,
+      "format": "genesis-ic-0.1",
+      "fuel": 80,
+      "next_id": 17,
+      "tick": 0,
+      "wires": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            15,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            16,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        [
+          [
+            9,
+            2
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        [
+          [
+            10,
+            2
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        [
+          [
+            11,
+            2
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        [
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            2
+          ]
+        ],
+        [
+          [
+            13,
+            0
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        [
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            2
+          ]
+        ],
+        [
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            2
+          ]
+        ],
+        [
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            2
+          ]
+        ]
+      ]
+    },
+    "mode": "blocked_gate",
+    "observation_counts": {
+      "future_packet_untouched": 112,
+      "original_gate_consumed": 0,
+      "strict_native_gate_renewal": 0,
+      "three_native_loops": 0
+    },
+    "outcome_counts": {
+      "blocked": 112
+    },
+    "path_lengths": {
+      "9": 112
+    },
+    "representatives": {
+      "blocked": {
+        "checkpoints": [
+          {
+            "after": 0,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  16,
+                  1
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 1,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  16,
+                  1
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                5,
+                17,
+                18,
+                19,
+                20
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 2,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  16,
+                  1
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                5,
+                17,
+                18,
+                20
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 3,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  16,
+                  1
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                17,
+                18,
+                21,
+                22,
+                23,
+                24
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 4,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  16,
+                  1
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                17,
+                18,
+                21,
+                22,
+                24,
+                25,
+                26,
+                27
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  28,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 5,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  29,
+                  2
+                ],
+                "2": [
+                  30,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                17,
+                18,
+                21,
+                22,
+                24,
+                25,
+                26,
+                29,
+                30,
+                31
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  32,
+                  0
+                ],
+                "helper": [
+                  28,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 6,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  29,
+                  2
+                ],
+                "2": [
+                  30,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                21,
+                22,
+                24,
+                25,
+                26,
+                29,
+                30,
+                31
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  32,
+                  0
+                ],
+                "helper": [
+                  28,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 7,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  29,
+                  2
+                ],
+                "2": [
+                  30,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                24,
+                25,
+                26,
+                29,
+                30,
+                31
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  32,
+                  0
+                ],
+                "helper": [
+                  28,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 8,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  29,
+                  2
+                ],
+                "2": [
+                  30,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                24,
+                29,
+                30,
+                31
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": true
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  32,
+                  0
+                ],
+                "helper": [
+                  28,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 9,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  32,
+                  2
+                ],
+                "2": [
+                  32,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                24,
+                31
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  32,
+                  0
+                ],
+                "helper": [
+                  28,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          }
+        ],
+        "events": [
+          {
+            "born": [
+              17,
+              18,
+              19,
+              20
+            ],
+            "consumed": [
+              1,
+              4
+            ],
+            "pair": [
+              1,
+              4
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              2,
+              19
+            ],
+            "pair": [
+              2,
+              19
+            ],
+            "rule": "gamma-gamma"
+          },
+          {
+            "born": [
+              21,
+              22,
+              23,
+              24
+            ],
+            "consumed": [
+              5,
+              20
+            ],
+            "pair": [
+              5,
+              20
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [
+              25,
+              26,
+              27,
+              28
+            ],
+            "consumed": [
+              6,
+              23
+            ],
+            "pair": [
+              6,
+              23
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [
+              29,
+              30,
+              31,
+              32
+            ],
+            "consumed": [
+              7,
+              27
+            ],
+            "pair": [
+              7,
+              27
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              17,
+              18
+            ],
+            "pair": [
+              17,
+              18
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              21,
+              22
+            ],
+            "pair": [
+              21,
+              22
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              25,
+              26
+            ],
+            "pair": [
+              25,
+              26
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              29,
+              30
+            ],
+            "pair": [
+              29,
+              30
+            ],
+            "rule": "delta-delta"
+          }
+        ],
+        "final": {
+          "agents": [
+            [
+              3,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "delta"
+            ],
+            [
+              12,
+              "gamma"
+            ],
+            [
+              13,
+              "gamma"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              24,
+              "gamma"
+            ],
+            [
+              28,
+              "gamma"
+            ],
+            [
+              31,
+              "gamma"
+            ],
+            [
+              32,
+              "gamma"
+            ]
+          ],
+          "capacity": 80,
+          "format": "genesis-ic-0.1",
+          "fuel": 71,
+          "next_id": 33,
+          "tick": 9,
+          "wires": [
+            [
+              [
+                3,
+                0
+              ],
+              [
+                15,
+                1
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                24,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                8,
+                1
+              ],
+              [
+                28,
+                0
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                13,
+                1
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                12,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                13,
+                2
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                14,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                15,
+                2
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                16,
+                2
+              ]
+            ],
+            [
+              [
+                16,
+                1
+              ],
+              [
+                31,
+                0
+              ]
+            ],
+            [
+              [
+                24,
+                1
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                28,
+                1
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            [
+              [
+                31,
+                1
+              ],
+              [
+                31,
+                2
+              ]
+            ],
+            [
+              [
+                32,
+                1
+              ],
+              [
+                32,
+                2
+              ]
+            ]
+          ]
+        },
+        "ledger": {
+          "births": 16,
+          "consumptions": 18,
+          "final_agents": 14,
+          "initial_agents": 16
+        },
+        "outcome": "blocked",
+        "terminal": true
+      }
+    },
+    "roles": {
+      "anchors": {
+        "blocked_gate": 15,
+        "blocked_signal": 16,
+        "core_tail": 12,
+        "gate_tail": 14,
+        "helper_tail": 13
+      },
+      "core": 1,
+      "gate": 3,
+      "gate_species": "gamma",
+      "helper": 2,
+      "module_template": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "gamma"
+          ]
+        ],
+        "internal_wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ],
+        "schema": "genesis-g207-open-template-v1",
+        "slots": {
+          "core": [
+            1,
+            0
+          ],
+          "gate_core": [
+            3,
+            1
+          ],
+          "gate_next": [
+            3,
+            2
+          ],
+          "gate_signal": [
+            3,
+            0
+          ],
+          "helper": [
+            2,
+            0
+          ]
+        }
+      },
+      "packet_codes": [
+        {
+          "internal_wires": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          ],
+          "slots": {
+            "core_in": [
+              0,
+              0
+            ],
+            "core_out": [
+              1,
+              2
+            ],
+            "gate_out": [
+              3,
+              2
+            ],
+            "gate_signal": [
+              3,
+              1
+            ],
+            "helper_in": [
+              0,
+              1
+            ],
+            "helper_out": [
+              2,
+              2
+            ]
+          },
+          "species": [
+            "delta",
+            "delta",
+            "delta",
+            "delta"
+          ]
+        },
+        {
+          "internal_wires": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          ],
+          "slots": {
+            "core_in": [
+              0,
+              0
+            ],
+            "core_out": [
+              1,
+              2
+            ],
+            "gate_out": [
+              3,
+              2
+            ],
+            "gate_signal": [
+              3,
+              1
+            ],
+            "helper_in": [
+              0,
+              1
+            ],
+            "helper_out": [
+              2,
+              2
+            ]
+          },
+          "species": [
+            "delta",
+            "delta",
+            "delta",
+            "delta"
+          ]
+        }
+      ],
+      "packets": [
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ]
+      ]
+    },
+    "visited_prefixes": 441
+  },
+  "hypothesis": "A native gate reconstructs its complete routing role and delays every entry of the next identical packet until core/helper restoration.",
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "one_shot_gate_attempt": {
+    "initial": {
+      "agents": [
+        [
+          1,
+          "gamma"
+        ],
+        [
+          2,
+          "gamma"
+        ],
+        [
+          3,
+          "gamma"
+        ],
+        [
+          4,
+          "delta"
+        ],
+        [
+          5,
+          "delta"
+        ],
+        [
+          6,
+          "delta"
+        ],
+        [
+          7,
+          "delta"
+        ],
+        [
+          8,
+          "delta"
+        ],
+        [
+          9,
+          "delta"
+        ],
+        [
+          10,
+          "delta"
+        ],
+        [
+          11,
+          "delta"
+        ],
+        [
+          12,
+          "gamma"
+        ],
+        [
+          13,
+          "gamma"
+        ],
+        [
+          14,
+          "gamma"
+        ]
+      ],
+      "capacity": 80,
+      "format": "genesis-ic-0.1",
+      "fuel": 80,
+      "next_id": 15,
+      "tick": 0,
+      "wires": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        [
+          [
+            9,
+            2
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        [
+          [
+            10,
+            2
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        [
+          [
+            11,
+            2
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        [
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            2
+          ]
+        ],
+        [
+          [
+            13,
+            0
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        [
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            2
+          ]
+        ]
+      ]
+    },
+    "mode": "gamma_gate",
+    "observation_counts": {
+      "future_packet_untouched": 378,
+      "original_gate_consumed": 378,
+      "strict_native_gate_renewal": 0,
+      "three_native_loops": 378
+    },
+    "outcome_counts": {
+      "ready_roles_wrong_gate_clean": 336,
+      "ready_roles_wrong_gate_with_residue": 42
+    },
+    "path_lengths": {
+      "9": 42,
+      "10": 336
+    },
+    "representatives": {
+      "ready_roles_wrong_gate_clean": {
+        "checkpoints": [
+          {
+            "after": 0,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 1,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                5,
+                15,
+                16,
+                17,
+                18
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 2,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                5,
+                15,
+                16,
+                18
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 3,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                15,
+                16,
+                19,
+                20,
+                21,
+                22
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 4,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                15,
+                16,
+                19,
+                20,
+                22,
+                23,
+                24,
+                25
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 5,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                15,
+                16,
+                19,
+                20,
+                22,
+                23,
+                24,
+                27,
+                28,
+                29
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 6,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": true,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                15,
+                16,
+                19,
+                20,
+                22,
+                23,
+                24,
+                28
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  27,
+                  1
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 7,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": true,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                19,
+                20,
+                22,
+                23,
+                24,
+                28
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  27,
+                  1
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 8,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": true,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                22,
+                23,
+                24,
+                28
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  27,
+                  1
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 9,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": true,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                22,
+                28
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": true
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  27,
+                  1
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 10,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  30,
+                  2
+                ],
+                "2": [
+                  30,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": true,
+              "original_gate_consumed": true,
+              "pair": [
+                8,
+                22
+              ],
+              "remaining_material_outside_proposed_roles": [],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  22,
+                  0
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          }
+        ],
+        "events": [
+          {
+            "born": [
+              15,
+              16,
+              17,
+              18
+            ],
+            "consumed": [
+              1,
+              4
+            ],
+            "pair": [
+              1,
+              4
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              2,
+              17
+            ],
+            "pair": [
+              2,
+              17
+            ],
+            "rule": "gamma-gamma"
+          },
+          {
+            "born": [
+              19,
+              20,
+              21,
+              22
+            ],
+            "consumed": [
+              5,
+              18
+            ],
+            "pair": [
+              5,
+              18
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "consumed": [
+              6,
+              21
+            ],
+            "pair": [
+              6,
+              21
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [
+              27,
+              28,
+              29,
+              30
+            ],
+            "consumed": [
+              7,
+              25
+            ],
+            "pair": [
+              7,
+              25
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              3,
+              29
+            ],
+            "pair": [
+              3,
+              29
+            ],
+            "rule": "gamma-gamma"
+          },
+          {
+            "born": [],
+            "consumed": [
+              15,
+              16
+            ],
+            "pair": [
+              15,
+              16
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              19,
+              20
+            ],
+            "pair": [
+              19,
+              20
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              23,
+              24
+            ],
+            "pair": [
+              23,
+              24
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              27,
+              28
+            ],
+            "pair": [
+              27,
+              28
+            ],
+            "rule": "delta-delta"
+          }
+        ],
+        "final": {
+          "agents": [
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "delta"
+            ],
+            [
+              12,
+              "gamma"
+            ],
+            [
+              13,
+              "gamma"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              22,
+              "gamma"
+            ],
+            [
+              26,
+              "gamma"
+            ],
+            [
+              30,
+              "gamma"
+            ]
+          ],
+          "capacity": 80,
+          "format": "genesis-ic-0.1",
+          "fuel": 70,
+          "next_id": 31,
+          "tick": 10,
+          "wires": [
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                0
+              ]
+            ],
+            [
+              [
+                8,
+                1
+              ],
+              [
+                26,
+                0
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                13,
+                1
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                12,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                13,
+                2
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                14,
+                2
+              ]
+            ],
+            [
+              [
+                22,
+                1
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                26,
+                1
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                30,
+                1
+              ],
+              [
+                30,
+                2
+              ]
+            ]
+          ]
+        },
+        "ledger": {
+          "births": 16,
+          "consumptions": 20,
+          "final_agents": 10,
+          "initial_agents": 14
+        },
+        "outcome": "ready_roles_wrong_gate_clean",
+        "terminal": false
+      },
+      "ready_roles_wrong_gate_with_residue": {
+        "checkpoints": [
+          {
+            "after": 0,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                1,
+                2,
+                4,
+                5
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 1,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                5,
+                15,
+                16,
+                17,
+                18
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 2,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                15,
+                16,
+                17,
+                19,
+                20,
+                21,
+                22
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  6,
+                  2
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 3,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  11,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                15,
+                16,
+                17,
+                19,
+                20,
+                22,
+                23,
+                24,
+                25
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": false,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  7,
+                  2
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 4,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": false,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                15,
+                16,
+                17,
+                19,
+                20,
+                22,
+                23,
+                24,
+                27,
+                28,
+                29
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": false,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  3,
+                  2
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 5,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": true,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                15,
+                16,
+                17,
+                19,
+                20,
+                22,
+                23,
+                24,
+                28
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  27,
+                  1
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 6,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": true,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                17,
+                19,
+                20,
+                22,
+                23,
+                24,
+                28
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  27,
+                  1
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 7,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": true,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                17,
+                22,
+                23,
+                24,
+                28
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": false
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  27,
+                  1
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 8,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  27,
+                  2
+                ],
+                "2": [
+                  28,
+                  2
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": false,
+              "original_gate_consumed": true,
+              "pair": null,
+              "remaining_material_outside_proposed_roles": [
+                2,
+                17,
+                22,
+                28
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": false,
+                "gate_signal": false,
+                "helper": true
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  27,
+                  1
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          },
+          {
+            "after": 9,
+            "handoff": {
+              "future_packet_untouched": true,
+              "gate_candidate_auxiliary_wires": {
+                "1": [
+                  30,
+                  2
+                ],
+                "2": [
+                  30,
+                  1
+                ]
+              },
+              "gate_topology_ready": false,
+              "next_input_enabled": true,
+              "original_gate_consumed": true,
+              "pair": [
+                8,
+                22
+              ],
+              "remaining_material_outside_proposed_roles": [
+                2,
+                17
+              ],
+              "required_gate_auxiliary_targets": {
+                "1": [
+                  9,
+                  2
+                ],
+                "2": [
+                  12,
+                  1
+                ]
+              },
+              "role_loops_ready": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_newborn": {
+                "core": true,
+                "gate_signal": true,
+                "helper": true
+              },
+              "role_ports": {
+                "core": [
+                  22,
+                  0
+                ],
+                "gate_signal": [
+                  30,
+                  0
+                ],
+                "helper": [
+                  26,
+                  0
+                ]
+              },
+              "strict_native_gate_renewal": false,
+              "whole_module_map": null
+            }
+          }
+        ],
+        "events": [
+          {
+            "born": [
+              15,
+              16,
+              17,
+              18
+            ],
+            "consumed": [
+              1,
+              4
+            ],
+            "pair": [
+              1,
+              4
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [
+              19,
+              20,
+              21,
+              22
+            ],
+            "consumed": [
+              5,
+              18
+            ],
+            "pair": [
+              5,
+              18
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "consumed": [
+              6,
+              21
+            ],
+            "pair": [
+              6,
+              21
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [
+              27,
+              28,
+              29,
+              30
+            ],
+            "consumed": [
+              7,
+              25
+            ],
+            "pair": [
+              7,
+              25
+            ],
+            "rule": "gamma-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              3,
+              29
+            ],
+            "pair": [
+              3,
+              29
+            ],
+            "rule": "gamma-gamma"
+          },
+          {
+            "born": [],
+            "consumed": [
+              15,
+              16
+            ],
+            "pair": [
+              15,
+              16
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              19,
+              20
+            ],
+            "pair": [
+              19,
+              20
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              23,
+              24
+            ],
+            "pair": [
+              23,
+              24
+            ],
+            "rule": "delta-delta"
+          },
+          {
+            "born": [],
+            "consumed": [
+              27,
+              28
+            ],
+            "pair": [
+              27,
+              28
+            ],
+            "rule": "delta-delta"
+          }
+        ],
+        "final": {
+          "agents": [
+            [
+              2,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "delta"
+            ],
+            [
+              12,
+              "gamma"
+            ],
+            [
+              13,
+              "gamma"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              22,
+              "gamma"
+            ],
+            [
+              26,
+              "gamma"
+            ],
+            [
+              30,
+              "gamma"
+            ]
+          ],
+          "capacity": 80,
+          "format": "genesis-ic-0.1",
+          "fuel": 71,
+          "next_id": 31,
+          "tick": 9,
+          "wires": [
+            [
+              [
+                2,
+                0
+              ],
+              [
+                17,
+                0
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                0
+              ]
+            ],
+            [
+              [
+                8,
+                1
+              ],
+              [
+                26,
+                0
+              ]
+            ],
+            [
+              [
+                8,
+                2
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                1
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                13,
+                1
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                12,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                13,
+                2
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                14,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                17,
+                2
+              ]
+            ],
+            [
+              [
+                22,
+                1
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                26,
+                1
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                30,
+                1
+              ],
+              [
+                30,
+                2
+              ]
+            ]
+          ]
+        },
+        "ledger": {
+          "births": 16,
+          "consumptions": 18,
+          "final_agents": 12,
+          "initial_agents": 14
+        },
+        "outcome": "ready_roles_wrong_gate_with_residue",
+        "terminal": false
+      }
+    },
+    "roles": {
+      "anchors": {
+        "core_tail": 12,
+        "gate_tail": 14,
+        "helper_tail": 13
+      },
+      "core": 1,
+      "gate": 3,
+      "gate_species": "gamma",
+      "helper": 2,
+      "module_template": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "gamma"
+          ]
+        ],
+        "internal_wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ],
+        "schema": "genesis-g207-open-template-v1",
+        "slots": {
+          "core": [
+            1,
+            0
+          ],
+          "gate_core": [
+            3,
+            1
+          ],
+          "gate_next": [
+            3,
+            2
+          ],
+          "gate_signal": [
+            3,
+            0
+          ],
+          "helper": [
+            2,
+            0
+          ]
+        }
+      },
+      "packet_codes": [
+        {
+          "internal_wires": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          ],
+          "slots": {
+            "core_in": [
+              0,
+              0
+            ],
+            "core_out": [
+              1,
+              2
+            ],
+            "gate_out": [
+              3,
+              2
+            ],
+            "gate_signal": [
+              3,
+              1
+            ],
+            "helper_in": [
+              0,
+              1
+            ],
+            "helper_out": [
+              2,
+              2
+            ]
+          },
+          "species": [
+            "delta",
+            "delta",
+            "delta",
+            "delta"
+          ]
+        },
+        {
+          "internal_wires": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          ],
+          "slots": {
+            "core_in": [
+              0,
+              0
+            ],
+            "core_out": [
+              1,
+              2
+            ],
+            "gate_out": [
+              3,
+              2
+            ],
+            "gate_signal": [
+              3,
+              1
+            ],
+            "helper_in": [
+              0,
+              1
+            ],
+            "helper_out": [
+              2,
+              2
+            ]
+          },
+          "species": [
+            "delta",
+            "delta",
+            "delta",
+            "delta"
+          ]
+        }
+      ],
+      "packets": [
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ]
+      ]
+    },
+    "visited_prefixes": 1224
+  },
+  "one_shot_gate_contract": {
+    "boundary_limit": "Only one gate is installed. The second packet core continuation is passively terminated; it would need insertion of the regenerated gate at that boundary. Equal packet bodies do not establish an equal full module context; exact matching tests that missing reconstruction.",
+    "bounds": "At most 4096 prefixes and 12 events per exhaustive case, 12 events for the counterexample; capacity/fuel 80. One representative per outcome is retained.",
+    "inputs": "Two identical connected four-delta packets; exact internal edges and six named packet cuts are compared. No gamma gate/helper occurs in either packet.",
+    "module": "Core and helper gamma loops plus one three-port gate; all five module cuts are matched with labels. A new gamma at the signal port alone is insufficient.",
+    "outputs": "No separate product output. The R branch is reserved for proposed gate replacement, not silently counted as disposable output.",
+    "replacement_placement": "First packet R.2 routes the newborn candidate to second packet R.1, the intended next gate principal boundary.",
+    "runtime": "Only Universe.rewrite changes live graphs; the blocked-gate caps and gate species change are separate initial constructions.",
+    "scope": "All enabled-pair choices through first release or quiescence for gamma-gate and blocked-gate cases. One early-release prefix rejects the delta-gate repair. Later packet processing is not explored."
+  },
+  "schema": "genesis-g211-renewing-gate-probe-v1",
+  "summary": {
+    "blocked_control_paths": 112,
+    "blocked_control_release_paths": 0,
+    "exact_native_gate_copy_witnesses": 2,
+    "loop_replacement_renewal_paths": 0,
+    "one_shot_gate_ready_role_paths": 378,
+    "one_shot_gate_release_paths_checked": 378,
+    "premature_future_entry_counterexample_events": 1,
+    "protected_native_gate_renewal_demonstrated": false,
+    "repair_counterexample_events": 5,
+    "retained_event_records": 51,
+    "whole_native_module_return_demonstrated": true,
+    "whole_native_module_return_events": 11
+  }
+}

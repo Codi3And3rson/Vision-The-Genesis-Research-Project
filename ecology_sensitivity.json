@@ -1,0 +1,100 @@
+{
+  "checksum": "afc2e11430433cfbf226cee0f2605e39a592f6db6d147199fcf7921223253c67",
+  "note": "Post-selection sensitivity, not independent replication",
+  "rows": [
+    {
+      "concentrations": [
+        {
+          "count": 4,
+          "matching_observations": [],
+          "mixed_rewrites": 1
+        },
+        {
+          "count": 8,
+          "matching_observations": [
+            12,
+            18,
+            24
+          ],
+          "mixed_rewrites": 1
+        },
+        {
+          "count": 12,
+          "matching_observations": [],
+          "mixed_rewrites": 1
+        },
+        {
+          "count": 16,
+          "matching_observations": [],
+          "mixed_rewrites": 14
+        }
+      ],
+      "gamma_delta_swap_at_fixed_positions": [
+        {
+          "cycle": 6,
+          "matches": false
+        },
+        {
+          "cycle": 12,
+          "matches": false
+        },
+        {
+          "cycle": 18,
+          "matches": false
+        },
+        {
+          "cycle": 24,
+          "matches": false
+        }
+      ],
+      "seed": 11
+    },
+    {
+      "concentrations": [
+        {
+          "count": 4,
+          "matching_observations": [],
+          "mixed_rewrites": 0
+        },
+        {
+          "count": 8,
+          "matching_observations": [
+            12,
+            18,
+            24
+          ],
+          "mixed_rewrites": 1
+        },
+        {
+          "count": 12,
+          "matching_observations": [],
+          "mixed_rewrites": 2
+        },
+        {
+          "count": 16,
+          "matching_observations": [],
+          "mixed_rewrites": 1
+        }
+      ],
+      "gamma_delta_swap_at_fixed_positions": [
+        {
+          "cycle": 6,
+          "matches": false
+        },
+        {
+          "cycle": 12,
+          "matches": true
+        },
+        {
+          "cycle": 18,
+          "matches": true
+        },
+        {
+          "cycle": 24,
+          "matches": true
+        }
+      ],
+      "seed": 51
+    }
+  ]
+}

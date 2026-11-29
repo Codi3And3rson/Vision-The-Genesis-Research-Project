@@ -1,0 +1,92 @@
+{
+  "results": {
+    "redesign": {
+      "cases": 36,
+      "propagation_passed": 17,
+      "compatibility_excluded": 36,
+      "one_reachable": 360,
+      "multiplicity_excluded": 13,
+      "single_reachable": 347,
+      "nodes": 15491,
+      "pair_excluded": 112,
+      "pair_reachable": 1395,
+      "joint_excluded": 99,
+      "closed_negative": 36,
+      "positive_replays": 36,
+      "exclusion_rechecks": 36,
+      "joint_reachable": 41,
+      "strict_higher_order_exclusions": 14,
+      "single_excluded": 13
+    },
+    "higher": {
+      "cases": 24,
+      "propagation_passed": 24,
+      "compatibility_excluded": 21,
+      "one_reachable": 240,
+      "multiplicity_excluded": 11,
+      "single_reachable": 229,
+      "nodes": 18088,
+      "single_excluded": 11,
+      "pair_reachable": 957,
+      "pair_capped": 2,
+      "joint_reachable": 54,
+      "joint_capped": 1,
+      "closed_negative": 24,
+      "positive_replays": 21,
+      "exclusion_rechecks": 21,
+      "pair_excluded": 25,
+      "joint_excluded": 38,
+      "strict_higher_order_exclusions": 19,
+      "full_solver_cases": 3,
+      "full_solver_nodes": 125
+    },
+    "alternate": {
+      "cases": 18,
+      "propagation_passed": 9,
+      "compatibility_excluded": 16,
+      "one_reachable": 180,
+      "multiplicity_excluded": 3,
+      "single_reachable": 177,
+      "nodes": 4944,
+      "pair_reachable": 755,
+      "joint_reachable": 43,
+      "closed_negative": 18,
+      "full_solver_cases": 2,
+      "full_solver_nodes": 4,
+      "pair_excluded": 28,
+      "joint_excluded": 29,
+      "positive_replays": 16,
+      "exclusion_rechecks": 16,
+      "strict_higher_order_exclusions": 10,
+      "single_excluded": 3
+    }
+  },
+  "audit": {
+    "native_ideals": 4067,
+    "reachable": 504,
+    "excluded": 1140,
+    "joint_only_exclusions": 672
+  },
+  "new_phases": [
+    {
+      "index": 32,
+      "population": 16,
+      "potential": 18
+    },
+    {
+      "index": 21,
+      "population": 14,
+      "potential": 19
+    },
+    {
+      "index": 25,
+      "population": 14,
+      "potential": 19
+    },
+    {
+      "index": 29,
+      "population": 14,
+      "potential": 19
+    }
+  ]
+}

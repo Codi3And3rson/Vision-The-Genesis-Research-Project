@@ -1,0 +1,61 @@
+{
+  "active_edge": {
+    "roots": 60,
+    "native_steps": 3665,
+    "splits": 102,
+    "persistent_events": 16,
+    "persistent_roots": 14,
+    "shared": 8
+  },
+  "other_edges": {
+    "roots": 60,
+    "native_steps": 4322,
+    "splits": 169,
+    "persistent_events": 34,
+    "persistent_roots": 28,
+    "shared": 27
+  },
+  "audit": {
+    "rounds": 1102,
+    "histories": 120,
+    "native_steps": 7987,
+    "branch_steps": 13021,
+    "recurrence_steps": 100,
+    "branches": 192,
+    "shared": 35,
+    "shared_steps": 437
+  },
+  "recovery_28": {
+    "prior": 602,
+    "new": 291,
+    "closed": 893,
+    "final_mask": {
+      "status": "bounded_negative",
+      "stats": {
+        "nodes": 37,
+        "combinations": 783,
+        "full_masks": 11,
+        "native_trials": 271,
+        "executed": 3,
+        "nonexecutable": 8
+      },
+      "hit": null
+    }
+  },
+  "recovery_12": {
+    "cases": 35,
+    "quotas": 272,
+    "closed": 272
+  },
+  "lineage": {
+    "nodes": 119,
+    "unique_edges": 68,
+    "parent_nodes": 66,
+    "child_nodes": 53,
+    "composable_nodes": 0,
+    "cycle_nodes": [],
+    "max_shortest_distance": 1,
+    "reachable_pairs": 68
+  },
+  "autonomous_reproduction": false
+}

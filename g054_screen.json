@@ -1,0 +1,989 @@
+{
+  "both_outputs_clean": 0,
+  "both_outputs_correct_native_principal": 616,
+  "delta_clean": 0,
+  "designs": 7424,
+  "examples": [
+    {
+      "added_edges": [],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      "helpers": "DGGG",
+      "output_D": {
+        "aux": [
+          [
+            12,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "delta"
+      },
+      "output_G": {
+        "aux": [
+          [
+            14,
+            0
+          ],
+          [
+            18,
+            0
+          ]
+        ],
+        "born": true,
+        "clean": false,
+        "principal": true,
+        "symbol": "gamma"
+      },
+      "variant": "A"
+    }
+  ],
+  "family": "seven agents, two fixed seven-edge scaffolds, helper kinds binary, partial matchings of seven initially free ports",
+  "gamma_clean": 36,
+  "objective": "G-054",
+  "one_or_more_clean_given_both_correct": 36,
+  "resource_or_invalid": 2870,
+  "resource_safe_probes": 9108,
+  "scope": "Exactly one initial active pair; 65-rewrite and 110-agent caps; not all possible nets",
+  "valid_two_worlds": 3430
+}

@@ -1,0 +1,16 @@
+{
+  "literal_orders": 9008,
+  "literal_cases": 2440,
+  "boundary_rewrites": 9760,
+  "prefix_rewrites": 894,
+  "phases": 2592,
+  "one_color_pump": 799,
+  "growth_replays": 1880,
+  "growth_rewrites": 9372,
+  "classifications": 2440,
+  "normal_form": 560,
+  "alternate_normalizations": 712,
+  "alternate_rewrites": 892,
+  "directed_growth": 1081,
+  "barrier": 152
+}

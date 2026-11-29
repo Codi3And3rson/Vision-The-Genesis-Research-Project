@@ -1,0 +1,11 @@
+test_audit_totals (test_g057.G057.test_audit_totals) ... ok
+test_causal_counterexamples (test_g057.G057.test_causal_counterexamples) ... ok
+test_followup_reproduction (test_g057.G057.test_followup_reproduction) ... ok
+test_foundation (test_g057.G057.test_foundation) ... ok
+test_partial_not_success (test_g057.G057.test_partial_not_success) ... ok
+test_search_reproduction (test_g057.G057.test_search_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 14.973s
+
+OK

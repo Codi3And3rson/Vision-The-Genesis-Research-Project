@@ -1,0 +1,14 @@
+test_all_witnesses (test_g097.G097.test_all_witnesses) ... ok
+test_catalog (test_g097.G097.test_catalog) ... ok
+test_diamond_and_literal (test_g097.G097.test_diamond_and_literal) ... ok
+test_g086_16 (test_g097.G097.test_g086_16) ... ok
+test_g086_4 (test_g097.G097.test_g086_4) ... ok
+test_g093 (test_g097.G097.test_g093) ... ok
+test_generation (test_g097.G097.test_generation) ... ok
+test_kernel (test_g097.G097.test_kernel) ... ok
+test_stratified_audit (test_g097.G097.test_stratified_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 8.081s
+
+OK

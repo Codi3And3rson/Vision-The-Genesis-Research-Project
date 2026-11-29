@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "id": "parent",
+      "columns": 21,
+      "strand_wire_checks": 528,
+      "gauge_checks": 14
+    },
+    {
+      "id": "72",
+      "columns": 42,
+      "strand_wire_checks": 1350,
+      "gauge_checks": 28
+    },
+    {
+      "id": "264",
+      "columns": 36,
+      "strand_wire_checks": 558,
+      "gauge_checks": 24
+    },
+    {
+      "id": "278",
+      "columns": 45,
+      "strand_wire_checks": 2088,
+      "gauge_checks": 30
+    },
+    {
+      "id": "371",
+      "columns": 45,
+      "strand_wire_checks": 1344,
+      "gauge_checks": 30
+    }
+  ]
+}

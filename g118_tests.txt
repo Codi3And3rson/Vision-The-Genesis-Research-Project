@@ -1,0 +1,87 @@
+test_closures (test_g118.G118.test_closures) ... closure 1 window_acyclic growth -
+closure 2 window_acyclic terminal bounded_terminal
+closure 3 window_acyclic growth -
+closure 4 window_acyclic terminal bounded_terminal
+closure 5 window_acyclic growth -
+closure 6 window_acyclic terminal bounded_terminal
+closure 7 window_acyclic terminal bounded_terminal
+closure 8 window_acyclic terminal bounded_terminal
+closure 9 window_acyclic terminal bounded_terminal
+closure 10 window_acyclic growth -
+closure 11 window_acyclic growth -
+closure 12 window_acyclic growth -
+closure 13 window_acyclic growth -
+closure 14 window_acyclic growth -
+closure 15 window_acyclic terminal bounded_terminal
+closure 16 window_acyclic growth -
+closure 17 window_acyclic terminal bounded_terminal
+closure 18 window_acyclic terminal bounded_terminal
+closure 19 window_acyclic terminal bounded_terminal
+closure 20 window_acyclic terminal bounded_terminal
+closure 21 window_acyclic terminal bounded_terminal
+closure 22 window_acyclic growth -
+closure 23 window_acyclic growth -
+closure 24 window_acyclic growth -
+closure 25 window_acyclic growth -
+closure 26 window_acyclic terminal bounded_terminal
+closure 27 window_acyclic terminal bounded_terminal
+closure 28 window_acyclic terminal bounded_terminal
+closure 29 window_acyclic growth -
+closure 30 window_acyclic growth -
+closure 31 window_acyclic terminal bounded_terminal
+closure 32 window_acyclic terminal bounded_terminal
+closure 33 node_budget terminal node_budget
+closure 34 window_acyclic growth -
+closure 35 window_acyclic growth -
+closure 36 window_acyclic growth -
+closure 37 node_budget growth -
+closure 38 window_acyclic terminal bounded_terminal
+closure 39 node_budget growth -
+closure 40 node_budget terminal bounded_terminal
+closure 41 window_acyclic growth -
+closure 42 window_acyclic terminal bounded_terminal
+closure 43 window_acyclic terminal bounded_terminal
+closure 44 node_budget terminal bounded_terminal
+closure 45 window_acyclic growth -
+closure 46 node_budget terminal bounded_terminal
+closure 47 window_acyclic growth -
+closure 48 node_budget growth -
+closure 49 node_budget growth -
+closure 50 node_budget growth -
+closure 51 node_budget growth -
+closure 52 node_budget terminal bounded_terminal
+closure 53 window_acyclic terminal bounded_terminal
+closure 54 window_acyclic terminal bounded_terminal
+closure 55 window_acyclic terminal bounded_terminal
+closure 56 node_budget growth -
+closure 57 window_acyclic terminal bounded_terminal
+closure 58 node_budget terminal node_budget
+closure 59 node_budget growth -
+closure 60 node_budget growth -
+ok
+test_fair (test_g118.G118.test_fair) ... ok
+test_kernel (test_g118.G118.test_kernel) ... ok
+test_macros (test_g118.G118.test_macros) ... ok
+test_newborn_gate (test_g118.G118.test_newborn_gate) ... ok
+test_replay (test_g118.G118.test_replay) ... ok
+test_splice_examples (test_g118.G118.test_splice_examples) ... ok
+test_survey (test_g118.G118.test_survey) ... 6 gate {'generated': 239, 'cycle_free': 205, 'both_defect': 205, 'mixed_present': 40, 'initial_ann_checks': 252, 'ann_with_mixed_present': 40, 'initial_unsafe_ann': 36, 'initial_release': 205, 'single_splice': 28, 'two_splice': 8, 'old_crossing': 0, 'initial_mixed_checks': 40, 'designated_releases': 205, 'designated_safe_release': 169, 'growth': 53, 'path_steps': 614, 'growth_steps': 424, 'ann': 533, 'unsafe_ann': 53, 'release_events': 225, 'released_pairs': 231, 'initial_growth': 20, 'terminal': 152, 'disconnected': 14, 'mixed': 81}
+6 forest {'generated': 359, 'cycle_free': 288, 'both_defect': 288, 'mixed_present': 95, 'initial_ann_checks': 332, 'ann_with_mixed_present': 81, 'initial_unsafe_ann': 46, 'initial_release': 219, 'single_splice': 38, 'two_splice': 8, 'old_crossing': 9, 'initial_mixed_checks': 115, 'designated_releases': 205, 'designated_safe_release': 169, 'growth': 64, 'path_steps': 983, 'growth_steps': 512, 'ann': 780, 'unsafe_ann': 64, 'release_events': 243, 'released_pairs': 249, 'initial_growth': 47, 'terminal': 224, 'disconnected': 24, 'mixed': 203, 'newborn_gate_release': 1}
+8 gate {'generated': 598, 'cycle_free': 490, 'both_defect': 490, 'mixed_present': 170, 'initial_ann_checks': 621, 'ann_with_mixed_present': 184, 'initial_unsafe_ann': 71, 'initial_release': 422, 'single_splice': 62, 'two_splice': 9, 'old_crossing': 15, 'initial_mixed_checks': 202, 'designated_releases': 407, 'designated_safe_release': 348, 'growth': 114, 'path_steps': 1826, 'growth_steps': 912, 'ann': 1458, 'unsafe_ann': 114, 'release_events': 482, 'released_pairs': 501, 'initial_growth': 72, 'terminal': 376, 'disconnected': 36, 'mixed': 368, 'newborn_gate_release': 5}
+8 forest {'generated': 718, 'cycle_free': 570, 'both_defect': 570, 'mixed_present': 229, 'initial_ann_checks': 706, 'ann_with_mixed_present': 240, 'initial_unsafe_ann': 81, 'initial_release': 440, 'single_splice': 70, 'two_splice': 11, 'old_crossing': 21, 'initial_mixed_checks': 284, 'designated_releases': 407, 'designated_safe_release': 348, 'growth': 138, 'path_steps': 2235, 'growth_steps': 1104, 'ann': 1724, 'unsafe_ann': 138, 'release_events': 503, 'released_pairs': 524, 'initial_growth': 107, 'terminal': 432, 'disconnected': 41, 'mixed': 511, 'newborn_gate_release': 5}
+12 gate {'generated': 958, 'cycle_free': 765, 'both_defect': 765, 'mixed_present': 338, 'initial_ann_checks': 1072, 'ann_with_mixed_present': 467, 'initial_unsafe_ann': 106, 'initial_release': 647, 'single_splice': 94, 'two_splice': 12, 'old_crossing': 29, 'initial_mixed_checks': 438, 'designated_releases': 602, 'designated_safe_release': 525, 'growth': 206, 'path_steps': 3429, 'growth_steps': 1648, 'ann': 2623, 'unsafe_ann': 206, 'release_events': 766, 'released_pairs': 826, 'initial_growth': 146, 'terminal': 559, 'disconnected': 47, 'mixed': 806, 'newborn_gate_release': 10}
+12 forest {'generated': 1078, 'cycle_free': 849, 'both_defect': 849, 'mixed_present': 401, 'initial_ann_checks': 1203, 'ann_with_mixed_present': 563, 'initial_unsafe_ann': 115, 'initial_release': 676, 'single_splice': 103, 'two_splice': 12, 'old_crossing': 36, 'initial_mixed_checks': 550, 'designated_releases': 602, 'designated_safe_release': 525, 'growth': 225, 'path_steps': 4043, 'growth_steps': 1800, 'ann': 3026, 'unsafe_ann': 225, 'release_events': 808, 'released_pairs': 872, 'initial_growth': 172, 'terminal': 624, 'disconnected': 57, 'mixed': 1017, 'newborn_gate_release': 12}
+16 gate {'generated': 1318, 'cycle_free': 1038, 'both_defect': 1038, 'mixed_present': 515, 'initial_ann_checks': 1700, 'ann_with_mixed_present': 899, 'initial_unsafe_ann': 141, 'initial_release': 895, 'single_splice': 128, 'two_splice': 13, 'old_crossing': 45, 'initial_mixed_checks': 770, 'designated_releases': 791, 'designated_safe_release': 699, 'growth': 303, 'path_steps': 5648, 'growth_steps': 2424, 'ann': 4197, 'unsafe_ann': 303, 'release_events': 1093, 'released_pairs': 1197, 'initial_growth': 221, 'terminal': 735, 'disconnected': 59, 'mixed': 1451, 'newborn_gate_release': 23}
+16 forest {'generated': 1438, 'cycle_free': 1121, 'both_defect': 1121, 'mixed_present': 584, 'initial_ann_checks': 1883, 'ann_with_mixed_present': 1057, 'initial_unsafe_ann': 151, 'initial_release': 922, 'single_splice': 138, 'two_splice': 13, 'old_crossing': 51, 'initial_mixed_checks': 930, 'designated_releases': 791, 'designated_safe_release': 699, 'growth': 332, 'path_steps': 6487, 'growth_steps': 2656, 'ann': 4722, 'unsafe_ann': 332, 'release_events': 1132, 'released_pairs': 1240, 'initial_growth': 253, 'terminal': 789, 'disconnected': 64, 'mixed': 1765, 'newborn_gate_release': 26}
+20 gate {'generated': 1678, 'cycle_free': 1314, 'both_defect': 1314, 'mixed_present': 723, 'initial_ann_checks': 2475, 'ann_with_mixed_present': 1541, 'initial_unsafe_ann': 173, 'initial_release': 1153, 'single_splice': 160, 'two_splice': 13, 'old_crossing': 59, 'initial_mixed_checks': 1246, 'designated_releases': 984, 'designated_safe_release': 881, 'growth': 428, 'path_steps': 8462, 'growth_steps': 3424, 'ann': 6126, 'unsafe_ann': 428, 'release_events': 1427, 'released_pairs': 1581, 'initial_growth': 294, 'terminal': 886, 'disconnected': 70, 'mixed': 2336, 'newborn_gate_release': 31}
+20 forest {'generated': 1798, 'cycle_free': 1402, 'both_defect': 1402, 'mixed_present': 806, 'initial_ann_checks': 2728, 'ann_with_mixed_present': 1789, 'initial_unsafe_ann': 182, 'initial_release': 1181, 'single_splice': 169, 'two_splice': 13, 'old_crossing': 67, 'initial_mixed_checks': 1493, 'designated_releases': 984, 'designated_safe_release': 881, 'growth': 471, 'path_steps': 9564, 'growth_steps': 3768, 'ann': 6804, 'unsafe_ann': 471, 'release_events': 1473, 'released_pairs': 1634, 'initial_growth': 323, 'terminal': 931, 'disconnected': 73, 'mixed': 2760, 'newborn_gate_release': 32}
+ok
+test_unrestricted_arcs (test_g118.G118.test_unrestricted_arcs) ... ok
+test_window_arcs (test_g118.G118.test_window_arcs) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 27.436s
+
+OK

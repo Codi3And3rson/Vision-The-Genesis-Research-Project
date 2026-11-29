@@ -1,0 +1,12 @@
+{
+  "n": 6,
+  "raw_samples": 0,
+  "seed": 940,
+  "candidates": 156,
+  "counts": {
+    "cleanup:quiescent": 156,
+    "oldest:quiescent": 156,
+    "commute:quiescent": 156
+  },
+  "witnesses": []
+}

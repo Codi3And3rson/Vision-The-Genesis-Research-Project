@@ -1,0 +1,1464 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 9,
+            "defect_evaluations": 9,
+            "nodes": 4,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 49,
+            "defect_evaluations": 37,
+            "nodes": 24,
+            "quota_prunes": 12,
+            "ledger_hits": 7
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 13,
+            "defect_evaluations": 12,
+            "nodes": 6,
+            "quota_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 63,
+            "defect_evaluations": 49,
+            "nodes": 31,
+            "quota_prunes": 14,
+            "defect_prunes": 2,
+            "ledger_hits": 7
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 1,
+      "expected": null,
+      "policies": {
+        "proof": {
+          "lower": null,
+          "upper": null,
+          "mask": null,
+          "complete": true,
+          "stats": {
+            "attempts": 5,
+            "defect_evaluations": 4,
+            "nodes": 2,
+            "defect_prunes": 2,
+            "quota_prunes": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": null,
+          "upper": null,
+          "mask": null,
+          "complete": true,
+          "stats": {
+            "attempts": 55,
+            "defect_evaluations": 39,
+            "nodes": 27,
+            "quota_prunes": 16,
+            "defect_prunes": 12
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": null,
+          "upper": null,
+          "mask": null,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 8,
+            "nodes": 5,
+            "defect_prunes": 3,
+            "quota_prunes": 3
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": null,
+          "upper": null,
+          "mask": null,
+          "complete": true,
+          "stats": {
+            "attempts": 37,
+            "defect_evaluations": 27,
+            "nodes": 18,
+            "defect_prunes": 9,
+            "quota_prunes": 10
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 2,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 99,
+          "complete": true,
+          "stats": {
+            "attempts": 5,
+            "defect_evaluations": 5,
+            "nodes": 2,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 99,
+          "complete": true,
+          "stats": {
+            "attempts": 23,
+            "defect_evaluations": 12,
+            "nodes": 11,
+            "quota_prunes": 11,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 99,
+          "complete": true,
+          "stats": {
+            "attempts": 7,
+            "defect_evaluations": 5,
+            "nodes": 3,
+            "quota_prunes": 2,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 99,
+          "complete": true,
+          "stats": {
+            "attempts": 15,
+            "defect_evaluations": 10,
+            "nodes": 7,
+            "quota_prunes": 5,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 3,
+      "expected": 6,
+      "policies": {
+        "proof": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 99,
+          "complete": true,
+          "stats": {
+            "attempts": 7,
+            "defect_evaluations": 6,
+            "nodes": 3,
+            "quota_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 99,
+          "complete": true,
+          "stats": {
+            "attempts": 23,
+            "defect_evaluations": 12,
+            "nodes": 11,
+            "quota_prunes": 11,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 99,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 7,
+            "nodes": 5,
+            "quota_prunes": 4,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 99,
+          "complete": true,
+          "stats": {
+            "attempts": 13,
+            "defect_evaluations": 10,
+            "nodes": 6,
+            "quota_prunes": 3,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 4,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 75,
+          "complete": true,
+          "stats": {
+            "attempts": 7,
+            "defect_evaluations": 6,
+            "nodes": 3,
+            "quota_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 75,
+          "complete": true,
+          "stats": {
+            "attempts": 27,
+            "defect_evaluations": 18,
+            "nodes": 13,
+            "defect_prunes": 1,
+            "quota_prunes": 9,
+            "ledger_hits": 3
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 75,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 9,
+            "nodes": 5,
+            "quota_prunes": 2,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 75,
+          "complete": true,
+          "stats": {
+            "attempts": 15,
+            "defect_evaluations": 12,
+            "nodes": 7,
+            "quota_prunes": 3,
+            "ledger_hits": 2
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 5,
+      "expected": 6,
+      "policies": {
+        "proof": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 75,
+          "complete": true,
+          "stats": {
+            "attempts": 7,
+            "defect_evaluations": 6,
+            "nodes": 3,
+            "quota_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 75,
+          "complete": true,
+          "stats": {
+            "attempts": 27,
+            "defect_evaluations": 18,
+            "nodes": 13,
+            "defect_prunes": 1,
+            "quota_prunes": 9,
+            "ledger_hits": 3
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 75,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 9,
+            "nodes": 5,
+            "quota_prunes": 2,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 75,
+          "complete": true,
+          "stats": {
+            "attempts": 19,
+            "defect_evaluations": 13,
+            "nodes": 9,
+            "ledger_hits": 2,
+            "quota_prunes": 6
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 6,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 9,
+            "defect_evaluations": 9,
+            "nodes": 4,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 51,
+            "defect_evaluations": 38,
+            "nodes": 25,
+            "quota_prunes": 13,
+            "ledger_hits": 7
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 13,
+            "defect_evaluations": 12,
+            "nodes": 6,
+            "quota_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 41,
+            "defect_evaluations": 33,
+            "nodes": 20,
+            "quota_prunes": 8,
+            "ledger_hits": 5
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 7,
+      "expected": null,
+      "policies": {
+        "proof": {
+          "lower": null,
+          "upper": null,
+          "mask": null,
+          "complete": true,
+          "stats": {
+            "attempts": 5,
+            "defect_evaluations": 4,
+            "nodes": 2,
+            "defect_prunes": 2,
+            "quota_prunes": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": null,
+          "upper": null,
+          "mask": null,
+          "complete": true,
+          "stats": {
+            "attempts": 55,
+            "defect_evaluations": 39,
+            "nodes": 27,
+            "quota_prunes": 16,
+            "defect_prunes": 12
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": null,
+          "upper": null,
+          "mask": null,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 8,
+            "nodes": 5,
+            "defect_prunes": 3,
+            "quota_prunes": 3
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": null,
+          "upper": null,
+          "mask": null,
+          "complete": true,
+          "stats": {
+            "attempts": 41,
+            "defect_evaluations": 30,
+            "nodes": 20,
+            "quota_prunes": 11,
+            "defect_prunes": 10
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 8,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 11,
+            "nodes": 5,
+            "ledger_hits": 2
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 53,
+            "defect_evaluations": 46,
+            "nodes": 26,
+            "quota_prunes": 7,
+            "ledger_hits": 6
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 17,
+            "defect_evaluations": 15,
+            "nodes": 8,
+            "quota_prunes": 2,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 29,
+            "defect_evaluations": 23,
+            "nodes": 14,
+            "defect_prunes": 1,
+            "ledger_hits": 2,
+            "quota_prunes": 6
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 9,
+      "expected": 8,
+      "policies": {
+        "proof": {
+          "lower": 8,
+          "upper": 8,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 19,
+            "defect_evaluations": 17,
+            "nodes": 9,
+            "ledger_hits": 2,
+            "quota_prunes": 2,
+            "defect_prunes": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 8,
+          "upper": 8,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 57,
+            "defect_evaluations": 48,
+            "nodes": 28,
+            "quota_prunes": 9,
+            "ledger_hits": 6
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 8,
+          "upper": 8,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 27,
+            "defect_evaluations": 23,
+            "nodes": 13,
+            "quota_prunes": 4,
+            "ledger_hits": 3,
+            "defect_prunes": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 8,
+          "upper": 8,
+          "mask": 15,
+          "complete": true,
+          "stats": {
+            "attempts": 67,
+            "defect_evaluations": 55,
+            "nodes": 33,
+            "quota_prunes": 12,
+            "ledger_hits": 6,
+            "defect_prunes": 1
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 10,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 23,
+          "complete": true,
+          "stats": {
+            "attempts": 7,
+            "defect_evaluations": 5,
+            "nodes": 3,
+            "quota_prunes": 2,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 23,
+          "complete": true,
+          "stats": {
+            "attempts": 17,
+            "defect_evaluations": 10,
+            "nodes": 8,
+            "defect_prunes": 1,
+            "quota_prunes": 7,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 23,
+          "complete": true,
+          "stats": {
+            "attempts": 9,
+            "defect_evaluations": 6,
+            "nodes": 4,
+            "quota_prunes": 3,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 23,
+          "complete": true,
+          "stats": {
+            "attempts": 15,
+            "defect_evaluations": 9,
+            "nodes": 7,
+            "quota_prunes": 6,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 11,
+      "expected": 2,
+      "policies": {
+        "proof": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 23,
+          "complete": true,
+          "stats": {
+            "attempts": 7,
+            "defect_evaluations": 5,
+            "nodes": 3,
+            "quota_prunes": 2,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 23,
+          "complete": true,
+          "stats": {
+            "attempts": 17,
+            "defect_evaluations": 10,
+            "nodes": 8,
+            "defect_prunes": 1,
+            "quota_prunes": 7,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 23,
+          "complete": true,
+          "stats": {
+            "attempts": 9,
+            "defect_evaluations": 6,
+            "nodes": 4,
+            "quota_prunes": 3,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 23,
+          "complete": true,
+          "stats": {
+            "attempts": 21,
+            "defect_evaluations": 12,
+            "nodes": 10,
+            "quota_prunes": 9,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 12,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 9,
+            "defect_evaluations": 9,
+            "nodes": 4,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 15,
+            "defect_evaluations": 15,
+            "nodes": 7,
+            "defect_prunes": 4,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 10,
+            "nodes": 5,
+            "quota_prunes": 1,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 91,
+            "defect_evaluations": 89,
+            "nodes": 45,
+            "defect_prunes": 4,
+            "ledger_hits": 17,
+            "quota_prunes": 2
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 13,
+      "expected": 6,
+      "policies": {
+        "proof": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 17,
+            "defect_evaluations": 17,
+            "nodes": 8,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 33,
+            "defect_evaluations": 33,
+            "nodes": 16,
+            "defect_prunes": 4,
+            "ledger_hits": 4
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 23,
+            "defect_evaluations": 22,
+            "nodes": 11,
+            "quota_prunes": 1,
+            "defect_prunes": 3,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 85,
+            "defect_evaluations": 83,
+            "nodes": 42,
+            "defect_prunes": 8,
+            "ledger_hits": 18,
+            "quota_prunes": 2
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 14,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 11,
+            "nodes": 5,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 37,
+            "defect_evaluations": 34,
+            "nodes": 18,
+            "quota_prunes": 3,
+            "defect_prunes": 2,
+            "ledger_hits": 6
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 17,
+            "defect_evaluations": 16,
+            "nodes": 8,
+            "quota_prunes": 1,
+            "defect_prunes": 2,
+            "ledger_hits": 2
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 127,
+            "defect_evaluations": 127,
+            "nodes": 63,
+            "defect_prunes": 6,
+            "ledger_hits": 22
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 15,
+      "expected": 6,
+      "policies": {
+        "proof": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 23,
+            "defect_evaluations": 23,
+            "nodes": 11,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 67,
+            "defect_evaluations": 64,
+            "nodes": 33,
+            "quota_prunes": 3,
+            "defect_prunes": 3,
+            "ledger_hits": 11
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 39,
+            "defect_evaluations": 38,
+            "nodes": 19,
+            "quota_prunes": 1,
+            "defect_prunes": 2,
+            "ledger_hits": 5
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 199,
+            "defect_evaluations": 195,
+            "nodes": 99,
+            "ledger_hits": 39,
+            "quota_prunes": 4,
+            "defect_prunes": 3
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 16,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 11,
+            "nodes": 5,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 37,
+            "defect_evaluations": 34,
+            "nodes": 18,
+            "quota_prunes": 3,
+            "defect_prunes": 2,
+            "ledger_hits": 6
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 17,
+            "defect_evaluations": 16,
+            "nodes": 8,
+            "quota_prunes": 1,
+            "defect_prunes": 2,
+            "ledger_hits": 2
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 257,
+            "defect_evaluations": 243,
+            "nodes": 128,
+            "defect_prunes": 3,
+            "ledger_hits": 53,
+            "quota_prunes": 14
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 17,
+      "expected": 2,
+      "policies": {
+        "proof": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 11,
+            "nodes": 5,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 35,
+            "defect_evaluations": 32,
+            "nodes": 17,
+            "quota_prunes": 3,
+            "defect_prunes": 2,
+            "ledger_hits": 5
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 17,
+            "defect_evaluations": 16,
+            "nodes": 8,
+            "quota_prunes": 1,
+            "defect_prunes": 2,
+            "ledger_hits": 2
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 157,
+            "defect_evaluations": 148,
+            "nodes": 78,
+            "defect_prunes": 7,
+            "quota_prunes": 9,
+            "ledger_hits": 22
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 18,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 81,
+          "complete": true,
+          "stats": {
+            "attempts": 9,
+            "defect_evaluations": 9,
+            "nodes": 4,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 81,
+          "complete": true,
+          "stats": {
+            "attempts": 31,
+            "defect_evaluations": 30,
+            "nodes": 15,
+            "quota_prunes": 1,
+            "ledger_hits": 7,
+            "defect_prunes": 2
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 81,
+          "complete": true,
+          "stats": {
+            "attempts": 9,
+            "defect_evaluations": 9,
+            "nodes": 4,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 81,
+          "complete": true,
+          "stats": {
+            "attempts": 113,
+            "defect_evaluations": 108,
+            "nodes": 56,
+            "ledger_hits": 16,
+            "quota_prunes": 5,
+            "defect_prunes": 1
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 19,
+      "expected": 2,
+      "policies": {
+        "proof": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 81,
+          "complete": true,
+          "stats": {
+            "attempts": 15,
+            "defect_evaluations": 15,
+            "nodes": 7,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 81,
+          "complete": true,
+          "stats": {
+            "attempts": 39,
+            "defect_evaluations": 38,
+            "nodes": 19,
+            "quota_prunes": 1,
+            "ledger_hits": 8,
+            "defect_prunes": 2
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 81,
+          "complete": true,
+          "stats": {
+            "attempts": 15,
+            "defect_evaluations": 15,
+            "nodes": 7,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 2,
+          "upper": 2,
+          "mask": 81,
+          "complete": true,
+          "stats": {
+            "attempts": 165,
+            "defect_evaluations": 160,
+            "nodes": 82,
+            "ledger_hits": 27,
+            "defect_prunes": 8,
+            "quota_prunes": 5
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 20,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 11,
+            "nodes": 5,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 83,
+            "defect_evaluations": 76,
+            "nodes": 41,
+            "quota_prunes": 7,
+            "ledger_hits": 13,
+            "defect_prunes": 15
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 17,
+            "defect_evaluations": 16,
+            "nodes": 8,
+            "quota_prunes": 1,
+            "ledger_hits": 2,
+            "defect_prunes": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 77,
+            "defect_evaluations": 75,
+            "nodes": 38,
+            "ledger_hits": 8,
+            "defect_prunes": 9,
+            "quota_prunes": 2
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 21,
+      "expected": 6,
+      "policies": {
+        "proof": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 23,
+            "defect_evaluations": 23,
+            "nodes": 11,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 107,
+            "defect_evaluations": 100,
+            "nodes": 53,
+            "quota_prunes": 7,
+            "ledger_hits": 11,
+            "defect_prunes": 15
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 39,
+            "defect_evaluations": 37,
+            "nodes": 19,
+            "quota_prunes": 2,
+            "ledger_hits": 3,
+            "defect_prunes": 2
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 6,
+          "upper": 6,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 249,
+            "defect_evaluations": 236,
+            "nodes": 124,
+            "quota_prunes": 13,
+            "defect_prunes": 30,
+            "ledger_hits": 22
+          },
+          "budget": 4001
+        }
+      }
+    },
+    {
+      "index": 22,
+      "expected": 0,
+      "policies": {
+        "proof": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 11,
+            "defect_evaluations": 11,
+            "nodes": 5,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "witness": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 37,
+            "defect_evaluations": 34,
+            "nodes": 18,
+            "quota_prunes": 3,
+            "defect_prunes": 2,
+            "ledger_hits": 6
+          },
+          "budget": 4001
+        },
+        "hybrid": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 13,
+            "defect_evaluations": 12,
+            "nodes": 6,
+            "quota_prunes": 1,
+            "defect_prunes": 1,
+            "ledger_hits": 1
+          },
+          "budget": 4001
+        },
+        "random": {
+          "lower": 0,
+          "upper": 0,
+          "mask": 49,
+          "complete": true,
+          "stats": {
+            "attempts": 159,
+            "defect_evaluations": 157,
+            "nodes": 79,
+            "defect_prunes": 3,
+            "ledger_hits": 33,
+            "quota_prunes": 2
+          },
+          "budget": 4001
+        }
+      }
+    }
+  ]
+}

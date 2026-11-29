@@ -1,0 +1,1 @@
+{"rows":[{"index":103,"step":9,"quota":[10,2,6,3,6,0],"cut":{"status":"capped","states":20000,"stats":{"expanded":20000,"optional":105938,"duplicates":71175},"omitted":14764,"hit":null}}]}

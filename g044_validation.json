@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-23",
+  "experiment": "G-044",
+  "founding_python_modules_sha256_verified": 120,
+  "full_recomputation": "PASS",
+  "independent_native_rewrites_replayed": 60,
+  "inherited_G043_source_files_sha256_verified": 422,
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "limitations": {
+    "complete_message_history_native_readout": false,
+    "fixed_physical_dock_reused": false,
+    "native_hostless_router_demonstrated": false
+  },
+  "regressions": {
+    "early": {
+      "nonfatal_sqlite_resource_warnings": true,
+      "result": "PASS",
+      "tests": 330
+    },
+    "middle": {
+      "result": "PASS",
+      "tests": 143
+    },
+    "recent": {
+      "includes_new_g044_tests": 42,
+      "result": "PASS",
+      "tests": 549
+    },
+    "result": "PASS",
+    "total": 1022
+  }
+}

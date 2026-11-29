@@ -1,0 +1,17 @@
+{
+  "native": {
+    "native_construction_steps": 4466,
+    "donor_audits": 140,
+    "continuation_steps": 35840,
+    "independent_components": 280,
+    "bypass_cases": 20
+  },
+  "sampled": {
+    "excluded": 5040,
+    "cases": 5040
+  },
+  "bridge": {
+    "excluded": 5184,
+    "cases": 5184
+  }
+}

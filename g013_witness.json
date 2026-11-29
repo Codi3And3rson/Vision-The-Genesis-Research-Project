@@ -1,0 +1,1854 @@
+{
+  "active_at_end": false,
+  "active_epochs": 11,
+  "both_recoveries": false,
+  "checkpoints": [
+    {
+      "active": true,
+      "assay": {
+        "max": [
+          false,
+          false,
+          false
+        ],
+        "min": [
+          false,
+          false,
+          false
+        ]
+      },
+      "contacts": 0,
+      "epoch": 0,
+      "function": false,
+      "mixed_rewrites": 0,
+      "native_rewrites": 0,
+      "nodes": 15,
+      "reserve": 24
+    },
+    {
+      "active": false,
+      "assay": null,
+      "contacts": 10,
+      "epoch": 10,
+      "function": false,
+      "mixed_rewrites": 1,
+      "native_rewrites": 3,
+      "nodes": 15,
+      "reserve": 20
+    },
+    {
+      "active": false,
+      "assay": null,
+      "contacts": 18,
+      "epoch": 19,
+      "function": false,
+      "mixed_rewrites": 1,
+      "native_rewrites": 7,
+      "nodes": 14,
+      "reserve": 19
+    },
+    {
+      "active": false,
+      "assay": null,
+      "contacts": 19,
+      "epoch": 20,
+      "function": false,
+      "mixed_rewrites": 1,
+      "native_rewrites": 7,
+      "nodes": 14,
+      "reserve": 18
+    },
+    {
+      "active": true,
+      "assay": null,
+      "contacts": 24,
+      "epoch": 30,
+      "function": false,
+      "mixed_rewrites": 13,
+      "native_rewrites": 21,
+      "nodes": 7,
+      "reserve": 15
+    },
+    {
+      "active": false,
+      "assay": null,
+      "contacts": 29,
+      "epoch": 39,
+      "function": false,
+      "mixed_rewrites": 16,
+      "native_rewrites": 26,
+      "nodes": 3,
+      "reserve": 11
+    },
+    {
+      "active": false,
+      "assay": null,
+      "contacts": 29,
+      "epoch": 40,
+      "function": false,
+      "mixed_rewrites": 16,
+      "native_rewrites": 26,
+      "nodes": 2,
+      "reserve": 11
+    },
+    {
+      "active": false,
+      "assay": null,
+      "contacts": 30,
+      "epoch": 48,
+      "function": false,
+      "mixed_rewrites": 16,
+      "native_rewrites": 26,
+      "nodes": 3,
+      "reserve": 10
+    }
+  ],
+  "contact": true,
+  "damage": 5,
+  "damage_at": [
+    20,
+    40
+  ],
+  "epochs": 48,
+  "events": [
+    {
+      "epoch": 1,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 13,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 1,
+        "fuel_spent": 2,
+        "mixed_rewrites_total": 0,
+        "motion_count": 10,
+        "rewrites": [
+          "gamma-gamma"
+        ],
+        "state_hash": "6eb872341e39a251e176c7e3b40ba1f29f11cca1a84200553f65768103b43cf3"
+      },
+      "released": null,
+      "reserve": 24,
+      "state_hash": "8d43ea4c54302eac6b2367aae3f5a62f94fbad28f77f2f8dcc29b0628ce3f943"
+    },
+    {
+      "epoch": 2,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": true,
+        "epoch": 2,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 0,
+        "motion_count": 10,
+        "rewrites": [],
+        "state_hash": "420c599caa3b38d0e8717a88efb1bcc1ffa31ecdfca4baa72319002db07f555f"
+      },
+      "released": {
+        "location": 0,
+        "mark": "3a5ea46ecfeb6f192194c5eabdf21c44f60ef45ce1dd414f01a7cd72f16da1c9",
+        "symbol": "gamma"
+      },
+      "reserve": 23,
+      "state_hash": "451d69dbdd0b4ddc2f1223baec07479eb5b88260ba8751402841944be20f0f08"
+    },
+    {
+      "epoch": 3,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": true,
+        "epoch": 3,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 0,
+        "motion_count": 9,
+        "rewrites": [],
+        "state_hash": "891f17255de0f6e80fabe2be1f9e9d49bb1bcdc7f1ce9383ef1e1eba998fa55b"
+      },
+      "released": null,
+      "reserve": 23,
+      "state_hash": "43eb2e0bf1f2bfd10e523a1d75eae95b230278c8c3810e2fa16c25a2f664a21f"
+    },
+    {
+      "epoch": 4,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 4,
+        "fuel_spent": 2,
+        "mixed_rewrites_total": 0,
+        "motion_count": 9,
+        "rewrites": [
+          "gamma-epsilon"
+        ],
+        "state_hash": "9541d308f853b5e091879edc5b19fd514d00b2bdbf4e86e58d698371a788cd4e"
+      },
+      "released": {
+        "location": 2,
+        "mark": "b5af138e9f894a1d72a108ea9094819af87d7913c6be97d3e9a9f8bdc1d35e29",
+        "symbol": "gamma"
+      },
+      "reserve": 22,
+      "state_hash": "cb042cf150009bc892f2cca7f43e2c01208366a4528f3b25b51d4cce82c33720"
+    },
+    {
+      "epoch": 5,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 16,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 5,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 0,
+        "motion_count": 10,
+        "rewrites": [],
+        "state_hash": "be41564685cb49873f9d901bd552d26c2405c4a1bb5456ecaefc451812209b10"
+      },
+      "released": {
+        "location": 2,
+        "mark": "42bfe6c9eb0f2ff7165760088ca107147323183ef097e0952e62c8e9b0f7784d",
+        "symbol": "delta"
+      },
+      "reserve": 21,
+      "state_hash": "6be3f76560bdce945da005687eeca0e88d0e0b32ace71a42131596aa1d539122"
+    },
+    {
+      "epoch": 6,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 6,
+        "fuel_spent": 2,
+        "mixed_rewrites_total": 1,
+        "motion_count": 9,
+        "rewrites": [
+          "gamma-gamma"
+        ],
+        "state_hash": "77ab0a501d48ef4549f8be275e6fbe00fb89a37b9012559d5348ca91a7aa8c15"
+      },
+      "released": null,
+      "reserve": 21,
+      "state_hash": "36f4c988a6acf9894264311cb3f79bfd1aa6296e17c4eee30496f59acc729ecd"
+    },
+    {
+      "epoch": 7,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": true,
+        "epoch": 7,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 9,
+        "rewrites": [],
+        "state_hash": "8133521db6e9b525b369cb159135169e078a0012340998bd59ab3d01fdcbeb1b"
+      },
+      "released": null,
+      "reserve": 21,
+      "state_hash": "995a2d85ec6a439b096282e52032ccbbd0624697793625228e533424c5465628"
+    },
+    {
+      "epoch": 8,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": true,
+        "epoch": 8,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 8,
+        "rewrites": [],
+        "state_hash": "5a4d4ac962a8fe1d6fbcf39414d1acf12ca4fd31f85ee8d4df420e87b2a52003"
+      },
+      "released": null,
+      "reserve": 21,
+      "state_hash": "f389fa31c0f2376a6b28326783a7d5966a0a6c599b346db03659cbe597c68c52"
+    },
+    {
+      "epoch": 9,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 9,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 8,
+        "rewrites": [],
+        "state_hash": "3a3619a5902f48a8f12144688b58741911faf430ec557677795c3c8c556430b3"
+      },
+      "released": {
+        "location": 1,
+        "mark": "55aefb764cb2932a42329370b338c19e4e7bb0b52bc29e58f82bb5775404d84c",
+        "symbol": "epsilon"
+      },
+      "reserve": 20,
+      "state_hash": "0667e7f013532efe27504b97ae1ff6e65fa9da066785a959be668b222eb4464a"
+    },
+    {
+      "epoch": 10,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 10,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 7,
+        "rewrites": [],
+        "state_hash": "3831474d8ac5131c4346df4dfa920e69ff59c39ec6efec8fa092140904aeb1f3"
+      },
+      "released": null,
+      "reserve": 20,
+      "state_hash": "92aa577adc3980842d56e4d7a237b381f834d455b287f8d1de1eae567e75ad3e"
+    },
+    {
+      "epoch": 11,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 11,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 6,
+        "rewrites": [],
+        "state_hash": "f8ef65eafa8026896fc774e92398be54940b4825190fc361268a2cef297303bb"
+      },
+      "released": null,
+      "reserve": 20,
+      "state_hash": "4df0da2d38aa5713209c87982112f3b50facb723553ec4e4d11c77159038d86b"
+    },
+    {
+      "epoch": 12,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 12,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 5,
+        "rewrites": [],
+        "state_hash": "f6549fb304f16c567b9011d98db5970c4873cc023e7b072e08e500272f157663"
+      },
+      "released": null,
+      "reserve": 20,
+      "state_hash": "480c40c5d56d44ed97ef6c7c5c43995c424e4fd794168461c45e5b6c46d3f878"
+    },
+    {
+      "epoch": 13,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 13,
+        "fuel_spent": 3,
+        "mixed_rewrites_total": 1,
+        "motion_count": 4,
+        "rewrites": [
+          "gamma-epsilon",
+          "gamma-epsilon"
+        ],
+        "state_hash": "d1d3d8fe7b8284eb4866fba50f9200701915257bf53afc8bb609268e88fd0ede"
+      },
+      "released": null,
+      "reserve": 20,
+      "state_hash": "5b50c57e0c943ce9dc5edbd0038449223c3bfbc699b5aee6601759a3343f4eba"
+    },
+    {
+      "epoch": 14,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 16,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 14,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 6,
+        "rewrites": [],
+        "state_hash": "24eae56feb9ebd31c2d8a951e330e5d72b5e376d6a643c58b519554341de75b8"
+      },
+      "released": {
+        "location": 1,
+        "mark": "aa77e0c97ee395da432eab595dc5624510abb39f9afad390622353a4f5541e91",
+        "symbol": "delta"
+      },
+      "reserve": 19,
+      "state_hash": "1649b730d38d6b94764b3e4c8be34966bfce6d524646ab9059339e25fa9082a7"
+    },
+    {
+      "epoch": 15,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 16,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 15,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 5,
+        "rewrites": [],
+        "state_hash": "15b6880cc6aa9a8bc8058c2897d685123f82f8fd4e377259e46c4211fc8c27fc"
+      },
+      "released": null,
+      "reserve": 19,
+      "state_hash": "a63d57de0f95ab074e523359ac1b0c5f737b3b529cbd1e0a214e88f49f73961f"
+    },
+    {
+      "epoch": 16,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 16,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 16,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 4,
+        "rewrites": [],
+        "state_hash": "6ef3558160ea061c3265bc726d8305d47956519756d62a92e2f88d4a1186d98a"
+      },
+      "released": null,
+      "reserve": 19,
+      "state_hash": "84636209ada2abcb9dc588e4149cfa50cd0640a58f8bd053ecea2b668f88ac70"
+    },
+    {
+      "epoch": 17,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 16,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 17,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 3,
+        "rewrites": [],
+        "state_hash": "51b1f1f63ee8eba42710dd3518222ec7103fbb4d951b45b3bd9fcf51269632bc"
+      },
+      "released": null,
+      "reserve": 19,
+      "state_hash": "1672ba629102651852eda7ad3aa80d87a26bd610a3477ece65772adef89d99e8"
+    },
+    {
+      "epoch": 18,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 18,
+        "fuel_spent": 3,
+        "mixed_rewrites_total": 1,
+        "motion_count": 2,
+        "rewrites": [
+          "delta-epsilon",
+          "epsilon-epsilon"
+        ],
+        "state_hash": "3821c143577a91c1e1f0b212c318371894f39963d79d3661755ff6c19dc0e175"
+      },
+      "released": null,
+      "reserve": 19,
+      "state_hash": "d9a6ec51805b1013046dcf3c0e0fcb1f848f30a0cc62f54354f2c4792d2b9520"
+    },
+    {
+      "epoch": 19,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": false,
+        "epoch": 19,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "c6cfd7c382c5d9d011dafe35c48ccfb4d9822e26afc70ee04a9824e46cb046e2"
+      },
+      "released": null,
+      "reserve": 19,
+      "state_hash": "35c40d301ba9e841299a8c43d5ced5d2cce0031649d9ff2df96c32bd6a48b337"
+    },
+    {
+      "epoch": 20,
+      "injury": {
+        "after": null,
+        "before": null,
+        "epoch": 20,
+        "lost_function": false,
+        "mark": "87b55fb1c1b609c34ed17964065612d5b962deb2e8f037aeecdb613c7d4a0438",
+        "resource_ancestry": null,
+        "type": "epsilon",
+        "was_functional": false
+      },
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 20,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 2,
+        "rewrites": [],
+        "state_hash": "d35bf428e956519d25c33c62a0e54f8d4d8b756b2bf61f010b70eb1cd7bf74b8"
+      },
+      "released": {
+        "location": 2,
+        "mark": "9fa3806aba10bf735ca48cf18f5de4437d8d1adbdddd074fb0faef1a05d87934",
+        "symbol": "gamma"
+      },
+      "reserve": 18,
+      "state_hash": "d0cffba9f3b8ead6f28d9d30268ee4b04b67ca7c20310ba4bb8bef5627762877"
+    },
+    {
+      "epoch": 21,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": false,
+        "epoch": 21,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "da47b6be86a8ef06a333c2e01f8121409703b8360dfcc7e9c43f74b4e072a747"
+      },
+      "released": null,
+      "reserve": 18,
+      "state_hash": "731ae4c38d5b8a415aa38ad8933a239014d09cca86022dd9a2883b1dcc04caf6"
+    },
+    {
+      "epoch": 22,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": false,
+        "epoch": 22,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "9bf1e8c279cfd9bec227c3a94307af0795ecbb00da6b58a52590b231e4e38ae0"
+      },
+      "released": null,
+      "reserve": 18,
+      "state_hash": "5454ad766f54f523d941b57369509ffa2b50e1ab6b2027d2c2d30f225bdebfd5"
+    },
+    {
+      "epoch": 23,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": false,
+        "epoch": 23,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "19068dbe757be4f73e5607b2c8c38f7fc253860d653c351126c80c60036fb123"
+      },
+      "released": null,
+      "reserve": 18,
+      "state_hash": "659d2a9d93c26e9cd56fb018bd943b6e758ddb1340f484a9aef344609f672f4a"
+    },
+    {
+      "epoch": 24,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": false,
+        "epoch": 24,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "312d59b49674c5bde03884229d3b23bdf27a6bf8a1a20a7af488e4a75e546e44"
+      },
+      "released": null,
+      "reserve": 18,
+      "state_hash": "dd52094c1434af5ff36f3bcb3e33fc5374282eb2a5933604b25c2992b6325d21"
+    },
+    {
+      "epoch": 25,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": false,
+        "epoch": 25,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "7399646c0bc81b76438a54ecc424b5b62a48725dd50bcef63941c0b45d91557a"
+      },
+      "released": null,
+      "reserve": 18,
+      "state_hash": "2fa481921cca6d8c34cc497d75c3cd5a2e4c1dc76e316c767d7be24ab36fd2b3"
+    },
+    {
+      "epoch": 26,
+      "injury": null,
+      "physics": {
+        "active_pairs": 2,
+        "agents_after": 13,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 26,
+        "fuel_spent": 5,
+        "mixed_rewrites_total": 4,
+        "motion_count": 2,
+        "rewrites": [
+          "delta-epsilon",
+          "delta-epsilon",
+          "delta-epsilon",
+          "epsilon-epsilon"
+        ],
+        "state_hash": "80638a3e27a5236886f06f5078f1928f036c24770d0289b9b87c1aa209bf800e"
+      },
+      "released": {
+        "location": 2,
+        "mark": "a703959b276cd3388fed9421c2c22f0dd9e7ed3b5552e44c787dc3e4dda9e817",
+        "symbol": "epsilon"
+      },
+      "reserve": 17,
+      "state_hash": "dd12669d2cf63601b8c1b2f99fe735c03b36c698f77072c278c6bb32e8c37897"
+    },
+    {
+      "epoch": 27,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 13,
+        "agents_before": 13,
+        "contacts": true,
+        "epoch": 27,
+        "fuel_spent": 3,
+        "mixed_rewrites_total": 6,
+        "motion_count": 3,
+        "rewrites": [
+          "gamma-epsilon",
+          "delta-epsilon"
+        ],
+        "state_hash": "411930232030e454d968a709907ca663dc371a8b5bfeb06ffee9f0c08d5efb33"
+      },
+      "released": null,
+      "reserve": 17,
+      "state_hash": "145198ba5c140fc896c75fa63418c7ea41abffc88589ab185e132b8ce36554cf"
+    },
+    {
+      "epoch": 28,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": true,
+        "epoch": 28,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 6,
+        "motion_count": 5,
+        "rewrites": [],
+        "state_hash": "c04f12d041cfe18f94b1c8313daaff589fa48ccab3947b5a5ead680a89caf25f"
+      },
+      "released": {
+        "location": 0,
+        "mark": "e610096241af8ec3b884e4cc342255ce3ad18dd475ea08585680c5b797cedc06",
+        "symbol": "gamma"
+      },
+      "reserve": 16,
+      "state_hash": "3bf8dfe5d0f707c4a208d07b8206b17dcce9ee32d21b26ad3ea06c6751299911"
+    },
+    {
+      "epoch": 29,
+      "injury": null,
+      "physics": {
+        "active_pairs": 2,
+        "agents_after": 11,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 29,
+        "fuel_spent": 5,
+        "mixed_rewrites_total": 9,
+        "motion_count": 5,
+        "rewrites": [
+          "gamma-gamma",
+          "delta-epsilon",
+          "gamma-epsilon",
+          "epsilon-epsilon"
+        ],
+        "state_hash": "3ecebb250cfec7510f5a4ed22793316b0a76bbfc07e4a43904fdbeffe5822900"
+      },
+      "released": {
+        "location": 2,
+        "mark": "069f4b21254e7c8d71a42010767796c0ab66064124e3909dda75a009b4a5a6d5",
+        "symbol": "delta"
+      },
+      "reserve": 15,
+      "state_hash": "e78731a200d10f7380e565d3beb70d836a80c71daa9a93b74475f9dcc62a7203"
+    },
+    {
+      "epoch": 30,
+      "injury": null,
+      "physics": {
+        "active_pairs": 2,
+        "agents_after": 7,
+        "agents_before": 11,
+        "contacts": true,
+        "epoch": 30,
+        "fuel_spent": 5,
+        "mixed_rewrites_total": 13,
+        "motion_count": 6,
+        "rewrites": [
+          "epsilon-epsilon",
+          "delta-epsilon",
+          "delta-epsilon",
+          "epsilon-epsilon"
+        ],
+        "state_hash": "e79536d36fbf0597704130766a13d6d89d068c6daa9728ff2809182fc0e7b63f"
+      },
+      "released": null,
+      "reserve": 15,
+      "state_hash": "dfd04a0660244d1691a616e8f5bc6d52c7b2aca2cd42847308d29536705a10ea"
+    },
+    {
+      "epoch": 31,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 1,
+        "agents_before": 7,
+        "contacts": true,
+        "epoch": 31,
+        "fuel_spent": 4,
+        "mixed_rewrites_total": 16,
+        "motion_count": 5,
+        "rewrites": [
+          "epsilon-epsilon",
+          "epsilon-epsilon",
+          "epsilon-epsilon"
+        ],
+        "state_hash": "2324d62ee67f83fc8ec1e9b4c366dfc00c4d067e04e0f2b57f6fbd0f6be7b310"
+      },
+      "released": null,
+      "reserve": 15,
+      "state_hash": "3d66389c5b2a196fdbe6406258b450e705aae419792eb0d6e6b744c057b8a520"
+    },
+    {
+      "epoch": 32,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 1,
+        "agents_before": 1,
+        "contacts": false,
+        "epoch": 32,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "82a1d710781bd312935ac78bf699201fd4bf740862b4b2ed4498d6de293e5bdb"
+      },
+      "released": null,
+      "reserve": 15,
+      "state_hash": "cad215326165d2fbfc1bbda1f2f6f50529fc007ce3936eb52c2e727df007ea74"
+    },
+    {
+      "epoch": 33,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 1,
+        "agents_before": 1,
+        "contacts": false,
+        "epoch": 33,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "d0af4935bb3ab257f43812ea21f952141faafb1dc0d7c3e1330c5332083aaa1d"
+      },
+      "released": null,
+      "reserve": 15,
+      "state_hash": "5cfc0534e675d8670391750ffab73613f06904b09e6dc8eaa60171e3378677cc"
+    },
+    {
+      "epoch": 34,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 2,
+        "agents_before": 2,
+        "contacts": true,
+        "epoch": 34,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 2,
+        "rewrites": [],
+        "state_hash": "d376abf438a4bbfe6a86aa128e5ed4f38f517dcac76679a01d78fff3db7b4223"
+      },
+      "released": {
+        "location": 0,
+        "mark": "5b5bc023fbc3161e8ed698f12b93500a2b03dbae3ac1dfdba011daaa8e0066cb",
+        "symbol": "epsilon"
+      },
+      "reserve": 14,
+      "state_hash": "cf59f88ddb89fca6ee241af750c0b5979de4930fe467c7d6f0beb9667ae555e5"
+    },
+    {
+      "epoch": 35,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 2,
+        "agents_before": 2,
+        "contacts": false,
+        "epoch": 35,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "1c42dddf9e4e02544bcf941c961a0dca32dd0a439503abb205d5f592f237eaf6"
+      },
+      "released": null,
+      "reserve": 14,
+      "state_hash": "24c7913b2c04b3a0a819f2f264517bd3affe53415de04b93c433df65208e742f"
+    },
+    {
+      "epoch": 36,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": true,
+        "epoch": 36,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 2,
+        "rewrites": [],
+        "state_hash": "a762c294eaa9faefba19d3669ec3ec24bfd9f0e09dc627f1af7b2867056e4c64"
+      },
+      "released": {
+        "location": 1,
+        "mark": "d503ae60bea2b935c560f0cd83960cb905aac3dc31ad87a4387826e988452408",
+        "symbol": "gamma"
+      },
+      "reserve": 13,
+      "state_hash": "b0583bf6650007f14613927a294041fccbbb55aa4cb733b86b929afdd8a11ad9"
+    },
+    {
+      "epoch": 37,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": false,
+        "epoch": 37,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "9cea74d43f59e22836b9f9051ecfcb369bafd75700f3a95dfca88ab829e48633"
+      },
+      "released": null,
+      "reserve": 13,
+      "state_hash": "d3a91be10b954c61b71a1d673e9df0eda22af8b58d61dcaf6d53790ead9f2735"
+    },
+    {
+      "epoch": 38,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 4,
+        "agents_before": 4,
+        "contacts": true,
+        "epoch": 38,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 2,
+        "rewrites": [],
+        "state_hash": "525af4f411821b95f8262a41e6413cc27d65411f8a4c6977eff3c11ddbb2f524"
+      },
+      "released": {
+        "location": 1,
+        "mark": "35ab701b8a33df37612b538f793cc060bced2193f5acb4172d6a75ded5a5cb3f",
+        "symbol": "gamma"
+      },
+      "reserve": 12,
+      "state_hash": "47f8cc21e44007316cf25161b6c66fe945e2bd129a9e52913ef00d4d05a5ae93"
+    },
+    {
+      "epoch": 39,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 5,
+        "contacts": true,
+        "epoch": 39,
+        "fuel_spent": 3,
+        "mixed_rewrites_total": 16,
+        "motion_count": 2,
+        "rewrites": [
+          "delta-epsilon",
+          "epsilon-epsilon"
+        ],
+        "state_hash": "6b80abea95b85e111755fc0bf2ff833cd0aac76d2ba4901283155d38bca2452a"
+      },
+      "released": {
+        "location": 2,
+        "mark": "eb9866d4b2646d261b673210e8db7602e763b9958757272cc0e92e2322cb3594",
+        "symbol": "epsilon"
+      },
+      "reserve": 11,
+      "state_hash": "0b1e90c6b2f98529d047066cb2a389f3b8bb1c2964af818b03a51fb99ab42320"
+    },
+    {
+      "epoch": 40,
+      "injury": {
+        "after": null,
+        "before": null,
+        "epoch": 40,
+        "lost_function": false,
+        "mark": "35ab701b8a33df37612b538f793cc060bced2193f5acb4172d6a75ded5a5cb3f",
+        "resource_ancestry": null,
+        "type": "gamma",
+        "was_functional": false
+      },
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": false,
+        "epoch": 40,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "64b82a9e673809b9d4320985ef4a5a1f4517b7d9855f370423bc721cbc0b53f0"
+      },
+      "released": null,
+      "reserve": 11,
+      "state_hash": "ad12a947fee69edfa537546cfc6a5360027096eeb5e56abdad6fcccdde171cab"
+    },
+    {
+      "epoch": 41,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": true,
+        "epoch": 41,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 2,
+        "rewrites": [],
+        "state_hash": "9aa160eadc70634a466a554d86b47a4b70351d5680baa8e4b942bcec9faf11dd"
+      },
+      "released": {
+        "location": 1,
+        "mark": "bdc2e3e6ae09624d47ff9d57c7808f10b31f3f6f3e1a1ee53a64adeaabb47188",
+        "symbol": "epsilon"
+      },
+      "reserve": 10,
+      "state_hash": "505b75ba5a7c2568255b7fcd9f8c8647a4d61af7f298a77d60f4100f156ef5f8"
+    },
+    {
+      "epoch": 42,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": false,
+        "epoch": 42,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "17c19b8ac8eab646074e910b235d98a8302e889bbe0f391497c8209513093efb"
+      },
+      "released": null,
+      "reserve": 10,
+      "state_hash": "80322d01dabb4df23759ae163f2a634428330c9b7ebdd5d5ab4832a476e39d0d"
+    },
+    {
+      "epoch": 43,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": false,
+        "epoch": 43,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "9ba33ff04d3f2d508e5a5661d879fd3923218cea7ad293edda02cb938141c1cc"
+      },
+      "released": null,
+      "reserve": 10,
+      "state_hash": "684f46fc003656710a94861eebc814aca3246cecb3a960fab867086aa0019b85"
+    },
+    {
+      "epoch": 44,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": false,
+        "epoch": 44,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "7af84c2dbd30dee9225d9ef6f3d38fca750495c393359c08a5dc6f830df90385"
+      },
+      "released": null,
+      "reserve": 10,
+      "state_hash": "e510efd334efaac48d7a9200baf74d49a4eb4198ec25317090a371ba4bb2ed94"
+    },
+    {
+      "epoch": 45,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": false,
+        "epoch": 45,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "150823c2b3072f908e10def7e7870c43da89f84fe064890abe031583b092a24d"
+      },
+      "released": null,
+      "reserve": 10,
+      "state_hash": "1430f230e6b7f504ffe882553bd68c23be12961a299cb5ce46b5fb310fd8ddd7"
+    },
+    {
+      "epoch": 46,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": false,
+        "epoch": 46,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "7f6060f753cd4d04181bd23497c9c76fbda15f8637d425ddc29d9adde3153d1c"
+      },
+      "released": null,
+      "reserve": 10,
+      "state_hash": "ccdc360540c57c4809df281b507520007d02f469c645c33b20e57c27865fc0af"
+    },
+    {
+      "epoch": 47,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": false,
+        "epoch": 47,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "a038cead6499fe6b99b7f880fb247cc90b862990af8ae825026aed12680d9f14"
+      },
+      "released": null,
+      "reserve": 10,
+      "state_hash": "78c086cae4295dd71c0b0cb1f2470bdd0b73861aa66973b790d72048c3973b74"
+    },
+    {
+      "epoch": 48,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 3,
+        "agents_before": 3,
+        "contacts": false,
+        "epoch": 48,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 16,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "58b252f5c35828fc38208695b04032b1bfa892b20d1f078164318b5d6e529d01"
+      },
+      "released": null,
+      "reserve": 10,
+      "state_hash": "7391e4fdd7b25e5d7e20eb37247919aa64debe077ee5236384a3fff7bcbec44e"
+    }
+  ],
+  "final_state": {
+    "births": 14,
+    "damage_at": [
+      20,
+      40
+    ],
+    "energy_for_release": 14,
+    "flow": true,
+    "format": "genesis-g013-flux-1",
+    "interval": 3,
+    "removals": [
+      {
+        "after": null,
+        "before": null,
+        "epoch": 20,
+        "lost_function": false,
+        "mark": "87b55fb1c1b609c34ed17964065612d5b962deb2e8f037aeecdb613c7d4a0438",
+        "resource_ancestry": null,
+        "type": "epsilon",
+        "was_functional": false
+      },
+      {
+        "after": null,
+        "before": null,
+        "epoch": 40,
+        "lost_function": false,
+        "mark": "35ab701b8a33df37612b538f793cc060bced2193f5acb4172d6a75ded5a5cb3f",
+        "resource_ancestry": null,
+        "type": "gamma",
+        "was_functional": false
+      }
+    ],
+    "reserve": 10,
+    "starting_reserve": 24,
+    "world": {
+      "ancestry": [
+        [
+          53,
+          2
+        ],
+        [
+          56,
+          2
+        ],
+        [
+          58,
+          2
+        ]
+      ],
+      "cycles": 48,
+      "format": "genesis-resource-ecology-0.12",
+      "initialized_resources": 8,
+      "inp": [
+        2,
+        0
+      ],
+      "microseed": 11,
+      "mixed_rewrites": 16,
+      "mobility": true,
+      "native_rewrites": 26,
+      "out": [
+        8,
+        2
+      ],
+      "physical": {
+        "base": {
+          "agents": [
+            [
+              53,
+              "gamma"
+            ],
+            [
+              56,
+              "epsilon"
+            ],
+            [
+              58,
+              "epsilon"
+            ]
+          ],
+          "capacity": 96,
+          "format": "genesis-ic-0.1",
+          "fuel": 412,
+          "next_id": 59,
+          "tick": 74,
+          "wires": [
+            [
+              [
+                53,
+                1
+              ],
+              [
+                56,
+                0
+              ]
+            ],
+            [
+              [
+                53,
+                2
+              ],
+              [
+                58,
+                0
+              ]
+            ]
+          ]
+        },
+        "cells": 3,
+        "contact_enabled": true,
+        "contacts": 30,
+        "epoch": 48,
+        "format": "genesis-spatial-bridge-0.10",
+        "locations": [
+          [
+            53,
+            0
+          ],
+          [
+            56,
+            1
+          ],
+          [
+            58,
+            0
+          ]
+        ],
+        "marks": [
+          [
+            53,
+            0,
+            "d503ae60bea2b935c560f0cd83960cb905aac3dc31ad87a4387826e988452408"
+          ],
+          [
+            53,
+            1,
+            "9e17c642b0ac165c6cb8b37f43326fb8b6e4b757e283be5eb0b85af6540ff703"
+          ],
+          [
+            53,
+            2,
+            "90614931cfa4803448b929cc0f9b9c490fa07becc68bb0c86f4161f3803b3c1e"
+          ],
+          [
+            56,
+            0,
+            "2fd7dd34684c9f4202c6a84a86fd2a86837062d42001d7ae0fb06c522edba0f1"
+          ],
+          [
+            58,
+            0,
+            "bdc2e3e6ae09624d47ff9d57c7808f10b31f3f6f3e1a1ee53a64adeaabb47188"
+          ]
+        ],
+        "mobility": 0,
+        "rewrites": 26,
+        "seed": 11,
+        "supplies": 22
+      },
+      "source_damage": 5,
+      "stranded": 0
+    }
+  },
+  "flow": true,
+  "frontload": false,
+  "functional_at_end": false,
+  "initial_state": {
+    "births": 0,
+    "damage_at": [
+      20,
+      40
+    ],
+    "energy_for_release": 0,
+    "flow": true,
+    "format": "genesis-g013-flux-1",
+    "interval": 3,
+    "removals": [],
+    "reserve": 24,
+    "starting_reserve": 24,
+    "world": {
+      "ancestry": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          16,
+          2
+        ]
+      ],
+      "cycles": 0,
+      "format": "genesis-resource-ecology-0.12",
+      "initialized_resources": 8,
+      "inp": [
+        2,
+        0
+      ],
+      "microseed": 11,
+      "mixed_rewrites": 0,
+      "mobility": true,
+      "native_rewrites": 0,
+      "out": [
+        8,
+        2
+      ],
+      "physical": {
+        "base": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "epsilon"
+            ],
+            [
+              12,
+              "gamma"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "epsilon"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ]
+          ],
+          "capacity": 96,
+          "format": "genesis-ic-0.1",
+          "fuel": 500,
+          "next_id": 17,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          ]
+        },
+        "cells": 3,
+        "contact_enabled": true,
+        "contacts": 0,
+        "epoch": 0,
+        "format": "genesis-spatial-bridge-0.10",
+        "locations": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            0
+          ]
+        ],
+        "marks": [
+          [
+            1,
+            0,
+            "647d673d789885c7eb1028653da98fc4"
+          ],
+          [
+            1,
+            1,
+            "2ad715f158d750e8a8e5645241f01f33"
+          ],
+          [
+            1,
+            2,
+            "42ebf4e6b3b5925381e7b8e428de9abd"
+          ],
+          [
+            2,
+            0,
+            "cb245f3fa86df861ba31bc06586d363e"
+          ],
+          [
+            2,
+            1,
+            "a0929290971095cda42acff2209a9560"
+          ],
+          [
+            2,
+            2,
+            "17ebd3ef97ef130fde0345af8075e688"
+          ],
+          [
+            3,
+            0,
+            "a6bfefc1ffda368e13448be9e1ff6db1"
+          ],
+          [
+            3,
+            1,
+            "4642a28cd4e81c3af30e0c050b1e58f3"
+          ],
+          [
+            3,
+            2,
+            "33a6d3c031d9b8022cde30abcfa5c9c4"
+          ],
+          [
+            4,
+            0,
+            "cc86ae894a675b70a5c4318daac8bfb5"
+          ],
+          [
+            4,
+            1,
+            "409ac07276d8bf0d9e931f69c1bb62f3"
+          ],
+          [
+            4,
+            2,
+            "9d0e131109e58c6a00878af76b6df6e4"
+          ],
+          [
+            6,
+            0,
+            "82d9e5ab13a31fc2dd6db0e2338f888c"
+          ],
+          [
+            6,
+            1,
+            "a110a5e1bbe802eac83457b36bc92482"
+          ],
+          [
+            6,
+            2,
+            "6fac835196d00f5b9ae9808304a9d9f6"
+          ],
+          [
+            7,
+            0,
+            "48f8851f04aaaebb6a3899f5687c6d83"
+          ],
+          [
+            7,
+            1,
+            "b72297338aa24ce219d8fa777604fb4a"
+          ],
+          [
+            7,
+            2,
+            "8145dae9e632822dcde623a0be19f92a"
+          ],
+          [
+            8,
+            0,
+            "d61d8137aaa2b706c5050660d9966cd2"
+          ],
+          [
+            8,
+            1,
+            "ddca28cb2df8f1de4fea934e253b8dce"
+          ],
+          [
+            8,
+            2,
+            "bedb93f283f9b725036196b7b47fecb0"
+          ],
+          [
+            9,
+            0,
+            "7d47a4585bb3e25c5c035253d5e6c0c0535253b6a7904598af95e2c44bc91e62"
+          ],
+          [
+            9,
+            1,
+            "f53e5e570bfd83d0f5c5b2d9b85b5a965b9131ec3d4f8e050c8d7e3c20bd26d5"
+          ],
+          [
+            9,
+            2,
+            "0afaf1720e890d032f6c8ba07f2082f76784918bb64fba518f575fee873619f0"
+          ],
+          [
+            10,
+            0,
+            "de6eb127c134f5deb9dcfac978980505ae71240eee662ecb751ee34a6d0762b2"
+          ],
+          [
+            10,
+            1,
+            "027718aa0c8daeb9ee78b6df181b98cc12c3e4e44f1c966ba89c1213ff25829f"
+          ],
+          [
+            10,
+            2,
+            "e8a44a15199854be0bc224c7ee30f2de0685cf1c15898a735e59050de0bcfef8"
+          ],
+          [
+            11,
+            0,
+            "d7ff1f7f5f5eefca5c3b04e5ac9683d9da8071a7bfb94d4072ab72e1f59c00fa"
+          ],
+          [
+            12,
+            0,
+            "9b3408daa9258a040fe5fe0eadb5221fde36f26a7a9dfc25b5232fbf3d70fe10"
+          ],
+          [
+            12,
+            1,
+            "539a26171ed1017ff98156dc9bcf24b8bc7d09eef66ab2eefb3e3a3f24e84d66"
+          ],
+          [
+            12,
+            2,
+            "c1f1049ee5c3d78fe62ff8b547c97ffcb62c42ae1da0bcbdf205768b24066eb7"
+          ],
+          [
+            13,
+            0,
+            "879dfbec39cee23e70cb354dfe4e51cd474b9e6edb8e9b8b3a8eef6d77e46271"
+          ],
+          [
+            13,
+            1,
+            "10f3a1bb1e1f0d5bed3f89e1447ee6ce39d29cbba0dd0074505c5f1c9509c200"
+          ],
+          [
+            13,
+            2,
+            "052d543e2a8c076591d70e0af4e1c6563e4b07115d3d55d77bb6dfd11af8ee91"
+          ],
+          [
+            14,
+            0,
+            "b1cda4d322b0cafc73f7d3c278547000541bd47963248b02c3a0b63cb5ad7e99"
+          ],
+          [
+            15,
+            0,
+            "a56fbc3820d50ba40fcb7cb58a8fd5c99669a20d12f20d79a976b882ab90ac8a"
+          ],
+          [
+            15,
+            1,
+            "e53e4a233a808dab0961ff0baa2cc6d544d81cebbb248c3f0978dce5383ee28c"
+          ],
+          [
+            15,
+            2,
+            "09787bc7bdfc19dd41d3828eaddfc738289ab2f965b5084c9e07929f5a50edd1"
+          ],
+          [
+            16,
+            0,
+            "b014f2f5a657d558120edf3dbe3dd67e671b76d038c6920e1c3f5547fdb5e128"
+          ],
+          [
+            16,
+            1,
+            "7fd2dd3a317d508153790817ae654bc3de4f9c8e7d369c5006915441df88ae6e"
+          ],
+          [
+            16,
+            2,
+            "947cbd99fe4e8dc63ec13c57ea5c86f514c987a3594bca91491dfd0772dcd3db"
+          ]
+        ],
+        "mobility": 0,
+        "rewrites": 0,
+        "seed": 11,
+        "supplies": 8
+      },
+      "source_damage": 5,
+      "stranded": 0
+    }
+  },
+  "injuries": [
+    {
+      "after": null,
+      "before": null,
+      "epoch": 20,
+      "lost_function": false,
+      "mark": "87b55fb1c1b609c34ed17964065612d5b962deb2e8f037aeecdb613c7d4a0438",
+      "resource_ancestry": null,
+      "type": "epsilon",
+      "was_functional": false
+    },
+    {
+      "after": null,
+      "before": null,
+      "epoch": 40,
+      "lost_function": false,
+      "mark": "35ab701b8a33df37612b538f793cc060bced2193f5acb4172d6a75ded5a5cb3f",
+      "resource_ancestry": null,
+      "type": "gamma",
+      "was_functional": false
+    }
+  ],
+  "interval": 3,
+  "metrics": {
+    "active_pairs": 0,
+    "agents": 3,
+    "assay": null,
+    "contacts": 30,
+    "epochs": 48,
+    "mixed_rewrites": 16,
+    "native_rewrites": 26,
+    "output_present": false,
+    "release_energy": 14,
+    "reserve_remaining": 10,
+    "reservoir_released": 14,
+    "state_hash": "7391e4fdd7b25e5d7e20eb37247919aa64debe077ee5236384a3fff7bcbec44e"
+  },
+  "repaired_after_loss": [
+    false,
+    false
+  ],
+  "reserve": 24,
+  "seed": 11,
+  "starting": 8
+}

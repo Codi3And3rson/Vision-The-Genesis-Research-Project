@@ -1,0 +1,16 @@
+test_closed (test_g131.TestG131.test_closed) ... ok
+test_evidence (test_g131.TestG131.test_evidence) ... ok
+test_foundation (test_g131.TestG131.test_foundation) ... ok
+test_inherited (test_g131.TestG131.test_inherited) ... ok
+test_local_class (test_g131.TestG131.test_local_class) ... ok
+test_native_causal (test_g131.TestG131.test_native_causal) ... ok
+test_open (test_g131.TestG131.test_open) ... ok
+test_parity (test_g131.TestG131.test_parity) ... ok
+test_phase_coverage (test_g131.TestG131.test_phase_coverage) ... ok
+test_relabel (test_g131.TestG131.test_relabel) ... ok
+test_solver_pins (test_g131.TestG131.test_solver_pins) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.354s
+
+OK

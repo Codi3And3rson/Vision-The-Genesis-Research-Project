@@ -1,0 +1,35 @@
+{
+  "experiment": {
+    "trials": 168,
+    "outputs": 252,
+    "newborn_outputs": 2376,
+    "steps": 67380,
+    "copy_steps": 10608,
+    "birth_steps": 28512,
+    "route_steps": 21132,
+    "erase_steps": 7128,
+    "continuation_steps": 6912
+  },
+  "schedule": {
+    "trials": 18,
+    "steps": 10050,
+    "exact_target": 6,
+    "step_cap": 12
+  },
+  "replay": {
+    "certificates": 16,
+    "construction_steps": 8176,
+    "outputs": 24,
+    "newborn_agents": 288,
+    "continuation_steps": 2304,
+    "schedule_certificates": 18,
+    "schedule_steps": 10050
+  },
+  "full_regeneration": false,
+  "uniform_decoder": true,
+  "newborn_outputs": true,
+  "closed_context": true,
+  "autonomous_schedule": false,
+  "controller_renewal": false,
+  "exact_reproduction": false
+}

@@ -1,0 +1,5170 @@
+{
+  "trials": [
+    {
+      "kind": "matched_copy",
+      "stages": 2,
+      "branches": [
+        0,
+        0,
+        0
+      ],
+      "native_steps": 419,
+      "signal_completion": [
+        139,
+        173
+      ],
+      "first_tap": [
+        129,
+        141
+      ],
+      "extinction": [
+        235,
+        291
+      ],
+      "finish": 291,
+      "peak": 150,
+      "bound": 240,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 315,
+      "native_completion_checks": 26
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 2,
+      "branches": [
+        0,
+        0,
+        0
+      ],
+      "native_steps": 395,
+      "signal_completion": [
+        45,
+        82
+      ],
+      "first_tap": [
+        17,
+        29
+      ],
+      "extinction": [
+        213,
+        267
+      ],
+      "finish": 267,
+      "peak": 106,
+      "bound": 240,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 291,
+      "native_completion_checks": 25
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 2,
+      "branches": [
+        1,
+        1,
+        1
+      ],
+      "native_steps": 396,
+      "signal_completion": [
+        149,
+        181
+      ],
+      "first_tap": [
+        134,
+        144
+      ],
+      "extinction": [
+        247,
+        268
+      ],
+      "finish": 268,
+      "peak": 146,
+      "bound": 270,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 296,
+      "native_completion_checks": 25
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 2,
+      "branches": [
+        1,
+        1,
+        1
+      ],
+      "native_steps": 339,
+      "signal_completion": [
+        65,
+        93
+      ],
+      "first_tap": [
+        36,
+        49
+      ],
+      "extinction": [
+        209,
+        211
+      ],
+      "finish": 211,
+      "peak": 112,
+      "bound": 270,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 239,
+      "native_completion_checks": 23
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 2,
+      "branches": [
+        2,
+        2,
+        2
+      ],
+      "native_steps": 431,
+      "signal_completion": [
+        199,
+        192
+      ],
+      "first_tap": [
+        133,
+        153
+      ],
+      "extinction": [
+        292,
+        303
+      ],
+      "finish": 303,
+      "peak": 158,
+      "bound": 282,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 319,
+      "native_completion_checks": 25
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 2,
+      "branches": [
+        2,
+        2,
+        2
+      ],
+      "native_steps": 352,
+      "signal_completion": [
+        45,
+        63
+      ],
+      "first_tap": [
+        12,
+        17
+      ],
+      "extinction": [
+        218,
+        224
+      ],
+      "finish": 224,
+      "peak": 110,
+      "bound": 282,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 240,
+      "native_completion_checks": 23
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 3,
+      "branches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 450,
+      "signal_completion": [
+        161,
+        178,
+        186
+      ],
+      "first_tap": [
+        134,
+        143,
+        152
+      ],
+      "extinction": [
+        285,
+        276,
+        322
+      ],
+      "finish": 322,
+      "peak": 188,
+      "bound": 304,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 286,
+      "native_completion_checks": 33
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 3,
+      "branches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 461,
+      "signal_completion": [
+        82,
+        137,
+        127
+      ],
+      "first_tap": [
+        2,
+        16,
+        80
+      ],
+      "extinction": [
+        291,
+        274,
+        333
+      ],
+      "finish": 333,
+      "peak": 148,
+      "bound": 304,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 297,
+      "native_completion_checks": 32
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 3,
+      "branches": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_steps": 463,
+      "signal_completion": [
+        163,
+        186,
+        220
+      ],
+      "first_tap": [
+        129,
+        139,
+        168
+      ],
+      "extinction": [
+        293,
+        300,
+        335
+      ],
+      "finish": 335,
+      "peak": 188,
+      "bound": 334,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 301,
+      "native_completion_checks": 33
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 3,
+      "branches": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_steps": 461,
+      "signal_completion": [
+        41,
+        117,
+        133
+      ],
+      "first_tap": [
+        6,
+        28,
+        40
+      ],
+      "extinction": [
+        269,
+        333,
+        258
+      ],
+      "finish": 333,
+      "peak": 152,
+      "bound": 334,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 299,
+      "native_completion_checks": 32
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 3,
+      "branches": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "native_steps": 451,
+      "signal_completion": [
+        164,
+        166,
+        192
+      ],
+      "first_tap": [
+        135,
+        149,
+        159
+      ],
+      "extinction": [
+        323,
+        283,
+        306
+      ],
+      "finish": 323,
+      "peak": 188,
+      "bound": 346,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 279,
+      "native_completion_checks": 32
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 3,
+      "branches": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "native_steps": 430,
+      "signal_completion": [
+        88,
+        151,
+        176
+      ],
+      "first_tap": [
+        31,
+        46,
+        69
+      ],
+      "extinction": [
+        280,
+        302,
+        273
+      ],
+      "finish": 302,
+      "peak": 152,
+      "bound": 346,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 258,
+      "native_completion_checks": 32
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 4,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 547,
+      "signal_completion": [
+        217,
+        234,
+        241,
+        257
+      ],
+      "first_tap": [
+        137,
+        160,
+        180,
+        222
+      ],
+      "extinction": [
+        320,
+        357,
+        369,
+        419
+      ],
+      "finish": 419,
+      "peak": 230,
+      "bound": 366,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 322,
+      "native_completion_checks": 40
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 4,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 507,
+      "signal_completion": [
+        109,
+        210,
+        237,
+        260
+      ],
+      "first_tap": [
+        10,
+        111,
+        124,
+        149
+      ],
+      "extinction": [
+        312,
+        328,
+        374,
+        379
+      ],
+      "finish": 379,
+      "peak": 208,
+      "bound": 366,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 282,
+      "native_completion_checks": 38
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 4,
+      "branches": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_steps": 537,
+      "signal_completion": [
+        171,
+        223,
+        262,
+        321
+      ],
+      "first_tap": [
+        136,
+        179,
+        181,
+        213
+      ],
+      "extinction": [
+        341,
+        283,
+        360,
+        409
+      ],
+      "finish": 409,
+      "peak": 224,
+      "bound": 396,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 310,
+      "native_completion_checks": 41
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 4,
+      "branches": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_steps": 529,
+      "signal_completion": [
+        52,
+        100,
+        118,
+        141
+      ],
+      "first_tap": [
+        1,
+        12,
+        30,
+        91
+      ],
+      "extinction": [
+        337,
+        374,
+        354,
+        401
+      ],
+      "finish": 401,
+      "peak": 172,
+      "bound": 396,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 302,
+      "native_completion_checks": 41
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 4,
+      "branches": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "native_steps": 498,
+      "signal_completion": [
+        178,
+        187,
+        229,
+        237
+      ],
+      "first_tap": [
+        133,
+        140,
+        152,
+        176
+      ],
+      "extinction": [
+        345,
+        370,
+        362,
+        368
+      ],
+      "finish": 370,
+      "peak": 234,
+      "bound": 408,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 267,
+      "native_completion_checks": 39
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 4,
+      "branches": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "native_steps": 507,
+      "signal_completion": [
+        60,
+        118,
+        144,
+        215
+      ],
+      "first_tap": [
+        2,
+        16,
+        65,
+        157
+      ],
+      "extinction": [
+        302,
+        356,
+        379,
+        328
+      ],
+      "finish": 379,
+      "peak": 192,
+      "bound": 408,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 276,
+      "native_completion_checks": 40
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 6,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 619,
+      "signal_completion": [
+        154,
+        227,
+        308,
+        273,
+        319,
+        379
+      ],
+      "first_tap": [
+        130,
+        158,
+        223,
+        230,
+        295,
+        317
+      ],
+      "extinction": [
+        324,
+        432,
+        459,
+        491,
+        458,
+        488
+      ],
+      "finish": 491,
+      "peak": 290,
+      "bound": 466,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 297,
+      "native_completion_checks": 56
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 6,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 612,
+      "signal_completion": [
+        42,
+        122,
+        184,
+        282,
+        226,
+        244
+      ],
+      "first_tap": [
+        3,
+        28,
+        132,
+        183,
+        197,
+        210
+      ],
+      "extinction": [
+        396,
+        392,
+        472,
+        474,
+        455,
+        484
+      ],
+      "finish": 484,
+      "peak": 258,
+      "bound": 466,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 290,
+      "native_completion_checks": 55
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 6,
+      "branches": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_steps": 687,
+      "signal_completion": [
+        171,
+        200,
+        272,
+        316,
+        322,
+        358
+      ],
+      "first_tap": [
+        138,
+        161,
+        181,
+        190,
+        204,
+        219
+      ],
+      "extinction": [
+        371,
+        396,
+        365,
+        497,
+        505,
+        559
+      ],
+      "finish": 559,
+      "peak": 304,
+      "bound": 496,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 363,
+      "native_completion_checks": 58
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 6,
+      "branches": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_steps": 633,
+      "signal_completion": [
+        156,
+        233,
+        265,
+        323,
+        335,
+        347
+      ],
+      "first_tap": [
+        2,
+        15,
+        27,
+        43,
+        120,
+        183
+      ],
+      "extinction": [
+        285,
+        388,
+        380,
+        505,
+        495,
+        413
+      ],
+      "finish": 505,
+      "peak": 262,
+      "bound": 496,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 309,
+      "native_completion_checks": 56
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 6,
+      "branches": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "native_steps": 621,
+      "signal_completion": [
+        163,
+        186,
+        233,
+        255,
+        325,
+        356
+      ],
+      "first_tap": [
+        130,
+        151,
+        182,
+        230,
+        262,
+        299
+      ],
+      "extinction": [
+        318,
+        312,
+        335,
+        427,
+        477,
+        493
+      ],
+      "finish": 493,
+      "peak": 284,
+      "bound": 510,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 289,
+      "native_completion_checks": 56
+    },
+    {
+      "kind": "matched_copy",
+      "stages": 6,
+      "branches": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "native_steps": 610,
+      "signal_completion": [
+        85,
+        197,
+        223,
+        268,
+        287,
+        314
+      ],
+      "first_tap": [
+        48,
+        65,
+        131,
+        206,
+        229,
+        294
+      ],
+      "extinction": [
+        252,
+        337,
+        456,
+        438,
+        482,
+        458
+      ],
+      "finish": 482,
+      "peak": 262,
+      "bound": 510,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 278,
+      "native_completion_checks": 56
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 2,
+      "branches": [
+        0,
+        2,
+        2
+      ],
+      "native_steps": 411,
+      "signal_completion": [
+        47,
+        75
+      ],
+      "first_tap": [
+        1,
+        31
+      ],
+      "extinction": [
+        283,
+        218
+      ],
+      "finish": 283,
+      "peak": 118,
+      "bound": 296,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 292,
+      "native_completion_checks": 25
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 2,
+      "branches": [
+        0,
+        2,
+        2
+      ],
+      "native_steps": 401,
+      "signal_completion": [
+        34,
+        63
+      ],
+      "first_tap": [
+        6,
+        22
+      ],
+      "extinction": [
+        236,
+        273
+      ],
+      "finish": 273,
+      "peak": 108,
+      "bound": 296,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 282,
+      "native_completion_checks": 25
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 2,
+      "branches": [
+        1,
+        1,
+        0
+      ],
+      "native_steps": 363,
+      "signal_completion": [
+        51,
+        116
+      ],
+      "first_tap": [
+        8,
+        20
+      ],
+      "extinction": [
+        224,
+        235
+      ],
+      "finish": 235,
+      "peak": 112,
+      "bound": 258,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 236,
+      "native_completion_checks": 24
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 2,
+      "branches": [
+        1,
+        1,
+        0
+      ],
+      "native_steps": 441,
+      "signal_completion": [
+        55,
+        87
+      ],
+      "first_tap": [
+        6,
+        22
+      ],
+      "extinction": [
+        299,
+        313
+      ],
+      "finish": 313,
+      "peak": 104,
+      "bound": 258,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 314,
+      "native_completion_checks": 26
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 2,
+      "branches": [
+        2,
+        0,
+        1
+      ],
+      "native_steps": 377,
+      "signal_completion": [
+        72,
+        171
+      ],
+      "first_tap": [
+        4,
+        41
+      ],
+      "extinction": [
+        219,
+        249
+      ],
+      "finish": 249,
+      "peak": 128,
+      "bound": 288,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 256,
+      "native_completion_checks": 24
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 2,
+      "branches": [
+        2,
+        0,
+        1
+      ],
+      "native_steps": 423,
+      "signal_completion": [
+        45,
+        153
+      ],
+      "first_tap": [
+        5,
+        60
+      ],
+      "extinction": [
+        269,
+        295
+      ],
+      "finish": 295,
+      "peak": 128,
+      "bound": 288,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 302,
+      "native_completion_checks": 25
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 3,
+      "branches": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "native_steps": 470,
+      "signal_completion": [
+        32,
+        80,
+        158
+      ],
+      "first_tap": [
+        1,
+        34,
+        88
+      ],
+      "extinction": [
+        242,
+        248,
+        342
+      ],
+      "finish": 342,
+      "peak": 134,
+      "bound": 334,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 306,
+      "native_completion_checks": 32
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 3,
+      "branches": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "native_steps": 522,
+      "signal_completion": [
+        44,
+        111,
+        163
+      ],
+      "first_tap": [
+        4,
+        31,
+        45
+      ],
+      "extinction": [
+        288,
+        267,
+        394
+      ],
+      "finish": 394,
+      "peak": 148,
+      "bound": 334,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 358,
+      "native_completion_checks": 34
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 3,
+      "branches": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "native_steps": 437,
+      "signal_completion": [
+        65,
+        83,
+        148
+      ],
+      "first_tap": [
+        9,
+        13,
+        51
+      ],
+      "extinction": [
+        309,
+        308,
+        293
+      ],
+      "finish": 309,
+      "peak": 150,
+      "bound": 342,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 265,
+      "native_completion_checks": 32
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 3,
+      "branches": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "native_steps": 403,
+      "signal_completion": [
+        35,
+        79,
+        159
+      ],
+      "first_tap": [
+        16,
+        27,
+        77
+      ],
+      "extinction": [
+        260,
+        275,
+        221
+      ],
+      "finish": 275,
+      "peak": 150,
+      "bound": 342,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 231,
+      "native_completion_checks": 31
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 3,
+      "branches": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "native_steps": 474,
+      "signal_completion": [
+        68,
+        99,
+        161
+      ],
+      "first_tap": [
+        30,
+        46,
+        82
+      ],
+      "extinction": [
+        267,
+        266,
+        346
+      ],
+      "finish": 346,
+      "peak": 156,
+      "bound": 304,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 306,
+      "native_completion_checks": 32
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 3,
+      "branches": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "native_steps": 473,
+      "signal_completion": [
+        52,
+        95,
+        138
+      ],
+      "first_tap": [
+        16,
+        61,
+        89
+      ],
+      "extinction": [
+        284,
+        290,
+        345
+      ],
+      "finish": 345,
+      "peak": 152,
+      "bound": 304,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 305,
+      "native_completion_checks": 33
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 4,
+      "branches": [
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "native_steps": 531,
+      "signal_completion": [
+        52,
+        87,
+        186,
+        183
+      ],
+      "first_tap": [
+        11,
+        49,
+        62,
+        99
+      ],
+      "extinction": [
+        403,
+        313,
+        315,
+        343
+      ],
+      "finish": 403,
+      "peak": 174,
+      "bound": 388,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 317,
+      "native_completion_checks": 41
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 4,
+      "branches": [
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "native_steps": 508,
+      "signal_completion": [
+        102,
+        161,
+        211,
+        225
+      ],
+      "first_tap": [
+        8,
+        28,
+        66,
+        85
+      ],
+      "extinction": [
+        380,
+        310,
+        362,
+        318
+      ],
+      "finish": 380,
+      "peak": 210,
+      "bound": 388,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 294,
+      "native_completion_checks": 40
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 4,
+      "branches": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "native_steps": 493,
+      "signal_completion": [
+        79,
+        123,
+        284,
+        203
+      ],
+      "first_tap": [
+        12,
+        72,
+        114,
+        134
+      ],
+      "extinction": [
+        300,
+        354,
+        365,
+        331
+      ],
+      "finish": 365,
+      "peak": 190,
+      "bound": 398,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 265,
+      "native_completion_checks": 40
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 4,
+      "branches": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "native_steps": 475,
+      "signal_completion": [
+        44,
+        94,
+        123,
+        227
+      ],
+      "first_tap": [
+        31,
+        49,
+        101,
+        133
+      ],
+      "extinction": [
+        315,
+        334,
+        310,
+        347
+      ],
+      "finish": 347,
+      "peak": 194,
+      "bound": 398,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 247,
+      "native_completion_checks": 39
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 4,
+      "branches": [
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "native_steps": 491,
+      "signal_completion": [
+        58,
+        82,
+        100,
+        147
+      ],
+      "first_tap": [
+        1,
+        8,
+        28,
+        37
+      ],
+      "extinction": [
+        350,
+        363,
+        328,
+        342
+      ],
+      "finish": 363,
+      "peak": 172,
+      "bound": 358,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 271,
+      "native_completion_checks": 40
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 4,
+      "branches": [
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "native_steps": 574,
+      "signal_completion": [
+        73,
+        108,
+        143,
+        175
+      ],
+      "first_tap": [
+        1,
+        28,
+        81,
+        116
+      ],
+      "extinction": [
+        319,
+        446,
+        366,
+        349
+      ],
+      "finish": 446,
+      "peak": 184,
+      "bound": 358,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 354,
+      "native_completion_checks": 41
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 6,
+      "branches": [
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "native_steps": 685,
+      "signal_completion": [
+        136,
+        164,
+        295,
+        302,
+        291,
+        384
+      ],
+      "first_tap": [
+        16,
+        96,
+        162,
+        202,
+        205,
+        282
+      ],
+      "extinction": [
+        328,
+        495,
+        515,
+        399,
+        457,
+        557
+      ],
+      "finish": 557,
+      "peak": 270,
+      "bound": 484,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 344,
+      "native_completion_checks": 55
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 6,
+      "branches": [
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "native_steps": 679,
+      "signal_completion": [
+        60,
+        187,
+        220,
+        243,
+        323,
+        390
+      ],
+      "first_tap": [
+        5,
+        36,
+        57,
+        88,
+        153,
+        169
+      ],
+      "extinction": [
+        346,
+        388,
+        332,
+        386,
+        424,
+        551
+      ],
+      "finish": 551,
+      "peak": 254,
+      "bound": 484,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 338,
+      "native_completion_checks": 58
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 6,
+      "branches": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "native_steps": 607,
+      "signal_completion": [
+        43,
+        115,
+        155,
+        234,
+        293,
+        384
+      ],
+      "first_tap": [
+        10,
+        31,
+        59,
+        113,
+        138,
+        197
+      ],
+      "extinction": [
+        424,
+        440,
+        320,
+        439,
+        466,
+        479
+      ],
+      "finish": 479,
+      "peak": 238,
+      "bound": 516,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 258,
+      "native_completion_checks": 53
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 6,
+      "branches": [
+        1,
+        1,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "native_steps": 631,
+      "signal_completion": [
+        84,
+        192,
+        311,
+        346,
+        407,
+        434
+      ],
+      "first_tap": [
+        48,
+        103,
+        156,
+        180,
+        226,
+        260
+      ],
+      "extinction": [
+        440,
+        391,
+        364,
+        477,
+        428,
+        503
+      ],
+      "finish": 503,
+      "peak": 268,
+      "bound": 516,
+      "resource_recurrent_ceiling": 112,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 282,
+      "native_completion_checks": 55
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 6,
+      "branches": [
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      "native_steps": 595,
+      "signal_completion": [
+        135,
+        177,
+        233,
+        251,
+        300,
+        281
+      ],
+      "first_tap": [
+        6,
+        11,
+        64,
+        78,
+        118,
+        131
+      ],
+      "extinction": [
+        376,
+        461,
+        443,
+        467,
+        459,
+        456
+      ],
+      "finish": 467,
+      "peak": 264,
+      "bound": 522,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 256,
+      "native_completion_checks": 54
+    },
+    {
+      "kind": "matched_transform",
+      "stages": 6,
+      "branches": [
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      "native_steps": 599,
+      "signal_completion": [
+        89,
+        200,
+        259,
+        279,
+        318,
+        344
+      ],
+      "first_tap": [
+        16,
+        50,
+        106,
+        157,
+        185,
+        230
+      ],
+      "extinction": [
+        442,
+        437,
+        418,
+        469,
+        430,
+        471
+      ],
+      "finish": 471,
+      "peak": 282,
+      "bound": 522,
+      "resource_recurrent_ceiling": 80,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 260,
+      "native_completion_checks": 53
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        0,
+        0,
+        0
+      ],
+      "native_steps": 427,
+      "signal_completion": [
+        58,
+        135
+      ],
+      "first_tap": [
+        1,
+        26
+      ],
+      "extinction": [
+        268,
+        299
+      ],
+      "finish": 299,
+      "peak": 132,
+      "bound": 280,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 277,
+      "native_completion_checks": 26
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        0,
+        0,
+        0
+      ],
+      "native_steps": 412,
+      "signal_completion": [
+        123,
+        147
+      ],
+      "first_tap": [
+        11,
+        33
+      ],
+      "extinction": [
+        271,
+        284
+      ],
+      "finish": 284,
+      "peak": 122,
+      "bound": 280,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 262,
+      "native_completion_checks": 25
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 497,
+      "signal_completion": [
+        108,
+        112,
+        146
+      ],
+      "first_tap": [
+        55,
+        70,
+        96
+      ],
+      "extinction": [
+        369,
+        339,
+        332
+      ],
+      "finish": 369,
+      "peak": 174,
+      "bound": 326,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 302,
+      "native_completion_checks": 32
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 528,
+      "signal_completion": [
+        48,
+        100,
+        145
+      ],
+      "first_tap": [
+        6,
+        54,
+        95
+      ],
+      "extinction": [
+        321,
+        381,
+        400
+      ],
+      "finish": 400,
+      "peak": 146,
+      "bound": 326,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 333,
+      "native_completion_checks": 34
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 555,
+      "signal_completion": [
+        23,
+        157,
+        278,
+        320
+      ],
+      "first_tap": [
+        1,
+        22,
+        140,
+        162
+      ],
+      "extinction": [
+        335,
+        275,
+        342,
+        427
+      ],
+      "finish": 427,
+      "peak": 192,
+      "bound": 380,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 308,
+      "native_completion_checks": 40
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 526,
+      "signal_completion": [
+        73,
+        201,
+        196,
+        195
+      ],
+      "first_tap": [
+        27,
+        85,
+        122,
+        174
+      ],
+      "extinction": [
+        272,
+        390,
+        391,
+        398
+      ],
+      "finish": 398,
+      "peak": 206,
+      "bound": 380,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 279,
+      "native_completion_checks": 41
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        1,
+        0,
+        0
+      ],
+      "native_steps": 511,
+      "signal_completion": [
+        67,
+        118
+      ],
+      "first_tap": [
+        4,
+        41
+      ],
+      "extinction": [
+        383,
+        364
+      ],
+      "finish": 383,
+      "peak": 130,
+      "bound": 272,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 365,
+      "native_completion_checks": 28
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        1,
+        0,
+        0
+      ],
+      "native_steps": 403,
+      "signal_completion": [
+        15,
+        80
+      ],
+      "first_tap": [
+        4,
+        37
+      ],
+      "extinction": [
+        275,
+        274
+      ],
+      "finish": 275,
+      "peak": 124,
+      "bound": 272,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 257,
+      "native_completion_checks": 25
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 416,
+      "signal_completion": [
+        121,
+        114,
+        159
+      ],
+      "first_tap": [
+        12,
+        54,
+        98
+      ],
+      "extinction": [
+        285,
+        279,
+        288
+      ],
+      "finish": 288,
+      "peak": 166,
+      "bound": 318,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 225,
+      "native_completion_checks": 30
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 449,
+      "signal_completion": [
+        63,
+        124,
+        167
+      ],
+      "first_tap": [
+        6,
+        83,
+        93
+      ],
+      "extinction": [
+        243,
+        295,
+        321
+      ],
+      "finish": 321,
+      "peak": 162,
+      "bound": 318,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 258,
+      "native_completion_checks": 33
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 521,
+      "signal_completion": [
+        112,
+        142,
+        176,
+        300
+      ],
+      "first_tap": [
+        30,
+        48,
+        104,
+        184
+      ],
+      "extinction": [
+        296,
+        381,
+        355,
+        393
+      ],
+      "finish": 393,
+      "peak": 196,
+      "bound": 372,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 278,
+      "native_completion_checks": 40
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 562,
+      "signal_completion": [
+        44,
+        162,
+        191,
+        242
+      ],
+      "first_tap": [
+        3,
+        35,
+        59,
+        149
+      ],
+      "extinction": [
+        420,
+        434,
+        418,
+        426
+      ],
+      "finish": 434,
+      "peak": 186,
+      "bound": 372,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 319,
+      "native_completion_checks": 42
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        0,
+        0,
+        0
+      ],
+      "native_steps": 380,
+      "signal_completion": [
+        55,
+        59
+      ],
+      "first_tap": [
+        6,
+        15
+      ],
+      "extinction": [
+        252,
+        237
+      ],
+      "finish": 252,
+      "peak": 112,
+      "bound": 262,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 258,
+      "native_completion_checks": 24
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        0,
+        0,
+        0
+      ],
+      "native_steps": 377,
+      "signal_completion": [
+        88,
+        146
+      ],
+      "first_tap": [
+        12,
+        22
+      ],
+      "extinction": [
+        249,
+        245
+      ],
+      "finish": 249,
+      "peak": 120,
+      "bound": 262,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 255,
+      "native_completion_checks": 24
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 477,
+      "signal_completion": [
+        106,
+        148,
+        236
+      ],
+      "first_tap": [
+        18,
+        54,
+        73
+      ],
+      "extinction": [
+        274,
+        276,
+        349
+      ],
+      "finish": 349,
+      "peak": 162,
+      "bound": 308,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 310,
+      "native_completion_checks": 32
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 507,
+      "signal_completion": [
+        48,
+        168,
+        147
+      ],
+      "first_tap": [
+        6,
+        12,
+        30
+      ],
+      "extinction": [
+        318,
+        379,
+        282
+      ],
+      "finish": 379,
+      "peak": 162,
+      "bound": 308,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 340,
+      "native_completion_checks": 33
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 498,
+      "signal_completion": [
+        89,
+        153,
+        167,
+        222
+      ],
+      "first_tap": [
+        6,
+        45,
+        61,
+        64
+      ],
+      "extinction": [
+        324,
+        353,
+        311,
+        370
+      ],
+      "finish": 370,
+      "peak": 196,
+      "bound": 362,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 279,
+      "native_completion_checks": 39
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 482,
+      "signal_completion": [
+        44,
+        82,
+        122,
+        211
+      ],
+      "first_tap": [
+        5,
+        8,
+        53,
+        61
+      ],
+      "extinction": [
+        350,
+        354,
+        316,
+        347
+      ],
+      "finish": 354,
+      "peak": 172,
+      "bound": 362,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 263,
+      "native_completion_checks": 40
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        0,
+        0,
+        0
+      ],
+      "native_steps": 539,
+      "signal_completion": [
+        23,
+        112
+      ],
+      "first_tap": [
+        5,
+        44
+      ],
+      "extinction": [
+        411,
+        310
+      ],
+      "finish": 411,
+      "peak": 132,
+      "bound": 320,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 332,
+      "native_completion_checks": 29
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        0,
+        0,
+        0
+      ],
+      "native_steps": 525,
+      "signal_completion": [
+        20,
+        52
+      ],
+      "first_tap": [
+        1,
+        16
+      ],
+      "extinction": [
+        397,
+        363
+      ],
+      "finish": 397,
+      "peak": 130,
+      "bound": 320,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 318,
+      "native_completion_checks": 29
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 634,
+      "signal_completion": [
+        63,
+        165,
+        223
+      ],
+      "first_tap": [
+        24,
+        49,
+        91
+      ],
+      "extinction": [
+        448,
+        398,
+        506
+      ],
+      "finish": 506,
+      "peak": 172,
+      "bound": 366,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 382,
+      "native_completion_checks": 37
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 578,
+      "signal_completion": [
+        49,
+        94,
+        161
+      ],
+      "first_tap": [
+        11,
+        68,
+        83
+      ],
+      "extinction": [
+        450,
+        377,
+        439
+      ],
+      "finish": 450,
+      "peak": 164,
+      "bound": 366,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 326,
+      "native_completion_checks": 37
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 666,
+      "signal_completion": [
+        48,
+        71,
+        179,
+        234
+      ],
+      "first_tap": [
+        25,
+        28,
+        118,
+        170
+      ],
+      "extinction": [
+        538,
+        426,
+        333,
+        358
+      ],
+      "finish": 538,
+      "peak": 210,
+      "bound": 420,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 362,
+      "native_completion_checks": 45
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 572,
+      "signal_completion": [
+        157,
+        116,
+        168,
+        203
+      ],
+      "first_tap": [
+        29,
+        48,
+        63,
+        83
+      ],
+      "extinction": [
+        444,
+        367,
+        313,
+        381
+      ],
+      "finish": 444,
+      "peak": 210,
+      "bound": 420,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 268,
+      "native_completion_checks": 42
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        1,
+        0,
+        0
+      ],
+      "native_steps": 554,
+      "signal_completion": [
+        56,
+        156
+      ],
+      "first_tap": [
+        5,
+        28
+      ],
+      "extinction": [
+        426,
+        372
+      ],
+      "finish": 426,
+      "peak": 140,
+      "bound": 316,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 343,
+      "native_completion_checks": 30
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 2,
+      "branches": [
+        1,
+        0,
+        0
+      ],
+      "native_steps": 604,
+      "signal_completion": [
+        100,
+        126
+      ],
+      "first_tap": [
+        13,
+        67
+      ],
+      "extinction": [
+        476,
+        326
+      ],
+      "finish": 476,
+      "peak": 148,
+      "bound": 316,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 393,
+      "native_completion_checks": 31
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 554,
+      "signal_completion": [
+        86,
+        120,
+        148
+      ],
+      "first_tap": [
+        6,
+        63,
+        105
+      ],
+      "extinction": [
+        426,
+        302,
+        262
+      ],
+      "finish": 426,
+      "peak": 184,
+      "bound": 362,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 298,
+      "native_completion_checks": 36
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 3,
+      "branches": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 555,
+      "signal_completion": [
+        92,
+        114,
+        162
+      ],
+      "first_tap": [
+        33,
+        47,
+        120
+      ],
+      "extinction": [
+        427,
+        397,
+        303
+      ],
+      "finish": 427,
+      "peak": 172,
+      "bound": 362,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 299,
+      "native_completion_checks": 34
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 678,
+      "signal_completion": [
+        77,
+        85,
+        155,
+        193
+      ],
+      "first_tap": [
+        19,
+        50,
+        78,
+        161
+      ],
+      "extinction": [
+        550,
+        423,
+        372,
+        404
+      ],
+      "finish": 550,
+      "peak": 192,
+      "bound": 416,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 370,
+      "native_completion_checks": 45
+    },
+    {
+      "kind": "recurrent_template_chain",
+      "stages": 4,
+      "branches": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_steps": 625,
+      "signal_completion": [
+        68,
+        118,
+        160,
+        356
+      ],
+      "first_tap": [
+        2,
+        44,
+        64,
+        103
+      ],
+      "extinction": [
+        497,
+        395,
+        377,
+        416
+      ],
+      "finish": 497,
+      "peak": 216,
+      "bound": 416,
+      "resource_recurrent_ceiling": 128,
+      "remaining_retiring_agents": 0,
+      "resource_steps": 317,
+      "native_completion_checks": 42
+    }
+  ],
+  "matched_root_comparisons": 24,
+  "survey": {
+    "stats": {
+      "bare_native_steps": 13387,
+      "bare_growth": 146,
+      "retirement_native_steps": 56329,
+      "retirement_empty": 141,
+      "alternate_native_steps": 11503,
+      "alternate_empty": 141,
+      "bare_bounded": 90,
+      "retirement_budget": 83,
+      "retirement_residue": 46,
+      "bare_terminal": 34
+    },
+    "rows": [
+      {
+        "parent": "parent",
+        "frontier": 7,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 78,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 92,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 220
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 8,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 77,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 91,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 186
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 9,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 80,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 66
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 258
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 10,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 79,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 80
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 244
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 11,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 78,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 98
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 248
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 12,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 77,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 76
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 328
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 13,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 76,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 62
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 264
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 14,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 75,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 82
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 326
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 15,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 74,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 46,
+            "bare": "growth",
+            "terminal_population": 6
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 70,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 16,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 73,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 45,
+            "bare": "growth",
+            "terminal_population": 6
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 69,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 17,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 72,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 44,
+            "bare": "growth",
+            "terminal_population": 6
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 68,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 18,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "residue",
+            "native_steps": 55,
+            "bare": "terminal",
+            "terminal_population": 12
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 69,
+            "bare": "terminal",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 71,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 26,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 142
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 59,
+            "bare": "growth",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 89,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 27,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 184
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 58,
+            "bare": "growth",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 88,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 28,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 194
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 57,
+            "bare": "growth",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 87,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 29,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 174
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 56,
+            "bare": "growth",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 86,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 30,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 166
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 55,
+            "bare": "growth",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 85,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "parent",
+        "frontier": 31,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 146
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 54,
+            "bare": "growth",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 84,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 22,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 20
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 129,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 174
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 32,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 62
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 135,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 125,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 33,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 40
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 134,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 124,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 36,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 131,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 87,
+            "bare": "growth",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 82
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 37,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 130,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 86,
+            "bare": "growth",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 102
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 38,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 129,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 85,
+            "bare": "growth",
+            "terminal_population": 2
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 94
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 39,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 42
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 118,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 128,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 40,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 38
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 117,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 127,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 41,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 12
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 142,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 142
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 43,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 86,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 92,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 82,
+            "bare": "growth",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 44,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 85,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 91,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 81,
+            "bare": "growth",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 45,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 84,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 90,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 80,
+            "bare": "growth",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 46,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 83,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 89,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 79,
+            "bare": "growth",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 47,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 82,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 88,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 78,
+            "bare": "growth",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 51,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 12
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 148,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 154
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 52,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 10
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 147,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 182
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 53,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 8
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 146,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 150
+          }
+        ]
+      },
+      {
+        "parent": "72",
+        "frontier": 58,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 22
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 99,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 123,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 4,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 46,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 44,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 50,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 5,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 45,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 61,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 31,
+            "bare": "terminal",
+            "terminal_population": 4
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 6,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 54,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 56,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 54,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 7,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 55,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 59,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 53,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 32,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 34,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 500
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 25,
+            "bare": "terminal",
+            "terminal_population": 2
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 33,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 33,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 494
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 24,
+            "bare": "terminal",
+            "terminal_population": 2
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 34,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 32,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 496
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 23,
+            "bare": "terminal",
+            "terminal_population": 2
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 38,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 28,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 32,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 21,
+            "bare": "terminal",
+            "terminal_population": 8
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 39,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 27,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 31,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 20,
+            "bare": "terminal",
+            "terminal_population": 8
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 40,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 26,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 30,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 19,
+            "bare": "terminal",
+            "terminal_population": 8
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 41,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 25,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 29,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 18,
+            "bare": "terminal",
+            "terminal_population": 8
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 65,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 30
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 75,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 43,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 66,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 38
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 74,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 42,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 71,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 39,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 41,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 39,
+            "bare": "terminal",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 73,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 37,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 39,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 29,
+            "bare": "terminal",
+            "terminal_population": 2
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 74,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 26
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 82,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 50,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 75,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 56
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 81,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 49,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "264",
+        "frontier": 76,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 38
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 80,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 48,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 15,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 590
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 118,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 470
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 16,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 690
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 117,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 492
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 17,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 572
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 116,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 452
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 18,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 133,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 46,
+            "bare": "terminal",
+            "terminal_population": 42
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 46,
+            "bare": "terminal",
+            "terminal_population": 42
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 24,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 49,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 47,
+            "bare": "growth",
+            "terminal_population": 4
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 39,
+            "bare": "terminal",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 25,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 48,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 46,
+            "bare": "growth",
+            "terminal_population": 4
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 38,
+            "bare": "terminal",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 26,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 47,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 45,
+            "bare": "growth",
+            "terminal_population": 4
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 37,
+            "bare": "terminal",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 27,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 46,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 44,
+            "bare": "growth",
+            "terminal_population": 4
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 36,
+            "bare": "terminal",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 28,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 45,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "residue",
+            "native_steps": 43,
+            "bare": "growth",
+            "terminal_population": 4
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 35,
+            "bare": "terminal",
+            "terminal_population": 6
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 31,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 76,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 54
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 742
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 32,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 99,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 326
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 440
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 33,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 98,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 346
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 432
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 34,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "residue",
+            "native_steps": 30,
+            "bare": "terminal",
+            "terminal_population": 40
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 97,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "residue",
+            "native_steps": 30,
+            "bare": "terminal",
+            "terminal_population": 40
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 40,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 160
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 492
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 157,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 56,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "residue",
+            "native_steps": 77,
+            "bare": "growth",
+            "terminal_population": 10
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 125,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 934
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 57,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "residue",
+            "native_steps": 76,
+            "bare": "growth",
+            "terminal_population": 10
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 124,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 936
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 58,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "residue",
+            "native_steps": 75,
+            "bare": "growth",
+            "terminal_population": 10
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 123,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 938
+          }
+        ]
+      },
+      {
+        "parent": "278",
+        "frontier": 59,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "residue",
+            "native_steps": 74,
+            "bare": "growth",
+            "terminal_population": 10
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 122,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 940
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 7,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 102,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 76
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 86,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 8,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 101,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 98
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 85,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 9,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 100,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 66
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 84,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 10,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 99,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 82
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 83,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 11,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 98,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 98
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 82,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 12,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 97,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 48
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 81,
+            "bare": "growth",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 16,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 76
+          },
+          {
+            "branch": 1,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 46
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 93,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 18,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 114
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 77,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 91,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 19,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 122
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 76,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 90,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 20,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 106
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 75,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 89,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 21,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 130
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 74,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 88,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 22,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 48
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 73,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 87,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 23,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 72
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 72,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 86,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 24,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 68
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 71,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 85,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 25,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 88
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 70,
+            "bare": "terminal",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "empty",
+            "native_steps": 84,
+            "bare": "bounded",
+            "terminal_population": 0
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 26,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 83,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 99,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 154
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 27,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 82,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 98,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 192
+          }
+        ]
+      },
+      {
+        "parent": "371",
+        "frontier": 28,
+        "branches": [
+          {
+            "branch": 0,
+            "status": "empty",
+            "native_steps": 81,
+            "bare": "growth",
+            "terminal_population": 0
+          },
+          {
+            "branch": 1,
+            "status": "empty",
+            "native_steps": 97,
+            "bare": "bounded",
+            "terminal_population": 0
+          },
+          {
+            "branch": 2,
+            "status": "budget",
+            "native_steps": 512,
+            "bare": "growth",
+            "terminal_population": 174
+          }
+        ]
+      }
+    ]
+  },
+  "native_completion_checks": 2854
+}

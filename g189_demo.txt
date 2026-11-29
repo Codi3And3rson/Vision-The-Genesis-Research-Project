@@ -1,0 +1,14 @@
+{
+  "batch_replay": {
+    "steps": 56938,
+    "segments": 1200,
+    "splits": 783
+  },
+  "exact_distinct_topologies": 1358,
+  "root_factorizations": 754,
+  "bridge_searches_regenerated": 24,
+  "bridge_descriptions": 16128,
+  "waste_searches_regenerated": 4,
+  "positive_controls_replayed": 2,
+  "exact_reproduction": false
+}

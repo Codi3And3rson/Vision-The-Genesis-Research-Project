@@ -1,0 +1,3 @@
+# Genesis Seed 1.09 — Defect-path boundary algebra
+
+Read `genesis_1_09_report.md` for proof assumptions, results, limitations and reproduction. The original kernel and inherited research are unchanged. New observers: `g109_boundary.py`, `g109_experiment.py`, `g109_scaling.py`, `g109_validate.py`, `g109_neutral.py`, `g109_neutral_sample.py`. Run `python -m unittest -v test_g109` for the nine selected regression checks. See `g109_validation_total.json` for independent aggregate replay and `g109_neutral_small.json` for completed restricted closure. The 36-root supplemental audit contains three budget-limited cases. Next G-110: critical defect-balanced renewal. No universally bounded active organization has been established.

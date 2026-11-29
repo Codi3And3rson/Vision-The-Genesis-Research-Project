@@ -1,0 +1,124 @@
+{
+  "batch_replay": {
+    "steps": 56938,
+    "segments": 1200,
+    "splits": 783
+  },
+  "batches": [
+    {
+      "start": 0,
+      "end": 100,
+      "stats": {
+        "steps": 9685,
+        "segments": 100,
+        "splits": 22
+      }
+    },
+    {
+      "start": 100,
+      "end": 200,
+      "stats": {
+        "steps": 10435,
+        "splits": 19,
+        "segments": 100
+      }
+    },
+    {
+      "start": 200,
+      "end": 300,
+      "stats": {
+        "steps": 6351,
+        "splits": 55,
+        "segments": 100
+      }
+    },
+    {
+      "start": 300,
+      "end": 400,
+      "stats": {
+        "steps": 12268,
+        "segments": 100,
+        "splits": 1
+      }
+    },
+    {
+      "start": 400,
+      "end": 500,
+      "stats": {
+        "steps": 6746,
+        "segments": 100,
+        "splits": 47
+      }
+    },
+    {
+      "start": 500,
+      "end": 600,
+      "stats": {
+        "steps": 7393,
+        "segments": 100,
+        "splits": 44
+      }
+    },
+    {
+      "start": 600,
+      "end": 700,
+      "stats": {
+        "steps": 725,
+        "segments": 100,
+        "splits": 97
+      }
+    },
+    {
+      "start": 700,
+      "end": 800,
+      "stats": {
+        "steps": 833,
+        "splits": 100,
+        "segments": 100
+      }
+    },
+    {
+      "start": 800,
+      "end": 900,
+      "stats": {
+        "steps": 656,
+        "splits": 100,
+        "segments": 100
+      }
+    },
+    {
+      "start": 900,
+      "end": 1000,
+      "stats": {
+        "steps": 473,
+        "splits": 99,
+        "segments": 100
+      }
+    },
+    {
+      "start": 1000,
+      "end": 1100,
+      "stats": {
+        "steps": 404,
+        "splits": 99,
+        "segments": 100
+      }
+    },
+    {
+      "start": 1100,
+      "end": 1200,
+      "stats": {
+        "steps": 969,
+        "splits": 100,
+        "segments": 100
+      }
+    }
+  ],
+  "exact_distinct_topologies": 1358,
+  "root_factorizations": 754,
+  "bridge_searches_regenerated": 24,
+  "bridge_descriptions": 16128,
+  "waste_searches_regenerated": 4,
+  "positive_controls_replayed": 2,
+  "exact_reproduction": false
+}

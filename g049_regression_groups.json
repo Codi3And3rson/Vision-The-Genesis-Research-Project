@@ -1,0 +1,101 @@
+[
+  {
+    "group": "early",
+    "modules": [
+      "test_genesis",
+      "test_explorer",
+      "test_invariant",
+      "test_resilience",
+      "test_recovery",
+      "test_functional",
+      "test_contact",
+      "test_exchange",
+      "test_bridge",
+      "test_assimilation",
+      "test_g011",
+      "test_g012",
+      "test_g013",
+      "test_g014",
+      "test_g015",
+      "test_g016",
+      "test_g017",
+      "test_g018",
+      "test_g019",
+      "test_g020"
+    ],
+    "tests": 330,
+    "passed": true,
+    "returncode": 0,
+    "duration_seconds": 39.89,
+    "log": "G049_REGRESSION_early.log"
+  },
+  {
+    "group": "middle",
+    "modules": [
+      "test_g021",
+      "test_g022",
+      "test_g023",
+      "test_g024",
+      "test_g025",
+      "test_g026"
+    ],
+    "tests": 143,
+    "passed": true,
+    "returncode": 0,
+    "duration_seconds": 49.76,
+    "log": "G049_REGRESSION_middle.log"
+  },
+  {
+    "group": "recent_A",
+    "modules": [
+      "test_g027",
+      "test_g028",
+      "test_g029",
+      "test_g030",
+      "test_g031",
+      "test_g032"
+    ],
+    "tests": 145,
+    "passed": true,
+    "returncode": 0,
+    "duration_seconds": 20.14,
+    "log": "G049_REGRESSION_recent_A.log"
+  },
+  {
+    "group": "recent_B",
+    "modules": [
+      "test_g033",
+      "test_g034",
+      "test_g035",
+      "test_g036",
+      "test_g037",
+      "test_g038"
+    ],
+    "tests": 172,
+    "passed": true,
+    "returncode": 0,
+    "duration_seconds": 5.77,
+    "log": "G049_REGRESSION_recent_B.log"
+  },
+  {
+    "group": "recent_C",
+    "modules": [
+      "test_g039",
+      "test_g040",
+      "test_g041",
+      "test_g042",
+      "test_g043",
+      "test_g044",
+      "test_g045",
+      "test_g046",
+      "test_g047",
+      "test_g048",
+      "test_g049"
+    ],
+    "tests": 524,
+    "passed": true,
+    "returncode": 0,
+    "duration_seconds": 58.77,
+    "log": "G049_REGRESSION_recent_C.log"
+  }
+]

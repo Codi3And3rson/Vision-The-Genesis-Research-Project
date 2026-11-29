@@ -1,0 +1,44 @@
+{
+  "exclusions": {
+    "original": {
+      "cases": 12,
+      "closed_negative": 12,
+      "root_conflicts": 12,
+      "stats": {
+        "nodes": 12,
+        "signature_conflict": 12
+      }
+    },
+    "alternatives": {
+      "cases": 36,
+      "closed_negative": 36,
+      "root_conflicts": 33,
+      "stats": {
+        "nodes": 36,
+        "signature_conflict": 33,
+        "propagations": 3,
+        "assignment_conflict": 3
+      }
+    },
+    "integrated": {
+      "cases": 60,
+      "closed_negative": 60,
+      "root_conflicts": 8,
+      "stats": {
+        "nodes": 72,
+        "propagations": 114,
+        "assignment_conflict": 22,
+        "signature_conflict": 44
+      }
+    }
+  },
+  "audit": {
+    "ideals": 4154,
+    "signature_matches": 4067,
+    "prefix_checks": 343,
+    "positive_controls": 33
+  },
+  "recurrence_controls": 5,
+  "negative_controls": 12,
+  "exact_reproduction": false
+}

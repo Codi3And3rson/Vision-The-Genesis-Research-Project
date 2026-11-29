@@ -1,0 +1,23 @@
+{
+  "cases": 22,
+  "distinct_branches": 17,
+  "excluded_through": 40,
+  "conditional": true,
+  "quota_cases": 209,
+  "frontier_interactions": 15135,
+  "frontier_batches": 2311,
+  "propagation_exclusions": 183,
+  "native_cut_exclusions": 15,
+  "cut_states": 17276,
+  "cut_trials": 17250,
+  "union_exclusions": 11,
+  "union_nodes": 2711,
+  "independent_frontier_audit": {
+    "frontiers": 209,
+    "native_replay_steps": 30270,
+    "propagation_checks": 209
+  },
+  "cut_regenerations": 26,
+  "optional_milp_confirmations": 11,
+  "autonomous_reproduction": false
+}

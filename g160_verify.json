@@ -1,0 +1,23 @@
+{
+  "replay": {
+    "construction_events": 2880,
+    "bypass_checks": 80,
+    "continuation_events": 40960,
+    "open_trials": 80,
+    "new_machinery_checks": 80,
+    "second_stage_trials": 80,
+    "saturated_controls": 220,
+    "prior_ledger_events": 860,
+    "prior_ledger_excluded": 86
+  },
+  "embed": {
+    "checks": {
+      "1": 16254,
+      "2": 138159,
+      "3": 724206,
+      "4": 2549169
+    },
+    "hits": 0,
+    "patterns": 3796
+  }
+}

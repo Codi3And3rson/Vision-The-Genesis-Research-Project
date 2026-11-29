@@ -1,0 +1,1209 @@
+{
+  "rows": [
+    {
+      "label": "phase:9",
+      "full": 14,
+      "targets": 14,
+      "controls": [
+        {
+          "mask": 15,
+          "K": 1,
+          "dynamic_nodes": 5,
+          "retained_nodes": 5
+        },
+        {
+          "mask": 29,
+          "K": 2,
+          "dynamic_nodes": 19,
+          "retained_nodes": 19
+        },
+        {
+          "mask": 43,
+          "K": 1,
+          "dynamic_nodes": 27,
+          "retained_nodes": 27
+        }
+      ]
+    },
+    {
+      "label": "phase:21",
+      "full": 1,
+      "targets": 1,
+      "controls": [
+        {
+          "mask": 99,
+          "K": 1,
+          "dynamic_nodes": 4,
+          "retained_nodes": 4
+        }
+      ]
+    },
+    {
+      "label": "phase:26",
+      "full": 5,
+      "targets": 5,
+      "controls": [
+        {
+          "mask": 75,
+          "K": 1,
+          "dynamic_nodes": 6,
+          "retained_nodes": 6
+        },
+        {
+          "mask": 77,
+          "K": 1,
+          "dynamic_nodes": 10,
+          "retained_nodes": 10
+        },
+        {
+          "mask": 105,
+          "K": 1,
+          "dynamic_nodes": 17,
+          "retained_nodes": 17
+        }
+      ]
+    },
+    {
+      "label": "phase:41",
+      "full": 14,
+      "targets": 14,
+      "controls": [
+        {
+          "mask": 15,
+          "K": 1,
+          "dynamic_nodes": 5,
+          "retained_nodes": 5
+        },
+        {
+          "mask": 29,
+          "K": 2,
+          "dynamic_nodes": 17,
+          "retained_nodes": 17
+        },
+        {
+          "mask": 46,
+          "K": 1,
+          "dynamic_nodes": 34,
+          "retained_nodes": 34
+        }
+      ]
+    },
+    {
+      "label": "phase:42",
+      "full": 23,
+      "targets": 23,
+      "controls": [
+        {
+          "mask": 15,
+          "K": 1,
+          "dynamic_nodes": 5,
+          "retained_nodes": 5
+        },
+        {
+          "mask": 29,
+          "K": 2,
+          "dynamic_nodes": 22,
+          "retained_nodes": 22
+        },
+        {
+          "mask": 39,
+          "K": 1,
+          "dynamic_nodes": 6,
+          "retained_nodes": 6
+        }
+      ]
+    },
+    {
+      "label": "random:0",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:1",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:2",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:3",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:4",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:5",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:6",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:7",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:8",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:9",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:10",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:11",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:12",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:13",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:14",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:15",
+      "full": 2,
+      "targets": 2,
+      "controls": [
+        {
+          "mask": 23,
+          "K": 2,
+          "dynamic_nodes": 8,
+          "retained_nodes": 8
+        },
+        {
+          "mask": 51,
+          "K": 1,
+          "dynamic_nodes": 5,
+          "retained_nodes": 5
+        }
+      ]
+    },
+    {
+      "label": "random:16",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:17",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:18",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "random:19",
+      "full": 0,
+      "targets": 0,
+      "controls": []
+    },
+    {
+      "label": "active:18",
+      "full": 507,
+      "targets": 507,
+      "controls": [
+        {
+          "mask": 49,
+          "K": 0,
+          "dynamic_nodes": 4,
+          "retained_nodes": 4
+        },
+        {
+          "mask": 50,
+          "K": 0,
+          "dynamic_nodes": 103,
+          "retained_nodes": 103
+        },
+        {
+          "mask": 52,
+          "K": 0,
+          "dynamic_nodes": 202,
+          "retained_nodes": 202
+        }
+      ]
+    },
+    {
+      "label": "mixed:12",
+      "full": 428,
+      "targets": 428,
+      "controls": [
+        {
+          "mask": 49,
+          "K": 0,
+          "dynamic_nodes": 4,
+          "retained_nodes": 4
+        },
+        {
+          "mask": 50,
+          "K": 0,
+          "dynamic_nodes": 88,
+          "retained_nodes": 88
+        },
+        {
+          "mask": 52,
+          "K": 0,
+          "dynamic_nodes": 172,
+          "retained_nodes": 172
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:0",
+      "full": 428,
+      "targets": 428,
+      "controls": [
+        {
+          "mask": 49,
+          "K": 0,
+          "dynamic_nodes": 4,
+          "retained_nodes": 4
+        },
+        {
+          "mask": 50,
+          "K": 0,
+          "dynamic_nodes": 88,
+          "retained_nodes": 88
+        },
+        {
+          "mask": 52,
+          "K": 0,
+          "dynamic_nodes": 172,
+          "retained_nodes": 172
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:1",
+      "full": 424,
+      "targets": 424,
+      "controls": [
+        {
+          "mask": 81,
+          "K": 0,
+          "dynamic_nodes": 4,
+          "retained_nodes": 4
+        },
+        {
+          "mask": 82,
+          "K": 0,
+          "dynamic_nodes": 77,
+          "retained_nodes": 77
+        },
+        {
+          "mask": 84,
+          "K": 0,
+          "dynamic_nodes": 150,
+          "retained_nodes": 150
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:3",
+      "full": 478,
+      "targets": 478,
+      "controls": [
+        {
+          "mask": 49,
+          "K": 1,
+          "dynamic_nodes": 4,
+          "retained_nodes": 4
+        },
+        {
+          "mask": 50,
+          "K": 1,
+          "dynamic_nodes": 97,
+          "retained_nodes": 97
+        },
+        {
+          "mask": 52,
+          "K": 1,
+          "dynamic_nodes": 190,
+          "retained_nodes": 190
+        }
+      ]
+    },
+    {
+      "label": "mixed:12:9",
+      "full": 379,
+      "targets": 379,
+      "controls": [
+        {
+          "mask": 49,
+          "K": 0,
+          "dynamic_nodes": 4,
+          "retained_nodes": 4
+        },
+        {
+          "mask": 50,
+          "K": 0,
+          "dynamic_nodes": 79,
+          "retained_nodes": 79
+        },
+        {
+          "mask": 52,
+          "K": 0,
+          "dynamic_nodes": 154,
+          "retained_nodes": 154
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "prefix_checks": 21381,
+    "full_ideals": 2703,
+    "target_controls": 33
+  },
+  "order_witness": {
+    "label": "phase:9",
+    "state": {
+      "format": "genesis-ic-0.1",
+      "capacity": 20000,
+      "fuel": 1000000,
+      "tick": 64,
+      "next_id": 159,
+      "agents": [
+        [
+          129,
+          "gamma"
+        ],
+        [
+          133,
+          "gamma"
+        ],
+        [
+          134,
+          "gamma"
+        ],
+        [
+          137,
+          "gamma"
+        ],
+        [
+          138,
+          "gamma"
+        ],
+        [
+          139,
+          "delta"
+        ],
+        [
+          141,
+          "gamma"
+        ],
+        [
+          142,
+          "gamma"
+        ],
+        [
+          144,
+          "delta"
+        ],
+        [
+          145,
+          "gamma"
+        ],
+        [
+          146,
+          "gamma"
+        ],
+        [
+          147,
+          "delta"
+        ],
+        [
+          148,
+          "delta"
+        ],
+        [
+          149,
+          "gamma"
+        ],
+        [
+          150,
+          "gamma"
+        ],
+        [
+          151,
+          "delta"
+        ],
+        [
+          153,
+          "gamma"
+        ],
+        [
+          154,
+          "gamma"
+        ],
+        [
+          155,
+          "delta"
+        ],
+        [
+          156,
+          "delta"
+        ],
+        [
+          157,
+          "gamma"
+        ],
+        [
+          158,
+          "gamma"
+        ]
+      ],
+      "wires": [
+        [
+          [
+            129,
+            0
+          ],
+          [
+            147,
+            0
+          ]
+        ],
+        [
+          [
+            129,
+            1
+          ],
+          [
+            133,
+            0
+          ]
+        ],
+        [
+          [
+            129,
+            2
+          ],
+          [
+            141,
+            0
+          ]
+        ],
+        [
+          [
+            133,
+            1
+          ],
+          [
+            153,
+            0
+          ]
+        ],
+        [
+          [
+            133,
+            2
+          ],
+          [
+            145,
+            0
+          ]
+        ],
+        [
+          [
+            134,
+            0
+          ],
+          [
+            138,
+            0
+          ]
+        ],
+        [
+          [
+            134,
+            1
+          ],
+          [
+            154,
+            0
+          ]
+        ],
+        [
+          [
+            134,
+            2
+          ],
+          [
+            146,
+            0
+          ]
+        ],
+        [
+          [
+            137,
+            0
+          ],
+          [
+            156,
+            0
+          ]
+        ],
+        [
+          [
+            137,
+            1
+          ],
+          [
+            144,
+            0
+          ]
+        ],
+        [
+          [
+            137,
+            2
+          ],
+          [
+            151,
+            0
+          ]
+        ],
+        [
+          [
+            138,
+            1
+          ],
+          [
+            148,
+            0
+          ]
+        ],
+        [
+          [
+            138,
+            2
+          ],
+          [
+            150,
+            0
+          ]
+        ],
+        [
+          [
+            139,
+            0
+          ],
+          [
+            155,
+            0
+          ]
+        ],
+        [
+          [
+            139,
+            1
+          ],
+          [
+            141,
+            1
+          ]
+        ],
+        [
+          [
+            139,
+            2
+          ],
+          [
+            142,
+            1
+          ]
+        ],
+        [
+          [
+            141,
+            2
+          ],
+          [
+            145,
+            1
+          ]
+        ],
+        [
+          [
+            142,
+            0
+          ],
+          [
+            149,
+            0
+          ]
+        ],
+        [
+          [
+            142,
+            2
+          ],
+          [
+            146,
+            1
+          ]
+        ],
+        [
+          [
+            144,
+            1
+          ],
+          [
+            145,
+            2
+          ]
+        ],
+        [
+          [
+            144,
+            2
+          ],
+          [
+            146,
+            2
+          ]
+        ],
+        [
+          [
+            147,
+            1
+          ],
+          [
+            149,
+            1
+          ]
+        ],
+        [
+          [
+            147,
+            2
+          ],
+          [
+            150,
+            1
+          ]
+        ],
+        [
+          [
+            148,
+            1
+          ],
+          [
+            149,
+            2
+          ]
+        ],
+        [
+          [
+            148,
+            2
+          ],
+          [
+            150,
+            2
+          ]
+        ],
+        [
+          [
+            151,
+            1
+          ],
+          [
+            153,
+            1
+          ]
+        ],
+        [
+          [
+            151,
+            2
+          ],
+          [
+            154,
+            1
+          ]
+        ],
+        [
+          [
+            153,
+            2
+          ],
+          [
+            157,
+            0
+          ]
+        ],
+        [
+          [
+            154,
+            2
+          ],
+          [
+            158,
+            0
+          ]
+        ],
+        [
+          [
+            155,
+            1
+          ],
+          [
+            157,
+            1
+          ]
+        ],
+        [
+          [
+            155,
+            2
+          ],
+          [
+            158,
+            1
+          ]
+        ],
+        [
+          [
+            156,
+            1
+          ],
+          [
+            157,
+            2
+          ]
+        ],
+        [
+          [
+            156,
+            2
+          ],
+          [
+            158,
+            2
+          ]
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        139,
+        155
+      ],
+      [
+        142,
+        149
+      ]
+    ],
+    "defect_order_ab": [
+      0,
+      2
+    ],
+    "defect_order_ba": [
+      1,
+      1
+    ],
+    "total": 2,
+    "final": {
+      "format": "genesis-ic-0.1",
+      "capacity": 20000,
+      "fuel": 999998,
+      "tick": 66,
+      "next_id": 159,
+      "agents": [
+        [
+          129,
+          "gamma"
+        ],
+        [
+          133,
+          "gamma"
+        ],
+        [
+          134,
+          "gamma"
+        ],
+        [
+          137,
+          "gamma"
+        ],
+        [
+          138,
+          "gamma"
+        ],
+        [
+          141,
+          "gamma"
+        ],
+        [
+          144,
+          "delta"
+        ],
+        [
+          145,
+          "gamma"
+        ],
+        [
+          146,
+          "gamma"
+        ],
+        [
+          147,
+          "delta"
+        ],
+        [
+          148,
+          "delta"
+        ],
+        [
+          150,
+          "gamma"
+        ],
+        [
+          151,
+          "delta"
+        ],
+        [
+          153,
+          "gamma"
+        ],
+        [
+          154,
+          "gamma"
+        ],
+        [
+          156,
+          "delta"
+        ],
+        [
+          157,
+          "gamma"
+        ],
+        [
+          158,
+          "gamma"
+        ]
+      ],
+      "wires": [
+        [
+          [
+            129,
+            0
+          ],
+          [
+            147,
+            0
+          ]
+        ],
+        [
+          [
+            129,
+            1
+          ],
+          [
+            133,
+            0
+          ]
+        ],
+        [
+          [
+            129,
+            2
+          ],
+          [
+            141,
+            0
+          ]
+        ],
+        [
+          [
+            133,
+            1
+          ],
+          [
+            153,
+            0
+          ]
+        ],
+        [
+          [
+            133,
+            2
+          ],
+          [
+            145,
+            0
+          ]
+        ],
+        [
+          [
+            134,
+            0
+          ],
+          [
+            138,
+            0
+          ]
+        ],
+        [
+          [
+            134,
+            1
+          ],
+          [
+            154,
+            0
+          ]
+        ],
+        [
+          [
+            134,
+            2
+          ],
+          [
+            146,
+            0
+          ]
+        ],
+        [
+          [
+            137,
+            0
+          ],
+          [
+            156,
+            0
+          ]
+        ],
+        [
+          [
+            137,
+            1
+          ],
+          [
+            144,
+            0
+          ]
+        ],
+        [
+          [
+            137,
+            2
+          ],
+          [
+            151,
+            0
+          ]
+        ],
+        [
+          [
+            138,
+            1
+          ],
+          [
+            148,
+            0
+          ]
+        ],
+        [
+          [
+            138,
+            2
+          ],
+          [
+            150,
+            0
+          ]
+        ],
+        [
+          [
+            141,
+            1
+          ],
+          [
+            157,
+            1
+          ]
+        ],
+        [
+          [
+            141,
+            2
+          ],
+          [
+            145,
+            1
+          ]
+        ],
+        [
+          [
+            144,
+            1
+          ],
+          [
+            145,
+            2
+          ]
+        ],
+        [
+          [
+            144,
+            2
+          ],
+          [
+            146,
+            2
+          ]
+        ],
+        [
+          [
+            146,
+            1
+          ],
+          [
+            147,
+            1
+          ]
+        ],
+        [
+          [
+            147,
+            2
+          ],
+          [
+            150,
+            1
+          ]
+        ],
+        [
+          [
+            148,
+            1
+          ],
+          [
+            158,
+            1
+          ]
+        ],
+        [
+          [
+            148,
+            2
+          ],
+          [
+            150,
+            2
+          ]
+        ],
+        [
+          [
+            151,
+            1
+          ],
+          [
+            153,
+            1
+          ]
+        ],
+        [
+          [
+            151,
+            2
+          ],
+          [
+            154,
+            1
+          ]
+        ],
+        [
+          [
+            153,
+            2
+          ],
+          [
+            157,
+            0
+          ]
+        ],
+        [
+          [
+            154,
+            2
+          ],
+          [
+            158,
+            0
+          ]
+        ],
+        [
+          [
+            156,
+            1
+          ],
+          [
+            157,
+            2
+          ]
+        ],
+        [
+          [
+            156,
+            2
+          ],
+          [
+            158,
+            2
+          ]
+        ]
+      ]
+    }
+  }
+}

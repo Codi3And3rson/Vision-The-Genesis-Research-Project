@@ -1,0 +1,17 @@
+{
+  "n": 10,
+  "raw_samples": 6000,
+  "seed": 940,
+  "candidates": 1839,
+  "counts": {
+    "cleanup:quiescent": 1792,
+    "oldest:quiescent": 1792,
+    "commute:quiescent": 1792,
+    "cleanup:population_bound": 38,
+    "oldest:population_bound": 39,
+    "commute:population_bound": 47,
+    "cleanup:other_cycle": 9,
+    "oldest:other_cycle": 8
+  },
+  "witnesses": []
+}

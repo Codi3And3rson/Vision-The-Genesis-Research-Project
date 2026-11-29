@@ -1,0 +1,27 @@
+{
+  "selective_release": {
+    "parent": "264",
+    "branch": 0,
+    "detached_at": 27,
+    "independent_steps": 1024,
+    "initial_receiver_agents_consumed_at": 20,
+    "receiver_minimum": 12,
+    "receiver_maximum": 52,
+    "release_steps": 6,
+    "observed_peak": 100,
+    "prepared_bound": 196,
+    "common_boundary_population": 24,
+    "exact_replay": true
+  },
+  "native_guard": {
+    "depth": 12,
+    "native_steps": 384,
+    "guard_steps": 48,
+    "detached_at": 17,
+    "first_tap": 233,
+    "completed_at": 259,
+    "detached_before_tap": true,
+    "peak": 174,
+    "bound": 298
+  }
+}

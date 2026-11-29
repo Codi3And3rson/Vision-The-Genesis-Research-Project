@@ -1,0 +1,100 @@
+{
+  "rows": [
+    {
+      "label": "active:18",
+      "K": 1,
+      "full_rounds": 6,
+      "full_events": 86,
+      "matched": 49,
+      "eligible": 49
+    },
+    {
+      "label": "active:18",
+      "K": 2,
+      "full_rounds": 6,
+      "full_events": 86,
+      "matched": 58,
+      "eligible": 58
+    },
+    {
+      "label": "mixed:12",
+      "K": 1,
+      "full_rounds": 6,
+      "full_events": 128,
+      "matched": 44,
+      "eligible": 44
+    },
+    {
+      "label": "mixed:12",
+      "K": 2,
+      "full_rounds": 6,
+      "full_events": 128,
+      "matched": 59,
+      "eligible": 59
+    },
+    {
+      "label": "mixed:12:0",
+      "K": 1,
+      "full_rounds": 6,
+      "full_events": 127,
+      "matched": 45,
+      "eligible": 45
+    },
+    {
+      "label": "mixed:12:0",
+      "K": 2,
+      "full_rounds": 6,
+      "full_events": 127,
+      "matched": 58,
+      "eligible": 58
+    },
+    {
+      "label": "mixed:12:1",
+      "K": 1,
+      "full_rounds": 6,
+      "full_events": 128,
+      "matched": 40,
+      "eligible": 40
+    },
+    {
+      "label": "mixed:12:1",
+      "K": 2,
+      "full_rounds": 6,
+      "full_events": 128,
+      "matched": 51,
+      "eligible": 51
+    },
+    {
+      "label": "mixed:12:3",
+      "K": 1,
+      "full_rounds": 6,
+      "full_events": 120,
+      "matched": 44,
+      "eligible": 44
+    },
+    {
+      "label": "mixed:12:3",
+      "K": 2,
+      "full_rounds": 6,
+      "full_events": 120,
+      "matched": 59,
+      "eligible": 59
+    },
+    {
+      "label": "mixed:12:9",
+      "K": 1,
+      "full_rounds": 6,
+      "full_events": 117,
+      "matched": 43,
+      "eligible": 43
+    },
+    {
+      "label": "mixed:12:9",
+      "K": 2,
+      "full_rounds": 6,
+      "full_events": 117,
+      "matched": 56,
+      "eligible": 56
+    }
+  ]
+}

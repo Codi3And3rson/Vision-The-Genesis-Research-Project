@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "replay_steps": 14152,
+    "cycles": 68,
+    "copies": 304,
+    "emission_steps": 2568,
+    "copy_steps": 4812,
+    "erasure_steps": 6772,
+    "extension_replay_steps": 37041,
+    "feedback_replay_steps": 158,
+    "parent_designs": 19,
+    "hereditary_copies": 24
+  },
+  "full_search_regeneration": true,
+  "persistent_daughter": false
+}

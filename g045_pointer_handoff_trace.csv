@@ -1,0 +1,9 @@
+stage,input,host_dereferenced_gate,root_endpoint_before,root_endpoint_after,register_id,native_register_readout,native_rewrites,native_births,native_rules
+1,gamma,2,"[2, 1]","[3, 1]",27,"{""status"": ""free""}",3,0,"gamma-gamma,gamma-gamma,gamma-gamma"
+2,delta,3,"[3, 1]","[4, 1]",28,"{""peer_port"": 0, ""status"": ""linked"", ""symbol"": ""delta""}",3,4,"gamma-gamma,gamma-gamma,gamma-delta"
+3,gamma,4,"[4, 1]","[5, 1]",29,"{""status"": ""free""}",3,0,"gamma-gamma,gamma-gamma,gamma-gamma"
+4,gamma,5,"[5, 1]","[6, 1]",30,"{""status"": ""free""}",3,0,"gamma-gamma,gamma-gamma,gamma-gamma"
+5,delta,6,"[6, 1]","[7, 1]",31,"{""peer_port"": 0, ""status"": ""linked"", ""symbol"": ""delta""}",3,4,"gamma-gamma,gamma-gamma,gamma-delta"
+6,delta,7,"[7, 1]","[8, 1]",32,"{""peer_port"": 0, ""status"": ""linked"", ""symbol"": ""delta""}",3,4,"gamma-gamma,gamma-gamma,gamma-delta"
+7,gamma,8,"[8, 1]","[9, 1]",33,"{""status"": ""free""}",3,0,"gamma-gamma,gamma-gamma,gamma-gamma"
+8,delta,9,"[9, 1]","[10, 1]",34,"{""peer_port"": 0, ""status"": ""linked"", ""symbol"": ""delta""}",3,4,"gamma-gamma,gamma-gamma,gamma-delta"

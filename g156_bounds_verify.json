@@ -1,0 +1,143 @@
+{
+  "bounds": [
+    {
+      "id": "parent",
+      "minimum_mixed": 14,
+      "minimum_events": 21,
+      "tests": [
+        {
+          "mixed": 8,
+          "admitted": false,
+          "states": 1
+        },
+        {
+          "mixed": 10,
+          "admitted": false,
+          "states": 9
+        },
+        {
+          "mixed": 12,
+          "admitted": false,
+          "states": 36
+        },
+        {
+          "mixed": 14,
+          "admitted": true,
+          "states": 11
+        }
+      ],
+      "group_injections": 122
+    },
+    {
+      "id": "72",
+      "minimum_mixed": 14,
+      "minimum_events": 21,
+      "tests": [
+        {
+          "mixed": 8,
+          "admitted": false,
+          "states": 9
+        },
+        {
+          "mixed": 10,
+          "admitted": false,
+          "states": 274
+        },
+        {
+          "mixed": 12,
+          "admitted": false,
+          "states": 1323
+        },
+        {
+          "mixed": 14,
+          "admitted": true,
+          "states": 8
+        }
+      ],
+      "group_injections": 122
+    },
+    {
+      "id": "264",
+      "minimum_mixed": 12,
+      "minimum_events": 18,
+      "tests": [
+        {
+          "mixed": 8,
+          "admitted": false,
+          "states": 34
+        },
+        {
+          "mixed": 10,
+          "admitted": false,
+          "states": 475
+        },
+        {
+          "mixed": 12,
+          "admitted": true,
+          "states": 9
+        }
+      ],
+      "group_injections": 98
+    },
+    {
+      "id": "278",
+      "minimum_mixed": 14,
+      "minimum_events": 21,
+      "tests": [
+        {
+          "mixed": 10,
+          "admitted": false,
+          "states": 391
+        },
+        {
+          "mixed": 12,
+          "admitted": false,
+          "states": 1147
+        },
+        {
+          "mixed": 14,
+          "admitted": true,
+          "states": 8
+        }
+      ],
+      "group_injections": 134
+    },
+    {
+      "id": "371",
+      "minimum_mixed": 14,
+      "minimum_events": 21,
+      "tests": [
+        {
+          "mixed": 8,
+          "admitted": false,
+          "states": 9
+        },
+        {
+          "mixed": 10,
+          "admitted": false,
+          "states": 92
+        },
+        {
+          "mixed": 12,
+          "admitted": false,
+          "states": 1179
+        },
+        {
+          "mixed": 14,
+          "admitted": true,
+          "states": 8
+        }
+      ],
+      "group_injections": 120
+    }
+  ],
+  "trace_audit": {
+    "native_steps": 7812,
+    "persistent_principal_traps": 1486,
+    "mandatory_sibling_consumptions": 2549,
+    "sibling_annihilations": 1595,
+    "output_birth_groups": 1616,
+    "all_born_components": 120,
+    "sibling_mixed_transfers": 954
+  }
+}

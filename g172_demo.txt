@@ -1,0 +1,47 @@
+{
+  "repair": {
+    "cases": 18,
+    "negative": 18,
+    "capped": 0,
+    "witnesses": 0,
+    "nodes": 18,
+    "max_nodes": 1
+  },
+  "integrated": {
+    "cases": 72,
+    "negative": 72,
+    "capped": 0,
+    "witnesses": 0,
+    "nodes": 102,
+    "max_nodes": 7
+  },
+  "redesign": {
+    "cases": 108,
+    "negative": 108,
+    "capped": 0,
+    "witnesses": 0,
+    "nodes": 4104,
+    "max_nodes": 467
+  },
+  "screened": 36,
+  "screen_passed": 17,
+  "old_missing": 18,
+  "signature_minima_rechecked": 373,
+  "new_signature_witnesses": 2,
+  "still_missing": 16,
+  "phase_indices": [
+    31,
+    20,
+    28
+  ],
+  "native_templates": 4545,
+  "abstract_wire_rules": 2718,
+  "abstract_star_rules": 3056,
+  "abstract_controls_proper_star_sets": 9,
+  "permanently_excluded_repair_signatures": 0,
+  "audit": {
+    "ideals": 4154,
+    "native_ideals": 4067,
+    "minima_checks": 1330
+  }
+}

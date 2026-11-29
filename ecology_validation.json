@@ -1,0 +1,345 @@
+{
+  "ablations": [
+    {
+      "ablated_assay": {
+        "max": [
+          false,
+          false,
+          false
+        ],
+        "min": [
+          false,
+          false,
+          false
+        ]
+      },
+      "active_pairs_at_end": 0,
+      "assay_at_end": {
+        "max": [
+          false,
+          false,
+          true
+        ],
+        "min": [
+          false,
+          false,
+          true
+        ]
+      },
+      "contacts": 10,
+      "damage": 5,
+      "essential_supplied_nodes": 2,
+      "mixed_rewrites": 1,
+      "path": [
+        {
+          "ancestry": 1,
+          "symbol": "gamma"
+        },
+        {
+          "ancestry": 2,
+          "symbol": "delta"
+        },
+        {
+          "ancestry": 2,
+          "symbol": "gamma"
+        },
+        {
+          "ancestry": 1,
+          "symbol": "delta"
+        },
+        {
+          "ancestry": 1,
+          "symbol": "delta"
+        }
+      ],
+      "path_contains_supplied_material": true,
+      "resource_removal_disables_function": true,
+      "seed": 11,
+      "state_hash": "d596deec1447093c412a6007a71e85e86a0b2c332b57d3af2e9ab56f9c4d2360",
+      "supplied_nodes_remaining": 7,
+      "undamaged_reference": {
+        "max": [
+          false,
+          false,
+          true
+        ],
+        "min": [
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "ablated_assay": {
+        "max": [
+          false,
+          false,
+          false
+        ],
+        "min": [
+          false,
+          false,
+          false
+        ]
+      },
+      "active_pairs_at_end": 0,
+      "assay_at_end": {
+        "max": [
+          false,
+          false,
+          true
+        ],
+        "min": [
+          false,
+          false,
+          true
+        ]
+      },
+      "contacts": 10,
+      "damage": 5,
+      "essential_supplied_nodes": 3,
+      "mixed_rewrites": 1,
+      "path": [
+        {
+          "ancestry": 1,
+          "symbol": "gamma"
+        },
+        {
+          "ancestry": 2,
+          "symbol": "delta"
+        },
+        {
+          "ancestry": 2,
+          "symbol": "gamma"
+        },
+        {
+          "ancestry": 2,
+          "symbol": "gamma"
+        },
+        {
+          "ancestry": 1,
+          "symbol": "delta"
+        },
+        {
+          "ancestry": 1,
+          "symbol": "delta"
+        },
+        {
+          "ancestry": 1,
+          "symbol": "delta"
+        }
+      ],
+      "path_contains_supplied_material": true,
+      "resource_removal_disables_function": true,
+      "seed": 51,
+      "state_hash": "837a526b6ddd844ad0c5c1917ccd0ce0dbc15b484c3d290a5a21fd5f396f0df7",
+      "supplied_nodes_remaining": 9,
+      "undamaged_reference": {
+        "max": [
+          false,
+          false,
+          true
+        ],
+        "min": [
+          false,
+          false,
+          true
+        ]
+      }
+    }
+  ],
+  "archives": {
+    "ecology_5_11": {
+      "cycles": 24,
+      "events": 25,
+      "metrics": {
+        "active_pairs": 0,
+        "agents": 11,
+        "ancestry_cross_nodes": 0,
+        "contacts": 10,
+        "cycles": 24,
+        "fuel": 474,
+        "mixed_rewrites": 1,
+        "native_rewrites": 2,
+        "output_present": true,
+        "resource_derived_nodes": 7,
+        "state_hash": "d596deec1447093c412a6007a71e85e86a0b2c332b57d3af2e9ab56f9c4d2360"
+      },
+      "state_hash": "d596deec1447093c412a6007a71e85e86a0b2c332b57d3af2e9ab56f9c4d2360",
+      "verified": true
+    },
+    "ecology_5_51": {
+      "cycles": 24,
+      "events": 25,
+      "metrics": {
+        "active_pairs": 0,
+        "agents": 13,
+        "ancestry_cross_nodes": 2,
+        "contacts": 10,
+        "cycles": 24,
+        "fuel": 474,
+        "mixed_rewrites": 1,
+        "native_rewrites": 2,
+        "output_present": true,
+        "resource_derived_nodes": 9,
+        "state_hash": "837a526b6ddd844ad0c5c1917ccd0ce0dbc15b484c3d290a5a21fd5f396f0df7"
+      },
+      "state_hash": "837a526b6ddd844ad0c5c1917ccd0ce0dbc15b484c3d290a5a21fd5f396f0df7",
+      "verified": true
+    },
+    "no_contact_5_11": {
+      "cycles": 24,
+      "events": 25,
+      "metrics": {
+        "active_pairs": 0,
+        "agents": 13,
+        "ancestry_cross_nodes": 0,
+        "contacts": 0,
+        "cycles": 24,
+        "fuel": 475,
+        "mixed_rewrites": 0,
+        "native_rewrites": 1,
+        "output_present": true,
+        "resource_derived_nodes": 8,
+        "state_hash": "5cb2d758cb3598c6fa1e776343436e72a06839fb10992cde0665598f91899fa3"
+      },
+      "state_hash": "5cb2d758cb3598c6fa1e776343436e72a06839fb10992cde0665598f91899fa3",
+      "verified": true
+    },
+    "no_contact_5_51": {
+      "cycles": 24,
+      "events": 25,
+      "metrics": {
+        "active_pairs": 0,
+        "agents": 13,
+        "ancestry_cross_nodes": 0,
+        "contacts": 0,
+        "cycles": 24,
+        "fuel": 475,
+        "mixed_rewrites": 0,
+        "native_rewrites": 1,
+        "output_present": true,
+        "resource_derived_nodes": 8,
+        "state_hash": "2018707b6b953e3e36f78a210a736f13e11de01fab216ce1e8fd7a882cf48308"
+      },
+      "state_hash": "2018707b6b953e3e36f78a210a736f13e11de01fab216ce1e8fd7a882cf48308",
+      "verified": true
+    },
+    "no_resources_5_11": {
+      "cycles": 24,
+      "events": 25,
+      "metrics": {
+        "active_pairs": 0,
+        "agents": 5,
+        "ancestry_cross_nodes": 0,
+        "contacts": 1,
+        "cycles": 24,
+        "fuel": 475,
+        "mixed_rewrites": 0,
+        "native_rewrites": 1,
+        "output_present": true,
+        "resource_derived_nodes": 0,
+        "state_hash": "e12b4f63871cf0bdece7034c5b1be10ceeb49115e6ef4254d402ffd0fa2ea1eb"
+      },
+      "state_hash": "e12b4f63871cf0bdece7034c5b1be10ceeb49115e6ef4254d402ffd0fa2ea1eb",
+      "verified": true
+    },
+    "no_resources_5_51": {
+      "cycles": 24,
+      "events": 25,
+      "metrics": {
+        "active_pairs": 0,
+        "agents": 5,
+        "ancestry_cross_nodes": 0,
+        "contacts": 1,
+        "cycles": 24,
+        "fuel": 475,
+        "mixed_rewrites": 0,
+        "native_rewrites": 1,
+        "output_present": true,
+        "resource_derived_nodes": 0,
+        "state_hash": "733e5ae19f6392434a91905fc93f4ad0d46d850d3b44417ebe0e005df1ec782d"
+      },
+      "state_hash": "733e5ae19f6392434a91905fc93f4ad0d46d850d3b44417ebe0e005df1ec782d",
+      "verified": true
+    },
+    "stationary_5_11": {
+      "cycles": 24,
+      "events": 25,
+      "metrics": {
+        "active_pairs": 0,
+        "agents": 11,
+        "ancestry_cross_nodes": 0,
+        "contacts": 11,
+        "cycles": 24,
+        "fuel": 473,
+        "mixed_rewrites": 1,
+        "native_rewrites": 3,
+        "output_present": true,
+        "resource_derived_nodes": 7,
+        "state_hash": "96e3cce5f0f89952fe005210d24f795f1449404aa1d4c8fd16fa1c10d7516803"
+      },
+      "state_hash": "96e3cce5f0f89952fe005210d24f795f1449404aa1d4c8fd16fa1c10d7516803",
+      "verified": true
+    },
+    "stationary_5_51": {
+      "cycles": 24,
+      "events": 25,
+      "metrics": {
+        "active_pairs": 0,
+        "agents": 11,
+        "ancestry_cross_nodes": 0,
+        "contacts": 7,
+        "cycles": 24,
+        "fuel": 474,
+        "mixed_rewrites": 0,
+        "native_rewrites": 2,
+        "output_present": true,
+        "resource_derived_nodes": 6,
+        "state_hash": "f2452f07d12d03c74a15dda77728fac9eed05a5ae80ad736eddf53aeda07d6e7"
+      },
+      "state_hash": "f2452f07d12d03c74a15dda77728fac9eed05a5ae80ad736eddf53aeda07d6e7",
+      "verified": true
+    }
+  },
+  "checksum": "8324418a9d076e78433394e06342144ccde52d114f911ccf44a0fd90ee2438e4",
+  "original_function": {
+    "max": [
+      false,
+      false,
+      true
+    ],
+    "min": [
+      false,
+      false,
+      true
+    ]
+  },
+  "relabels": [
+    {
+      "damage": 5,
+      "failures": [],
+      "passed": 16,
+      "seed": 11,
+      "tested": 16
+    },
+    {
+      "damage": 5,
+      "failures": [],
+      "passed": 16,
+      "seed": 51,
+      "tested": 16
+    }
+  ],
+  "witnesses": [
+    [
+      5,
+      11
+    ],
+    [
+      5,
+      51
+    ]
+  ]
+}

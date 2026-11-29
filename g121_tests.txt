@@ -1,0 +1,39 @@
+test_all_model_counts (test_g121.G121.test_all_model_counts) ... ok
+test_base_solver_sample (test_g121.G121.test_base_solver_sample) ... ok
+test_brute_controls (test_g121.G121.test_brute_controls) ... ok
+test_delayed_coverage (test_g121.G121.test_delayed_coverage) ... FAIL
+test_inherited_positive_controls (test_g121.G121.test_inherited_positive_controls) ... ok
+test_kernel (test_g121.G121.test_kernel) ... ok
+test_native_periods (test_g121.G121.test_native_periods) ... ok
+test_template_coverage (test_g121.G121.test_template_coverage) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+======================================================================
+FAIL: test_delayed_coverage (test_g121.G121.test_delayed_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/g121/test_g121.py", line 24, in test_delayed_coverage
+    x=base[r['base']];st,ev,m=template(tuple(x['order']),x['g'],x['d'],extra=(tuple(r['slot']),));self.assertEqual([len(a) for a in st],r['population']);self.assertEqual(len(set(st[0])&set(st[-1])),1);self.assertEqual(s.run(*encode(st,ev,m,True))[0],'unsat')
+                                                                                                                                                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 10 tests in 11.550s
+
+FAILED (failures=1)
+test_all_model_counts (test_g121.G121.test_all_model_counts) ... ok
+test_base_solver_sample (test_g121.G121.test_base_solver_sample) ... ok
+test_brute_controls (test_g121.G121.test_brute_controls) ... ok
+test_delayed_coverage (test_g121.G121.test_delayed_coverage) ... ok
+test_inherited_positive_controls (test_g121.G121.test_inherited_positive_controls) ... ok
+test_kernel (test_g121.G121.test_kernel) ... ok
+test_native_periods (test_g121.G121.test_native_periods) ... ok
+test_template_coverage (test_g121.G121.test_template_coverage) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 11.520s
+
+OK

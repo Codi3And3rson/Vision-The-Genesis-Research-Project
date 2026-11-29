@@ -1,0 +1,14 @@
+test_all_candidate_audits (test_g082.TestG082.test_all_candidate_audits) ... ok
+test_inverse_commutation (test_g082.TestG082.test_inverse_commutation) ... ok
+test_inverse_two_wire_roundtrip (test_g082.TestG082.test_inverse_two_wire_roundtrip) ... ok
+test_literal_and_coupling (test_g082.TestG082.test_literal_and_coupling) ... ok
+test_trace_replay (test_g082.TestG082.test_trace_replay) ... ok
+test_wire_cuts (test_g082.TestG082.test_wire_cuts) ... ok
+test_chain_literal (test_g081.TestG081.test_chain_literal) ... ok
+test_chain_replay (test_g081.TestG081.test_chain_replay) ... ok
+test_calibration_and_baseline (test_g081.TestG081.test_calibration_and_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 11.788s
+
+OK

@@ -1,0 +1,688 @@
+{
+  "rows": [
+    {
+      "group": "g134",
+      "id": "0",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 139,
+      "boundary_color_checks": 14
+    },
+    {
+      "group": "g134",
+      "id": "1",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 131,
+      "boundary_color_checks": 20
+    },
+    {
+      "group": "g134",
+      "id": "2",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 154,
+      "boundary_color_checks": 26
+    },
+    {
+      "group": "g134",
+      "id": "3",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 117,
+      "boundary_color_checks": 20
+    },
+    {
+      "group": "g134",
+      "id": "4",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 131,
+      "boundary_color_checks": 20
+    },
+    {
+      "group": "g134",
+      "id": "5",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 125,
+      "boundary_color_checks": 24
+    },
+    {
+      "group": "g134",
+      "id": "6",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 144,
+      "boundary_color_checks": 20
+    },
+    {
+      "group": "g134",
+      "id": "7",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 136,
+      "boundary_color_checks": 24
+    },
+    {
+      "group": "g134",
+      "id": "8",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 151,
+      "boundary_color_checks": 22
+    },
+    {
+      "group": "g134",
+      "id": "9",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 131,
+      "boundary_color_checks": 20
+    },
+    {
+      "group": "g134",
+      "id": "10",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 121,
+      "boundary_color_checks": 22
+    },
+    {
+      "group": "g134",
+      "id": "11",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 131,
+      "boundary_color_checks": 22
+    },
+    {
+      "group": "g134",
+      "id": "12",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 133,
+      "boundary_color_checks": 26
+    },
+    {
+      "group": "g134",
+      "id": "13",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 140,
+      "boundary_color_checks": 20
+    },
+    {
+      "group": "g134",
+      "id": "14",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 144,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "g134",
+      "id": "15",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 142,
+      "boundary_color_checks": 22
+    },
+    {
+      "group": "g134",
+      "id": "16",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 162,
+      "boundary_color_checks": 30
+    },
+    {
+      "group": "g134",
+      "id": "17",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 140,
+      "boundary_color_checks": 26
+    },
+    {
+      "group": "g134",
+      "id": "18",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 159,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "g134",
+      "id": "19",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 137,
+      "boundary_color_checks": 24
+    },
+    {
+      "group": "g134",
+      "id": "20",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 149,
+      "boundary_color_checks": 26
+    },
+    {
+      "group": "g134",
+      "id": "21",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 146,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "g134",
+      "id": "22",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 139,
+      "boundary_color_checks": 26
+    },
+    {
+      "group": "g134",
+      "id": "23",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 135,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "g136",
+      "id": "parent",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 139,
+      "boundary_color_checks": 14
+    },
+    {
+      "group": "g136",
+      "id": "72",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 32,
+      "active_pair_checks": 284,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "g136",
+      "id": "264",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 16,
+      "active_pair_checks": 79,
+      "boundary_color_checks": 24
+    },
+    {
+      "group": "g136",
+      "id": "278",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 48,
+      "active_pair_checks": 322,
+      "boundary_color_checks": 30
+    },
+    {
+      "group": "g136",
+      "id": "371",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 32,
+      "active_pair_checks": 301,
+      "boundary_color_checks": 30
+    },
+    {
+      "group": "g147",
+      "id": "0",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 32,
+      "active_pair_checks": 556,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "g147",
+      "id": "1",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 1112,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "g147",
+      "id": "2",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 96,
+      "active_pair_checks": 1668,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "g147",
+      "id": "3",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 192,
+      "active_pair_checks": 3336,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "g147",
+      "id": "4",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 1136,
+      "boundary_color_checks": 56
+    },
+    {
+      "group": "g147",
+      "id": "5",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 192,
+      "active_pair_checks": 3408,
+      "boundary_color_checks": 56
+    },
+    {
+      "group": "g147",
+      "id": "6",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 32,
+      "active_pair_checks": 316,
+      "boundary_color_checks": 48
+    },
+    {
+      "group": "g147",
+      "id": "7",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 632,
+      "boundary_color_checks": 48
+    },
+    {
+      "group": "g147",
+      "id": "8",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 96,
+      "active_pair_checks": 1288,
+      "boundary_color_checks": 60
+    },
+    {
+      "group": "g147",
+      "id": "9",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 192,
+      "active_pair_checks": 2576,
+      "boundary_color_checks": 60
+    },
+    {
+      "group": "g147",
+      "id": "10",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 1204,
+      "boundary_color_checks": 60
+    },
+    {
+      "group": "g147",
+      "id": "11",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 192,
+      "active_pair_checks": 3612,
+      "boundary_color_checks": 60
+    },
+    {
+      "group": "g148",
+      "id": "parent-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 144,
+      "active_pair_checks": 3753,
+      "boundary_color_checks": 42
+    },
+    {
+      "group": "g148",
+      "id": "parent-symmetric",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 144,
+      "active_pair_checks": 3753,
+      "boundary_color_checks": 42
+    },
+    {
+      "group": "g148",
+      "id": "parent-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 192,
+      "active_pair_checks": 6672,
+      "boundary_color_checks": 56
+    },
+    {
+      "group": "g148",
+      "id": "72-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 288,
+      "active_pair_checks": 7668,
+      "boundary_color_checks": 84
+    },
+    {
+      "group": "g148",
+      "id": "72-symmetric",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 576,
+      "active_pair_checks": 15336,
+      "boundary_color_checks": 84
+    },
+    {
+      "group": "g148",
+      "id": "72-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 256,
+      "active_pair_checks": 9088,
+      "boundary_color_checks": 112
+    },
+    {
+      "group": "g148",
+      "id": "264-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 48,
+      "active_pair_checks": 711,
+      "boundary_color_checks": 72
+    },
+    {
+      "group": "g148",
+      "id": "264-symmetric",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 48,
+      "active_pair_checks": 711,
+      "boundary_color_checks": 72
+    },
+    {
+      "group": "g148",
+      "id": "264-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 1264,
+      "boundary_color_checks": 96
+    },
+    {
+      "group": "g148",
+      "id": "278-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 432,
+      "active_pair_checks": 8694,
+      "boundary_color_checks": 90
+    },
+    {
+      "group": "g148",
+      "id": "278-symmetric",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 864,
+      "active_pair_checks": 17388,
+      "boundary_color_checks": 90
+    },
+    {
+      "group": "g148",
+      "id": "278-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 384,
+      "active_pair_checks": 10304,
+      "boundary_color_checks": 120
+    },
+    {
+      "group": "g148",
+      "id": "371-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 96,
+      "active_pair_checks": 2709,
+      "boundary_color_checks": 90
+    },
+    {
+      "group": "g148",
+      "id": "371-symmetric",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 384,
+      "active_pair_checks": 10836,
+      "boundary_color_checks": 90
+    },
+    {
+      "group": "g148",
+      "id": "371-cyclic",
+      "scc": 1,
+      "cross_wires": 0,
+      "period_checks": 128,
+      "active_pair_checks": 4816,
+      "boundary_color_checks": 120
+    },
+    {
+      "group": "product",
+      "id": [
+        "parent",
+        "parent"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 32,
+      "active_pair_checks": 470,
+      "boundary_color_checks": 28
+    },
+    {
+      "group": "product",
+      "id": [
+        "parent",
+        "72"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 48,
+      "active_pair_checks": 791,
+      "boundary_color_checks": 42
+    },
+    {
+      "group": "product",
+      "id": [
+        "parent",
+        "264"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 32,
+      "active_pair_checks": 410,
+      "boundary_color_checks": 38
+    },
+    {
+      "group": "product",
+      "id": [
+        "parent",
+        "278"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 877,
+      "boundary_color_checks": 44
+    },
+    {
+      "group": "product",
+      "id": [
+        "parent",
+        "371"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 48,
+      "active_pair_checks": 808,
+      "boundary_color_checks": 44
+    },
+    {
+      "group": "product",
+      "id": [
+        "72",
+        "72"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 1272,
+      "boundary_color_checks": 56
+    },
+    {
+      "group": "product",
+      "id": [
+        "72",
+        "264"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 48,
+      "active_pair_checks": 731,
+      "boundary_color_checks": 52
+    },
+    {
+      "group": "product",
+      "id": [
+        "72",
+        "278"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 80,
+      "active_pair_checks": 1390,
+      "boundary_color_checks": 58
+    },
+    {
+      "group": "product",
+      "id": [
+        "72",
+        "371"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 1289,
+      "boundary_color_checks": 58
+    },
+    {
+      "group": "product",
+      "id": [
+        "264",
+        "264"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 32,
+      "active_pair_checks": 350,
+      "boundary_color_checks": 48
+    },
+    {
+      "group": "product",
+      "id": [
+        "264",
+        "278"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 817,
+      "boundary_color_checks": 54
+    },
+    {
+      "group": "product",
+      "id": [
+        "264",
+        "371"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 48,
+      "active_pair_checks": 748,
+      "boundary_color_checks": 54
+    },
+    {
+      "group": "product",
+      "id": [
+        "278",
+        "278"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 96,
+      "active_pair_checks": 1412,
+      "boundary_color_checks": 60
+    },
+    {
+      "group": "product",
+      "id": [
+        "278",
+        "371"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 80,
+      "active_pair_checks": 1407,
+      "boundary_color_checks": 60
+    },
+    {
+      "group": "product",
+      "id": [
+        "371",
+        "371"
+      ],
+      "scc": 2,
+      "cross_wires": 0,
+      "period_checks": 64,
+      "active_pair_checks": 1306,
+      "boundary_color_checks": 60
+    }
+  ]
+}

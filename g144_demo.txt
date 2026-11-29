@@ -1,0 +1,32 @@
+{
+  "branches": [
+    {
+      "branch": 0,
+      "guard": "direct_delta",
+      "checks": 192,
+      "root_bound": 198,
+      "random_steps": 2048,
+      "random_peak": 104
+    },
+    {
+      "branch": 1,
+      "guard": "direct_gamma",
+      "checks": 192,
+      "root_bound": 228,
+      "random_steps": 2048,
+      "random_peak": 100
+    },
+    {
+      "branch": 2,
+      "guard": "latent_delta",
+      "checks": 192,
+      "root_bound": 240,
+      "random_steps": 2048,
+      "random_peak": 106
+    }
+  ],
+  "third_prefix": 102,
+  "third_period": 16,
+  "third_maximum": 80,
+  "third_root_bound": 170
+}

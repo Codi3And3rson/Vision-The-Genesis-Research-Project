@@ -1,0 +1,9 @@
+test_all_saved_witnesses (test_g101.G101.test_all_saved_witnesses) ... ok
+test_inverse_coverage (test_g101.G101.test_inverse_coverage) ... ok
+test_small_edges (test_g101.G101.test_small_edges) ... ok
+test_kernel (test_g101.G101.test_kernel) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 26.946s
+
+OK

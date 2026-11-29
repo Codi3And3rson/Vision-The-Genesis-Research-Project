@@ -1,0 +1,17 @@
+test_caps_never_negative (test_g198.G198.test_caps_never_negative) ... ok
+test_exact_control (test_g198.G198.test_exact_control) ... ok
+test_frontier_and_reverse_replay (test_g198.G198.test_frontier_and_reverse_replay) ... ok
+test_full_exclusion_accounting (test_g198.G198.test_full_exclusion_accounting) ... ok
+test_quota_equations (test_g198.G198.test_quota_equations) ... ok
+test_union_independent_small (test_g198.G198.test_union_independent_small) ... ok
+test_cases_and_replay (test_g197.G197.test_cases_and_replay) ... ok
+test_causal_control (test_g197.G197.test_causal_control) ... ok
+test_fair_horizon (test_g197.G197.test_fair_horizon) ... ok
+test_no_cap_misclassified (test_g197.G197.test_no_cap_misclassified) ... ok
+test_recovery_and_inverse (test_g197.G197.test_recovery_and_inverse) ... ok
+test_unpruned_controls (test_g197.G197.test_unpruned_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 17.087s
+
+OK

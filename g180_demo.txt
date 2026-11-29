@@ -1,0 +1,44 @@
+{
+  "replay": {
+    "copy_steps": 6424,
+    "decoded_copies": 84,
+    "continuation_steps": 10752,
+    "copy_certificates": 18,
+    "dual_steps": 35,
+    "dual_certificates": 9
+  },
+  "experimental_summary": {
+    "hereditary": {
+      "trials": 54,
+      "copies": 252,
+      "copy_steps": 19272,
+      "continuation_steps": 32256
+    },
+    "dual": {
+      "trials": 425,
+      "steps": 3046,
+      "exact_two_copies": 23,
+      "connected_double_covers": 402
+    },
+    "interface": {
+      "rules": {
+        "gamma-gamma": 500,
+        "gamma-delta": 500,
+        "gamma-epsilon": 500,
+        "delta-delta": 500,
+        "delta-epsilon": 500,
+        "epsilon-epsilon": 500
+      },
+      "free_port_losses": {
+        "0": 2386,
+        "4": 302,
+        "2": 312
+      },
+      "trials": 3000
+    }
+  },
+  "full_regeneration": true,
+  "native_decoder": false,
+  "controller_renewal": false,
+  "exact_reproduction": false
+}

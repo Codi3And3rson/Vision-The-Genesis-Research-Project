@@ -1,0 +1,7 @@
+injections 1680 pairs 2822400
+matchhist 1659408 811680 269232 65664 16416
+targets 131328 reachable 0 79200 32544 10848 8736
+phase-port 3 matches 0 53760 10848 1056 0
+phase-port 4 matches 0 25440 21696 9792 8736
+full 8736
+timing dependent 8736 independent 0

@@ -1,0 +1,1822 @@
+{
+  "active_epochs": 11,
+  "checkpoints": [
+    {
+      "active": true,
+      "assay": {
+        "max": [
+          false,
+          false,
+          false
+        ],
+        "min": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collected": 0,
+      "contacts": 0,
+      "epoch": 0,
+      "functional": false,
+      "mixed_rewrites": 0,
+      "native_rewrites": 0,
+      "recycled_releases": 0
+    },
+    {
+      "active": false,
+      "assay": {
+        "max": [
+          false,
+          false,
+          false
+        ],
+        "min": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collected": 0,
+      "contacts": 4,
+      "epoch": 4,
+      "functional": false,
+      "mixed_rewrites": 0,
+      "native_rewrites": 2,
+      "recycled_releases": 0
+    },
+    {
+      "active": false,
+      "assay": null,
+      "collected": 0,
+      "contacts": 8,
+      "epoch": 8,
+      "functional": false,
+      "mixed_rewrites": 1,
+      "native_rewrites": 3,
+      "recycled_releases": 0
+    },
+    {
+      "active": false,
+      "assay": null,
+      "collected": 0,
+      "contacts": 12,
+      "epoch": 12,
+      "functional": false,
+      "mixed_rewrites": 1,
+      "native_rewrites": 3,
+      "recycled_releases": 0
+    },
+    {
+      "active": false,
+      "assay": null,
+      "collected": 0,
+      "contacts": 15,
+      "epoch": 16,
+      "functional": false,
+      "mixed_rewrites": 1,
+      "native_rewrites": 3,
+      "recycled_releases": 0
+    },
+    {
+      "active": false,
+      "assay": null,
+      "collected": 0,
+      "contacts": 17,
+      "epoch": 20,
+      "functional": false,
+      "mixed_rewrites": 4,
+      "native_rewrites": 6,
+      "recycled_releases": 0
+    },
+    {
+      "active": true,
+      "assay": null,
+      "collected": 0,
+      "contacts": 21,
+      "epoch": 24,
+      "functional": false,
+      "mixed_rewrites": 10,
+      "native_rewrites": 14,
+      "recycled_releases": 0
+    },
+    {
+      "active": false,
+      "assay": null,
+      "collected": 0,
+      "contacts": 24,
+      "epoch": 32,
+      "functional": false,
+      "mixed_rewrites": 19,
+      "native_rewrites": 25,
+      "recycled_releases": 0
+    }
+  ],
+  "consecutive_function": false,
+  "contact": true,
+  "damage": 1,
+  "epochs": 32,
+  "events": [
+    {
+      "collected": null,
+      "epoch": 1,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 1,
+        "fuel_spent": 2,
+        "mixed_rewrites_total": 0,
+        "motion_count": 12,
+        "rewrites": [
+          "gamma-gamma"
+        ],
+        "state_hash": "31adfdae06845fcbb7bbaed86b71c3bbe38a84e1cd153d35a5033aa4e8551f3d"
+      },
+      "released": {
+        "mark": "cc13b4ce072ba80d18f75ccf1dc741126480dbe997abc03cccb7cbd0d4aa8472",
+        "recycled": false,
+        "symbol": "delta"
+      },
+      "state_hash": "cd27caa4500baba80ee5d1b3e8eaa1ef439de24c3cd77b7b51d1dba80ccb4d33"
+    },
+    {
+      "collected": null,
+      "epoch": 2,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 12,
+        "agents_before": 14,
+        "contacts": true,
+        "epoch": 2,
+        "fuel_spent": 2,
+        "mixed_rewrites_total": 0,
+        "motion_count": 11,
+        "rewrites": [
+          "delta-delta"
+        ],
+        "state_hash": "6205408ba4f82e028ed89bc1af36e46779ee07e681359788beae957e1cbb1525"
+      },
+      "released": null,
+      "state_hash": "6c3e5379402e65e438f585207901e1e20cd1d51c9267ea2c56cf1d9105668cbc"
+    },
+    {
+      "collected": null,
+      "epoch": 3,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 12,
+        "agents_before": 12,
+        "contacts": true,
+        "epoch": 3,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 0,
+        "motion_count": 9,
+        "rewrites": [],
+        "state_hash": "44d942cb47999d32564b82a16ef85d7537c0451924c548627c465d3c597c22fa"
+      },
+      "released": null,
+      "state_hash": "5a2f6aac174e75dfacceb5ed5cd48074f4571b8da4d2b5faf18ce13fe81ce156"
+    },
+    {
+      "collected": null,
+      "epoch": 4,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 13,
+        "agents_before": 13,
+        "contacts": true,
+        "epoch": 4,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 0,
+        "motion_count": 9,
+        "rewrites": [],
+        "state_hash": "4ad8bc133a8def10cbd928904df6f1c53dd8989d97d735c3e5bdc6c6107fd455"
+      },
+      "released": {
+        "mark": "de89bfaa1b684d0353ceffe898203704836f118142857f19b61b6c4944d15f7f",
+        "recycled": false,
+        "symbol": "epsilon"
+      },
+      "state_hash": "641ca8e6d502d7769dfb3f9be11b03bc58ab934e692f6add34561beb33efd23e"
+    },
+    {
+      "collected": null,
+      "epoch": 5,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 11,
+        "agents_before": 13,
+        "contacts": true,
+        "epoch": 5,
+        "fuel_spent": 2,
+        "mixed_rewrites_total": 1,
+        "motion_count": 8,
+        "rewrites": [
+          "gamma-gamma"
+        ],
+        "state_hash": "1cbb8ac7ef8ec04f57f5ff379b812c2552e1a8a548f689c18b74ea54fd2e0616"
+      },
+      "released": null,
+      "state_hash": "cf52045617c60ae56196bcf6778ff2ace20b2b37b1977513c29b82dd313b41e7"
+    },
+    {
+      "collected": null,
+      "epoch": 6,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 11,
+        "agents_before": 11,
+        "contacts": true,
+        "epoch": 6,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 7,
+        "rewrites": [],
+        "state_hash": "57dbc84109b05f457da2c819154e3fc7bd785248740e77ebd9e5d9d97e3c1f71"
+      },
+      "released": null,
+      "state_hash": "a17f76dcf81d12b8f237efb851289fb42c4977e4eb7eb5206b3daffdb3fde52f"
+    },
+    {
+      "collected": null,
+      "epoch": 7,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 12,
+        "agents_before": 12,
+        "contacts": true,
+        "epoch": 7,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 7,
+        "rewrites": [],
+        "state_hash": "4d9404d02f1f301c8ad9455623a446af4b898ad72fc725112db61c6c946c7e57"
+      },
+      "released": {
+        "mark": "2ce1825372295906b7a3206cbcda888c9023579f71aa33cf896a0532f14b3cdf",
+        "recycled": false,
+        "symbol": "gamma"
+      },
+      "state_hash": "d9ad5fba9bf03f7e94dff514bf0cbe2962a0001341ae7a2e5660fe1a8890ab98"
+    },
+    {
+      "collected": null,
+      "epoch": 8,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 12,
+        "agents_before": 12,
+        "contacts": true,
+        "epoch": 8,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 6,
+        "rewrites": [],
+        "state_hash": "89ebbf6bf529966c8948522d4f7071642df8de39cc0e1c65455a0d900530da45"
+      },
+      "released": null,
+      "state_hash": "15018fa0dbcb7e3e2cc9588f66fd65629864805c5cd7efc49281bacc49303a0a"
+    },
+    {
+      "collected": null,
+      "epoch": 9,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 12,
+        "agents_before": 12,
+        "contacts": true,
+        "epoch": 9,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 5,
+        "rewrites": [],
+        "state_hash": "f925e546d9cf638cf0e995a496f7d0221dfe67f2de5b5cd8a55222c0d2fd7173"
+      },
+      "released": null,
+      "state_hash": "c5e45990f8570a927fa7f7533e11012036faf1f51a0c8e7e3f16b254d15c041c"
+    },
+    {
+      "collected": null,
+      "epoch": 10,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 13,
+        "agents_before": 13,
+        "contacts": true,
+        "epoch": 10,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 5,
+        "rewrites": [],
+        "state_hash": "5a1aef83a8e681c12f8193ba61b03692dd27d2fa1ae6737e6500eb8199794f05"
+      },
+      "released": {
+        "mark": "ab651e31ce84c84b07c2574ff35729687a672fb04dae8dcd3a0145f17bb1789d",
+        "recycled": false,
+        "symbol": "gamma"
+      },
+      "state_hash": "971ebeb45f66a2b850af52e78af3bde922b4eded5829157e5647accb0c41a18a"
+    },
+    {
+      "collected": null,
+      "epoch": 11,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 13,
+        "agents_before": 13,
+        "contacts": true,
+        "epoch": 11,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 4,
+        "rewrites": [],
+        "state_hash": "53edb265d79d7915b743cbf55dd430b6d1477082ac4ac74936a91e599cb14929"
+      },
+      "released": null,
+      "state_hash": "574050c4208cfdc328c97795e140df3f7ec7ea42aa57c0d19d578b62731c6d7a"
+    },
+    {
+      "collected": null,
+      "epoch": 12,
+      "injury": {
+        "attempted": false,
+        "epoch": 12,
+        "reason": "function_not_operating"
+      },
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 13,
+        "agents_before": 13,
+        "contacts": true,
+        "epoch": 12,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 3,
+        "rewrites": [],
+        "state_hash": "a565a3809c89c1c1a9eeccdc8758b1624c990ab35aa01f7d42d7c4c6afdb0ee9"
+      },
+      "released": null,
+      "state_hash": "5abc0f92c5626feb95f165b863ffc107f2101bb2570e55bd446633965fb48692"
+    },
+    {
+      "collected": null,
+      "epoch": 13,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": true,
+        "epoch": 13,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 3,
+        "rewrites": [],
+        "state_hash": "004a15a312c1b499b0d52a75e72ad9f282ff2c954f4a56e0bf81db32585faeaf"
+      },
+      "released": {
+        "mark": "348a4d69d92c87c681106bd4dd64a79d2a610081252fc3d0d76aa177bca87caf",
+        "recycled": false,
+        "symbol": "delta"
+      },
+      "state_hash": "2a28e13297e2587bc7a2c7dcfae25b76fd65138fa980ee0fca7656d10c8298b9"
+    },
+    {
+      "collected": null,
+      "epoch": 14,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": true,
+        "epoch": 14,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 2,
+        "rewrites": [],
+        "state_hash": "0345dcbe92dec187c950fc640c7171af08ece11045dae5f0cf79a477b60c631e"
+      },
+      "released": null,
+      "state_hash": "12c7fa84561089136f81420ca451a18dcb8c8afe5ee86cde612b73a4c59595bd"
+    },
+    {
+      "collected": null,
+      "epoch": 15,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 14,
+        "agents_before": 14,
+        "contacts": false,
+        "epoch": 15,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "e35c80ac5ae1f83a2c22b9233fda584ee2bae8dddaa489a68c1ecfd29cce19fe"
+      },
+      "released": null,
+      "state_hash": "63dfe7d717d2b511987b978228a28b7cb09209f55a8938e3c30bf3cfb61bb4da"
+    },
+    {
+      "collected": null,
+      "epoch": 16,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 16,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 2,
+        "rewrites": [],
+        "state_hash": "d1c8e3f39d9c03c489bcfee85002faac7ce9c090976dc706613dbc4f6cf6901e"
+      },
+      "released": {
+        "mark": "97ac9e7c85fcb344603844dd6574b73db36add0d81cf322b4aff80564097e709",
+        "recycled": false,
+        "symbol": "epsilon"
+      },
+      "state_hash": "f27b1e0bde5e105d19ba68f498f78579e17bb6d7428d9cda1629aa00fe084031"
+    },
+    {
+      "collected": null,
+      "epoch": 17,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": false,
+        "epoch": 17,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "ce42107bdcde9d3058631796f429f941c4e3bb9b21d0696c1a1eb1eb8a5b3355"
+      },
+      "released": null,
+      "state_hash": "e8f08ec11fb4193453e9ac7932cda2e2bc84dc5a65d7f60cb59123ee8df1dcf8"
+    },
+    {
+      "collected": null,
+      "epoch": 18,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 15,
+        "contacts": false,
+        "epoch": 18,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 1,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "900ad05ce06f7e77ea2199ad10adac6634e861f05c98d4504648c28682502cf2"
+      },
+      "released": null,
+      "state_hash": "10ccb88641132b1fa3bc686900e719154c7f7bda94a3f097ec5d83cc6aa00dad"
+    },
+    {
+      "collected": null,
+      "epoch": 19,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 16,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 19,
+        "fuel_spent": 4,
+        "mixed_rewrites_total": 4,
+        "motion_count": 2,
+        "rewrites": [
+          "gamma-epsilon",
+          "delta-epsilon",
+          "delta-epsilon"
+        ],
+        "state_hash": "fa2c0093c2175049118d4992ee81b3be82fa956aa1ed60c4feed18f4f1a2199d"
+      },
+      "released": {
+        "mark": "ec90f3a21100100be74aefccd3308f26a827c38f64c6455fe9a64e399bbb7394",
+        "recycled": false,
+        "symbol": "epsilon"
+      },
+      "state_hash": "41514644dcd7b85e8e9ec5b4e2e68e281fdf6e0d8c7e079445c29a59c0b169a7"
+    },
+    {
+      "collected": null,
+      "epoch": 20,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 16,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 20,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 4,
+        "motion_count": 4,
+        "rewrites": [],
+        "state_hash": "3b8971850a4e0138e419421c35d8b2e8319b416fcb7fb7770c320fdf7af33ad8"
+      },
+      "released": null,
+      "state_hash": "7e544878a7bfd9c94aecead28c8f6f881de3682d08bd224abed43cb443ef94cc"
+    },
+    {
+      "collected": null,
+      "epoch": 21,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 16,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 21,
+        "fuel_spent": 3,
+        "mixed_rewrites_total": 6,
+        "motion_count": 3,
+        "rewrites": [
+          "gamma-epsilon",
+          "delta-epsilon"
+        ],
+        "state_hash": "7b641c237fae5e582e48f0d912bbafbefdb456ec40085533552ed79ebc618fcf"
+      },
+      "released": null,
+      "state_hash": "40479acbc7a7cbd4f4b87ade16f20460b1774d19fc5b6fdc42ba7bc909a897f7"
+    },
+    {
+      "collected": null,
+      "epoch": 22,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 15,
+        "agents_before": 17,
+        "contacts": true,
+        "epoch": 22,
+        "fuel_spent": 2,
+        "mixed_rewrites_total": 7,
+        "motion_count": 5,
+        "rewrites": [
+          "delta-delta"
+        ],
+        "state_hash": "fcdd4df88cec95da70d6ea9a53b640de5c510a8d6db10510073411a8e0784451"
+      },
+      "released": {
+        "mark": "87ef476cf5e9885c25cf06209c8bafb5cb4cf24b2fd8211cd16e0e5349e31a01",
+        "recycled": false,
+        "symbol": "delta"
+      },
+      "state_hash": "a1940e3d3f9fd1238937c84f3102fc0c250b83ab26e31e6490f5c0609f5f7b17"
+    },
+    {
+      "collected": null,
+      "epoch": 23,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 13,
+        "agents_before": 15,
+        "contacts": true,
+        "epoch": 23,
+        "fuel_spent": 2,
+        "mixed_rewrites_total": 8,
+        "motion_count": 5,
+        "rewrites": [
+          "epsilon-epsilon"
+        ],
+        "state_hash": "f4ac342a789d1fcec5607f5de147a5edf9a5fe1ee5c7cc78f2258ba325e8a812"
+      },
+      "released": null,
+      "state_hash": "31b2acd8c0f7db5f553b3f462f26f696561000b9e00629dbdd3ea341de117b44"
+    },
+    {
+      "collected": null,
+      "epoch": 24,
+      "injury": {
+        "attempted": false,
+        "epoch": 24,
+        "reason": "function_not_operating"
+      },
+      "physics": {
+        "active_pairs": 5,
+        "agents_after": 17,
+        "agents_before": 13,
+        "contacts": true,
+        "epoch": 24,
+        "fuel_spent": 5,
+        "mixed_rewrites_total": 10,
+        "motion_count": 3,
+        "rewrites": [
+          "gamma-delta",
+          "delta-epsilon",
+          "delta-epsilon",
+          "gamma-delta"
+        ],
+        "state_hash": "1660cca8152828aeea89d993530d0e3c3c9752e9af40cf8a4c19f6c39f4e8999"
+      },
+      "released": null,
+      "state_hash": "ca60da547aef5be0cee2251de9f1b20c55ef7077f42be73953873ae0d5c01702"
+    },
+    {
+      "collected": null,
+      "epoch": 25,
+      "injury": null,
+      "physics": {
+        "active_pairs": 3,
+        "agents_after": 16,
+        "agents_before": 18,
+        "contacts": false,
+        "epoch": 25,
+        "fuel_spent": 5,
+        "mixed_rewrites_total": 13,
+        "motion_count": 4,
+        "rewrites": [
+          "gamma-epsilon",
+          "gamma-epsilon",
+          "delta-epsilon",
+          "epsilon-epsilon"
+        ],
+        "state_hash": "04df1336de342e5d9a643c1c3eae6ce0e223b89d5043362ff84e68cacfa00a99"
+      },
+      "released": {
+        "mark": "7faaab088bdf809c15c52565aebca0492ad41d4f06426e958a911805ed552096",
+        "recycled": false,
+        "symbol": "delta"
+      },
+      "state_hash": "45624b152c6802b994a0361b40dfdacbbca2996975a9e3180be37d1aef20092d"
+    },
+    {
+      "collected": null,
+      "epoch": 26,
+      "injury": null,
+      "physics": {
+        "active_pairs": 3,
+        "agents_after": 12,
+        "agents_before": 16,
+        "contacts": true,
+        "epoch": 26,
+        "fuel_spent": 5,
+        "mixed_rewrites_total": 16,
+        "motion_count": 5,
+        "rewrites": [
+          "delta-epsilon",
+          "epsilon-epsilon",
+          "epsilon-epsilon",
+          "gamma-epsilon"
+        ],
+        "state_hash": "c520f4f269252bb134604804ce245249df10abac27369b13f8b4d4955849bcda"
+      },
+      "released": null,
+      "state_hash": "7e1afa498d5e04e7429859ce213ecf38367cfdc5b0dbfe30273673302f1bdcc2"
+    },
+    {
+      "collected": null,
+      "epoch": 27,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 6,
+        "agents_before": 12,
+        "contacts": false,
+        "epoch": 27,
+        "fuel_spent": 4,
+        "mixed_rewrites_total": 19,
+        "motion_count": 4,
+        "rewrites": [
+          "epsilon-epsilon",
+          "epsilon-epsilon",
+          "epsilon-epsilon"
+        ],
+        "state_hash": "e27cd8984986255c20f5b7886302bb0da280834cc13e58a22dec5c5bc1eadfcd"
+      },
+      "released": null,
+      "state_hash": "ef020800a0fc1ce97adf7a4ff85b864dd5447540f2e97c99a417f163392b29bc"
+    },
+    {
+      "collected": null,
+      "epoch": 28,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 7,
+        "agents_before": 7,
+        "contacts": true,
+        "epoch": 28,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 19,
+        "motion_count": 2,
+        "rewrites": [],
+        "state_hash": "791ab1b694c80147ba95112a5066c19b4f268e6f02778458566cfda55b5c2e19"
+      },
+      "released": {
+        "mark": "a57bee4ede9838f78bcee255d1ee0630fb1ca850f719c6f185e9baf483a2f104",
+        "recycled": false,
+        "symbol": "gamma"
+      },
+      "state_hash": "17e4e3fe1dacb11b9efc842a04b5075b7a15ad617062e4c420cc0ff58b07bd83"
+    },
+    {
+      "collected": null,
+      "epoch": 29,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 7,
+        "agents_before": 7,
+        "contacts": false,
+        "epoch": 29,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 19,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "21da2f31c50b8e2045f615cf75729ebfe835465c822db8f1efa97c7241ce0afd"
+      },
+      "released": null,
+      "state_hash": "29124abdd5d28aa6d434cad42a9c870c19795de66792129b652dbaf17f5c64b6"
+    },
+    {
+      "collected": null,
+      "epoch": 30,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 7,
+        "agents_before": 7,
+        "contacts": false,
+        "epoch": 30,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 19,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "a868413894faf4199dc95727091da583aa8ff7b19bbad7534074d52cef2ce8e6"
+      },
+      "released": null,
+      "state_hash": "53ee7576d28e91b1fc385d90774fbb7a8bff41d452799cdaa84d0553377e0426"
+    },
+    {
+      "collected": null,
+      "epoch": 31,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 8,
+        "agents_before": 8,
+        "contacts": true,
+        "epoch": 31,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 19,
+        "motion_count": 2,
+        "rewrites": [],
+        "state_hash": "fa87f8967cd64db20e32bcbb59c0bf281986841b3f0fd84b0d010fb47b9a137b"
+      },
+      "released": {
+        "mark": "46b418f4e7cd3ea5ee4bdc75713333e87d7cd6937f3ab9001ff119f94ae7908e",
+        "recycled": false,
+        "symbol": "epsilon"
+      },
+      "state_hash": "e19189b4389ac5910368eccde958cd7c0624c2cbc0d75b7af042193ea68650fe"
+    },
+    {
+      "collected": null,
+      "epoch": 32,
+      "injury": null,
+      "physics": {
+        "active_pairs": 0,
+        "agents_after": 8,
+        "agents_before": 8,
+        "contacts": false,
+        "epoch": 32,
+        "fuel_spent": 1,
+        "mixed_rewrites_total": 19,
+        "motion_count": 1,
+        "rewrites": [],
+        "state_hash": "c97cb6610767d282913865cf3731e1bc3c9cc6a21710e664da279e12a02e5e9a"
+      },
+      "released": null,
+      "state_hash": "862f3e082896298e58e037d67cdaf47e1ca8f68a0062a213ad8fd87da6deb4e5"
+    }
+  ],
+  "final_state": {
+    "collected": 0,
+    "damage": 1,
+    "ecology": {
+      "ancestry": [
+        [
+          15,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          33,
+          3
+        ],
+        [
+          47,
+          2
+        ],
+        [
+          58,
+          2
+        ],
+        [
+          59,
+          2
+        ]
+      ],
+      "cycles": 32,
+      "format": "genesis-resource-ecology-0.12",
+      "initialized_resources": 8,
+      "inp": [
+        2,
+        0
+      ],
+      "microseed": 30,
+      "mixed_rewrites": 19,
+      "mobility": true,
+      "native_rewrites": 25,
+      "out": [
+        8,
+        2
+      ],
+      "physical": {
+        "base": {
+          "agents": [
+            [
+              15,
+              "gamma"
+            ],
+            [
+              18,
+              "epsilon"
+            ],
+            [
+              19,
+              "gamma"
+            ],
+            [
+              22,
+              "epsilon"
+            ],
+            [
+              33,
+              "epsilon"
+            ],
+            [
+              47,
+              "delta"
+            ],
+            [
+              58,
+              "gamma"
+            ],
+            [
+              59,
+              "epsilon"
+            ]
+          ],
+          "capacity": 96,
+          "format": "genesis-ic-0.1",
+          "fuel": 432,
+          "next_id": 60,
+          "tick": 57,
+          "wires": [
+            [
+              [
+                15,
+                0
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                33,
+                0
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                22,
+                0
+              ]
+            ],
+            [
+              [
+                18,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                19,
+                0
+              ],
+              [
+                47,
+                1
+              ]
+            ],
+            [
+              [
+                47,
+                2
+              ],
+              [
+                58,
+                2
+              ]
+            ],
+            [
+              [
+                58,
+                1
+              ],
+              [
+                59,
+                0
+              ]
+            ]
+          ]
+        },
+        "cells": 3,
+        "contact_enabled": true,
+        "contacts": 24,
+        "epoch": 32,
+        "format": "genesis-spatial-bridge-0.10",
+        "locations": [
+          [
+            15,
+            2
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            33,
+            2
+          ],
+          [
+            47,
+            0
+          ],
+          [
+            58,
+            0
+          ],
+          [
+            59,
+            0
+          ]
+        ],
+        "marks": [
+          [
+            15,
+            0,
+            "5ddbc0834514f9c5e15bdc5820064ef5c5c8c76da363f90b329294ed8ddb51a9"
+          ],
+          [
+            15,
+            1,
+            "51c8c553107ea08fe6afc06d953f4c11ac24c9adf2a581fd6e438bbffd013055"
+          ],
+          [
+            15,
+            2,
+            "a5a8d00d42698235e7f5eabeff3415b4e2b12719c96e24767013bd9f3051eee9"
+          ],
+          [
+            18,
+            0,
+            "de89bfaa1b684d0353ceffe898203704836f118142857f19b61b6c4944d15f7f"
+          ],
+          [
+            19,
+            0,
+            "2ce1825372295906b7a3206cbcda888c9023579f71aa33cf896a0532f14b3cdf"
+          ],
+          [
+            19,
+            1,
+            "aa35a42b6e0c2b77270db3e41070cd7e858b9026bd9ada630ecba0786f32f1ef"
+          ],
+          [
+            19,
+            2,
+            "4a323fb722e60261e8c6d12604a2d906e82888780278ffb5d94481b2edb9574e"
+          ],
+          [
+            22,
+            0,
+            "97ac9e7c85fcb344603844dd6574b73db36add0d81cf322b4aff80564097e709"
+          ],
+          [
+            33,
+            0,
+            "96d85856fc062018a273b9a7e3fa3fe3ff80e8446b2ae0176720dbbb73f781ae"
+          ],
+          [
+            47,
+            0,
+            "7faaab088bdf809c15c52565aebca0492ad41d4f06426e958a911805ed552096"
+          ],
+          [
+            47,
+            1,
+            "578f946b7ed4395624a3d509628e06c09eb4e0ebd7bb15e7c547948862eed4f4"
+          ],
+          [
+            47,
+            2,
+            "c480c5eb77c7af1891b2615e2a17d96024cb809249760f3912a7e695e0788cff"
+          ],
+          [
+            58,
+            0,
+            "a57bee4ede9838f78bcee255d1ee0630fb1ca850f719c6f185e9baf483a2f104"
+          ],
+          [
+            58,
+            1,
+            "766c5abead9e850b320aa0f120dc9cb2e55faabcd91537f50f7febefd7295941"
+          ],
+          [
+            58,
+            2,
+            "cc41776af859d7e32c456cf191cb43f90ea38fe829a851b4c4e74c672b991554"
+          ],
+          [
+            59,
+            0,
+            "46b418f4e7cd3ea5ee4bdc75713333e87d7cd6937f3ab9001ff119f94ae7908e"
+          ]
+        ],
+        "mobility": 0,
+        "rewrites": 25,
+        "seed": 30,
+        "supplies": 19
+      },
+      "source_damage": 1,
+      "stranded": 0
+    },
+    "energy": 69,
+    "energy_spent": 11,
+    "format": "genesis-g014-cycles-1",
+    "initial_stock": 12,
+    "injuries": [
+      {
+        "after": {
+          "max": [
+            false,
+            false,
+            false
+          ],
+          "min": [
+            false,
+            false,
+            false
+          ]
+        },
+        "before": {
+          "max": [
+            false,
+            false,
+            true
+          ],
+          "min": [
+            false,
+            false,
+            true
+          ]
+        },
+        "epoch": 0,
+        "loss_confirmed": true,
+        "pre_functional": true,
+        "removed": {
+          "ancestry": 1,
+          "mark": "ccb035f541e55aca357097d6526ebae4",
+          "symbol": "delta"
+        }
+      }
+    ],
+    "interval": 3,
+    "inventory": [
+      [
+        "gamma",
+        false
+      ]
+    ],
+    "recycle": false,
+    "recycled_releases": 0,
+    "reissue": true,
+    "released": 11,
+    "source_seed": 30
+  },
+  "functional_at_end": false,
+  "initial_state": {
+    "collected": 0,
+    "damage": 1,
+    "ecology": {
+      "ancestry": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          16,
+          2
+        ]
+      ],
+      "cycles": 0,
+      "format": "genesis-resource-ecology-0.12",
+      "initialized_resources": 8,
+      "inp": [
+        2,
+        0
+      ],
+      "microseed": 30,
+      "mixed_rewrites": 0,
+      "mobility": true,
+      "native_rewrites": 0,
+      "out": [
+        8,
+        2
+      ],
+      "physical": {
+        "base": {
+          "agents": [
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "epsilon"
+            ],
+            [
+              12,
+              "gamma"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "epsilon"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ]
+          ],
+          "capacity": 96,
+          "format": "genesis-ic-0.1",
+          "fuel": 500,
+          "next_id": 17,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                2
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          ]
+        },
+        "cells": 3,
+        "contact_enabled": true,
+        "contacts": 0,
+        "epoch": 0,
+        "format": "genesis-spatial-bridge-0.10",
+        "locations": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            1
+          ]
+        ],
+        "marks": [
+          [
+            2,
+            0,
+            "16edc210f30cc416158f342111396101"
+          ],
+          [
+            2,
+            1,
+            "23971036a6e19e1b96517c1768ceb948"
+          ],
+          [
+            2,
+            2,
+            "56f3ff1e41de9b8e63a29bcbc3ed584e"
+          ],
+          [
+            3,
+            0,
+            "c976f9431532cf91561cc7057bb896aa"
+          ],
+          [
+            3,
+            1,
+            "225db68d2b6983d3865cc08d10d01166"
+          ],
+          [
+            3,
+            2,
+            "665d8b6e6d9a2c7ce5b1aa282087c654"
+          ],
+          [
+            4,
+            0,
+            "b9427abaf09191a6e63689878f2587f3"
+          ],
+          [
+            4,
+            1,
+            "9cb0e08f40d68603771e3f62563944e4"
+          ],
+          [
+            4,
+            2,
+            "2f133ebd6bf82590fa303c9edfc82ecd"
+          ],
+          [
+            5,
+            0,
+            "dd85f887d082e66a2d9c17b4eb445d19"
+          ],
+          [
+            5,
+            1,
+            "ee4c3fce0abc41a829a37fbaba502852"
+          ],
+          [
+            5,
+            2,
+            "49017280ed70851abeec4b329f54b40e"
+          ],
+          [
+            6,
+            0,
+            "9fc03be667d5160ff873ef3f36940f07"
+          ],
+          [
+            6,
+            1,
+            "93075a49dadc47c2aacc4effb63e24f6"
+          ],
+          [
+            6,
+            2,
+            "c0b7bbd97a1d3a325c20f7c76a74a1fe"
+          ],
+          [
+            7,
+            0,
+            "0e72bfd8090002c8bf4720b1de03e56e"
+          ],
+          [
+            7,
+            1,
+            "7f665d9c2df8baf2938d85e8d7424e0c"
+          ],
+          [
+            7,
+            2,
+            "496a89ce6e2c686133ed6a6b017d2836"
+          ],
+          [
+            8,
+            0,
+            "21b7f5751c223c365ea4e374db3c2f8e"
+          ],
+          [
+            8,
+            1,
+            "683b6a5acaefff65f8cb3e42db3fb966"
+          ],
+          [
+            8,
+            2,
+            "f36841911bdbccc44068a536fe6146cb"
+          ],
+          [
+            9,
+            0,
+            "496ce2dab79b6a88fe005ec3cccad7b1fbc208004a23cafe8001a008afa6d264"
+          ],
+          [
+            9,
+            1,
+            "5bc33e3f14e36e35fc5f2159ca56f87021ffc38af9a507fce086ead0bab06011"
+          ],
+          [
+            9,
+            2,
+            "94f6a9ff688af5a28017dc3e2add49c84f735b6392f4c0623e0885593923b68b"
+          ],
+          [
+            10,
+            0,
+            "28b5dc842cf0f3a154f532b2a6c91715c4d2fde53ee7a59e13162fe8bab7a6c4"
+          ],
+          [
+            10,
+            1,
+            "6bfa04f783a17e3821a65c0e3f77d8743bb094e5ea44e6d73458bf3092cff934"
+          ],
+          [
+            10,
+            2,
+            "7419e89cfd20eabf51995eebb98345eb336afa3f1135ba117d2839da1be86a92"
+          ],
+          [
+            11,
+            0,
+            "932d66be640aacce933595d03308338a49cfb35f15629240e99b214119eef9f3"
+          ],
+          [
+            12,
+            0,
+            "2409ed927e2314280a1855712fc3b781c592f3814f684a6bc375ca2ca642a26e"
+          ],
+          [
+            12,
+            1,
+            "a6477c020f6276aed780ed3cb51314fc7b16201e0ae87112a5ba345b1612eb80"
+          ],
+          [
+            12,
+            2,
+            "deb1e83cb1798b13fae4e148591fd178f458aff6a19292ecfdc1ae945254d8cf"
+          ],
+          [
+            13,
+            0,
+            "c6bce0e22a3491df5fb7f8bd8fc1b50d14a6e034b4da38a0787efa388e995d96"
+          ],
+          [
+            13,
+            1,
+            "70bd1cee01c3038c2c74c0962569f8f30bdc6772ab32a681196ae8e04d53cfb6"
+          ],
+          [
+            13,
+            2,
+            "256d2a72eb9a29490d5c221ea38f759423ade080ea62c4177ad343d452e530f5"
+          ],
+          [
+            14,
+            0,
+            "ddd4fcf2ec028f42e3dfe869a72f9dd1892450a89013b4ad5b2113f80a0ac5fe"
+          ],
+          [
+            15,
+            0,
+            "5ddbc0834514f9c5e15bdc5820064ef5c5c8c76da363f90b329294ed8ddb51a9"
+          ],
+          [
+            15,
+            1,
+            "51c8c553107ea08fe6afc06d953f4c11ac24c9adf2a581fd6e438bbffd013055"
+          ],
+          [
+            15,
+            2,
+            "a5a8d00d42698235e7f5eabeff3415b4e2b12719c96e24767013bd9f3051eee9"
+          ],
+          [
+            16,
+            0,
+            "0808dfdc8ac3a6bdd6cb93307cacbf2ccfb13509d6e1247f95496c4803e70821"
+          ],
+          [
+            16,
+            1,
+            "90e3674617e10ca5c54bbfb1f2ed992b051143a4aaf0f32d8ee20785a4add38f"
+          ],
+          [
+            16,
+            2,
+            "c94448afba2fefe16a69cb0444feb1ff36760e64f3c3b0aae50b05bb5abd9428"
+          ]
+        ],
+        "mobility": 0,
+        "rewrites": 0,
+        "seed": 30,
+        "supplies": 8
+      },
+      "source_damage": 1,
+      "stranded": 0
+    },
+    "energy": 80,
+    "energy_spent": 0,
+    "format": "genesis-g014-cycles-1",
+    "initial_stock": 12,
+    "injuries": [
+      {
+        "after": {
+          "max": [
+            false,
+            false,
+            false
+          ],
+          "min": [
+            false,
+            false,
+            false
+          ]
+        },
+        "before": {
+          "max": [
+            false,
+            false,
+            true
+          ],
+          "min": [
+            false,
+            false,
+            true
+          ]
+        },
+        "epoch": 0,
+        "loss_confirmed": true,
+        "pre_functional": true,
+        "removed": {
+          "ancestry": 1,
+          "mark": "ccb035f541e55aca357097d6526ebae4",
+          "symbol": "delta"
+        }
+      }
+    ],
+    "interval": 3,
+    "inventory": [
+      [
+        "gamma",
+        false
+      ],
+      [
+        "delta",
+        false
+      ],
+      [
+        "epsilon",
+        false
+      ],
+      [
+        "gamma",
+        false
+      ],
+      [
+        "delta",
+        false
+      ],
+      [
+        "epsilon",
+        false
+      ],
+      [
+        "gamma",
+        false
+      ],
+      [
+        "delta",
+        false
+      ],
+      [
+        "epsilon",
+        false
+      ],
+      [
+        "gamma",
+        false
+      ],
+      [
+        "delta",
+        false
+      ],
+      [
+        "epsilon",
+        false
+      ]
+    ],
+    "recycle": false,
+    "recycled_releases": 0,
+    "reissue": true,
+    "released": 0,
+    "source_seed": 30
+  },
+  "injuries": [
+    {
+      "after": {
+        "max": [
+          false,
+          false,
+          false
+        ],
+        "min": [
+          false,
+          false,
+          false
+        ]
+      },
+      "before": {
+        "max": [
+          false,
+          false,
+          true
+        ],
+        "min": [
+          false,
+          false,
+          true
+        ]
+      },
+      "epoch": 0,
+      "loss_confirmed": true,
+      "pre_functional": true,
+      "removed": {
+        "ancestry": 1,
+        "mark": "ccb035f541e55aca357097d6526ebae4",
+        "symbol": "delta"
+      }
+    }
+  ],
+  "interval": 3,
+  "later_verified_losses": 0,
+  "metrics": {
+    "active_pairs": 0,
+    "assay": null,
+    "collected": 0,
+    "contacts": 24,
+    "energy_left": 69,
+    "epoch": 32,
+    "hash": "862f3e082896298e58e037d67cdaf47e1ca8f68a0062a213ad8fd87da6deb4e5",
+    "injuries": 1,
+    "mixed_rewrites": 19,
+    "native_rewrites": 25,
+    "nodes": 8,
+    "recycled_releases": 0,
+    "released": 11,
+    "stock_left": 1
+  },
+  "recovered": false,
+  "recovery_after_recycled_release": false,
+  "recovery_events": 0,
+  "recycle": false,
+  "reissue": true,
+  "seed": 30,
+  "starting": 8,
+  "stock": 12,
+  "verified_initial_loss": true
+}

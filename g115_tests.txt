@@ -1,0 +1,27 @@
+test_excursion_replay (test_g115.G115.test_excursion_replay) ... ok
+test_fresh (test_g115.G115.test_fresh) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+test_g113_rank (test_g115.G115.test_g113_rank) ... ok
+test_g114_cuts (test_g115.G115.test_g114_cuts) ... ok
+test_g114_mapping (test_g115.G115.test_g114_mapping) ... ok
+test_growth_control (test_g115.G115.test_growth_control) ... ok
+test_kernel (test_g115.G115.test_kernel) ... ok
+test_large_counts (test_g115.G115.test_large_counts) ... ok
+test_period (test_g115.G115.test_period) ... ok
+test_polynomial (test_g115.G115.test_polynomial) ... ok
+test_species (test_g115.G115.test_species) ... ok
+test_species_examples (test_g115.G115.test_species_examples) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 20.181s
+
+OK
+
+test_certificates (test_g115_certificates.Certificates.test_certificates) ... ok
+test_seed_search (test_g115_certificates.Certificates.test_seed_search) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 16.097s
+
+OK

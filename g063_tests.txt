@@ -1,0 +1,10 @@
+test_bypass (test_g063.TestG063.test_bypass) ... ok
+test_counts (test_g063.TestG063.test_counts) ... ok
+test_random_native_schedules (test_g063.TestG063.test_random_native_schedules) ... ok
+test_replay (test_g063.TestG063.test_replay) ... ok
+test_reproduction (test_g063.TestG063.test_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.231s
+
+OK

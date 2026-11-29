@@ -1,0 +1,14 @@
+test_exact_small (test_g094.G094.test_exact_small) ... ok
+test_feedback_screen (test_g094.G094.test_feedback_screen) ... ok
+test_g086_16 (test_g094.G094.test_g086_16) ... ok
+test_g086_4 (test_g094.G094.test_g086_4) ... ok
+test_g093_feedback (test_g094.G094.test_g093_feedback) ... ok
+test_general_witnesses (test_g094.G094.test_general_witnesses) ... ok
+test_kernel (test_g094.G094.test_kernel) ... ok
+test_long_replay (test_g094.G094.test_long_replay) ... ok
+test_register (test_g094.G094.test_register) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 21.407s
+
+OK

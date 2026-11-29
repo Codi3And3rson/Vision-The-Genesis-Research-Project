@@ -1,0 +1,9 @@
+test_counts (test_g061.TestG061.test_counts) ... ok
+test_native_successor (test_g061.TestG061.test_native_successor) ... ok
+test_replay (test_g061.TestG061.test_replay) ... ok
+test_reproduction (test_g061.TestG061.test_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.030s
+
+OK

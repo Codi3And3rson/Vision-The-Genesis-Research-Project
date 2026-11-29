@@ -1,0 +1,16 @@
+{
+  "smaller_initial": 18,
+  "donor_bearing_initial": 30,
+  "remaining_final": 30,
+  "daughter": 12,
+  "daughter_recurrent_ceiling": 52,
+  "ledger": {
+    "delta-delta": 2,
+    "gamma-delta": 8
+  },
+  "closure_step": 1,
+  "peak": 42,
+  "one_cut_embeddings": 0,
+  "returning_parent": false,
+  "search_marked_precursors": 2742
+}

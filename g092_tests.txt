@@ -1,0 +1,23 @@
+test_bypass_and_scaling (test_g092.G092.test_bypass_and_scaling) ... ok
+test_complete_experiment (test_g092.G092.test_complete_experiment) ... selectors 492 controls 164 jobs 328
+scale 1 16 18
+scale 2 64 26
+scale 4 1024 42
+scale 8 262144 74
+scale 16 17179869184 138
+scale 32 73786976294838206464 266
+scale 64 1361129467683753853853498429727072845824 522
+scale 128 463168356949264781694283940034751631413079938662562256157830336031652518559744 1034
+ok
+test_internal_wiring_only (test_g092.G092.test_internal_wiring_only) ... ok
+test_kernel (test_g092.G092.test_kernel) ... ok
+test_literal_jobs (test_g092.G092.test_literal_jobs) ... ok
+test_trace_replay (test_g092.G092.test_trace_replay) ... ok
+test_literal_requests (test_g091.G091.test_literal_requests) ... ok
+test_trace_replay (test_g091.G091.test_trace_replay) ... ok
+test_kernel (test_g091.G091.test_kernel) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 6.228s
+
+OK

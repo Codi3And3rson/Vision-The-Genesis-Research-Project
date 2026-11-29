@@ -1,0 +1,72 @@
+{
+  "all_six_state_graphs_complete": true,
+  "archived_transitions_independently_replayed": 26565,
+  "artifact_sha256": {
+    "README_G212.md": "3fb1919e22c1b2aca014fe9849700e5e4ce891d760a36d39bfff30e5d0dc9c15",
+    "g212_evidence.json": "b21e49901412cc26236baecc45de83977b2bdaa76a077b0d3a1bfdae8e28d32b",
+    "g212_explore.py": "f4d3a96a07f386afc56e63336ce5307ced725936493c33417ebfe2dc8df6ceaf",
+    "g212_graphs.json": "fca7f0e8ea2b49e4a728aae3774a1cc2cf46924cc3e82faea141a7cbd699100f",
+    "g212_internal_blocker.py": "801dc14c218c3511709208ef1dcbb473e7372a4c475139496e4139a75e32d967",
+    "g212_probe.py": "5a798f3473dbead827ef45fba83c802f78a030bd61e5fcf5809b4848b863ce74",
+    "g212_tests.txt": "718b354e12a505b3e83684f63fcb3ca641fae8fb3e4baf01ef23328563ff368f",
+    "genesis_2_12_report.md": "149374fd780a5480307d09c883272f1f5d7b47edb3137e47627786a19dab4083",
+    "test_g212.py": "36c441d8c67e17e7213e1ffccf1b04be1d8d9f77ec356495f4be86959a9d4aa0"
+  },
+  "both_evidence_artifacts_reproduce_byte_identically": true,
+  "client_date": "2026-11-28",
+  "errors": 0,
+  "existing_kernel_archive_tests": 11,
+  "failures": 0,
+  "focused_probe_tests": 7,
+  "inherited_checks": {
+    "all_recorded_hashes_match": true,
+    "g207_file_entries_verified": 2942,
+    "g207_manifest_sha256": "36310448846691bd4ec9ddb000fd7451919f24087371d1eaf2232211fc5e36d0",
+    "later_recorded_artifact_entries_verified": 25,
+    "validation_sha256": {
+      "g208_validation.json": "18f329b4c00a98cef41954b6e54cf05ef3c9aa0b1cba516d0ad9c432c54d3486",
+      "g209_validation.json": "b4c0e9417e2c92672d010227c4696af8cf75a9ef2aa284c7cbb868245bb379c9",
+      "g210_validation.json": "2ac77e8dfe8325cbe5416027c0a3344c3af83e144f5d5a0ff4fa79a869cc3168",
+      "g211_validation.json": "b097d73df28866882640fcafee3a8972acd0c2b1a5064deb60d0bafe3bca07e2"
+    }
+  },
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "kernel_unchanged": true,
+  "python": "3.14.4",
+  "schema": "genesis-g212-validation-v1",
+  "summary": {
+    "all_graphs_complete": true,
+    "edges": 26565,
+    "explicit_witness_event_records": 142,
+    "explicit_witnesses": 12,
+    "internal_blocker_refuted_after_events": 2,
+    "live_variants": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "max_events_observed": 22,
+    "max_population_observed": 30,
+    "maximal_native_schedules": 8951394224,
+    "safe_and_live_variants": [],
+    "safe_variants": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "states": 8015,
+    "strict_safe_live_schedules": 0,
+    "variants": 6
+  },
+  "test_command": "python -S -m unittest -v test_g212 test_genesis",
+  "tests_run": 18
+}

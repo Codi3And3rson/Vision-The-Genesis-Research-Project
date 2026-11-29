@@ -1,0 +1,18 @@
+{
+  "codec_trials": 15,
+  "codec_agents": 108,
+  "codec_epsilon": 30,
+  "codec_steps": 4168,
+  "native_machine_trials": 4,
+  "machine_agents": 576,
+  "machine_outputs": 6,
+  "replay_steps": 23805,
+  "renewing_cycles": 96,
+  "renewing_steps": 384,
+  "fair_trials": 15,
+  "fair_steps": 5619,
+  "fair_residual": 60,
+  "resource_cycle": false,
+  "exact_reproduction": false,
+  "verification_mode": "base and two-stage replays executed separately"
+}

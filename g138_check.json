@@ -1,0 +1,368 @@
+{
+  "rows": [
+    {
+      "type": "selector",
+      "variant": 72,
+      "symbol": "delta",
+      "events": 7,
+      "ideals": 45,
+      "transitions": 110,
+      "commuting_comparisons": 66,
+      "linear_extensions": 420,
+      "constructor_only_peak": 36
+    },
+    {
+      "type": "selector",
+      "variant": 72,
+      "symbol": "gamma",
+      "events": 7,
+      "ideals": 45,
+      "transitions": 110,
+      "commuting_comparisons": 66,
+      "linear_extensions": 420,
+      "constructor_only_peak": 36
+    },
+    {
+      "type": "selector",
+      "variant": 264,
+      "symbol": "delta",
+      "events": 7,
+      "ideals": 45,
+      "transitions": 110,
+      "commuting_comparisons": 66,
+      "linear_extensions": 420,
+      "constructor_only_peak": 36
+    },
+    {
+      "type": "selector",
+      "variant": 264,
+      "symbol": "gamma",
+      "events": 7,
+      "ideals": 45,
+      "transitions": 110,
+      "commuting_comparisons": 66,
+      "linear_extensions": 420,
+      "constructor_only_peak": 36
+    },
+    {
+      "type": "selector",
+      "variant": 278,
+      "symbol": "delta",
+      "events": 7,
+      "ideals": 45,
+      "transitions": 110,
+      "commuting_comparisons": 66,
+      "linear_extensions": 420,
+      "constructor_only_peak": 36
+    },
+    {
+      "type": "selector",
+      "variant": 278,
+      "symbol": "gamma",
+      "events": 7,
+      "ideals": 45,
+      "transitions": 110,
+      "commuting_comparisons": 66,
+      "linear_extensions": 420,
+      "constructor_only_peak": 36
+    },
+    {
+      "type": "selector",
+      "variant": 371,
+      "symbol": "delta",
+      "events": 7,
+      "ideals": 45,
+      "transitions": 110,
+      "commuting_comparisons": 66,
+      "linear_extensions": 420,
+      "constructor_only_peak": 36
+    },
+    {
+      "type": "selector",
+      "variant": 371,
+      "symbol": "gamma",
+      "events": 7,
+      "ideals": 45,
+      "transitions": 110,
+      "commuting_comparisons": 66,
+      "linear_extensions": 420,
+      "constructor_only_peak": 36
+    },
+    {
+      "type": "assembly",
+      "births": 2,
+      "events": 3,
+      "ideals": 5,
+      "transitions": 5,
+      "commuting_comparisons": 1,
+      "linear_extensions": 2,
+      "constructor_only_peak": 28
+    },
+    {
+      "type": "assembly",
+      "births": 5,
+      "events": 5,
+      "ideals": 15,
+      "transitions": 25,
+      "commuting_comparisons": 11,
+      "linear_extensions": 20,
+      "constructor_only_peak": 30
+    },
+    {
+      "type": "assembly",
+      "births": 8,
+      "events": 7,
+      "ideals": 45,
+      "transitions": 105,
+      "commuting_comparisons": 61,
+      "linear_extensions": 420,
+      "constructor_only_peak": 32
+    },
+    {
+      "type": "assembly",
+      "births": 10,
+      "events": 9,
+      "ideals": 90,
+      "transitions": 240,
+      "commuting_comparisons": 151,
+      "linear_extensions": 5040,
+      "constructor_only_peak": 34
+    }
+  ],
+  "local": [
+    {
+      "symbols": [
+        "gamma",
+        "gamma",
+        "gamma",
+        "gamma"
+      ],
+      "first_rule": "gamma-gamma",
+      "signal_species": [],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "gamma",
+        "gamma",
+        "gamma",
+        "delta"
+      ],
+      "first_rule": "gamma-gamma",
+      "signal_species": [],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "gamma",
+        "gamma",
+        "delta",
+        "gamma"
+      ],
+      "first_rule": "gamma-gamma",
+      "signal_species": [],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "gamma",
+        "gamma",
+        "delta",
+        "delta"
+      ],
+      "first_rule": "gamma-gamma",
+      "signal_species": [],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "gamma",
+        "delta",
+        "gamma",
+        "gamma"
+      ],
+      "first_rule": "gamma-delta",
+      "signal_species": [
+        "delta",
+        "delta"
+      ],
+      "valid_selector": true,
+      "terminal_matching": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "symbols": [
+        "gamma",
+        "delta",
+        "gamma",
+        "delta"
+      ],
+      "first_rule": "gamma-delta",
+      "signal_species": [
+        "delta",
+        "delta"
+      ],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "gamma",
+        "delta",
+        "delta",
+        "gamma"
+      ],
+      "first_rule": "gamma-delta",
+      "signal_species": [
+        "delta",
+        "delta"
+      ],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "gamma",
+        "delta",
+        "delta",
+        "delta"
+      ],
+      "first_rule": "gamma-delta",
+      "signal_species": [
+        "delta",
+        "delta"
+      ],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "delta",
+        "gamma",
+        "gamma",
+        "gamma"
+      ],
+      "first_rule": "gamma-delta",
+      "signal_species": [
+        "gamma",
+        "gamma"
+      ],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "delta",
+        "gamma",
+        "gamma",
+        "delta"
+      ],
+      "first_rule": "gamma-delta",
+      "signal_species": [
+        "gamma",
+        "gamma"
+      ],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "delta",
+        "gamma",
+        "delta",
+        "gamma"
+      ],
+      "first_rule": "gamma-delta",
+      "signal_species": [
+        "gamma",
+        "gamma"
+      ],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "delta",
+        "gamma",
+        "delta",
+        "delta"
+      ],
+      "first_rule": "gamma-delta",
+      "signal_species": [
+        "gamma",
+        "gamma"
+      ],
+      "valid_selector": true,
+      "terminal_matching": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "symbols": [
+        "delta",
+        "delta",
+        "gamma",
+        "gamma"
+      ],
+      "first_rule": "delta-delta",
+      "signal_species": [],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "delta",
+        "delta",
+        "gamma",
+        "delta"
+      ],
+      "first_rule": "delta-delta",
+      "signal_species": [],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "delta",
+        "delta",
+        "delta",
+        "gamma"
+      ],
+      "first_rule": "delta-delta",
+      "signal_species": [],
+      "valid_selector": false,
+      "terminal_matching": null
+    },
+    {
+      "symbols": [
+        "delta",
+        "delta",
+        "delta",
+        "delta"
+      ],
+      "first_rule": "delta-delta",
+      "signal_species": [],
+      "valid_selector": false,
+      "terminal_matching": null
+    }
+  ]
+}

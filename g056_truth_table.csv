@@ -1,0 +1,5 @@
+bit,mode,symbol,clean_auxiliaries,initial_agents,initial_wires,initial_active_pairs,rewrites,relay_armed_after_event,relay_event,delivery_event,receiver_event,receiver_rule,marker_readouts,host_mutations
+G,dock,gamma,True,9,9,1,5,3,4,4,,,null,0
+D,dock,delta,True,9,9,1,5,3,4,4,,,null,0
+G,receiver,gamma,True,11,11,1,6,3,4,4,5,gamma-gamma,"[null, null]",0
+D,receiver,delta,True,11,11,1,6,3,4,4,5,gamma-delta,"[[16, 0], [17, 0]]",0

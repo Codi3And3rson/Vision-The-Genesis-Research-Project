@@ -1,0 +1,27 @@
+test_all_first_release_paths_restore_loops_but_not_gate_topology (test_g211_probe.RenewingGateProbe.test_all_first_release_paths_restore_loops_but_not_gate_topology) ... ok
+test_all_retained_native_events_replay_and_balance_material (test_g211_probe.RenewingGateProbe.test_all_retained_native_events_replay_and_balance_material) ... ok
+test_commutating_gate_exposes_unready_core_after_five_events (test_g211_probe.RenewingGateProbe.test_commutating_gate_exposes_unready_core_after_five_events) ... ok
+test_future_packet_stays_untouched_through_every_retained_prefix (test_g211_probe.RenewingGateProbe.test_future_packet_stays_untouched_through_every_retained_prefix) ... ok
+test_gate_blocking_prevents_release_in_every_complete_path (test_g211_probe.RenewingGateProbe.test_gate_blocking_prevents_release_in_every_complete_path) ... ok
+test_identical_packets_have_no_prepared_gamma_gate_bank (test_g211_probe.RenewingGateProbe.test_identical_packets_have_no_prepared_gamma_gate_bank) ... ok
+test_native_replacement_is_at_gate_signal_but_has_wrong_auxiliary_cuts (test_g211_probe.RenewingGateProbe.test_native_replacement_is_at_gate_signal_but_has_wrong_auxiliary_cuts) ... ok
+test_every_copy_candidate_trace_replays_with_native_material_accounting (test_g211_copy_probe.FullGateCopyProbe.test_every_copy_candidate_trace_replays_with_native_material_accounting) ... ok
+test_future_gate_copy_entry_is_enabled_after_one_event (test_g211_copy_probe.FullGateCopyProbe.test_future_gate_copy_entry_is_enabled_after_one_event) ... ok
+test_identical_raw_packets_make_two_exact_native_gate_copies (test_g211_copy_probe.FullGateCopyProbe.test_identical_raw_packets_make_two_exact_native_gate_copies) ... ok
+test_selected_cycle_restores_whole_module_without_protecting_all_entries (test_g211_copy_probe.FullGateCopyProbe.test_selected_cycle_restores_whole_module_without_protecting_all_entries) ... ok
+test_independent_rewrite_order (test_genesis.ArchiveTests.test_independent_rewrite_order) ... ok
+test_rejects_forged_world_transition (test_genesis.ArchiveTests.test_rejects_forged_world_transition) ... ok
+test_tampering_detected (test_genesis.ArchiveTests.test_tampering_detected) ... ok
+test_transactional_persistence_and_full_replay (test_genesis.ArchiveTests.test_transactional_persistence_and_full_replay) ... ok
+test_annihilation_connectivity (test_genesis.RewriteTests.test_annihilation_connectivity) ... ok
+test_capacity_fuel (test_genesis.RewriteTests.test_capacity_fuel) ... ok
+test_erasure_propagates (test_genesis.RewriteTests.test_erasure_propagates) ... ok
+test_free_ports_and_restore (test_genesis.RewriteTests.test_free_ports_and_restore) ... ok
+test_gamma_delta_feedback_loop (test_genesis.RewriteTests.test_gamma_delta_feedback_loop) ... ok
+test_reverse_order (test_genesis.RewriteTests.test_reverse_order) ... ok
+test_six_rules (test_genesis.RewriteTests.test_six_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.286s
+
+OK

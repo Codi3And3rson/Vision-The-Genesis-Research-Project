@@ -1,0 +1,4160 @@
+{
+  "alternate_schedule": {
+    "candidate": true,
+    "closed": {
+      "contact": false,
+      "contacts": 0,
+      "cross_origin_rewrites": 0,
+      "final_active_pairs": 0,
+      "final_agents": 18,
+      "final_state_hash": "b42b42bdfc4c5f499e2a64a277b8e553589b949ccf82ea8a331edcf45306b499",
+      "fuel_remaining": 288,
+      "mixed_descendants_final": 0,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 17,
+          "available_ports": 5,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 0,
+          "steps": 10
+        },
+        {
+          "active_pairs": 0,
+          "agents": 18,
+          "available_ports": 6,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        }
+      ],
+      "remaining_original_nodes": 2,
+      "resource_ancestry_rewrites": 0,
+      "schedule_seed": 19,
+      "scheduler": "max",
+      "symbol": "epsilon",
+      "total_rewrites": 10
+    },
+    "contact": {
+      "contact": true,
+      "contacts": 2,
+      "cross_origin_rewrites": 18,
+      "final_active_pairs": 0,
+      "final_agents": 8,
+      "final_state_hash": "862881252c2ee3a1601d20a0ae5d45558db53ad629aef94f1ee41a951cb8b6a5",
+      "fuel_remaining": 270,
+      "mixed_descendants_final": 5,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 15,
+          "available_ports": 3,
+          "contact_edge": [
+            [
+              1,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 5,
+          "mixed_descendants": 3,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 5,
+          "steps": 15
+        },
+        {
+          "active_pairs": 0,
+          "agents": 8,
+          "available_ports": 2,
+          "contact_edge": [
+            [
+              2,
+              0
+            ],
+            [
+              46,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 13,
+          "mixed_descendants": 5,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 13,
+          "steps": 13
+        }
+      ],
+      "remaining_original_nodes": 0,
+      "resource_ancestry_rewrites": 18,
+      "schedule_seed": 19,
+      "scheduler": "max",
+      "symbol": "epsilon",
+      "total_rewrites": 28
+    }
+  },
+  "archive_verification": {
+    "closed-delta": {
+      "agents": 18,
+      "contacts": 0,
+      "events": 15,
+      "final_state_hash": "20801f68014970bfb5df76f25ceec5417ae7f2ca2ade2e6e1bdc692a928fc9d3",
+      "ticks": 12,
+      "verified": true
+    },
+    "closed-epsilon": {
+      "agents": 18,
+      "contacts": 0,
+      "events": 15,
+      "final_state_hash": "6985060b299ed975602af1b034274b11b979a6b50a41df91babf23f0d0825002",
+      "ticks": 12,
+      "verified": true
+    },
+    "closed-gamma": {
+      "agents": 18,
+      "contacts": 0,
+      "events": 15,
+      "final_state_hash": "c17b972f88fda64837593ea5db24f4b0fdfbcf22ea22be822710c3f86bc4c6b3",
+      "ticks": 12,
+      "verified": true
+    },
+    "contact-delta": {
+      "agents": 24,
+      "contacts": 2,
+      "events": 24,
+      "final_state_hash": "0b59d489c9bdb7e4c39c735c0c95aa1f0698005794ee03bbf623cf1127eab122",
+      "ticks": 21,
+      "verified": true
+    },
+    "contact-epsilon": {
+      "agents": 8,
+      "contacts": 2,
+      "events": 33,
+      "final_state_hash": "9ace836498bcc0130a608395b02736905068892dd37f64f8e90c9d90c51be212",
+      "ticks": 30,
+      "verified": true
+    },
+    "contact-gamma": {
+      "agents": 20,
+      "contacts": 2,
+      "events": 20,
+      "final_state_hash": "8ba04f346e083cd743159558434ac28138bbdcae11b4eb4b6d90c14b4e7f00a3",
+      "ticks": 17,
+      "verified": true
+    }
+  },
+  "arms": {
+    "closed-delta": {
+      "contact": false,
+      "contacts": 0,
+      "cross_origin_rewrites": 0,
+      "final_active_pairs": 0,
+      "final_agents": 18,
+      "final_state_hash": "20801f68014970bfb5df76f25ceec5417ae7f2ca2ade2e6e1bdc692a928fc9d3",
+      "fuel_remaining": 288,
+      "mixed_descendants_final": 0,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 17,
+          "available_ports": 7,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 0,
+          "steps": 10
+        },
+        {
+          "active_pairs": 0,
+          "agents": 18,
+          "available_ports": 10,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        }
+      ],
+      "remaining_original_nodes": 2,
+      "resource_ancestry_rewrites": 0,
+      "rewrite_trace": [
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              1,
+              3
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 11,
+          "step": 1
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              4,
+              6
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 2
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              7,
+              15
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 3
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              8,
+              17
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 4
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              10,
+              19
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 5
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              12,
+              25
+            ],
+            "rule": "gamma-gamma"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 6
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              13,
+              14
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 7
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              21,
+              23
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 8
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              22,
+              29
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 9
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              26,
+              31
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 10
+        }
+      ],
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "delta",
+      "total_rewrites": 10
+    },
+    "closed-epsilon": {
+      "contact": false,
+      "contacts": 0,
+      "cross_origin_rewrites": 0,
+      "final_active_pairs": 0,
+      "final_agents": 18,
+      "final_state_hash": "6985060b299ed975602af1b034274b11b979a6b50a41df91babf23f0d0825002",
+      "fuel_remaining": 288,
+      "mixed_descendants_final": 0,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 17,
+          "available_ports": 5,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 0,
+          "steps": 10
+        },
+        {
+          "active_pairs": 0,
+          "agents": 18,
+          "available_ports": 6,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        }
+      ],
+      "remaining_original_nodes": 2,
+      "resource_ancestry_rewrites": 0,
+      "rewrite_trace": [
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              1,
+              3
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 11,
+          "step": 1
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              4,
+              6
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 2
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              7,
+              15
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 3
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              8,
+              17
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 4
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              10,
+              19
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 5
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              12,
+              25
+            ],
+            "rule": "gamma-gamma"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 6
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              13,
+              14
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 7
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              21,
+              23
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 8
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              22,
+              29
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 9
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              26,
+              31
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 10
+        }
+      ],
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "epsilon",
+      "total_rewrites": 10
+    },
+    "closed-gamma": {
+      "contact": false,
+      "contacts": 0,
+      "cross_origin_rewrites": 0,
+      "final_active_pairs": 0,
+      "final_agents": 18,
+      "final_state_hash": "c17b972f88fda64837593ea5db24f4b0fdfbcf22ea22be822710c3f86bc4c6b3",
+      "fuel_remaining": 288,
+      "mixed_descendants_final": 0,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 17,
+          "available_ports": 7,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 0,
+          "steps": 10
+        },
+        {
+          "active_pairs": 0,
+          "agents": 18,
+          "available_ports": 10,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        }
+      ],
+      "remaining_original_nodes": 2,
+      "resource_ancestry_rewrites": 0,
+      "rewrite_trace": [
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              1,
+              3
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 11,
+          "step": 1
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              4,
+              6
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 2
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              7,
+              15
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 3
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              8,
+              17
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 4
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              10,
+              19
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 5
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              12,
+              25
+            ],
+            "rule": "gamma-gamma"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 6
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              13,
+              14
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 7
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              21,
+              23
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 8
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              22,
+              29
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 9
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              26,
+              31
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 10
+        }
+      ],
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "gamma",
+      "total_rewrites": 10
+    },
+    "contact-delta": {
+      "contact": true,
+      "contacts": 2,
+      "cross_origin_rewrites": 9,
+      "final_active_pairs": 0,
+      "final_agents": 24,
+      "final_state_hash": "0b59d489c9bdb7e4c39c735c0c95aa1f0698005794ee03bbf623cf1127eab122",
+      "fuel_remaining": 279,
+      "mixed_descendants_final": 17,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 26,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 15,
+          "available_ports": 5,
+          "contact_edge": [
+            [
+              1,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 0,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 1,
+          "steps": 11
+        },
+        {
+          "active_pairs": 0,
+          "agents": 24,
+          "available_ports": 6,
+          "contact_edge": [
+            [
+              2,
+              0
+            ],
+            [
+              38,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 8,
+          "mixed_descendants": 17,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 8,
+          "steps": 8
+        }
+      ],
+      "remaining_original_nodes": 0,
+      "resource_ancestry_rewrites": 9,
+      "rewrite_trace": [
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              1,
+              3
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 11,
+          "step": 1
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              4,
+              6
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 2
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              7,
+              15
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 3
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              8,
+              17
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 4
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              9,
+              11
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 5
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              10,
+              19
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 6
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              12,
+              25
+            ],
+            "rule": "gamma-gamma"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 11,
+          "step": 7
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              13,
+              14
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 8
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              21,
+              23
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 9
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              22,
+              29
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 10
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              26,
+              31
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 11
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              2,
+              38
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 18,
+          "step": 1
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              5,
+              40
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 20,
+          "step": 2
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              16,
+              44
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 22,
+          "step": 3
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              18,
+              43
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 20,
+          "step": 4
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              20,
+              48
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 22,
+          "step": 5
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              28,
+              47
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 24,
+          "step": 6
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              33,
+              52
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 26,
+          "step": 7
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              34,
+              60
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 24,
+          "step": 8
+        }
+      ],
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "delta",
+      "total_rewrites": 19
+    },
+    "contact-epsilon": {
+      "contact": true,
+      "contacts": 2,
+      "cross_origin_rewrites": 18,
+      "final_active_pairs": 0,
+      "final_agents": 8,
+      "final_state_hash": "9ace836498bcc0130a608395b02736905068892dd37f64f8e90c9d90c51be212",
+      "fuel_remaining": 270,
+      "mixed_descendants_final": 5,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 15,
+          "available_ports": 3,
+          "contact_edge": [
+            [
+              1,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 5,
+          "mixed_descendants": 3,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 5,
+          "steps": 15
+        },
+        {
+          "active_pairs": 0,
+          "agents": 8,
+          "available_ports": 2,
+          "contact_edge": [
+            [
+              2,
+              0
+            ],
+            [
+              46,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 13,
+          "mixed_descendants": 5,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 13,
+          "steps": 13
+        }
+      ],
+      "remaining_original_nodes": 0,
+      "resource_ancestry_rewrites": 18,
+      "rewrite_trace": [
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              1,
+              3
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 11,
+          "step": 1
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              4,
+              6
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 2
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              7,
+              15
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 3
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              8,
+              17
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 4
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              9,
+              11
+            ],
+            "rule": "delta-epsilon"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 5
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              10,
+              19
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 6
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              12,
+              25
+            ],
+            "rule": "gamma-gamma"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 7
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              13,
+              14
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 8
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              21,
+              23
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 9
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              22,
+              31
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 10
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              26,
+              39
+            ],
+            "rule": "gamma-epsilon"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 11
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              27,
+              29
+            ],
+            "rule": "delta-epsilon"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 12
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              28,
+              33
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 13
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              37,
+              43
+            ],
+            "rule": "delta-epsilon"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 14
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              41,
+              45
+            ],
+            "rule": "epsilon-epsilon"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 15
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              2,
+              46
+            ],
+            "rule": "gamma-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 16,
+          "step": 1
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              5,
+              48
+            ],
+            "rule": "gamma-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 16,
+          "step": 2
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              16,
+              50
+            ],
+            "rule": "gamma-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 16,
+          "step": 3
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              18,
+              49
+            ],
+            "rule": "delta-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 16,
+          "step": 4
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              20,
+              52
+            ],
+            "rule": "gamma-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 16,
+          "step": 5
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              30,
+              51
+            ],
+            "rule": "gamma-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 16,
+          "step": 6
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              32,
+              54
+            ],
+            "rule": "delta-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 16,
+          "step": 7
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              35,
+              56
+            ],
+            "rule": "gamma-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 16,
+          "step": 8
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              36,
+              62
+            ],
+            "rule": "delta-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 16,
+          "step": 9
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              40,
+              64
+            ],
+            "rule": "epsilon-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 14,
+          "step": 10
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              42,
+              58
+            ],
+            "rule": "epsilon-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 12,
+          "step": 11
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              53,
+              55
+            ],
+            "rule": "epsilon-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 10,
+          "step": 12
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              60,
+              61
+            ],
+            "rule": "epsilon-epsilon"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 8,
+          "step": 13
+        }
+      ],
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "epsilon",
+      "total_rewrites": 28
+    },
+    "contact-gamma": {
+      "contact": true,
+      "contacts": 2,
+      "cross_origin_rewrites": 5,
+      "final_active_pairs": 0,
+      "final_agents": 20,
+      "final_state_hash": "8ba04f346e083cd743159558434ac28138bbdcae11b4eb4b6d90c14b4e7f00a3",
+      "fuel_remaining": 283,
+      "mixed_descendants_final": 9,
+      "mixed_descendants_join_original": true,
+      "peak_agents": 21,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 21,
+          "available_ports": 5,
+          "contact_edge": [
+            [
+              1,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 4,
+          "mixed_descendants": 9,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 4,
+          "steps": 14
+        },
+        {
+          "active_pairs": 0,
+          "agents": 20,
+          "available_ports": 4,
+          "contact_edge": [
+            [
+              2,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 9,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        }
+      ],
+      "remaining_original_nodes": 1,
+      "resource_ancestry_rewrites": 5,
+      "rewrite_trace": [
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              1,
+              3
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 11,
+          "step": 1
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              4,
+              6
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 13,
+          "step": 2
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              7,
+              15
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 3
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              8,
+              17
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 4
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              9,
+              11
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 5
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              10,
+              19
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 6
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              12,
+              25
+            ],
+            "rule": "gamma-gamma"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 15,
+          "step": 7
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              13,
+              14
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 17,
+          "step": 8
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              21,
+              23
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 9
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              22,
+              33
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 21,
+          "step": 10
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              28,
+              41
+            ],
+            "rule": "gamma-gamma"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 11
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              29,
+              31
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 21,
+          "step": 12
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              30,
+              35
+            ],
+            "rule": "delta-delta"
+          },
+          "origin": 1,
+          "pulse": 1,
+          "remaining_agents": 19,
+          "step": 13
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              39,
+              45
+            ],
+            "rule": "gamma-delta"
+          },
+          "origin": 3,
+          "pulse": 1,
+          "remaining_agents": 21,
+          "step": 14
+        },
+        {
+          "action": {
+            "action": "rewrite",
+            "pair": [
+              2,
+              50
+            ],
+            "rule": "gamma-gamma"
+          },
+          "origin": 3,
+          "pulse": 2,
+          "remaining_agents": 20,
+          "step": 1
+        }
+      ],
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "gamma",
+      "total_rewrites": 15
+    }
+  },
+  "eight_pulse_stress": {
+    "closed-delta": {
+      "contact": false,
+      "contacts": 0,
+      "cross_origin_rewrites": 0,
+      "final_active_pairs": 0,
+      "final_agents": 24,
+      "final_state_hash": "a828b821def04ba0dd2dd8eb52488b8259885c5cba8d47ba0d7077468d90ce2f",
+      "fuel_remaining": 282,
+      "mixed_descendants_final": 0,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 17,
+          "available_ports": 7,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 0,
+          "steps": 10
+        },
+        {
+          "active_pairs": 0,
+          "agents": 18,
+          "available_ports": 10,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 19,
+          "available_ports": 13,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 3,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 20,
+          "available_ports": 16,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 4,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 21,
+          "available_ports": 19,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 5,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 22,
+          "available_ports": 22,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 6,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 23,
+          "available_ports": 25,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 7,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 24,
+          "available_ports": 28,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 8,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        }
+      ],
+      "remaining_original_nodes": 2,
+      "resource_ancestry_rewrites": 0,
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "delta",
+      "total_rewrites": 10
+    },
+    "closed-epsilon": {
+      "contact": false,
+      "contacts": 0,
+      "cross_origin_rewrites": 0,
+      "final_active_pairs": 0,
+      "final_agents": 24,
+      "final_state_hash": "20897db530ebdd6bb0495efb6707d4fe5b685d7e6e30dcec029f466701cfb3f9",
+      "fuel_remaining": 282,
+      "mixed_descendants_final": 0,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 17,
+          "available_ports": 5,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 0,
+          "steps": 10
+        },
+        {
+          "active_pairs": 0,
+          "agents": 18,
+          "available_ports": 6,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 19,
+          "available_ports": 7,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 3,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 20,
+          "available_ports": 8,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 4,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 21,
+          "available_ports": 9,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 5,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 22,
+          "available_ports": 10,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 6,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 23,
+          "available_ports": 11,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 7,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 24,
+          "available_ports": 12,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 8,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        }
+      ],
+      "remaining_original_nodes": 2,
+      "resource_ancestry_rewrites": 0,
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "epsilon",
+      "total_rewrites": 10
+    },
+    "closed-gamma": {
+      "contact": false,
+      "contacts": 0,
+      "cross_origin_rewrites": 0,
+      "final_active_pairs": 0,
+      "final_agents": 24,
+      "final_state_hash": "855ca975627c29eda1ca2b68f4eaed101786852efb34cc1c112cd50ff1c1aa69",
+      "fuel_remaining": 282,
+      "mixed_descendants_final": 0,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 17,
+          "available_ports": 7,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 0,
+          "steps": 10
+        },
+        {
+          "active_pairs": 0,
+          "agents": 18,
+          "available_ports": 10,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 19,
+          "available_ports": 13,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 3,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 20,
+          "available_ports": 16,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 4,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 21,
+          "available_ports": 19,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 5,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 22,
+          "available_ports": 22,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 6,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 23,
+          "available_ports": 25,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 7,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 24,
+          "available_ports": 28,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 8,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        }
+      ],
+      "remaining_original_nodes": 2,
+      "resource_ancestry_rewrites": 0,
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "gamma",
+      "total_rewrites": 10
+    },
+    "contact-delta": {
+      "contact": true,
+      "contacts": 8,
+      "cross_origin_rewrites": 25,
+      "final_active_pairs": 0,
+      "final_agents": 38,
+      "final_state_hash": "fd86ceb469cc858827da9ea36981e03fec6143634a6a8e18cb991d3e94ba6fba",
+      "fuel_remaining": 257,
+      "mixed_descendants_final": 37,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 40,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 15,
+          "available_ports": 5,
+          "contact_edge": [
+            [
+              1,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 0,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 1,
+          "steps": 11
+        },
+        {
+          "active_pairs": 0,
+          "agents": 24,
+          "available_ports": 6,
+          "contact_edge": [
+            [
+              2,
+              0
+            ],
+            [
+              38,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 8,
+          "mixed_descendants": 17,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 8,
+          "steps": 8
+        },
+        {
+          "active_pairs": 0,
+          "agents": 29,
+          "available_ports": 7,
+          "contact_edge": [
+            [
+              24,
+              0
+            ],
+            [
+              63,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 4,
+          "mixed_descendants": 25,
+          "pulse": 3,
+          "resource_ancestry_rewrites": 4,
+          "steps": 4
+        },
+        {
+          "active_pairs": 0,
+          "agents": 28,
+          "available_ports": 8,
+          "contact_edge": [
+            [
+              27,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 25,
+          "pulse": 4,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 27,
+          "available_ports": 9,
+          "contact_edge": [
+            [
+              35,
+              0
+            ],
+            [
+              77,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 25,
+          "pulse": 5,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 30,
+          "available_ports": 10,
+          "contact_edge": [
+            [
+              37,
+              0
+            ],
+            [
+              78,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 29,
+          "pulse": 6,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 29,
+          "available_ports": 11,
+          "contact_edge": [
+            [
+              39,
+              0
+            ],
+            [
+              83,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 28,
+          "pulse": 7,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 38,
+          "available_ports": 12,
+          "contact_edge": [
+            [
+              41,
+              0
+            ],
+            [
+              84,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 8,
+          "mixed_descendants": 37,
+          "pulse": 8,
+          "resource_ancestry_rewrites": 8,
+          "steps": 8
+        }
+      ],
+      "remaining_original_nodes": 0,
+      "resource_ancestry_rewrites": 25,
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "delta",
+      "total_rewrites": 35
+    },
+    "contact-epsilon": {
+      "contact": true,
+      "contacts": 6,
+      "cross_origin_rewrites": 25,
+      "final_active_pairs": 0,
+      "final_agents": 0,
+      "final_state_hash": "c9d3fc0b983ad1b68705d2e3b75a3814e599000a07b25a7985e4e48ecbe7f461",
+      "fuel_remaining": 254,
+      "mixed_descendants_final": 0,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 19,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 15,
+          "available_ports": 3,
+          "contact_edge": [
+            [
+              1,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 5,
+          "mixed_descendants": 3,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 5,
+          "steps": 15
+        },
+        {
+          "active_pairs": 0,
+          "agents": 8,
+          "available_ports": 2,
+          "contact_edge": [
+            [
+              2,
+              0
+            ],
+            [
+              46,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 13,
+          "mixed_descendants": 5,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 13,
+          "steps": 13
+        },
+        {
+          "active_pairs": 0,
+          "agents": 1,
+          "available_ports": 1,
+          "contact_edge": [
+            [
+              24,
+              0
+            ],
+            [
+              47,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 7,
+          "mixed_descendants": 0,
+          "pulse": 3,
+          "resource_ancestry_rewrites": 7,
+          "steps": 7
+        },
+        {
+          "active_pairs": 0,
+          "agents": 0,
+          "available_ports": 0,
+          "contact_edge": [
+            [
+              65,
+              0
+            ],
+            [
+              72,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 4,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 1,
+          "available_ports": 1,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 5,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 0,
+          "available_ports": 0,
+          "contact_edge": [
+            [
+              73,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 6,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 1,
+          "available_ports": 1,
+          "contact_edge": null,
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 7,
+          "resource_ancestry_rewrites": 0,
+          "steps": 0
+        },
+        {
+          "active_pairs": 0,
+          "agents": 0,
+          "available_ports": 0,
+          "contact_edge": [
+            [
+              75,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 0,
+          "mixed_descendants": 0,
+          "pulse": 8,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        }
+      ],
+      "remaining_original_nodes": 0,
+      "resource_ancestry_rewrites": 28,
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "epsilon",
+      "total_rewrites": 38
+    },
+    "contact-gamma": {
+      "contact": true,
+      "contacts": 8,
+      "cross_origin_rewrites": 15,
+      "final_active_pairs": 0,
+      "final_agents": 26,
+      "final_state_hash": "5994e59142660150bed8d2f92c214f7a6dfa750e933b202532dc0ac90b240a3b",
+      "fuel_remaining": 267,
+      "mixed_descendants_final": 21,
+      "mixed_descendants_join_original": false,
+      "peak_agents": 28,
+      "phases": [
+        {
+          "active_pairs": 0,
+          "agents": 21,
+          "available_ports": 5,
+          "contact_edge": [
+            [
+              1,
+              2
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 4,
+          "mixed_descendants": 9,
+          "pulse": 1,
+          "resource_ancestry_rewrites": 4,
+          "steps": 14
+        },
+        {
+          "active_pairs": 0,
+          "agents": 20,
+          "available_ports": 4,
+          "contact_edge": [
+            [
+              2,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 9,
+          "pulse": 2,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 19,
+          "available_ports": 5,
+          "contact_edge": [
+            [
+              5,
+              0
+            ],
+            [
+              51,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 9,
+          "pulse": 3,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 18,
+          "available_ports": 6,
+          "contact_edge": [
+            [
+              16,
+              0
+            ],
+            [
+              52,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 9,
+          "pulse": 4,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 23,
+          "available_ports": 7,
+          "contact_edge": [
+            [
+              18,
+              0
+            ],
+            [
+              53,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 2,
+          "mixed_descendants": 16,
+          "pulse": 5,
+          "resource_ancestry_rewrites": 2,
+          "steps": 2
+        },
+        {
+          "active_pairs": 0,
+          "agents": 22,
+          "available_ports": 8,
+          "contact_edge": [
+            [
+              20,
+              0
+            ],
+            [
+              62,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 16,
+          "pulse": 6,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 21,
+          "available_ports": 9,
+          "contact_edge": [
+            [
+              24,
+              0
+            ],
+            [
+              63,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 1,
+          "mixed_descendants": 16,
+          "pulse": 7,
+          "resource_ancestry_rewrites": 1,
+          "steps": 1
+        },
+        {
+          "active_pairs": 0,
+          "agents": 26,
+          "available_ports": 10,
+          "contact_edge": [
+            [
+              26,
+              0
+            ],
+            [
+              64,
+              0
+            ]
+          ],
+          "cross_origin_rewrites": 4,
+          "mixed_descendants": 21,
+          "pulse": 8,
+          "resource_ancestry_rewrites": 4,
+          "steps": 4
+        }
+      ],
+      "remaining_original_nodes": 0,
+      "resource_ancestry_rewrites": 15,
+      "schedule_seed": 19,
+      "scheduler": "min",
+      "symbol": "gamma",
+      "total_rewrites": 25
+    }
+  },
+  "experiment": "GENESIS G-008 / externally pulsed resource-driven interaction",
+  "id_relabel_holdout": {
+    "positive": 44,
+    "runs": [
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 0
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 1
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 2
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 3
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 4
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 5
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 6
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 7
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 8
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 9
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 10
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 11
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 12
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 13
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 14
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 15
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 16
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 17
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 18
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 19
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 20
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 21
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 22
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          6
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 23
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 24
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 25
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 26
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 27
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 28
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 29
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 30
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 31
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 32
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 33
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 34
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 35
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 36
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 37
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 38
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 39
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 40
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 41
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 42
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 43
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          6
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 44
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 45
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 46
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 47
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 48
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 49
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 50
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 51
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 52
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 53
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 54
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 55
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 56
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 57
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          15,
+          13
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 58
+      },
+      {
+        "candidate": false,
+        "contact_steps": [
+          21,
+          7
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 59
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 60
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 61
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 62
+      },
+      {
+        "candidate": true,
+        "contact_steps": [
+          13,
+          14
+        ],
+        "control_steps": [
+          10,
+          0
+        ],
+        "permutation_seed": 63
+      }
+    ],
+    "total": 64
+  },
+  "limitations": [
+    "Resource supply and colocation are imposed by the research harness, not autonomous behavior.",
+    "One ordinary contact per pulse uses G-006 hypothesized physics with ID-biased port selection.",
+    "Mixed lineage labels are observational provenance, not molecular identity or inherited genomes.",
+    "Native rewrites require externally supplied fuel; virtual graph growth is not free physical resources.",
+    "Finite extra rewrites and surviving mixed-origin nodes DO NOT prove useful function, metabolism, regeneration, self-maintenance or reproduction.",
+    "Witness selected from finite seeded search; seed-selection bias and scheduler dependence are documented.",
+    "No demonstration that the original input/output function lost after critical deletion has been restored."
+  ],
+  "manifest_hash": "849749a4f34eb03f91d4c3804af2044a5317c7f243f1207f638ce693a84fe096",
+  "physics": "G-001 six interaction combinator rules untouched; G-006 contact is a separate hypothesis",
+  "protocol": "Target is connected eight-agent graph, two externally supplied identical symbols, with one generic colocation encounter and up to 24 native rewrites after each supply. Same resource addition, schedule and fuel in contact/closed controls.",
+  "random_schedule_holdout": [
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 0,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 1,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 2,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 3,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 4,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 5,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 6,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 7,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 17,
+      "seed": 8,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 9,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 23,
+      "seed": 10,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 11,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 12,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 13,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 14,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 15,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 16,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 17,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 18,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 19,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 20,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 23,
+      "seed": 21,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 22,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 23,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 23,
+      "seed": 24,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 25,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 26,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 21,
+      "seed": 27,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 28,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 17,
+      "seed": 29,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 30,
+      "transient_candidate": true
+    },
+    {
+      "contact_steps": [
+        15,
+        13
+      ],
+      "contacts": 2,
+      "control_steps": [
+        10,
+        0
+      ],
+      "peak_agents": 19,
+      "seed": 31,
+      "transient_candidate": true
+    }
+  ],
+  "search": {
+    "best": {
+      "score": [
+        13,
+        -19,
+        18,
+        -218
+      ],
+      "seed": 218,
+      "symbol": "epsilon"
+    },
+    "candidates": [
+      {
+        "contact_max": [
+          15,
+          13
+        ],
+        "contact_min": [
+          15,
+          13
+        ],
+        "control_min": [
+          10,
+          0
+        ],
+        "score": [
+          13,
+          -19,
+          18,
+          -218
+        ],
+        "seed": 218,
+        "symbol": "epsilon"
+      },
+      {
+        "contact_max": [
+          5,
+          12
+        ],
+        "contact_min": [
+          5,
+          12
+        ],
+        "control_min": [
+          1,
+          0
+        ],
+        "score": [
+          12,
+          -12,
+          13,
+          -1014
+        ],
+        "seed": 1014,
+        "symbol": "epsilon"
+      },
+      {
+        "contact_max": [
+          11,
+          11
+        ],
+        "contact_min": [
+          11,
+          11
+        ],
+        "control_min": [
+          8,
+          0
+        ],
+        "score": [
+          11,
+          -15,
+          14,
+          -112
+        ],
+        "seed": 112,
+        "symbol": "epsilon"
+      },
+      {
+        "contact_max": [
+          6,
+          11
+        ],
+        "contact_min": [
+          6,
+          11
+        ],
+        "control_min": [
+          4,
+          0
+        ],
+        "score": [
+          11,
+          -16,
+          13,
+          -917
+        ],
+        "seed": 917,
+        "symbol": "epsilon"
+      },
+      {
+        "contact_max": [
+          5,
+          10
+        ],
+        "contact_min": [
+          5,
+          10
+        ],
+        "control_min": [
+          3,
+          0
+        ],
+        "score": [
+          10,
+          -14,
+          12,
+          -595
+        ],
+        "seed": 595,
+        "symbol": "epsilon"
+      },
+      {
+        "contact_max": [
+          10,
+          10
+        ],
+        "contact_min": [
+          10,
+          10
+        ],
+        "control_min": [
+          4,
+          0
+        ],
+        "score": [
+          10,
+          -15,
+          16,
+          -1795
+        ],
+        "seed": 1795,
+        "symbol": "epsilon"
+      }
+    ],
+    "counts": {
+      "assays": 3570,
+      "eligible": 1190,
+      "extra_rewrites": 2499,
+      "generated": 2400,
+      "mixed_descendants": 2131,
+      "mixed_interaction": 3006,
+      "transient_candidates_min": 6,
+      "transient_candidates_min_max": 6
+    },
+    "parameters": {
+      "nodes": 8,
+      "resource_types": [
+        "gamma",
+        "delta",
+        "epsilon"
+      ],
+      "seeds": 2400,
+      "window": 24
+    }
+  },
+  "selected_source_hash": "40e00231a387b8c0a20c4d7e4a6e620fa8ecb687a3084644872106810d090126",
+  "selected_source_state": {
+    "agents": [
+      [
+        1,
+        "gamma"
+      ],
+      [
+        2,
+        "gamma"
+      ],
+      [
+        3,
+        "delta"
+      ],
+      [
+        4,
+        "gamma"
+      ],
+      [
+        5,
+        "gamma"
+      ],
+      [
+        6,
+        "delta"
+      ],
+      [
+        7,
+        "gamma"
+      ],
+      [
+        8,
+        "delta"
+      ]
+    ],
+    "capacity": 256,
+    "format": "genesis-ic-0.1",
+    "fuel": 300,
+    "next_id": 9,
+    "tick": 0,
+    "wires": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      [
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          2
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      [
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      [
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    ]
+  }
+}

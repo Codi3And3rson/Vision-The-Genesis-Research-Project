@@ -1,0 +1,47 @@
+{
+  "candidates": 6,
+  "prefix_events": 1677,
+  "local_segments": 17,
+  "local_events": 6126,
+  "local_rounds": 85,
+  "stops": {
+    "cycle": 6,
+    "population_cap": 11
+  },
+  "exact_event_topology_checks": 1238,
+  "over_canonical_cap": 6582,
+  "certified_lineages": 6,
+  "ancestral_matches": 0,
+  "daughter_entry_events": 181,
+  "factorization": {
+    "cases": 6,
+    "branch_orders": 12,
+    "projected_events": 1564,
+    "stitched_events": 3128
+  },
+  "repair": {
+    "cases": 18,
+    "closed_negative": 6,
+    "capped": 12,
+    "stats": {
+      "motif_pruned": 33116,
+      "expanded": 4320,
+      "native_trials": 47257,
+      "defect_pruned": 3139,
+      "memo_hits": 5793
+    },
+    "search_regenerated": false,
+    "returns": 0
+  },
+  "last_split_descriptions": {
+    "gamma:2": 105168,
+    "gamma:1": 20856,
+    "gamma:0": 696,
+    "delta:2": 85128,
+    "delta:1": 37512,
+    "delta:0": 4080
+  },
+  "last_split_total": 253440,
+  "bridge_sample_replays": 36,
+  "exact_reproduction": false
+}

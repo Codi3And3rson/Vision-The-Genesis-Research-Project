@@ -1,0 +1,17 @@
+test_calibration_and_cuts (test_g077.TestG077.test_calibration_and_cuts) ... ok
+test_fixed_input_reproduction (test_g077.TestG077.test_fixed_input_reproduction) ... ok
+test_mixed_witness (test_g077.TestG077.test_mixed_witness) ... ok
+test_parent_baseline (test_g077.TestG077.test_parent_baseline) ... ok
+test_tree_cover_fixed (test_g077.TestG077.test_tree_cover_fixed) ... ok
+test_tree_reproduction (test_g077.TestG077.test_tree_reproduction) ... ok
+test_baseline (test_g076.TestG076.test_baseline) ... ok
+test_controls_and_cuts (test_g076.TestG076.test_controls_and_cuts) ... ok
+test_literal_and_parent (test_g076.TestG076.test_literal_and_parent) ... ok
+test_native_replay (test_g076.TestG076.test_native_replay) ... ok
+test_no_duplicate_graphs (test_g076.TestG076.test_no_duplicate_graphs) ... ok
+test_screen_exact (test_g076.TestG076.test_screen_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 17.821s
+
+OK

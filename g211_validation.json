@@ -1,0 +1,49 @@
+{
+  "artifact_sha256": {
+    "README_G211.md": "cf07fde967a09ee810908df133313781970f2be92316a7da7c1f3ae61d196601",
+    "g211_copy_probe.py": "1888787c5ebc94d509000885bd8a02288158bcbe700252ecfd344d8894b0ec1e",
+    "g211_probe.json": "48ec385d52fc9bf580be5559ecf3c1b97419dbe3cd324e79730ead9a1c6af891",
+    "g211_probe.py": "563069920e278ee22e4b8ae9cbfe28451c5d6bb17956a0014ebc9fc80711284f",
+    "g211_tests.txt": "6902b27da528d4f95c4f82f0fc625bdcc04ab5e19607e70e25273ab0ed0c2cce",
+    "genesis_2_11_report.md": "e89a9366cda342bf19b8fa18b0f6ab245d0945627cd28133c76f103b8caa331a",
+    "test_g211_copy_probe.py": "b89f39794d9106cd301d4464e43ed77de59d27f315067fbe9ffd12ac5d63e4c2",
+    "test_g211_probe.py": "1dea791ec0539e8deac6ac733d4dd2a1527b8cf431f3c1ab2e019ef5e63574d4"
+  },
+  "client_date": "2026-11-28",
+  "errors": 0,
+  "evidence_regenerations_byte_identical": true,
+  "existing_kernel_archive_tests": 11,
+  "failures": 0,
+  "focused_probe_tests": 11,
+  "inherited_checks": {
+    "all_recorded_hashes_match": true,
+    "g207_file_entries_verified": 2942,
+    "g207_manifest_sha256": "36310448846691bd4ec9ddb000fd7451919f24087371d1eaf2232211fc5e36d0",
+    "later_recorded_artifact_entries_verified": 17,
+    "validation_sha256": {
+      "g208_validation.json": "18f329b4c00a98cef41954b6e54cf05ef3c9aa0b1cba516d0ad9c432c54d3486",
+      "g209_validation.json": "b4c0e9417e2c92672d010227c4696af8cf75a9ef2aa284c7cbb868245bb379c9",
+      "g210_validation.json": "2ac77e8dfe8325cbe5416027c0a3344c3af83e144f5d5a0ff4fa79a869cc3168"
+    }
+  },
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "kernel_unchanged": true,
+  "python": "3.14.4",
+  "schema": "genesis-g211-validation-v1",
+  "summary": {
+    "blocked_control_paths": 112,
+    "blocked_control_release_paths": 0,
+    "exact_native_gate_copy_witnesses": 2,
+    "loop_replacement_renewal_paths": 0,
+    "one_shot_gate_ready_role_paths": 378,
+    "one_shot_gate_release_paths_checked": 378,
+    "premature_future_entry_counterexample_events": 1,
+    "protected_native_gate_renewal_demonstrated": false,
+    "repair_counterexample_events": 5,
+    "retained_event_records": 51,
+    "whole_native_module_return_demonstrated": true,
+    "whole_native_module_return_events": 11
+  },
+  "test_command": "python -S -m unittest -v test_g211_probe test_g211_copy_probe test_genesis",
+  "tests_run": 22
+}

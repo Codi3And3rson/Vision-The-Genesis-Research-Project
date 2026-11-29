@@ -1,0 +1,14 @@
+test_closure (test_g105.G105.test_closure) ... ok
+test_four (test_g105.G105.test_four) ... ok
+test_g086 (test_g105.G105.test_g086) ... ok
+test_g093 (test_g105.G105.test_g093) ... ok
+test_inherited (test_g105.G105.test_inherited) ... ok
+test_kernel (test_g105.G105.test_kernel) ... ok
+test_local (test_g105.G105.test_local) ... ok
+test_random (test_g105.G105.test_random) ... ok
+test_small (test_g105.G105.test_small) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 15.253s
+
+OK

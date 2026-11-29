@@ -1,0 +1,51 @@
+test_abstract_phase_bounds (test_g119.G119.test_abstract_phase_bounds) ... ok
+test_causal (test_g119.G119.test_causal) ... ok
+test_controls (test_g119.G119.test_controls) ... ok
+test_kernel (test_g119.G119.test_kernel) ... /tmp/g119/test_g119.py:42: ResourceWarning: unclosed file <_io.BufferedReader name='genesis_kernel.py'>
+  assert hashlib.sha256(open('genesis_kernel.py','rb').read()).hexdigest()=='67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2'
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_native_period_larger (test_g119.G119.test_native_period_larger) ... ok
+test_period (test_g119.G119.test_period) ... [[0, 0, 1], [0, 1, 0], [0, 3, 0], [1, 1, 1], [2, 1, 5], [2, 2, 1], [2, 3, 5], [3, 3, 1]] [(0, []), (0, [0, 1, 2, 3]), (2, [0]), (2, [0, 1, 2]), (2, [0, 2, 3]), (2, [2]), (4, [0, 2])] 142
+[[0, 0, 1], [0, 1, 0], [0, 2, 0], [0, 3, 4], [1, 1, 1], [1, 3, 5], [2, 0, 2], [2, 1, 1], [2, 2, 1], [2, 3, 5], [3, 3, 1]] [(0, []), (0, [0, 1, 2, 3]), (2, [0, 1, 2]), (4, [0, 2])] 142
+[[0, 0, 1], [0, 1, 0], [0, 2, 0], [0, 3, 4], [1, 1, 1], [2, 0, 2], [2, 1, 1], [2, 2, 1], [2, 3, 5], [3, 3, 1]] [(0, []), (0, [0, 1, 2, 3]), (2, [0, 1, 2]), (2, [0, 2, 3]), (4, [0, 2])] 142
+ok
+test_serial_causality (test_g119.G119.test_serial_causality) ... ok
+test_synthesis (test_g119.G119.test_synthesis) ... 8 {'generated': 116, 'unsafe_joint': 25, 'qualified': 45, 'terminal': 45, 'native_steps': 372, 'growth_steps': 0, 'causal_events': 372, 'causal_reorders': 744, 'multi_parent': 145, 'unsafe_gate': 46, 'newborn_release': 4, 'clean_release': 4}
+10 {'generated': 236, 'unsafe_joint': 46, 'qualified': 87, 'terminal': 80, 'native_steps': 778, 'growth_steps': 56, 'causal_events': 778, 'causal_reorders': 1556, 'multi_parent': 278, 'unsafe_gate': 103, 'newborn_release': 16, 'clean_release': 15, 'growth': 7}
+12 {'generated': 356, 'unsafe_joint': 56, 'qualified': 127, 'terminal': 106, 'native_steps': 1174, 'growth_steps': 168, 'causal_events': 1174, 'causal_reorders': 2348, 'multi_parent': 382, 'unsafe_gate': 173, 'newborn_release': 25, 'clean_release': 21, 'growth': 21}
+16 {'generated': 476, 'unsafe_joint': 61, 'qualified': 193, 'terminal': 136, 'native_steps': 1917, 'growth_steps': 456, 'causal_events': 1917, 'causal_reorders': 3834, 'multi_parent': 561, 'unsafe_gate': 222, 'newborn_release': 35, 'clean_release': 25, 'growth': 57}
+20 {'generated': 596, 'unsafe_joint': 65, 'qualified': 263, 'terminal': 172, 'native_steps': 3053, 'growth_steps': 728, 'causal_events': 3053, 'causal_reorders': 6106, 'multi_parent': 934, 'unsafe_gate': 268, 'newborn_release': 69, 'clean_release': 46, 'growth': 91}
+24 {'generated': 716, 'unsafe_joint': 67, 'qualified': 344, 'terminal': 205, 'native_steps': 4407, 'growth_steps': 1112, 'causal_events': 4407, 'causal_reorders': 8814, 'multi_parent': 1339, 'unsafe_gate': 305, 'newborn_release': 97, 'clean_release': 60, 'growth': 139}
+closure 2 window_acyclic
+closure 17 window_acyclic
+closure 28 window_acyclic
+closure 47 window_acyclic
+closure 53 window_acyclic
+closure 59 window_acyclic
+closure 61 window_acyclic
+closure 62 window_acyclic
+closure 65 window_acyclic
+closure 81 node_budget
+closure 84 node_budget
+closure 92 node_budget
+closure 99 node_budget
+closure 101 node_budget
+closure 109 window_acyclic
+closure 118 node_budget
+closure 140 node_budget
+closure 182 node_budget
+closure 183 window_acyclic
+closure 197 node_budget
+closure 200 node_budget
+closure 217 node_budget
+closure 226 node_budget
+closure 227 node_budget
+ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 20.878s
+
+OK

@@ -1,0 +1,11 @@
+test_accounting (test_g067.ProtectedTests.test_accounting) ... ok
+test_bypasses (test_g067.ProtectedTests.test_bypasses) ... ok
+test_cuts (test_g067.ProtectedTests.test_cuts) ... ok
+test_exact_baselines (test_g067.ProtectedTests.test_exact_baselines) ... ok
+test_initially_single_active_pair (test_g067.ProtectedTests.test_initially_single_active_pair) ... ok
+test_replay (test_g067.ProtectedTests.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.230s
+
+OK

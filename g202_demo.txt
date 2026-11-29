@@ -1,0 +1,49 @@
+{
+  "graph": {
+    "nodes": 219,
+    "edges": 264,
+    "unique_arcs": 210,
+    "productive_edges": 73,
+    "productive_cycle_edges": [],
+    "sccs": 217,
+    "cyclic_sccs": 5,
+    "max_scc": 2,
+    "reachable_pairs": 481,
+    "productive_composable_vertices": 2
+  },
+  "capacity_before": 22,
+  "capacity_after": 42,
+  "capacity_counts": {
+    "1": 20,
+    "0": 4,
+    "3": 3,
+    "2": 15
+  },
+  "original_parents_certified_before": 5,
+  "original_parents_certified_after": 14,
+  "normalized_histories": 75,
+  "normalized_outcomes": {
+    "known_match": 48,
+    "population_cap": 16,
+    "round_cap": 2,
+    "cycle": 9
+  },
+  "normalized_interactions": 3787,
+  "contractions": 52,
+  "queue_remaining": 26,
+  "connector_skips": 12,
+  "connector_searches": 23,
+  "connector_states": 6440,
+  "connector_trials": 43861,
+  "connector_hits": 3,
+  "connector_caps": 23,
+  "audit": {
+    "edge_steps": 3523,
+    "edges": 60,
+    "normalized_steps": 3787,
+    "normalized": 75,
+    "capacity_steps": 2038,
+    "capacity_witnesses": 42
+  },
+  "controls": 22
+}

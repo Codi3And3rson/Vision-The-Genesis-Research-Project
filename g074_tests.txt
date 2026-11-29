@@ -1,0 +1,16 @@
+test_baseline (test_g074.TestG074.test_baseline) ... ok
+test_controls (test_g074.TestG074.test_controls) ... ok
+test_cuts (test_g074.TestG074.test_cuts) ... ok
+test_literal (test_g074.TestG074.test_literal) ... ok
+test_relays (test_g074.TestG074.test_relays) ... ok
+test_trace_replay (test_g074.TestG074.test_trace_replay) ... ok
+test_best_and_native_replay (test_g073.TestG073.test_best_and_native_replay) ... ok
+test_controls (test_g073.TestG073.test_controls) ... ok
+test_inherited_full_service (test_g073.TestG073.test_inherited_full_service) ... ok
+test_small_full_audit (test_g073.TestG073.test_small_full_audit) ... ok
+test_witnesses (test_g073.TestG073.test_witnesses) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 12.224s
+
+OK

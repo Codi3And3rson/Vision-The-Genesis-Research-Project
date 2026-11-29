@@ -1,0 +1,11 @@
+{
+  "local": {
+    "fixtures": 499,
+    "helper_checks": 1996,
+    "complete_orders": 998,
+    "early_ordinary": 981
+  },
+  "replay_checks": 8832,
+  "transport_checks": 320,
+  "rows": 61
+}

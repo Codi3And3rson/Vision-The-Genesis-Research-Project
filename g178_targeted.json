@@ -1,0 +1,380 @@
+{
+  "rows": [
+    {
+      "label": "inherited:0",
+      "result": {
+        "policy": "motif",
+        "seed": 178000,
+        "width": 4,
+        "samples": 8,
+        "split": 2,
+        "forward_layers": [
+          1,
+          19,
+          175
+        ],
+        "forward_stats": {
+          "expanded": 20,
+          "native_checks": 365,
+          "admitted": 194,
+          "memo_hits": 171
+        },
+        "forward_complete": true,
+        "backward_layers": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "stats": {
+          "expanded": 25,
+          "native_inverse_checks": 212,
+          "admitted": 206,
+          "motif_descriptions": 8,
+          "targeted_inverses": 8,
+          "duplicates": 6,
+          "beam_discarded": 182
+        },
+        "closest": null,
+        "witnesses": [],
+        "complete": false
+      }
+    },
+    {
+      "label": "inherited:3",
+      "result": {
+        "policy": "motif",
+        "seed": 178001,
+        "width": 4,
+        "samples": 8,
+        "split": 2,
+        "forward_layers": [
+          1,
+          16,
+          123
+        ],
+        "forward_stats": {
+          "expanded": 17,
+          "native_checks": 259,
+          "admitted": 139,
+          "memo_hits": 120
+        },
+        "forward_complete": true,
+        "backward_layers": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "stats": {
+          "expanded": 21,
+          "native_inverse_checks": 232,
+          "admitted": 222,
+          "duplicates": 10,
+          "motif_descriptions": 0,
+          "beam_discarded": 202
+        },
+        "closest": null,
+        "witnesses": [],
+        "complete": false
+      }
+    },
+    {
+      "label": "inherited:6",
+      "result": {
+        "policy": "motif",
+        "seed": 178002,
+        "width": 4,
+        "samples": 8,
+        "split": 2,
+        "forward_layers": [
+          1,
+          23,
+          256
+        ],
+        "forward_stats": {
+          "expanded": 24,
+          "native_checks": 532,
+          "admitted": 279,
+          "memo_hits": 253
+        },
+        "forward_complete": true,
+        "backward_layers": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "stats": {
+          "expanded": 37,
+          "native_inverse_checks": 466,
+          "admitted": 451,
+          "motif_descriptions": 26,
+          "targeted_inverses": 24,
+          "duplicates": 15,
+          "beam_discarded": 415
+        },
+        "closest": null,
+        "witnesses": [],
+        "complete": false
+      }
+    },
+    {
+      "label": "inherited:9",
+      "result": {
+        "policy": "motif",
+        "seed": 178003,
+        "width": 4,
+        "samples": 8,
+        "split": 2,
+        "forward_layers": [
+          1,
+          22,
+          237
+        ],
+        "forward_stats": {
+          "expanded": 23,
+          "native_checks": 490,
+          "admitted": 259,
+          "memo_hits": 231
+        },
+        "forward_complete": true,
+        "backward_layers": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "stats": {
+          "expanded": 37,
+          "native_inverse_checks": 449,
+          "admitted": 430,
+          "motif_descriptions": 34,
+          "targeted_inverses": 22,
+          "duplicates": 19,
+          "beam_discarded": 394
+        },
+        "closest": null,
+        "witnesses": [],
+        "complete": false
+      }
+    },
+    {
+      "label": "fresh:0",
+      "result": {
+        "policy": "motif",
+        "seed": 178004,
+        "width": 4,
+        "samples": 8,
+        "split": 2,
+        "forward_layers": [
+          1,
+          3,
+          3
+        ],
+        "forward_stats": {
+          "expanded": 4,
+          "native_checks": 9,
+          "admitted": 6,
+          "memo_hits": 3
+        },
+        "forward_complete": true,
+        "backward_layers": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "stats": {
+          "expanded": 37,
+          "native_inverse_checks": 359,
+          "admitted": 323,
+          "duplicates": 36,
+          "motif_descriptions": 4,
+          "beam_discarded": 287,
+          "targeted_inverses": 4
+        },
+        "closest": null,
+        "witnesses": [],
+        "complete": false
+      }
+    },
+    {
+      "label": "fresh:1",
+      "result": {
+        "policy": "motif",
+        "seed": 178005,
+        "width": 4,
+        "samples": 8,
+        "split": 2,
+        "forward_layers": [
+          1,
+          3,
+          3
+        ],
+        "forward_stats": {
+          "expanded": 4,
+          "native_checks": 13,
+          "defect_rejected": 4,
+          "admitted": 6,
+          "memo_hits": 3
+        },
+        "forward_complete": true,
+        "backward_layers": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "stats": {
+          "expanded": 53,
+          "native_inverse_checks": 789,
+          "admitted": 746,
+          "motif_descriptions": 30,
+          "targeted_inverses": 30,
+          "duplicates": 43,
+          "beam_discarded": 694
+        },
+        "closest": null,
+        "witnesses": [],
+        "complete": false
+      }
+    },
+    {
+      "label": "fresh:2",
+      "result": {
+        "policy": "motif",
+        "seed": 178006,
+        "width": 4,
+        "samples": 8,
+        "split": 2,
+        "forward_layers": [
+          1,
+          3,
+          4
+        ],
+        "forward_stats": {
+          "expanded": 4,
+          "native_checks": 18,
+          "defect_rejected": 8,
+          "admitted": 7,
+          "memo_hits": 3
+        },
+        "forward_complete": true,
+        "backward_layers": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "stats": {
+          "expanded": 33,
+          "native_inverse_checks": 394,
+          "admitted": 354,
+          "motif_descriptions": 0,
+          "beam_discarded": 322,
+          "duplicates": 40
+        },
+        "closest": null,
+        "witnesses": [],
+        "complete": false
+      }
+    },
+    {
+      "label": "fresh:3",
+      "result": {
+        "policy": "motif",
+        "seed": 178007,
+        "width": 4,
+        "samples": 8,
+        "split": 2,
+        "forward_layers": [
+          1,
+          6,
+          11
+        ],
+        "forward_stats": {
+          "expanded": 7,
+          "native_checks": 43,
+          "admitted": 17,
+          "defect_rejected": 15,
+          "memo_hits": 11
+        },
+        "forward_complete": true,
+        "backward_layers": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "stats": {
+          "expanded": 49,
+          "native_inverse_checks": 764,
+          "admitted": 734,
+          "motif_descriptions": 10,
+          "targeted_inverses": 10,
+          "duplicates": 30,
+          "beam_discarded": 686
+        },
+        "closest": null,
+        "witnesses": [],
+        "complete": false
+      }
+    }
+  ]
+}

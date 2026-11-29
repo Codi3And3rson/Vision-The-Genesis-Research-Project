@@ -1,0 +1,8 @@
+{
+  "periods": 64,
+  "reference_peak": 30,
+  "proven_maximum": 76,
+  "attained_maximum": 76,
+  "random_steps": 10000,
+  "random_peak": 54
+}

@@ -1,0 +1,23 @@
+audit {'native_descriptions': 7992, 'exterior_0': 72, 'exterior_2': 2160, 'exterior_4': 5760, 'supply_4': 8, 'supply_2': 2}
+control {'first_descriptions': 126, 'first_unique': 66, 'second_supply_descriptions': 56, 'mixed_checks': 56} {2: 9, 3: 4}
+inherited:0 1 {'ann_supply_descriptions': 2, 'ext_4': 2, 'new_motif_incidences': 2, 'double_supply_descriptions': 0, 'mixed_inverse_checks': 2, 'unique_plan_endpoints': 1}
+inherited:3 0 {'unique_plan_endpoints': 0}
+inherited:6 1 {'ann_supply_descriptions': 10, 'ext_4': 10, 'new_motif_incidences': 10, 'double_supply_descriptions': 0, 'mixed_inverse_checks': 10, 'unique_plan_endpoints': 5}
+inherited:9 1 {'ann_supply_descriptions': 22, 'ext_4': 20, 'new_motif_incidences': 22, 'double_supply_descriptions': 0, 'mixed_inverse_checks': 22, 'ext_2': 2, 'unique_plan_endpoints': 11}
+fresh:0 0 {'unique_plan_endpoints': 0}
+fresh:1 2 {'ann_supply_descriptions': 4, 'ext_4': 4, 'new_motif_incidences': 4, 'double_supply_descriptions': 0, 'mixed_inverse_checks': 12, 'unique_plan_endpoints': 6}
+fresh:2 0 {'unique_plan_endpoints': 0}
+fresh:3 2 {'ann_supply_descriptions': 4, 'ext_4': 4, 'new_motif_incidences': 4, 'double_supply_descriptions': 0, 'mixed_inverse_checks': 16, 'unique_plan_endpoints': 8}
+{
+  "stats": {
+    "copy_replay_steps": 5139,
+    "copy_certificates": 36,
+    "replayed_copies": 168,
+    "negative_controls": 1,
+    "two_ann_certificates": 2,
+    "reverse_plan_replay_steps": 18,
+    "target_plan_certificates": 5
+  },
+  "all_experiments_regenerated": true,
+  "exact_reproduction": false
+}

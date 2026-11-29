@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "id": "parent",
+      "M": 14,
+      "prior_admissible": 417264,
+      "exhaustive": false,
+      "stats": {
+        "partition_checks": 200000,
+        "ann_pair_rejections": 156320,
+        "forced_slot_rejections": 43680
+      },
+      "examples": []
+    }
+  ]
+}

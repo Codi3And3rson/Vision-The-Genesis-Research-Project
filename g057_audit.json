@@ -1,0 +1,1820 @@
+[
+  {
+    "gamma": {
+      "False": {
+        "nodes": 10000,
+        "terminal": 3306,
+        "clean_success": 0,
+        "dirty_delivery": 3306,
+        "bounded": true,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              8,
+              24
+            ],
+            [
+              9,
+              25
+            ],
+            [
+              15,
+              19
+            ],
+            [
+              17,
+              22
+            ],
+            [
+              21,
+              23
+            ],
+            [
+              6,
+              33
+            ],
+            [
+              12,
+              32
+            ],
+            [
+              27,
+              31
+            ]
+          ],
+          "terminal_sha256": "4a1783bcecfad668f4025b1ba72b1fe308ff319adc27951a2c2fb97d0d74c3b0",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 10000,
+        "terminal": 3487,
+        "clean_success": 0,
+        "dirty_delivery": 3487,
+        "bounded": true,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              8,
+              26
+            ],
+            [
+              9,
+              27
+            ],
+            [
+              17,
+              21
+            ],
+            [
+              19,
+              24
+            ],
+            [
+              7,
+              31
+            ],
+            [
+              23,
+              25
+            ],
+            [
+              6,
+              35
+            ],
+            [
+              14,
+              34
+            ],
+            [
+              29,
+              33
+            ]
+          ],
+          "terminal_sha256": "f4072344bcd3420a458a02dc1839f0f15b3704259e66483b0ab8076e05889353",
+          "first_delivery_clean": false
+        }
+      }
+    },
+    "delta": {
+      "False": {
+        "nodes": 4431,
+        "terminal": 1460,
+        "clean_success": 368,
+        "dirty_delivery": 1092,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              8,
+              20
+            ],
+            [
+              9,
+              21
+            ],
+            [
+              15,
+              18
+            ],
+            [
+              17,
+              19
+            ],
+            [
+              6,
+              25
+            ],
+            [
+              12,
+              24
+            ]
+          ],
+          "terminal_sha256": "b2a301840f821486263371d99319ba5b3429b3b85d9e088217c413cf99e416ab",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 10000,
+        "terminal": 3296,
+        "clean_success": 347,
+        "dirty_delivery": 2949,
+        "bounded": true,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              8,
+              22
+            ],
+            [
+              9,
+              23
+            ],
+            [
+              17,
+              20
+            ],
+            [
+              19,
+              21
+            ],
+            [
+              6,
+              27
+            ],
+            [
+              7,
+              25
+            ],
+            [
+              14,
+              26
+            ]
+          ],
+          "terminal_sha256": "8944b2ad26db759cb40be01ec6aefce578d34bf547b2b1efe154501dc353d585",
+          "first_delivery_clean": false
+        }
+      }
+    }
+  },
+  {
+    "gamma": {
+      "False": {
+        "nodes": 10000,
+        "terminal": 3306,
+        "clean_success": 0,
+        "dirty_delivery": 3306,
+        "bounded": true,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              8,
+              25
+            ],
+            [
+              9,
+              26
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              18,
+              23
+            ],
+            [
+              22,
+              24
+            ],
+            [
+              10,
+              34
+            ],
+            [
+              13,
+              33
+            ],
+            [
+              28,
+              32
+            ]
+          ],
+          "terminal_sha256": "9a102e1850734c517b6058d7f95f93958894ac699eda74f668a7f9cf147eaa48",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 10000,
+        "terminal": 3487,
+        "clean_success": 0,
+        "dirty_delivery": 3487,
+        "bounded": true,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              8,
+              27
+            ],
+            [
+              9,
+              28
+            ],
+            [
+              18,
+              22
+            ],
+            [
+              20,
+              25
+            ],
+            [
+              7,
+              32
+            ],
+            [
+              24,
+              26
+            ],
+            [
+              10,
+              36
+            ],
+            [
+              15,
+              35
+            ],
+            [
+              30,
+              34
+            ]
+          ],
+          "terminal_sha256": "970edb859e67546848a1f62584ede5f888db81cfc2c6cf13d9224dd99f3eaa8c",
+          "first_delivery_clean": false
+        }
+      }
+    },
+    "delta": {
+      "False": {
+        "nodes": 4431,
+        "terminal": 1460,
+        "clean_success": 368,
+        "dirty_delivery": 1092,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              16,
+              19
+            ],
+            [
+              18,
+              20
+            ],
+            [
+              10,
+              26
+            ],
+            [
+              13,
+              25
+            ]
+          ],
+          "terminal_sha256": "49e9534a67f0b48c5640b8a9b07ef7464b63c13783481eb3be7badbade97a540",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 10000,
+        "terminal": 3296,
+        "clean_success": 348,
+        "dirty_delivery": 2948,
+        "bounded": true,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              8,
+              23
+            ],
+            [
+              9,
+              24
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              20,
+              22
+            ],
+            [
+              7,
+              26
+            ],
+            [
+              10,
+              28
+            ],
+            [
+              15,
+              27
+            ]
+          ],
+          "terminal_sha256": "646871cb7fe947f33abbc960895b3f1aa4a87f668862c806618d0cf0dce565ea",
+          "first_delivery_clean": false
+        }
+      }
+    }
+  },
+  {
+    "gamma": {
+      "False": {
+        "nodes": 10000,
+        "terminal": 3306,
+        "clean_success": 0,
+        "dirty_delivery": 3306,
+        "bounded": true,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              8,
+              25
+            ],
+            [
+              9,
+              26
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              18,
+              23
+            ],
+            [
+              22,
+              24
+            ],
+            [
+              10,
+              34
+            ],
+            [
+              13,
+              33
+            ],
+            [
+              28,
+              32
+            ]
+          ],
+          "terminal_sha256": "d9231938bf64862d4379ecd3fb871f0ea65bb7c9fe006507fbb3874bb5f4d80d",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 10000,
+        "terminal": 3487,
+        "clean_success": 0,
+        "dirty_delivery": 3487,
+        "bounded": true,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              8,
+              27
+            ],
+            [
+              9,
+              28
+            ],
+            [
+              18,
+              22
+            ],
+            [
+              20,
+              25
+            ],
+            [
+              7,
+              32
+            ],
+            [
+              24,
+              26
+            ],
+            [
+              10,
+              36
+            ],
+            [
+              15,
+              35
+            ],
+            [
+              30,
+              34
+            ]
+          ],
+          "terminal_sha256": "911461c1a163a12ecb1f32bef8fd7d6a53317aeafd515fe5246d2a86c6d60f0f",
+          "first_delivery_clean": false
+        }
+      }
+    },
+    "delta": {
+      "False": {
+        "nodes": 4431,
+        "terminal": 1460,
+        "clean_success": 368,
+        "dirty_delivery": 1092,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              16,
+              19
+            ],
+            [
+              18,
+              20
+            ],
+            [
+              10,
+              26
+            ],
+            [
+              13,
+              25
+            ]
+          ],
+          "terminal_sha256": "bb678decd25abd943daa34d11c8c05c9dc39e4da88114197699b7788d9df106e",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 10000,
+        "terminal": 3296,
+        "clean_success": 348,
+        "dirty_delivery": 2948,
+        "bounded": true,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              8,
+              23
+            ],
+            [
+              9,
+              24
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              20,
+              22
+            ],
+            [
+              7,
+              26
+            ],
+            [
+              10,
+              28
+            ],
+            [
+              15,
+              27
+            ]
+          ],
+          "terminal_sha256": "122c601a905a27054116f83bee5d9626a8f798bb92ae46aba659dd004cc355b8",
+          "first_delivery_clean": false
+        }
+      }
+    }
+  },
+  {
+    "gamma": {
+      "False": {
+        "nodes": 183,
+        "terminal": 61,
+        "clean_success": 0,
+        "dirty_delivery": 61,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              16,
+              20
+            ]
+          ],
+          "terminal_sha256": "8027316ace2d3a59bbc274b890f088609b58578f106c21e0151557e958d4ac2d",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 666,
+        "terminal": 236,
+        "clean_success": 0,
+        "dirty_delivery": 236,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              9,
+              24
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              18,
+              22
+            ]
+          ],
+          "terminal_sha256": "828cf02a9f2f4022a2e1fc1573ef0a90a77d89fb944cdba84cc69736205ef9d2",
+          "first_delivery_clean": false
+        }
+      }
+    },
+    "delta": {
+      "False": {
+        "nodes": 27,
+        "terminal": 8,
+        "clean_success": 0,
+        "dirty_delivery": 8,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              9,
+              18
+            ]
+          ],
+          "terminal_sha256": "beb1ba70e55ba543fbdb30639aec618e5aa148b40c8fded472a898e53cd52d1c",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 47,
+        "terminal": 14,
+        "clean_success": 0,
+        "dirty_delivery": 14,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              7,
+              18
+            ],
+            [
+              9,
+              20
+            ]
+          ],
+          "terminal_sha256": "8419253c515da904367990632c060a3707a51f5dcf98b10f51a010597d44c42e",
+          "first_delivery_clean": false
+        }
+      }
+    }
+  },
+  {
+    "gamma": {
+      "False": {
+        "nodes": 183,
+        "terminal": 61,
+        "clean_success": 0,
+        "dirty_delivery": 61,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              9,
+              21
+            ],
+            [
+              15,
+              19
+            ]
+          ],
+          "terminal_sha256": "ce8ebb94528fa13dcd4f5d7d6da813afb18a383e351065dcca0406e93a322ea6",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 666,
+        "terminal": 236,
+        "clean_success": 0,
+        "dirty_delivery": 236,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              7,
+              19
+            ],
+            [
+              9,
+              23
+            ],
+            [
+              17,
+              21
+            ]
+          ],
+          "terminal_sha256": "96048883a986e1eb4dde3f62021213f5cde4f2ffe6dd01526079e626e8050848",
+          "first_delivery_clean": false
+        }
+      }
+    },
+    "delta": {
+      "False": {
+        "nodes": 27,
+        "terminal": 8,
+        "clean_success": 0,
+        "dirty_delivery": 8,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              9,
+              17
+            ]
+          ],
+          "terminal_sha256": "6cbbaaba772f7c435104efc5da13291deef0dbeb247232e1370e96e96d17d841",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 47,
+        "terminal": 14,
+        "clean_success": 0,
+        "dirty_delivery": 14,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              7,
+              17
+            ],
+            [
+              9,
+              19
+            ]
+          ],
+          "terminal_sha256": "7f41d625abfe0440a841d82dd853fdba676adcdc389e44cfb79064e986333c02",
+          "first_delivery_clean": false
+        }
+      }
+    }
+  },
+  {
+    "gamma": {
+      "False": {
+        "nodes": 183,
+        "terminal": 61,
+        "clean_success": 0,
+        "dirty_delivery": 61,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              16,
+              20
+            ]
+          ],
+          "terminal_sha256": "81808963852beb9d02fae57a416c9e6114caa0f25346a54a3bf2b08cb332c273",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 666,
+        "terminal": 236,
+        "clean_success": 0,
+        "dirty_delivery": 236,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              9,
+              24
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              18,
+              22
+            ]
+          ],
+          "terminal_sha256": "0636e28518764ecc8c4361605862f8c45268d097c9ea62dbc591e753198c544d",
+          "first_delivery_clean": false
+        }
+      }
+    },
+    "delta": {
+      "False": {
+        "nodes": 27,
+        "terminal": 8,
+        "clean_success": 0,
+        "dirty_delivery": 8,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              9,
+              18
+            ]
+          ],
+          "terminal_sha256": "d776ed58022a200e8be32af8d4dc30391f5a32204002e5901cc789f2bb6f8dd0",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 47,
+        "terminal": 14,
+        "clean_success": 0,
+        "dirty_delivery": 14,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              7,
+              18
+            ],
+            [
+              9,
+              20
+            ]
+          ],
+          "terminal_sha256": "0e87ac21633ad8ab940a977774fa7bb091a33cf655d87dd88aebfd5ab82c7490",
+          "first_delivery_clean": false
+        }
+      }
+    }
+  },
+  {
+    "gamma": {
+      "False": {
+        "nodes": 219,
+        "terminal": 72,
+        "clean_success": 24,
+        "dirty_delivery": 48,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              8,
+              17
+            ],
+            [
+              9,
+              16
+            ],
+            [
+              10,
+              19
+            ],
+            [
+              11,
+              20
+            ]
+          ],
+          "terminal_sha256": "182087df2e633057ba82320373e05ee87f91023bbc85ed70e17d0beabea0afd1",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 457,
+        "terminal": 148,
+        "clean_success": 24,
+        "dirty_delivery": 124,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              8,
+              19
+            ],
+            [
+              9,
+              18
+            ],
+            [
+              7,
+              23
+            ],
+            [
+              10,
+              21
+            ],
+            [
+              13,
+              22
+            ]
+          ],
+          "terminal_sha256": "a3a295d7406a86c5657e34a2310160671f0c9d2a804fb48168b72a243019c48a",
+          "first_delivery_clean": false
+        }
+      }
+    },
+    "delta": {
+      "False": {
+        "nodes": 1003,
+        "terminal": 352,
+        "clean_success": 0,
+        "dirty_delivery": 352,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              8,
+              16
+            ],
+            [
+              9,
+              20
+            ],
+            [
+              10,
+              27
+            ],
+            [
+              11,
+              28
+            ],
+            [
+              17,
+              21
+            ]
+          ],
+          "terminal_sha256": "8160505ee4296ce00bec8831f3c1d5fd04313293270e886eeacefd3f0a9a3d77",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 2991,
+        "terminal": 1036,
+        "clean_success": 0,
+        "dirty_delivery": 1036,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              8,
+              18
+            ],
+            [
+              7,
+              25
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              33
+            ],
+            [
+              13,
+              34
+            ],
+            [
+              19,
+              23
+            ]
+          ],
+          "terminal_sha256": "f1ac346bae9715600731fc181c5ba42ddf4f362dd01b8cdfe1fd38f0bb540ed4",
+          "first_delivery_clean": false
+        }
+      }
+    }
+  },
+  {
+    "gamma": {
+      "False": {
+        "nodes": 219,
+        "terminal": 72,
+        "clean_success": 24,
+        "dirty_delivery": 48,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              6,
+              13
+            ],
+            [
+              8,
+              16
+            ],
+            [
+              9,
+              15
+            ],
+            [
+              3,
+              18
+            ],
+            [
+              10,
+              19
+            ]
+          ],
+          "terminal_sha256": "2c8760e7a6292c65c62ba6b91e01c0b6dd8a5ae32ed998462e7d6bb01458232b",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 457,
+        "terminal": 148,
+        "clean_success": 24,
+        "dirty_delivery": 124,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              6,
+              15
+            ],
+            [
+              8,
+              18
+            ],
+            [
+              9,
+              17
+            ],
+            [
+              3,
+              20
+            ],
+            [
+              7,
+              22
+            ],
+            [
+              12,
+              21
+            ]
+          ],
+          "terminal_sha256": "39c4ad155519299c4984da1acb09ee176a74c71108ec0835b0e91fbbc4d3ad0b",
+          "first_delivery_clean": false
+        }
+      }
+    },
+    "delta": {
+      "False": {
+        "nodes": 1003,
+        "terminal": 352,
+        "clean_success": 0,
+        "dirty_delivery": 352,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              6,
+              13
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              9,
+              19
+            ],
+            [
+              3,
+              26
+            ],
+            [
+              10,
+              27
+            ],
+            [
+              16,
+              20
+            ]
+          ],
+          "terminal_sha256": "1a83d144a6d721443fda690c16973d95fe882f3401539b295bf506b403b3b024",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 2991,
+        "terminal": 1036,
+        "clean_success": 0,
+        "dirty_delivery": 1036,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              5,
+              14
+            ],
+            [
+              6,
+              15
+            ],
+            [
+              8,
+              17
+            ],
+            [
+              7,
+              24
+            ],
+            [
+              9,
+              21
+            ],
+            [
+              3,
+              32
+            ],
+            [
+              12,
+              33
+            ],
+            [
+              18,
+              22
+            ]
+          ],
+          "terminal_sha256": "a42d1c0a0a2e4e5eed44e99bf19ef5686ac457108c2d0c3534815bf68c6f4af4",
+          "first_delivery_clean": false
+        }
+      }
+    }
+  },
+  {
+    "gamma": {
+      "False": {
+        "nodes": 219,
+        "terminal": 72,
+        "clean_success": 24,
+        "dirty_delivery": 48,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              8,
+              17
+            ],
+            [
+              9,
+              16
+            ],
+            [
+              10,
+              19
+            ],
+            [
+              11,
+              20
+            ]
+          ],
+          "terminal_sha256": "db3776e776381c14501b956f3cd61a2e905b1bec8ee542c29a8e8c75c6812b87",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 457,
+        "terminal": 148,
+        "clean_success": 24,
+        "dirty_delivery": 124,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              8,
+              19
+            ],
+            [
+              9,
+              18
+            ],
+            [
+              7,
+              23
+            ],
+            [
+              10,
+              21
+            ],
+            [
+              13,
+              22
+            ]
+          ],
+          "terminal_sha256": "8935b584744d7c8fc243eab0029d71bd884ce59387f8f873356c6e45afb37a49",
+          "first_delivery_clean": false
+        }
+      }
+    },
+    "delta": {
+      "False": {
+        "nodes": 1003,
+        "terminal": 352,
+        "clean_success": 0,
+        "dirty_delivery": 352,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              6,
+              14
+            ],
+            [
+              8,
+              16
+            ],
+            [
+              9,
+              20
+            ],
+            [
+              10,
+              27
+            ],
+            [
+              11,
+              28
+            ],
+            [
+              17,
+              21
+            ]
+          ],
+          "terminal_sha256": "3a1e0ceb0ea065a327785b1a1a8702b83897886f41ff90d7214b84ee1f135292",
+          "first_delivery_clean": false
+        }
+      },
+      "True": {
+        "nodes": 2991,
+        "terminal": 1036,
+        "clean_success": 0,
+        "dirty_delivery": 1036,
+        "bounded": false,
+        "example": {
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              8,
+              18
+            ],
+            [
+              7,
+              25
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              33
+            ],
+            [
+              13,
+              34
+            ],
+            [
+              19,
+              23
+            ]
+          ],
+          "terminal_sha256": "a96a62218aa2ed88c5e74582e073ec72c7c0385e01398190f975b1ec1a67d8e4",
+          "first_delivery_clean": false
+        }
+      }
+    }
+  }
+]

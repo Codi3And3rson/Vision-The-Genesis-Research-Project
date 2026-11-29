@@ -1,0 +1,526 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "K": 0,
+      "backward": {
+        "expanded": 7,
+        "inverse_trials": 176,
+        "native_inverse_checks": 176,
+        "bridging_candidates": 64,
+        "admitted": 7,
+        "defect_rejected": 167,
+        "beam_discarded": 0,
+        "memo_hits": 2
+      },
+      "layers": [
+        3,
+        3,
+        1
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 128,
+          "native_trials": 2750,
+          "motif_destroying_trials": 357,
+          "newborn_consuming_trials": 584,
+          "admitted": 2262,
+          "defect_rejected": 92,
+          "beam_discarded": 2135,
+          "memo_hits": 141,
+          "motif_pruned": 255
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 16
+      }
+    },
+    {
+      "index": 0,
+      "K": 1,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 334,
+        "native_inverse_checks": 334,
+        "bridging_candidates": 74,
+        "admitted": 31,
+        "defect_rejected": 301,
+        "beam_discarded": 13,
+        "memo_hits": 2
+      },
+      "layers": [
+        6,
+        6,
+        6
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 161,
+          "native_trials": 3339,
+          "motif_destroying_trials": 265,
+          "newborn_consuming_trials": 395,
+          "admitted": 2758,
+          "beam_discarded": 2594,
+          "defect_rejected": 232,
+          "memo_hits": 217,
+          "motif_pruned": 132,
+          "ledger_endpoints": 4
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 21
+      }
+    },
+    {
+      "index": 0,
+      "K": 2,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 338,
+        "native_inverse_checks": 338,
+        "bridging_candidates": 16,
+        "admitted": 61,
+        "beam_discarded": 43,
+        "defect_rejected": 277
+      },
+      "layers": [
+        6,
+        6,
+        6
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 193,
+          "native_trials": 4134,
+          "motif_destroying_trials": 410,
+          "newborn_consuming_trials": 452,
+          "admitted": 3445,
+          "beam_discarded": 3251,
+          "memo_hits": 264,
+          "defect_rejected": 393,
+          "motif_pruned": 32,
+          "ledger_endpoints": 2
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 25
+      }
+    },
+    {
+      "index": 4,
+      "K": 0,
+      "backward": {
+        "expanded": 2,
+        "inverse_trials": 49,
+        "native_inverse_checks": 49,
+        "bridging_candidates": 31,
+        "admitted": 1,
+        "defect_rejected": 48,
+        "beam_discarded": 0
+      },
+      "layers": [
+        1,
+        0,
+        0
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 129,
+          "native_trials": 2490,
+          "motif_destroying_trials": 176,
+          "newborn_consuming_trials": 386,
+          "admitted": 2079,
+          "beam_discarded": 1950,
+          "memo_hits": 154,
+          "defect_rejected": 2,
+          "motif_pruned": 255,
+          "ledger_endpoints": 1
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 17
+      }
+    },
+    {
+      "index": 4,
+      "K": 1,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 319,
+        "native_inverse_checks": 319,
+        "bridging_candidates": 78,
+        "admitted": 15,
+        "defect_rejected": 304,
+        "beam_discarded": 2
+      },
+      "layers": [
+        6,
+        6,
+        1
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 145,
+          "native_trials": 2873,
+          "motif_destroying_trials": 210,
+          "newborn_consuming_trials": 468,
+          "admitted": 2587,
+          "beam_discarded": 2443,
+          "memo_hits": 153,
+          "motif_pruned": 133
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 18
+      }
+    },
+    {
+      "index": 4,
+      "K": 2,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 323,
+        "native_inverse_checks": 323,
+        "bridging_candidates": 15,
+        "admitted": 40,
+        "beam_discarded": 23,
+        "defect_rejected": 283
+      },
+      "layers": [
+        6,
+        6,
+        5
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 193,
+          "native_trials": 3817,
+          "motif_destroying_trials": 304,
+          "newborn_consuming_trials": 738,
+          "admitted": 3312,
+          "beam_discarded": 3120,
+          "memo_hits": 226,
+          "motif_pruned": 279
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 24
+      }
+    },
+    {
+      "index": 8,
+      "K": 0,
+      "backward": {
+        "expanded": 4,
+        "inverse_trials": 97,
+        "native_inverse_checks": 97,
+        "bridging_candidates": 30,
+        "admitted": 3,
+        "defect_rejected": 94,
+        "beam_discarded": 0
+      },
+      "layers": [
+        1,
+        2,
+        0
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 129,
+          "native_trials": 2578,
+          "motif_destroying_trials": 152,
+          "newborn_consuming_trials": 366,
+          "admitted": 2192,
+          "beam_discarded": 2061,
+          "defect_rejected": 13,
+          "memo_hits": 138,
+          "motif_pruned": 235,
+          "ledger_endpoints": 3
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 17
+      }
+    },
+    {
+      "index": 8,
+      "K": 1,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 312,
+        "native_inverse_checks": 312,
+        "bridging_candidates": 66,
+        "admitted": 38,
+        "defect_rejected": 273,
+        "beam_discarded": 20,
+        "memo_hits": 1
+      },
+      "layers": [
+        6,
+        6,
+        6
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 149,
+          "native_trials": 3109,
+          "motif_destroying_trials": 216,
+          "newborn_consuming_trials": 486,
+          "admitted": 2689,
+          "beam_discarded": 2541,
+          "memo_hits": 198,
+          "defect_rejected": 5,
+          "motif_pruned": 217
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 19
+      }
+    },
+    {
+      "index": 8,
+      "K": 2,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 322,
+        "native_inverse_checks": 322,
+        "bridging_candidates": 17,
+        "admitted": 37,
+        "beam_discarded": 22,
+        "defect_rejected": 285
+      },
+      "layers": [
+        6,
+        6,
+        3
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 187,
+          "native_trials": 3885,
+          "motif_destroying_trials": 293,
+          "newborn_consuming_trials": 691,
+          "admitted": 3315,
+          "beam_discarded": 3129,
+          "memo_hits": 244,
+          "defect_rejected": 1,
+          "motif_pruned": 325
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 24
+      }
+    },
+    {
+      "index": 12,
+      "K": 0,
+      "backward": {
+        "expanded": 8,
+        "inverse_trials": 201,
+        "native_inverse_checks": 201,
+        "bridging_candidates": 63,
+        "admitted": 10,
+        "defect_rejected": 189,
+        "beam_discarded": 0,
+        "memo_hits": 2
+      },
+      "layers": [
+        3,
+        4,
+        3
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 128,
+          "native_trials": 2752,
+          "motif_destroying_trials": 342,
+          "newborn_consuming_trials": 574,
+          "admitted": 2258,
+          "defect_rejected": 102,
+          "beam_discarded": 2131,
+          "memo_hits": 137,
+          "motif_pruned": 255
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 16
+      }
+    },
+    {
+      "index": 12,
+      "K": 1,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 314,
+        "native_inverse_checks": 314,
+        "bridging_candidates": 48,
+        "admitted": 50,
+        "defect_rejected": 264,
+        "beam_discarded": 32
+      },
+      "layers": [
+        6,
+        6,
+        6
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 161,
+          "native_trials": 3336,
+          "motif_destroying_trials": 260,
+          "newborn_consuming_trials": 385,
+          "admitted": 2758,
+          "beam_discarded": 2595,
+          "defect_rejected": 230,
+          "memo_hits": 217,
+          "motif_pruned": 131,
+          "ledger_endpoints": 3
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 21
+      }
+    },
+    {
+      "index": 12,
+      "K": 2,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 338,
+        "native_inverse_checks": 338,
+        "bridging_candidates": 15,
+        "admitted": 68,
+        "beam_discarded": 50,
+        "defect_rejected": 270
+      },
+      "layers": [
+        6,
+        6,
+        6
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 193,
+          "native_trials": 4149,
+          "motif_destroying_trials": 390,
+          "newborn_consuming_trials": 549,
+          "admitted": 3451,
+          "beam_discarded": 3256,
+          "memo_hits": 283,
+          "defect_rejected": 295,
+          "motif_pruned": 120,
+          "ledger_endpoints": 3
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 25
+      }
+    },
+    {
+      "index": 16,
+      "K": 0,
+      "backward": {
+        "expanded": 4,
+        "inverse_trials": 100,
+        "native_inverse_checks": 100,
+        "bridging_candidates": 60,
+        "admitted": 3,
+        "defect_rejected": 96,
+        "beam_discarded": 0,
+        "memo_hits": 1
+      },
+      "layers": [
+        2,
+        1,
+        0
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 129,
+          "native_trials": 2590,
+          "motif_destroying_trials": 205,
+          "newborn_consuming_trials": 277,
+          "admitted": 2156,
+          "defect_rejected": 220,
+          "beam_discarded": 2024,
+          "memo_hits": 148,
+          "motif_pruned": 66,
+          "ledger_endpoints": 4
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 17
+      }
+    },
+    {
+      "index": 16,
+      "K": 1,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 332,
+        "native_inverse_checks": 332,
+        "bridging_candidates": 59,
+        "admitted": 33,
+        "defect_rejected": 297,
+        "beam_discarded": 15,
+        "memo_hits": 2
+      },
+      "layers": [
+        6,
+        6,
+        6
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 155,
+          "native_trials": 3265,
+          "motif_destroying_trials": 274,
+          "newborn_consuming_trials": 419,
+          "admitted": 2632,
+          "defect_rejected": 191,
+          "beam_discarded": 2478,
+          "memo_hits": 201,
+          "motif_pruned": 241
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 20
+      }
+    },
+    {
+      "index": 16,
+      "K": 2,
+      "backward": {
+        "expanded": 13,
+        "inverse_trials": 338,
+        "native_inverse_checks": 338,
+        "bridging_candidates": 17,
+        "admitted": 64,
+        "beam_discarded": 46,
+        "defect_rejected": 274
+      },
+      "layers": [
+        6,
+        6,
+        6
+      ],
+      "forward": {
+        "stats": {
+          "expanded": 193,
+          "native_trials": 4165,
+          "motif_destroying_trials": 366,
+          "newborn_consuming_trials": 352,
+          "admitted": 3462,
+          "beam_discarded": 3267,
+          "memo_hits": 284,
+          "defect_rejected": 368,
+          "motif_pruned": 51,
+          "ledger_endpoints": 3
+        },
+        "hits": [],
+        "meetings": [],
+        "max_depth": 25
+      }
+    }
+  ]
+}

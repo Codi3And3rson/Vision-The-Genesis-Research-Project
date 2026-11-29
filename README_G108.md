@@ -1,0 +1,3 @@
+# G-108: Frozen-core decomposition and cycle-free macro dynamics
+
+See genesis_1_08_report.md. Exact path-count and direct mixed-normal form observer: g108_paths.py. Alternating saturation and DAG synthesis: g108_dynamics.py. Independent native checks and dual quotient: g108_validate.py, g108_reverse_order.py. Results in g108_*.json; tests in test_g108.py and g108_tests.txt. Run individual tests if combined execution time is limited. Original kernel and all inherited artifacts unchanged. G108_FILE_MANIFEST.json and g108_verify_package.py verify cumulative integrity. No universally bounded nontermination established.

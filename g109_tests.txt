@@ -1,0 +1,14 @@
+test_defect_bound (test_g109.G109.test_defect_bound) ... ok
+test_g086 (test_g109.G109.test_g086) ... ok
+test_g093 (test_g109.G109.test_g093) ... ok
+test_kernel (test_g109.G109.test_kernel) ... ok
+test_local_small (test_g109.G109.test_local_small) ... ok
+test_rank_one (test_g109.G109.test_rank_one) ... ok
+test_replay_sample (test_g109.G109.test_replay_sample) ... ok
+test_scale (test_g109.G109.test_scale) ... ok
+test_survey6 (test_g109.G109.test_survey6) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 5.864s
+
+OK

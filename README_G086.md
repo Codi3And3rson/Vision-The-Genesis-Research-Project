@@ -1,0 +1,3 @@
+# G-086 regenerative cleanup infrastructure
+
+Run `python g086_experiment.py` for all baseline audits, literal preparation, controls, cuts, native replay and G-085/G-074 baseline comparisons. Run `python -m unittest -v test_g086` for six new tests. Run `python g086_verify_package.py` before modifying any files. See `genesis_0_86_report.md` and `g086_results.json` for exact wiring and verification. Result: a persistent collector shares the delta cleanup function and is itself regenerated; net consumption 16 vs G-085's 18. Internal ordering is revised, external communication and receipts retained. Kernel unchanged. Standard library only.

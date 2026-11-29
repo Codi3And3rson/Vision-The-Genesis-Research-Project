@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": {
+    "g206_audit.json": "6707f425108fc85e29835c931f9203c4448443a8e684d733780c82703714a038",
+    "g206_evidence.json": "becd2f18cb36054180c698d93e25133fa17f568beecd61acd228e4e0efa67b3f"
+  },
+  "inherited_bytes_unchanged": true,
+  "inherited_files_verified": 2911,
+  "kernel_unchanged": true,
+  "python": "3.14.4",
+  "test_exit_code": 0,
+  "test_suites": [
+    "test_g206",
+    "test_g206_controls",
+    "test_g205",
+    "test_g205_controls",
+    "test_g205_routing",
+    "test_g204",
+    "test_genesis"
+  ],
+  "tests_run": 68,
+  "two_regenerations_equal": true
+}

@@ -1,0 +1,10 @@
+test_baselines (test_g072.TestG072.test_baselines) ... ok
+test_collector_and_receipt_scope (test_g072.TestG072.test_collector_and_receipt_scope) ... ok
+test_controls (test_g072.TestG072.test_controls) ... ok
+test_independent_literal_schedule (test_g072.TestG072.test_independent_literal_schedule) ... ok
+test_material_and_receipt_boundaries (test_g072.TestG072.test_material_and_receipt_boundaries) ... ok
+test_native_replay (test_g072.TestG072.test_native_replay) ... ok
+test_baseline (test_g071.TestG071.test_baseline) ... ok
+test_boundaries_and_receipt_provenance (test_g071.TestG071.test_boundaries_and_receipt_provenance) ... ok
+test_controls (test_g071.TestG071.test_controls) ... 
+Combined command timed out during inherited test_controls; all six new tests (including two-exchange literal enumeration) had reported ok.

@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "absorptions": 40575,
+    "absorptions_delta-delta": 1321,
+    "absorptions_delta-epsilon": 1134,
+    "absorptions_gamma-delta": 35479,
+    "absorptions_gamma-epsilon": 1289,
+    "absorptions_gamma-gamma": 1352,
+    "nonabsorbing_changes_delta-delta": 2461,
+    "nonabsorbing_changes_gamma-gamma": 1846,
+    "nonabsorbing_port_changes": 4307,
+    "rewrites": 20293,
+    "rule_delta-delta": 1691,
+    "rule_delta-epsilon": 994,
+    "rule_epsilon-epsilon": 388,
+    "rule_gamma-delta": 14541,
+    "rule_gamma-epsilon": 1118,
+    "rule_gamma-gamma": 1561,
+    "still_mutable_ports": 729728
+  },
+  "parameters": {
+    "seed": 710020,
+    "worlds": 1024
+  },
+  "violations": []
+}

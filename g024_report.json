@@ -1,0 +1,4756 @@
+{
+  "architecture": "native cap-pair release at a fixed spatial dock",
+  "cuts": [
+    {
+      "current_stage_readout_changed": true,
+      "cut": "cap_activation_a",
+      "dock_free_ports": 0,
+      "next_gate_exposed": false,
+      "rules": [
+        "gamma-gamma",
+        "gamma-gamma"
+      ]
+    },
+    {
+      "current_stage_readout_changed": true,
+      "cut": "cap_activation_b",
+      "dock_free_ports": 0,
+      "next_gate_exposed": false,
+      "rules": [
+        "gamma-gamma",
+        "gamma-gamma"
+      ]
+    },
+    {
+      "current_stage_readout_changed": false,
+      "cut": "cap_to_next_gate",
+      "dock_free_ports": 2,
+      "next_gate_exposed": true,
+      "rules": []
+    }
+  ],
+  "exhaustive_sequences": {
+    "all_results": [
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggggggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggggggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggggdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggggdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggggddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggggddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggdggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggdggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggdgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggdgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggdddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "gggdddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdgggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdgggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdgdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdgdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdgddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdgddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggddggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggddggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggddgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggddgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggdddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggddddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ggddddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "gdggggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "gdggggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "gdgggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "gdgggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "gdggdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "gdggdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "gdggddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "gdggddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 6,
+        "word": "gdgdggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 6,
+        "word": "gdgdggd"
+      },
+      {
+        "first": "gamma",
+        "good": true,
+        "halt": null,
+        "pattern": "alternating",
+        "processed": 7,
+        "word": "gdgdgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 7,
+        "word": "gdgdgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 5,
+        "word": "gdgddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 5,
+        "word": "gdgddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 5,
+        "word": "gdgdddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 5,
+        "word": "gdgdddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddgggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddgggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddgdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddgdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddgddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddgddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gdddggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gdddggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gdddgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gdddgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gddddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gdddddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "gdddddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgggggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgggggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgggdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgggdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgggddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgggddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggdggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggdggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggdgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggdgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggdddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dggdddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdgggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdgggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdgdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdgdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdgddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdgddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgddggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgddggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgddgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgddgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgdddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgddddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dgddddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddggggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddggggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddggdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddggdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddggddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddggddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgdggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgdggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgdgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgdgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgdddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddgdddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddgggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddgggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddgdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddgdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddgddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddgddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddddggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddddggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddddgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddddgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "dddddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddddddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ddddddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggggggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggggggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggggdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggggdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggggddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggggddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggdggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggdggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggdgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggdgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggdddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gggdddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdgggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdgggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdgdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdgdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdgddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdgddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggddggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggddggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggddgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggddgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggdddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggddddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "ggddddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdggggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdggggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdggdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdggdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdggddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdggddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgdggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgdggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgdgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgdgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgdddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdgdddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddgggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddgggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddgdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddgdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddgddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddgddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdddggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdddggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdddgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdddgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gddddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdddddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 1,
+        "word": "gdddddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dgggggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dgggggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dgggdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dgggdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dgggddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dgggddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggdggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggdggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggdgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggdgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggdddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 3,
+        "word": "dggdddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 5,
+        "word": "dgdgggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 5,
+        "word": "dgdgggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 5,
+        "word": "dgdggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 5,
+        "word": "dgdggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 7,
+        "word": "dgdgdgg"
+      },
+      {
+        "first": "delta",
+        "good": true,
+        "halt": null,
+        "pattern": "alternating",
+        "processed": 7,
+        "word": "dgdgdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 6,
+        "word": "dgdgddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 6,
+        "word": "dgdgddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "dgddggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "dgddggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "dgddgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "dgddgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "dgdddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "dgdddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "dgddddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 4,
+        "word": "dgddddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddggggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddggggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddggdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddggdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddggddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddggddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgdggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgdggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgdgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgdgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgdddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddgdddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddgggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddgggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddgdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddgdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddgddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddgddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddddggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddddggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddddgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddddgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "dddddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddddddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "alternating",
+        "processed": 2,
+        "word": "ddddddd"
+      },
+      {
+        "first": "gamma",
+        "good": true,
+        "halt": null,
+        "pattern": "uniform",
+        "processed": 7,
+        "word": "ggggggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 7,
+        "word": "ggggggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 6,
+        "word": "gggggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 6,
+        "word": "gggggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 5,
+        "word": "ggggdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 5,
+        "word": "ggggdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 5,
+        "word": "ggggddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 5,
+        "word": "ggggddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "gggdggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "gggdggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "gggdgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "gggdgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "gggddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "gggddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "gggdddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "gggdddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdgggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdgggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdgdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdgdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdgddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdgddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggddggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggddggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggddgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggddgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggdddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggddddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ggddddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdggggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdggggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdggdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdggdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdggddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdggddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgdggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgdggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgdgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgdgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgdddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdgdddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddgggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddgggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddgdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddgdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddgddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddgddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdddggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdddggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdddgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdddgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gddddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdddddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "gdddddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgggggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgggggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgggdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgggdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgggddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgggddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggdggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggdggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggdgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggdgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggdddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dggdddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdgggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdgggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdgdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdgdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdgddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdgddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgddggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgddggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgddgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgddgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgdddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgddddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dgddddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddggggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddggggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddggdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddggdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddggddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddggddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgdggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgdggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgdgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgdgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgdddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddgdddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddgggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddgggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddggdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddggdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddgdgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddgdgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddgddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddgddd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddddggg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddddggd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddddgdg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddddgdd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddddgg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "dddddgd"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddddddg"
+      },
+      {
+        "first": "gamma",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ddddddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggggggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggggggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggggdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggggdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggggddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggggddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggdggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggdggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggdgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggdgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggdddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gggdddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdgggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdgggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdgdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdgdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdgddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdgddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggddggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggddggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggddgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggddgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggdddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggddddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "ggddddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdggggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdggggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdggdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdggdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdggddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdggddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgdggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgdggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgdgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgdgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgdddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdgdddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddgggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddgggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddgdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddgdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddgddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddgddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdddggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdddggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdddgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdddgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gddddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdddddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 1,
+        "word": "gdddddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgggggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgggggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgggdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgggdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgggddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgggddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggdggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggdggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggdgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggdgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggdddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dggdddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdgggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdgggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdgdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdgdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdgddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdgddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgddggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgddggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgddgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgddgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgdddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgddddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 2,
+        "word": "dgddddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddggggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddggggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddggdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddggdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddggddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddggddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgdggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgdggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgdgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgdgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgdddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 3,
+        "word": "ddgdddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "dddgggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "dddgggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "dddggdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "dddggdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "dddgdgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "dddgdgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "dddgddg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 4,
+        "word": "dddgddd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 5,
+        "word": "ddddggg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 5,
+        "word": "ddddggd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 5,
+        "word": "ddddgdg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 5,
+        "word": "ddddgdd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 6,
+        "word": "dddddgg"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 6,
+        "word": "dddddgd"
+      },
+      {
+        "first": "delta",
+        "good": false,
+        "halt": "receiver_absorbed_or_lost",
+        "pattern": "uniform",
+        "processed": 7,
+        "word": "ddddddg"
+      },
+      {
+        "first": "delta",
+        "good": true,
+        "halt": null,
+        "pattern": "uniform",
+        "processed": 7,
+        "word": "ddddddd"
+      }
+    ],
+    "attempts": 512,
+    "length": 7,
+    "response_distribution": {
+      "1": 256,
+      "2": 128,
+      "3": 64,
+      "4": 32,
+      "5": 16,
+      "6": 8,
+      "7": 8
+    },
+    "successes": 4,
+    "successful_words": [
+      {
+        "first": "gamma",
+        "good": true,
+        "halt": null,
+        "pattern": "alternating",
+        "processed": 7,
+        "word": "gdgdgdg"
+      },
+      {
+        "first": "delta",
+        "good": true,
+        "halt": null,
+        "pattern": "alternating",
+        "processed": 7,
+        "word": "dgdgdgd"
+      },
+      {
+        "first": "gamma",
+        "good": true,
+        "halt": null,
+        "pattern": "uniform",
+        "processed": 7,
+        "word": "ggggggg"
+      },
+      {
+        "first": "delta",
+        "good": true,
+        "halt": null,
+        "pattern": "uniform",
+        "processed": 7,
+        "word": "ddddddd"
+      }
+    ]
+  },
+  "experiment": "G-024",
+  "fixed_node": {
+    "both_consumed": true,
+    "claim": "a fixed agent principal cannot receive two native principal-principal interactions while surviving",
+    "first_gate": 19,
+    "packet": 41,
+    "rule": "gamma-gamma"
+  },
+  "limitations": [
+    "prebuilt finite stages and caps",
+    "only preencoded input words succeed",
+    "packets are externally created and looped",
+    "dock positions are a separate environmental hypothesis",
+    "fixed spatial cell is not the same fixed surviving agent",
+    "no autonomous sender or circuit regeneration"
+  ],
+  "relabels": [
+    {
+      "first": "gamma",
+      "passed": 64,
+      "pattern": "alternating",
+      "total": 64
+    },
+    {
+      "first": "delta",
+      "passed": 64,
+      "pattern": "alternating",
+      "total": 64
+    },
+    {
+      "first": "gamma",
+      "passed": 64,
+      "pattern": "uniform",
+      "total": 64
+    },
+    {
+      "first": "delta",
+      "passed": 64,
+      "pattern": "uniform",
+      "total": 64
+    }
+  ],
+  "scale": [
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 20,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 7,
+      "rewrites": 20,
+      "stages": 7
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 20,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 7,
+      "rewrites": 20,
+      "stages": 7
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 20,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 7,
+      "rewrites": 20,
+      "stages": 7
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 20,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 7,
+      "rewrites": 20,
+      "stages": 7
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 23,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 8,
+      "rewrites": 23,
+      "stages": 8
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 23,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 8,
+      "rewrites": 23,
+      "stages": 8
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 23,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 8,
+      "rewrites": 23,
+      "stages": 8
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 23,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 8,
+      "rewrites": 23,
+      "stages": 8
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 35,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 12,
+      "rewrites": 35,
+      "stages": 12
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 35,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 12,
+      "rewrites": 35,
+      "stages": 12
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 35,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 12,
+      "rewrites": 35,
+      "stages": 12
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 35,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 12,
+      "rewrites": 35,
+      "stages": 12
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 95,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 32,
+      "rewrites": 95,
+      "stages": 32
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 95,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 32,
+      "rewrites": 95,
+      "stages": 32
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 95,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 32,
+      "rewrites": 95,
+      "stages": 32
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 95,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 32,
+      "rewrites": 95,
+      "stages": 32
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 191,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 64,
+      "rewrites": 191,
+      "stages": 64
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 191,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 64,
+      "rewrites": 191,
+      "stages": 64
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 191,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 64,
+      "rewrites": 191,
+      "stages": 64
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 191,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 64,
+      "rewrites": 191,
+      "stages": 64
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 287,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 96,
+      "rewrites": 287,
+      "stages": 96
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 287,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "alternating",
+      "receiver_mutable": true,
+      "responses": 96,
+      "rewrites": 287,
+      "stages": 96
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 287,
+      "first": "gamma",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 96,
+      "rewrites": 287,
+      "stages": 96
+    },
+    {
+      "all_intermediate_slots_unique": true,
+      "completed": true,
+      "expected_rewrites": 287,
+      "first": "delta",
+      "future_contact_slots": 0,
+      "pattern": "uniform",
+      "receiver_mutable": true,
+      "responses": 96,
+      "rewrites": 287,
+      "stages": 96
+    }
+  ],
+  "schedulers": {
+    "details": [
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 0
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 1
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 2
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 3
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 4
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 5
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 6
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 7
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 8
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 9
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 10
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 11
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 12
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 13
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 14
+      },
+      {
+        "passed": true,
+        "scheduler": "min",
+        "seed": 15
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 0
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 1
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 2
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 3
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 4
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 5
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 6
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 7
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 8
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 9
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 10
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 11
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 12
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 13
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 14
+      },
+      {
+        "passed": true,
+        "scheduler": "max",
+        "seed": 15
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 0
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 1
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 2
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 3
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 4
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 5
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 6
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 7
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 8
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 9
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 10
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 11
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 12
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 13
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 14
+      },
+      {
+        "passed": true,
+        "scheduler": "random",
+        "seed": 15
+      }
+    ],
+    "passed": 48,
+    "trials": 48
+  }
+}

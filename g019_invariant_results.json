@@ -1,0 +1,15 @@
+{
+  "native_rewrites": 13918,
+  "receiver_port_absorption_checks": 238793,
+  "rules": {
+    "delta-delta": 1412,
+    "delta-epsilon": 702,
+    "epsilon-epsilon": 272,
+    "gamma-delta": 9266,
+    "gamma-epsilon": 725,
+    "gamma-gamma": 1541
+  },
+  "surviving_agent_observations": 309040,
+  "violations": 0,
+  "worlds": 1024
+}

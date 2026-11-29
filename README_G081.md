@@ -1,0 +1,2 @@
+# G-081 — Protected alternative-encoding handoff
+Partial result: repeated native delta turnover in an unprotected direct chain; no strict alternative handoff. 16,264 local configurations, 16,227 definite rejections, 37 inconclusive. See `genesis_0_81_report.md`. Run `python -m unittest -v test_g081 test_g080`. Full reproduction: `python g081_handoff.py 3`, `python g081_handoff.py 5 4000`, `python g081_structured.py`, `python g081_two_role.py`, `python g081_results.py`. Original kernel and G-074 protected integrated baseline unchanged.

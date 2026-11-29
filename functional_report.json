@@ -1,0 +1,626 @@
+{
+  "archive_verification": {
+    "delta": {
+      "agents": 53,
+      "events": 25,
+      "final_state_hash": "114407510c02b0633069d4347ba352695012a07c95808374c93bf4cc83013de4",
+      "ticks": 24,
+      "verified": true
+    },
+    "epsilon": {
+      "agents": 51,
+      "events": 25,
+      "final_state_hash": "17757e51140eb7460a855a24e3cd546024ce89379b9896d52bdad8a9d15062fd",
+      "ticks": 24,
+      "verified": true
+    },
+    "gamma": {
+      "agents": 53,
+      "events": 25,
+      "final_state_hash": "c8efddb4c6b66835affccc8dfd12bb876d09c82ff1a499e4b8332c3f58ce07f7",
+      "ticks": 24,
+      "verified": true
+    }
+  },
+  "experiment": "GENESIS G-004 / functional input-output assay",
+  "initial_state": {
+    "agents": [
+      [
+        1,
+        "gamma"
+      ],
+      [
+        2,
+        "delta"
+      ],
+      [
+        3,
+        "gamma"
+      ],
+      [
+        4,
+        "delta"
+      ],
+      [
+        5,
+        "delta"
+      ],
+      [
+        6,
+        "delta"
+      ],
+      [
+        7,
+        "delta"
+      ],
+      [
+        8,
+        "gamma"
+      ]
+    ],
+    "capacity": 128,
+    "format": "genesis-ic-0.1",
+    "fuel": 300,
+    "next_id": 9,
+    "tick": 0,
+    "wires": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      [
+        [
+          5,
+          2
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      [
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          2
+        ]
+      ]
+    ]
+  },
+  "limitations": [
+    "Observed input-output distinctions are operational, not intelligence or an evolved biological function.",
+    "The input injections are external experiments, not internally generated behavior.",
+    "No material supply, metabolism, self-repair or autonomous reproduction is demonstrated.",
+    "No universal claim: sample selection favors a responding witness, and horizon is finite.",
+    "Removal of non-interface nodes may leave output intact without repair; this is retention, not regeneration."
+  ],
+  "loss_screen": {
+    "all_probe_preserved": 5,
+    "interpretation": "Functional response retention after externally removed material is not evidence of active repair or material regeneration.",
+    "tested": 6,
+    "trials": [
+      {
+        "matched_all_probes": true,
+        "preserved_probes": [
+          "gamma",
+          "delta",
+          "epsilon"
+        ],
+        "removed_node": 1,
+        "responses": {
+          "delta": [
+            "present",
+            "delta",
+            1,
+            null
+          ],
+          "epsilon": [
+            "lost"
+          ],
+          "gamma": [
+            "present",
+            "delta",
+            1,
+            null
+          ]
+        }
+      },
+      {
+        "matched_all_probes": true,
+        "preserved_probes": [
+          "gamma",
+          "delta",
+          "epsilon"
+        ],
+        "removed_node": 2,
+        "responses": {
+          "delta": [
+            "present",
+            "delta",
+            1,
+            null
+          ],
+          "epsilon": [
+            "lost"
+          ],
+          "gamma": [
+            "present",
+            "delta",
+            1,
+            null
+          ]
+        }
+      },
+      {
+        "matched_all_probes": false,
+        "preserved_probes": [
+          "gamma",
+          "delta"
+        ],
+        "removed_node": 3,
+        "responses": {
+          "delta": [
+            "present",
+            "delta",
+            1,
+            null
+          ],
+          "epsilon": [
+            "present",
+            "delta",
+            1,
+            null
+          ],
+          "gamma": [
+            "present",
+            "delta",
+            1,
+            null
+          ]
+        }
+      },
+      {
+        "matched_all_probes": true,
+        "preserved_probes": [
+          "gamma",
+          "delta",
+          "epsilon"
+        ],
+        "removed_node": 6,
+        "responses": {
+          "delta": [
+            "present",
+            "delta",
+            1,
+            null
+          ],
+          "epsilon": [
+            "lost"
+          ],
+          "gamma": [
+            "present",
+            "delta",
+            1,
+            null
+          ]
+        }
+      },
+      {
+        "matched_all_probes": true,
+        "preserved_probes": [
+          "gamma",
+          "delta",
+          "epsilon"
+        ],
+        "removed_node": 7,
+        "responses": {
+          "delta": [
+            "present",
+            "delta",
+            1,
+            null
+          ],
+          "epsilon": [
+            "lost"
+          ],
+          "gamma": [
+            "present",
+            "delta",
+            1,
+            null
+          ]
+        }
+      },
+      {
+        "matched_all_probes": true,
+        "preserved_probes": [
+          "gamma",
+          "delta",
+          "epsilon"
+        ],
+        "removed_node": 8,
+        "responses": {
+          "delta": [
+            "present",
+            "delta",
+            1,
+            null
+          ],
+          "epsilon": [
+            "lost"
+          ],
+          "gamma": [
+            "present",
+            "delta",
+            1,
+            null
+          ]
+        }
+      }
+    ]
+  },
+  "manifest_hash": "d47221228126ecb2914085398cace0c43ec7b1b24aae019945574279d2c809cd",
+  "method": "External primitive attached at one free port; read state of separate output port after lawful rewrites",
+  "parameters": {
+    "agents": 8,
+    "open_probability": 0.45,
+    "steps": 24,
+    "trials": 200
+  },
+  "physics": "Unmodified interaction combinator rules (gamma delta epsilon)",
+  "responses_max": {
+    "delta": {
+      "agents": 53,
+      "final_state_hash": "114407510c02b0633069d4347ba352695012a07c95808374c93bf4cc83013de4",
+      "observations": {
+        "0": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "1": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "12": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "24": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "4": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "8": [
+          "present",
+          "delta",
+          1,
+          null
+        ]
+      },
+      "output_at_stop": [
+        "present",
+        "delta",
+        1,
+        null
+      ],
+      "probe": "delta",
+      "steps_executed": 24,
+      "stop": "horizon_active"
+    },
+    "epsilon": {
+      "agents": 51,
+      "final_state_hash": "7e084445ce6aa84e5740b6597ecd917c341300213b5cb47db0189b99bcb94072",
+      "observations": {
+        "0": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "1": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "12": [
+          "lost"
+        ],
+        "24": [
+          "lost"
+        ],
+        "4": [
+          "lost"
+        ],
+        "8": [
+          "lost"
+        ]
+      },
+      "output_at_stop": [
+        "lost"
+      ],
+      "probe": "epsilon",
+      "steps_executed": 24,
+      "stop": "horizon_active"
+    },
+    "gamma": {
+      "agents": 53,
+      "final_state_hash": "57f02eb4d07cb3d649ea94eb516a2b9b93cf3ddc1e2b3501cb93aeefd189bb9d",
+      "observations": {
+        "0": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "1": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "12": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "24": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "4": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "8": [
+          "present",
+          "delta",
+          1,
+          null
+        ]
+      },
+      "output_at_stop": [
+        "present",
+        "delta",
+        1,
+        null
+      ],
+      "probe": "gamma",
+      "steps_executed": 24,
+      "stop": "horizon_active"
+    }
+  },
+  "responses_min": {
+    "delta": {
+      "agents": 53,
+      "final_state_hash": "114407510c02b0633069d4347ba352695012a07c95808374c93bf4cc83013de4",
+      "observations": {
+        "0": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "1": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "12": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "24": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "4": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "8": [
+          "present",
+          "delta",
+          1,
+          null
+        ]
+      },
+      "output_at_stop": [
+        "present",
+        "delta",
+        1,
+        null
+      ],
+      "probe": "delta",
+      "steps_executed": 24,
+      "stop": "horizon_active"
+    },
+    "epsilon": {
+      "agents": 51,
+      "final_state_hash": "17757e51140eb7460a855a24e3cd546024ce89379b9896d52bdad8a9d15062fd",
+      "observations": {
+        "0": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "1": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "12": [
+          "lost"
+        ],
+        "24": [
+          "lost"
+        ],
+        "4": [
+          "lost"
+        ],
+        "8": [
+          "lost"
+        ]
+      },
+      "output_at_stop": [
+        "lost"
+      ],
+      "probe": "epsilon",
+      "steps_executed": 24,
+      "stop": "horizon_active"
+    },
+    "gamma": {
+      "agents": 53,
+      "final_state_hash": "c8efddb4c6b66835affccc8dfd12bb876d09c82ff1a499e4b8332c3f58ce07f7",
+      "observations": {
+        "0": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "1": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "12": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "24": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "4": [
+          "present",
+          "delta",
+          1,
+          null
+        ],
+        "8": [
+          "present",
+          "delta",
+          1,
+          null
+        ]
+      },
+      "output_at_stop": [
+        "present",
+        "delta",
+        1,
+        null
+      ],
+      "probe": "gamma",
+      "steps_executed": 24,
+      "stop": "horizon_active"
+    }
+  },
+  "search": {
+    "assayed_port_pairs": 2334,
+    "discriminating_pairs": 46,
+    "initial_conditions": 200
+  },
+  "selected": {
+    "input": [
+      4,
+      0
+    ],
+    "output": [
+      5,
+      1
+    ],
+    "seed": 121
+  }
+}

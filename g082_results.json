@@ -1,0 +1,2018 @@
+{
+  "summaries": {
+    "direct": {
+      "roundtrips": 90354,
+      "last_predecessors": 8,
+      "layer_1_explored": 8,
+      "macro_roundtrips": 1498,
+      "layer_1_generated": 512,
+      "layer_1_omitted": 472,
+      "layer_2_explored": 48,
+      "candidates": 184,
+      "audited_states": 2036,
+      "unsafe": 1464,
+      "rejected": 184,
+      "inconclusive": 0,
+      "all_strict": 0,
+      "layer_2_generated": 10396,
+      "layer_2_omitted": 10356,
+      "layer_3_explored": 116,
+      "layer_3_generated": 50918,
+      "layer_3_omitted": 50878,
+      "layer_4_explored": 100,
+      "layer_4_generated": 28520,
+      "layer_4_omitted": 28480,
+      "layer_5_explored": 80,
+      "layer_5_generated": 0,
+      "layer_5_omitted": 0
+    },
+    "carrier": {
+      "roundtrips": 60850,
+      "last_predecessors": 8,
+      "layer_1_explored": 8,
+      "macro_roundtrips": 740,
+      "layer_1_generated": 1216,
+      "layer_1_omitted": 1186,
+      "layer_2_explored": 38,
+      "candidates": 104,
+      "audited_states": 1156,
+      "unsafe": 984,
+      "rejected": 104,
+      "inconclusive": 0,
+      "all_strict": 0,
+      "layer_2_generated": 13504,
+      "layer_2_omitted": 13474,
+      "layer_3_explored": 74,
+      "layer_3_generated": 46092,
+      "layer_3_omitted": 46062,
+      "layer_4_explored": 82,
+      "layer_4_generated": 30,
+      "layer_4_omitted": 0,
+      "layer_5_explored": 30,
+      "layer_5_generated": 0,
+      "layer_5_omitted": 0
+    },
+    "ancestry_direct": {
+      "roundtrips": 54902,
+      "last_predecessors": 8,
+      "layer_1_explored": 8,
+      "macro_roundtrips": 904,
+      "layer_1_generated": 512,
+      "layer_1_omitted": 477,
+      "layer_2_explored": 51,
+      "candidates": 832,
+      "audited_states": 71793,
+      "unsafe": 323370,
+      "strict": 442558,
+      "rejected": 832,
+      "inconclusive": 0,
+      "all_strict": 0,
+      "layer_2_generated": 10892,
+      "layer_2_omitted": 10857,
+      "layer_3_explored": 153,
+      "layer_3_generated": 43472,
+      "layer_3_omitted": 43437,
+      "layer_4_explored": 653,
+      "layer_4_generated": 18,
+      "layer_4_omitted": 0,
+      "layer_5_explored": 18,
+      "layer_5_generated": 0,
+      "layer_5_omitted": 0
+    },
+    "ancestry_carrier": {
+      "roundtrips": 58653,
+      "last_predecessors": 8,
+      "layer_1_explored": 8,
+      "macro_roundtrips": 676,
+      "layer_1_generated": 1216,
+      "layer_1_omitted": 1181,
+      "layer_2_explored": 35,
+      "layer_2_generated": 12368,
+      "layer_2_omitted": 12333,
+      "layer_3_explored": 35,
+      "layer_3_generated": 21735,
+      "layer_3_omitted": 21700,
+      "layer_4_explored": 35,
+      "layer_4_generated": 1800,
+      "layer_4_omitted": 1765,
+      "layer_5_explored": 37,
+      "candidates": 16,
+      "audited_states": 902,
+      "strict": 2120,
+      "unsafe": 1108,
+      "rejected": 16,
+      "inconclusive": 0,
+      "all_strict": 0,
+      "layer_5_generated": 21526,
+      "layer_5_omitted": 21491,
+      "layer_6_explored": 49,
+      "layer_6_generated": 0,
+      "layer_6_omitted": 0
+    }
+  },
+  "witnesses": [
+    {
+      "mode": "direct",
+      "coupled_representative_traces": 832,
+      "initial": {
+        "format": "genesis-ic-0.1",
+        "capacity": 32,
+        "fuel": 20,
+        "tick": 0,
+        "next_id": 7,
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "gamma"
+          ],
+          [
+            4,
+            "gamma"
+          ],
+          [
+            5,
+            "gamma"
+          ],
+          [
+            6,
+            "delta"
+          ]
+        ],
+        "wires": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              4,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        ]
+      },
+      "initial_active": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "counts": {
+        "unsafe": 4,
+        "strict": 2
+      },
+      "states": 10,
+      "successor": 7,
+      "mapping": {
+        "1": 7
+      },
+      "coupling_tick": 4,
+      "coupling_rule": "gamma-gamma",
+      "before_coupling": {
+        "format": "genesis-ic-0.1",
+        "capacity": 32,
+        "fuel": 17,
+        "tick": 3,
+        "next_id": 11,
+        "agents": [
+          [
+            3,
+            "gamma"
+          ],
+          [
+            4,
+            "gamma"
+          ],
+          [
+            5,
+            "gamma"
+          ],
+          [
+            7,
+            "delta"
+          ]
+        ],
+        "wires": [
+          [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              4,
+              1
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            [
+              7,
+              2
+            ]
+          ]
+        ]
+      },
+      "after_coupling": {
+        "format": "genesis-ic-0.1",
+        "capacity": 32,
+        "fuel": 16,
+        "tick": 4,
+        "next_id": 11,
+        "agents": [
+          [
+            3,
+            "gamma"
+          ],
+          [
+            7,
+            "delta"
+          ]
+        ],
+        "wires": [
+          [
+            [
+              3,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ]
+          ]
+        ]
+      },
+      "traces": {
+        "strict": {
+          "events": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "rule": "gamma-delta",
+              "consumed": [
+                1,
+                2
+              ],
+              "born": [
+                7,
+                8,
+                9,
+                10
+              ],
+              "agents": 8,
+              "wires": 11,
+              "before": "8842729730ca7d9465611ad9336576c751e4311edfcadf969b9cfe75eb008e0c",
+              "after": "a256e85b4aa41866b476597f8989694f3355ca60cf8f71bf6cd85d6ee5a03c55"
+            },
+            {
+              "pair": [
+                6,
+                8
+              ],
+              "rule": "delta-delta",
+              "consumed": [
+                6,
+                8
+              ],
+              "born": [],
+              "agents": 6,
+              "wires": 8,
+              "before": "a256e85b4aa41866b476597f8989694f3355ca60cf8f71bf6cd85d6ee5a03c55",
+              "after": "113beeeeac5d03a11dad76f9a75bf21b03e678f7304528025055737e7803d3cc"
+            },
+            {
+              "pair": [
+                9,
+                10
+              ],
+              "rule": "gamma-gamma",
+              "consumed": [
+                9,
+                10
+              ],
+              "born": [],
+              "agents": 4,
+              "wires": 5,
+              "before": "113beeeeac5d03a11dad76f9a75bf21b03e678f7304528025055737e7803d3cc",
+              "after": "97639cc127f538966dfa5484bbbb817e1b7e11c784231de6b22ae5633d8f4379"
+            },
+            {
+              "pair": [
+                4,
+                5
+              ],
+              "rule": "gamma-gamma",
+              "consumed": [
+                4,
+                5
+              ],
+              "born": [],
+              "agents": 2,
+              "wires": 2,
+              "before": "97639cc127f538966dfa5484bbbb817e1b7e11c784231de6b22ae5633d8f4379",
+              "after": "6a06ac31c14082d844d62d85d98cc11f81878a66478cbfe8767922fbbbd5df94"
+            }
+          ],
+          "final": {
+            "format": "genesis-ic-0.1",
+            "capacity": 32,
+            "fuel": 16,
+            "tick": 4,
+            "next_id": 11,
+            "agents": [
+              [
+                3,
+                "gamma"
+              ],
+              [
+                7,
+                "delta"
+              ]
+            ],
+            "wires": [
+              [
+                [
+                  3,
+                  0
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  7,
+                  1
+                ],
+                [
+                  7,
+                  2
+                ]
+              ]
+            ]
+          },
+          "enabled": [
+            [
+              3,
+              7
+            ]
+          ]
+        },
+        "unsafe": {
+          "events": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "rule": "gamma-delta",
+              "consumed": [
+                1,
+                2
+              ],
+              "born": [
+                7,
+                8,
+                9,
+                10
+              ],
+              "agents": 8,
+              "wires": 11,
+              "before": "8842729730ca7d9465611ad9336576c751e4311edfcadf969b9cfe75eb008e0c",
+              "after": "a256e85b4aa41866b476597f8989694f3355ca60cf8f71bf6cd85d6ee5a03c55"
+            },
+            {
+              "pair": [
+                4,
+                5
+              ],
+              "rule": "gamma-gamma",
+              "consumed": [
+                4,
+                5
+              ],
+              "born": [],
+              "agents": 6,
+              "wires": 8,
+              "before": "a256e85b4aa41866b476597f8989694f3355ca60cf8f71bf6cd85d6ee5a03c55",
+              "after": "4ed2217976348b7600c464670d617f8b4127b9ade395f6274d39071de5412980"
+            }
+          ],
+          "final": {
+            "format": "genesis-ic-0.1",
+            "capacity": 32,
+            "fuel": 18,
+            "tick": 2,
+            "next_id": 11,
+            "agents": [
+              [
+                3,
+                "gamma"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                7,
+                "delta"
+              ],
+              [
+                8,
+                "delta"
+              ],
+              [
+                9,
+                "gamma"
+              ],
+              [
+                10,
+                "gamma"
+              ]
+            ],
+            "wires": [
+              [
+                [
+                  3,
+                  0
+                ],
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                [
+                  6,
+                  0
+                ],
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              [
+                [
+                  7,
+                  1
+                ],
+                [
+                  9,
+                  1
+                ]
+              ],
+              [
+                [
+                  7,
+                  2
+                ],
+                [
+                  10,
+                  1
+                ]
+              ],
+              [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                [
+                  8,
+                  2
+                ],
+                [
+                  10,
+                  2
+                ]
+              ],
+              [
+                [
+                  9,
+                  0
+                ],
+                [
+                  10,
+                  0
+                ]
+              ]
+            ]
+          },
+          "enabled": [
+            [
+              3,
+              7
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              9,
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "mode": "carrier",
+      "coupled_representative_traces": 16,
+      "initial": {
+        "format": "genesis-ic-0.1",
+        "capacity": 32,
+        "fuel": 20,
+        "tick": 0,
+        "next_id": 13,
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "delta"
+          ],
+          [
+            4,
+            "gamma"
+          ],
+          [
+            5,
+            "delta"
+          ],
+          [
+            6,
+            "delta"
+          ],
+          [
+            7,
+            "gamma"
+          ],
+          [
+            8,
+            "gamma"
+          ],
+          [
+            9,
+            "gamma"
+          ],
+          [
+            10,
+            "gamma"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "delta"
+          ]
+        ],
+        "wires": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              0
+            ],
+            [
+              9,
+              2
+            ]
+          ],
+          [
+            [
+              7,
+              1
+            ],
+            [
+              12,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              0
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          [
+            [
+              9,
+              0
+            ],
+            [
+              11,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              2
+            ]
+          ]
+        ]
+      },
+      "initial_active": [
+        [
+          1,
+          2
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "counts": {
+        "strict": 80,
+        "unsafe": 50
+      },
+      "states": 52,
+      "successor": 13,
+      "mapping": {
+        "1": 13
+      },
+      "coupling_tick": 7,
+      "coupling_rule": "gamma-gamma",
+      "before_coupling": {
+        "format": "genesis-ic-0.1",
+        "capacity": 32,
+        "fuel": 14,
+        "tick": 6,
+        "next_id": 21,
+        "agents": [
+          [
+            3,
+            "delta"
+          ],
+          [
+            4,
+            "gamma"
+          ],
+          [
+            5,
+            "delta"
+          ],
+          [
+            6,
+            "delta"
+          ],
+          [
+            7,
+            "gamma"
+          ],
+          [
+            8,
+            "gamma"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            19,
+            "gamma"
+          ]
+        ],
+        "wires": [
+          [
+            [
+              3,
+              1
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          [
+            [
+              7,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          [
+            [
+              19,
+              1
+            ],
+            [
+              19,
+              2
+            ]
+          ]
+        ]
+      },
+      "after_coupling": {
+        "format": "genesis-ic-0.1",
+        "capacity": 32,
+        "fuel": 13,
+        "tick": 7,
+        "next_id": 21,
+        "agents": [
+          [
+            3,
+            "delta"
+          ],
+          [
+            4,
+            "gamma"
+          ],
+          [
+            5,
+            "delta"
+          ],
+          [
+            6,
+            "delta"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            19,
+            "gamma"
+          ]
+        ],
+        "wires": [
+          [
+            [
+              3,
+              1
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          [
+            [
+              19,
+              1
+            ],
+            [
+              19,
+              2
+            ]
+          ]
+        ]
+      },
+      "traces": {
+        "strict": {
+          "events": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "rule": "gamma-delta",
+              "consumed": [
+                1,
+                2
+              ],
+              "born": [
+                13,
+                14,
+                15,
+                16
+              ],
+              "agents": 14,
+              "wires": 18,
+              "before": "9fb105fd82d0579781147eb3b8bce28bfb8f0d9b4582f097cdf85414d1e7080d",
+              "after": "ea4a8fd8a238e67fffc5a41f107cf7185ac3d07b5027c887160cc143bdce3754"
+            },
+            {
+              "pair": [
+                10,
+                11
+              ],
+              "rule": "gamma-delta",
+              "consumed": [
+                10,
+                11
+              ],
+              "born": [
+                17,
+                18,
+                19,
+                20
+              ],
+              "agents": 16,
+              "wires": 21,
+              "before": "ea4a8fd8a238e67fffc5a41f107cf7185ac3d07b5027c887160cc143bdce3754",
+              "after": "fc0702c14377b85013aeb8bb0acedf3f704fb441fb1b78a0965d0b94ee09164e"
+            },
+            {
+              "pair": [
+                9,
+                20
+              ],
+              "rule": "gamma-gamma",
+              "consumed": [
+                9,
+                20
+              ],
+              "born": [],
+              "agents": 14,
+              "wires": 18,
+              "before": "fc0702c14377b85013aeb8bb0acedf3f704fb441fb1b78a0965d0b94ee09164e",
+              "after": "2014735584f6556e1469293bdb0dc8349b2806946060b5e4f0f230a45c466c88"
+            },
+            {
+              "pair": [
+                12,
+                14
+              ],
+              "rule": "delta-delta",
+              "consumed": [
+                12,
+                14
+              ],
+              "born": [],
+              "agents": 12,
+              "wires": 15,
+              "before": "2014735584f6556e1469293bdb0dc8349b2806946060b5e4f0f230a45c466c88",
+              "after": "d6fe3b9cfa789432148c4095c2434d2d087bfc71f0be172e6ed8b03579ad42ab"
+            },
+            {
+              "pair": [
+                15,
+                16
+              ],
+              "rule": "gamma-gamma",
+              "consumed": [
+                15,
+                16
+              ],
+              "born": [],
+              "agents": 10,
+              "wires": 12,
+              "before": "d6fe3b9cfa789432148c4095c2434d2d087bfc71f0be172e6ed8b03579ad42ab",
+              "after": "542d4fd93e05db61a1cada49ac4262fc2566d89fa6b09953526df445dd75a278"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "rule": "delta-delta",
+              "consumed": [
+                17,
+                18
+              ],
+              "born": [],
+              "agents": 8,
+              "wires": 9,
+              "before": "542d4fd93e05db61a1cada49ac4262fc2566d89fa6b09953526df445dd75a278",
+              "after": "d504b6c085caf818cfa32c0d08cf117a0c3a0250c193f46b07b6e205fd05477b"
+            },
+            {
+              "pair": [
+                7,
+                8
+              ],
+              "rule": "gamma-gamma",
+              "consumed": [
+                7,
+                8
+              ],
+              "born": [],
+              "agents": 6,
+              "wires": 6,
+              "before": "d504b6c085caf818cfa32c0d08cf117a0c3a0250c193f46b07b6e205fd05477b",
+              "after": "f0aadf08dd221599902014d987a310b07ea1f6d541a2c3954669cc86a8c8a3db"
+            },
+            {
+              "pair": [
+                4,
+                19
+              ],
+              "rule": "gamma-gamma",
+              "consumed": [
+                4,
+                19
+              ],
+              "born": [],
+              "agents": 4,
+              "wires": 3,
+              "before": "f0aadf08dd221599902014d987a310b07ea1f6d541a2c3954669cc86a8c8a3db",
+              "after": "4630b216a7ea5f0580c91f71768c8be56437b4f8e2da7af205294cdbfcb1e619"
+            }
+          ],
+          "final": {
+            "format": "genesis-ic-0.1",
+            "capacity": 32,
+            "fuel": 12,
+            "tick": 8,
+            "next_id": 21,
+            "agents": [
+              [
+                3,
+                "delta"
+              ],
+              [
+                5,
+                "delta"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                13,
+                "delta"
+              ]
+            ],
+            "wires": [
+              [
+                [
+                  3,
+                  1
+                ],
+                [
+                  13,
+                  0
+                ]
+              ],
+              [
+                [
+                  5,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              [
+                [
+                  13,
+                  1
+                ],
+                [
+                  13,
+                  2
+                ]
+              ]
+            ]
+          },
+          "enabled": []
+        },
+        "unsafe": {
+          "events": [
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "rule": "gamma-delta",
+              "consumed": [
+                1,
+                2
+              ],
+              "born": [
+                13,
+                14,
+                15,
+                16
+              ],
+              "agents": 14,
+              "wires": 18,
+              "before": "9fb105fd82d0579781147eb3b8bce28bfb8f0d9b4582f097cdf85414d1e7080d",
+              "after": "ea4a8fd8a238e67fffc5a41f107cf7185ac3d07b5027c887160cc143bdce3754"
+            },
+            {
+              "pair": [
+                10,
+                11
+              ],
+              "rule": "gamma-delta",
+              "consumed": [
+                10,
+                11
+              ],
+              "born": [
+                17,
+                18,
+                19,
+                20
+              ],
+              "agents": 16,
+              "wires": 21,
+              "before": "ea4a8fd8a238e67fffc5a41f107cf7185ac3d07b5027c887160cc143bdce3754",
+              "after": "fc0702c14377b85013aeb8bb0acedf3f704fb441fb1b78a0965d0b94ee09164e"
+            },
+            {
+              "pair": [
+                9,
+                20
+              ],
+              "rule": "gamma-gamma",
+              "consumed": [
+                9,
+                20
+              ],
+              "born": [],
+              "agents": 14,
+              "wires": 18,
+              "before": "fc0702c14377b85013aeb8bb0acedf3f704fb441fb1b78a0965d0b94ee09164e",
+              "after": "2014735584f6556e1469293bdb0dc8349b2806946060b5e4f0f230a45c466c88"
+            },
+            {
+              "pair": [
+                12,
+                14
+              ],
+              "rule": "delta-delta",
+              "consumed": [
+                12,
+                14
+              ],
+              "born": [],
+              "agents": 12,
+              "wires": 15,
+              "before": "2014735584f6556e1469293bdb0dc8349b2806946060b5e4f0f230a45c466c88",
+              "after": "d6fe3b9cfa789432148c4095c2434d2d087bfc71f0be172e6ed8b03579ad42ab"
+            },
+            {
+              "pair": [
+                17,
+                18
+              ],
+              "rule": "delta-delta",
+              "consumed": [
+                17,
+                18
+              ],
+              "born": [],
+              "agents": 10,
+              "wires": 12,
+              "before": "d6fe3b9cfa789432148c4095c2434d2d087bfc71f0be172e6ed8b03579ad42ab",
+              "after": "523d98ded0985494495c9bca280e81ee24964aa35a3b11466e0466b79db6ff1d"
+            },
+            {
+              "pair": [
+                7,
+                8
+              ],
+              "rule": "gamma-gamma",
+              "consumed": [
+                7,
+                8
+              ],
+              "born": [],
+              "agents": 8,
+              "wires": 9,
+              "before": "523d98ded0985494495c9bca280e81ee24964aa35a3b11466e0466b79db6ff1d",
+              "after": "cce308e5cd3c6b4d9266aac6ad71849ace142e9e47caa23a0f068687016fd89c"
+            }
+          ],
+          "final": {
+            "format": "genesis-ic-0.1",
+            "capacity": 32,
+            "fuel": 14,
+            "tick": 6,
+            "next_id": 21,
+            "agents": [
+              [
+                3,
+                "delta"
+              ],
+              [
+                4,
+                "gamma"
+              ],
+              [
+                5,
+                "delta"
+              ],
+              [
+                6,
+                "delta"
+              ],
+              [
+                13,
+                "delta"
+              ],
+              [
+                15,
+                "gamma"
+              ],
+              [
+                16,
+                "gamma"
+              ],
+              [
+                19,
+                "gamma"
+              ]
+            ],
+            "wires": [
+              [
+                [
+                  3,
+                  1
+                ],
+                [
+                  13,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  0
+                ],
+                [
+                  19,
+                  0
+                ]
+              ],
+              [
+                [
+                  4,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ],
+              [
+                [
+                  4,
+                  2
+                ],
+                [
+                  6,
+                  1
+                ]
+              ],
+              [
+                [
+                  13,
+                  1
+                ],
+                [
+                  15,
+                  1
+                ]
+              ],
+              [
+                [
+                  13,
+                  2
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  15,
+                  0
+                ],
+                [
+                  16,
+                  0
+                ]
+              ],
+              [
+                [
+                  15,
+                  2
+                ],
+                [
+                  16,
+                  2
+                ]
+              ],
+              [
+                [
+                  19,
+                  1
+                ],
+                [
+                  19,
+                  2
+                ]
+              ]
+            ]
+          },
+          "enabled": [
+            [
+              4,
+              19
+            ],
+            [
+              15,
+              16
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "baseline": [
+    {
+      "n": 1,
+      "states": 34,
+      "counts": {
+        "strict": 400
+      }
+    },
+    {
+      "n": 2,
+      "states": 67,
+      "counts": {
+        "strict": 160000
+      }
+    },
+    {
+      "n": 4,
+      "states": 133,
+      "counts": {
+        "strict": 25600000000
+      }
+    },
+    {
+      "n": 8,
+      "states": 265,
+      "counts": {
+        "strict": 655360000000000000000
+      }
+    },
+    {
+      "n": 16,
+      "states": 529,
+      "counts": {
+        "strict": 429496729600000000000000000000000000000000
+      }
+    }
+  ],
+  "controls": [
+    {
+      "mode": "direct",
+      "rows": [
+        {
+          "cut": 0,
+          "wire": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 1
+          },
+          "states": 2
+        },
+        {
+          "cut": 1,
+          "wire": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "counts": {
+            "unsafe": 3
+          },
+          "states": 6
+        },
+        {
+          "cut": 2,
+          "wire": [
+            [
+              2,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 8
+          },
+          "states": 10
+        },
+        {
+          "cut": 3,
+          "wire": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "counts": {
+            "unsafe": 3
+          },
+          "states": 6
+        },
+        {
+          "cut": 4,
+          "wire": [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 8
+          },
+          "states": 10
+        },
+        {
+          "cut": 5,
+          "wire": [
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 2
+          },
+          "states": 5
+        },
+        {
+          "cut": 6,
+          "wire": [
+            [
+              4,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "counts": {
+            "unsafe": 6
+          },
+          "states": 10
+        },
+        {
+          "cut": 7,
+          "wire": [
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "counts": {
+            "unsafe": 6
+          },
+          "states": 10
+        }
+      ]
+    },
+    {
+      "mode": "carrier",
+      "rows": [
+        {
+          "cut": 0,
+          "wire": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "counts": {
+            "unsafe": 2
+          },
+          "states": 6
+        },
+        {
+          "cut": 1,
+          "wire": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "counts": {
+            "unsafe": 30
+          },
+          "states": 28
+        },
+        {
+          "cut": 2,
+          "wire": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "counts": {
+            "unsafe": 130
+          },
+          "states": 50
+        },
+        {
+          "cut": 3,
+          "wire": [
+            [
+              2,
+              2
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "counts": {
+            "unsafe": 30
+          },
+          "states": 28
+        },
+        {
+          "cut": 4,
+          "wire": [
+            [
+              4,
+              0
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 140
+          },
+          "states": 50
+        },
+        {
+          "cut": 5,
+          "wire": [
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "counts": {
+            "unsafe": 130
+          },
+          "states": 52
+        },
+        {
+          "cut": 6,
+          "wire": [
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "counts": {
+            "unsafe": 130
+          },
+          "states": 52
+        },
+        {
+          "cut": 7,
+          "wire": [
+            [
+              7,
+              0
+            ],
+            [
+              9,
+              2
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 80
+          },
+          "states": 41
+        },
+        {
+          "cut": 8,
+          "wire": [
+            [
+              7,
+              1
+            ],
+            [
+              12,
+              2
+            ]
+          ],
+          "counts": {
+            "unsafe": 130
+          },
+          "states": 50
+        },
+        {
+          "cut": 9,
+          "wire": [
+            [
+              8,
+              0
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 80
+          },
+          "states": 41
+        },
+        {
+          "cut": 10,
+          "wire": [
+            [
+              8,
+              1
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 140
+          },
+          "states": 50
+        },
+        {
+          "cut": 11,
+          "wire": [
+            [
+              8,
+              2
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          "counts": {
+            "unsafe": 130
+          },
+          "states": 50
+        },
+        {
+          "cut": 12,
+          "wire": [
+            [
+              9,
+              0
+            ],
+            [
+              11,
+              2
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 20
+          },
+          "states": 23
+        },
+        {
+          "cut": 13,
+          "wire": [
+            [
+              10,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 2
+          },
+          "states": 5
+        },
+        {
+          "cut": 14,
+          "wire": [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              2
+            ]
+          ],
+          "counts": {
+            "terminal_reject": 20
+          },
+          "states": 23
+        }
+      ]
+    }
+  ]
+}

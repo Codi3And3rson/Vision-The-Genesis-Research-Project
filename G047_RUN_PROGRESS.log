@@ -1,0 +1,11 @@
+RUNNING early 20
+early returncode 0 elapsed 43.08 last ['Ran 330 tests in 37.881s', 'OK']
+RUNNING middle 6
+middle returncode 0 elapsed 18.89 last ['Ran 143 tests in 17.683s', 'OK']
+RUNNING recent_A 6
+recent_A returncode 0 elapsed 11.93 last ['Ran 145 tests in 10.485s', 'OK']
+RUNNING recent_B 6
+recent_B returncode 0 elapsed 3.48 last ['Ran 172 tests in 1.898s', 'OK']
+RUNNING recent_C 9
+recent_C returncode 0 elapsed 46.66 last ['Ran 385 tests in 45.096s', 'OK']
+FINAL [{"group": "early", "returncode": 0, "seconds": 43.08, "last": ["Ran 330 tests in 37.881s", "OK"]}, {"group": "middle", "returncode": 0, "seconds": 18.89, "last": ["Ran 143 tests in 17.683s", "OK"]}, {"group": "recent_A", "returncode": 0, "seconds": 11.93, "last": ["Ran 145 tests in 10.485s", "OK"]}, {"group": "recent_B", "returncode": 0, "seconds": 3.48, "last": ["Ran 172 tests in 1.898s", "OK"]}, {"group": "recent_C", "returncode": 0, "seconds": 46.66, "last": ["Ran 385 tests in 45.096s", "OK"]}]

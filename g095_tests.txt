@@ -1,0 +1,14 @@
+test_directed_cycle_all_orientations (test_g095.G095.test_directed_cycle_all_orientations) ... ok
+test_g086_16 (test_g095.G095.test_g086_16) ... ok
+test_g086_4 (test_g095.G095.test_g086_4) ... ok
+test_g093 (test_g095.G095.test_g093) ... ok
+test_growth_replay (test_g095.G095.test_growth_replay) ... ok
+test_kernel (test_g095.G095.test_kernel) ... ok
+test_register_graph (test_g095.G095.test_register_graph) ... ok
+test_register_transport (test_g095.G095.test_register_transport) ... ok
+test_screen_replay (test_g095.G095.test_screen_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 10.189s
+
+OK

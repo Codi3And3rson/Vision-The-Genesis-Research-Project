@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "daughter_cycle_steps": 52,
+    "parent_cycle_steps": 19656,
+    "rank_certificates": 12,
+    "screen_replay_steps": 2118,
+    "return_hits": 30,
+    "screen_rows": 38,
+    "extinct_fragment_types": 1,
+    "branch_replay_steps": 5025,
+    "branch_rows": 37
+  },
+  "screen_candidates": 3842,
+  "screen_status": {
+    "normal": 2104,
+    "cycle": 984,
+    "population_cap": 286,
+    "round_cap": 468
+  },
+  "selected_searches": 24,
+  "branch_candidates": 36,
+  "exact_reproduction": false
+}

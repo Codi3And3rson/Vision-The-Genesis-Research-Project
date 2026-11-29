@@ -1,0 +1,10 @@
+test_archives (test_g058.TestG058.test_archives) ... ok
+test_controls (test_g058.TestG058.test_controls) ... ok
+test_free (test_g058.TestG058.test_free) ... ok
+test_intercept (test_g058.TestG058.test_intercept) ... ok
+test_kernel (test_g058.TestG058.test_kernel) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.123s
+
+OK

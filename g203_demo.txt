@@ -1,0 +1,11 @@
+G-203 retained evidence
+growth 40 3630 Counter({'round_cap': 20, 'population_cap': 19, 'cycle': 1})
+motifs 114 runs 769 roots 29
+packing 343 172
+motif_preserved 36 1712 splits 0 persistent events 0
+motif_changed 36 1746 splits 4 persistent events 4
+capacity 42 45 new [(83, 2), (84, 1), (156, 1)]
+graph {'nodes': 234, 'edges': 292, 'unique_arcs': 222, 'productive_edges': 74, 'productive_cycle_edges': [], 'sccs': 232, 'cyclic_sccs': 5, 'max_scc': 2, 'reachable_pairs': 529, 'productive_composable_vertices': 2}
+audit {'growth_steps': 3630, 'reverse_steps': 3630, 'snapshots': 434, 'growth_histories': 40, 'variant_steps': 3458, 'variants': 72, 'branch_steps': 123, 'branches': 8, 'edge_steps': 2039, 'edges': 28, 'normalized_steps': 2045, 'normalized': 36, 'side_steps': 103, 'side_certs': 4, 'capacity_steps': 85, 'capacity_witnesses': 3}
+shared [(220, 23, 11)]
+No productive cycle found.

@@ -1,0 +1,11 @@
+test_closed_and_cut_audits (test_g065.G065Tests.test_closed_and_cut_audits) ... ok
+test_growth_and_witness_replay (test_g065.G065Tests.test_growth_and_witness_replay) ... ok
+test_larger_reproduction (test_g065.G065Tests.test_larger_reproduction) ... ok
+test_native_rule_parity (test_g065.G065Tests.test_native_rule_parity) ... ok
+test_open_screen_reproduction (test_g065.G065Tests.test_open_screen_reproduction) ... ok
+test_service_reproduction (test_g065.G065Tests.test_service_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 9.203s
+
+OK

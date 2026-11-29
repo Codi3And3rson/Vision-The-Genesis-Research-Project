@@ -1,0 +1,4029 @@
+{
+  "experiment": "G-023",
+  "worlds": [
+    {
+      "name": "alternating_gamma",
+      "result": {
+        "all_processed": true,
+        "events": [
+          {
+            "event_hash": "e3dad841e7c6b4e9b83899c463514c893d4d8038b2f3f0283ce0fcda9f49c937",
+            "gate": 19,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 27,
+            "previous_event_hash": "91349a1e5aa7402b25d86ceae84a042271935219f67eebd65954f9e4172d4b9b",
+            "round": 1,
+            "state_hash": "d7e61e10184202a0b87eb0860e6f159cb22052f2993f90d203b365b6ff5b2e1a",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "66a208ac59f6f061e2088143dfd565fbf9a5855086982ee43f85fb55d01dd200",
+            "kind": "native_rewrite",
+            "pair": [
+              19,
+              27
+            ],
+            "previous_event_hash": "e3dad841e7c6b4e9b83899c463514c893d4d8038b2f3f0283ce0fcda9f49c937",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "state_hash": "192fc26809fe3a3c737e59b02c1529c3953aa3f7aa81833defd1a741481abbcf"
+          },
+          {
+            "event_hash": "916a44c63eacd8892873655359c33048fc68d6f406387c95db6bc3b91c8dd3a5",
+            "kind": "native_rewrite",
+            "pair": [
+              2,
+              3
+            ],
+            "previous_event_hash": "66a208ac59f6f061e2088143dfd565fbf9a5855086982ee43f85fb55d01dd200",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "state_hash": "291fdb0ae06d9d99667eab9f20bfba97de09d43d931831185ceed016013f696c"
+          },
+          {
+            "event_hash": "2c9cde9696291a8cdc5ba7a587ca8863035ec6b58c73cfee39b4ad788050ba61",
+            "gate": 20,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 28,
+            "previous_event_hash": "916a44c63eacd8892873655359c33048fc68d6f406387c95db6bc3b91c8dd3a5",
+            "round": 2,
+            "state_hash": "eabf4d9bd154e59158eb06e91fc05c0893aa7f41ebb1a220473749d5f2e5d5a9",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "e815904d84473b4d18c2aaa3261b0db1d61c45b1e56d1ea7948af1b8a558b9ac",
+            "kind": "native_rewrite",
+            "pair": [
+              20,
+              28
+            ],
+            "previous_event_hash": "2c9cde9696291a8cdc5ba7a587ca8863035ec6b58c73cfee39b4ad788050ba61",
+            "round": 2,
+            "rule": "delta-delta",
+            "state_hash": "c7a9deca9af935bd42189979b95d760a1009edc4e9e45bd611b719154522fd52"
+          },
+          {
+            "event_hash": "5b37a7bf38978e0b913c755a2901238c9dab7696bffd0894aa19100b6d7b3b04",
+            "kind": "native_rewrite",
+            "pair": [
+              4,
+              5
+            ],
+            "previous_event_hash": "e815904d84473b4d18c2aaa3261b0db1d61c45b1e56d1ea7948af1b8a558b9ac",
+            "round": 2,
+            "rule": "delta-delta",
+            "state_hash": "37f8a2b17300472da4f4af154e945a79c3efe5d2c95a406cd8ebf371bc73f455"
+          },
+          {
+            "event_hash": "d112d225360b35ab7b4434d93a6cc31ca33e5639c34525303937ca69905a8dec",
+            "gate": 21,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 29,
+            "previous_event_hash": "5b37a7bf38978e0b913c755a2901238c9dab7696bffd0894aa19100b6d7b3b04",
+            "round": 3,
+            "state_hash": "77242f4123779998a2e9efe49633ddfcc29c882995e6a73eea6cbb488c5faa96",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "97df1a7a025900d11520ef0c790d48a5d04b5c83f39d3fe2f95cc3abd8d178ce",
+            "kind": "native_rewrite",
+            "pair": [
+              21,
+              29
+            ],
+            "previous_event_hash": "d112d225360b35ab7b4434d93a6cc31ca33e5639c34525303937ca69905a8dec",
+            "round": 3,
+            "rule": "gamma-gamma",
+            "state_hash": "7783bfc7402fb20a9d4f775f2159df9ed07a7082e5e801e037492fbb122c7f65"
+          },
+          {
+            "event_hash": "fea195663b1ea747df5dc1a4bbbd8595db01f5c9651155bfdcf593609e6e8ddd",
+            "kind": "native_rewrite",
+            "pair": [
+              6,
+              7
+            ],
+            "previous_event_hash": "97df1a7a025900d11520ef0c790d48a5d04b5c83f39d3fe2f95cc3abd8d178ce",
+            "round": 3,
+            "rule": "gamma-gamma",
+            "state_hash": "8ee4f6a15fa61ba847a8ed778eb60b8d6ae1da1db715b5dc12556496d217133f"
+          },
+          {
+            "event_hash": "fe67410b17e67dca7d30800dea37ac3f16d0eef3d9b15f598901aef9c735a909",
+            "gate": 22,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 30,
+            "previous_event_hash": "fea195663b1ea747df5dc1a4bbbd8595db01f5c9651155bfdcf593609e6e8ddd",
+            "round": 4,
+            "state_hash": "4bbb7cbf7654ef66c372858727e42f0e1b8943430405c23358ec04cf9d874b4c",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "749a078292743cb4928fe11e081f37e7578834e24d56ed357b8dbb540d55e5c0",
+            "kind": "native_rewrite",
+            "pair": [
+              22,
+              30
+            ],
+            "previous_event_hash": "fe67410b17e67dca7d30800dea37ac3f16d0eef3d9b15f598901aef9c735a909",
+            "round": 4,
+            "rule": "delta-delta",
+            "state_hash": "86f07c4ba94a408bacfe3f43121237245a3fb2aa6062aebd9aefc64974f4b5c9"
+          },
+          {
+            "event_hash": "8c4086243ef6d8f5f52c663f044f8892e9b86d92fff00d1bfa72ccac051c54c0",
+            "kind": "native_rewrite",
+            "pair": [
+              8,
+              9
+            ],
+            "previous_event_hash": "749a078292743cb4928fe11e081f37e7578834e24d56ed357b8dbb540d55e5c0",
+            "round": 4,
+            "rule": "delta-delta",
+            "state_hash": "cc466e156cd00b7e8faec52ec56178e0d155005b4ac0e2e9c5b9b77157813b53"
+          },
+          {
+            "event_hash": "6f9b29d35e9d18b2b2d15ffcd0421d2da9b16a2a97d74d520446f94243599465",
+            "gate": 23,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 31,
+            "previous_event_hash": "8c4086243ef6d8f5f52c663f044f8892e9b86d92fff00d1bfa72ccac051c54c0",
+            "round": 5,
+            "state_hash": "f51b8db76ad5aee2e59a3d60da45f1a110b04bbcf66f852d034d91aa7e6af1f6",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "9d1c457230a3d385b29f2a23fcef79bd907ac29831f39bdad3b4a8bf2f72efb1",
+            "kind": "native_rewrite",
+            "pair": [
+              23,
+              31
+            ],
+            "previous_event_hash": "6f9b29d35e9d18b2b2d15ffcd0421d2da9b16a2a97d74d520446f94243599465",
+            "round": 5,
+            "rule": "gamma-gamma",
+            "state_hash": "56c26152eafbadc21fa154a12ba2b62ded18c4a50247b2fc9c7e3e1a4b238f24"
+          },
+          {
+            "event_hash": "429a318600093ed311249dd03c24c7f73d0e6f2c747d3fb62cbea0599c1a239e",
+            "kind": "native_rewrite",
+            "pair": [
+              10,
+              11
+            ],
+            "previous_event_hash": "9d1c457230a3d385b29f2a23fcef79bd907ac29831f39bdad3b4a8bf2f72efb1",
+            "round": 5,
+            "rule": "gamma-gamma",
+            "state_hash": "c93f11aa6b48c81880e4f97c9bd14b5055720ce3365e285b3dc4a945f319f304"
+          },
+          {
+            "event_hash": "61a113ffdcc3c42ccc1ac988246cbb68d5a3929d28cdd748f12eb150700db875",
+            "gate": 24,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 32,
+            "previous_event_hash": "429a318600093ed311249dd03c24c7f73d0e6f2c747d3fb62cbea0599c1a239e",
+            "round": 6,
+            "state_hash": "f754559d51e7d8529501c7fb50faf99e9842756330701656629e8544fca9f551",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "2c62012b58fc265088c75d0fd215dab8d6318ae12672d7d8511c4515a5cdaaf4",
+            "kind": "native_rewrite",
+            "pair": [
+              24,
+              32
+            ],
+            "previous_event_hash": "61a113ffdcc3c42ccc1ac988246cbb68d5a3929d28cdd748f12eb150700db875",
+            "round": 6,
+            "rule": "delta-delta",
+            "state_hash": "7ebd00552b59a17f57c61a409458738ceea7e683a8fb3be6ffe7fed288a195e1"
+          },
+          {
+            "event_hash": "4e59c37e090910f44b245ea25500c1b0742a550bb1a35bde0c392c20ad6ad301",
+            "kind": "native_rewrite",
+            "pair": [
+              12,
+              13
+            ],
+            "previous_event_hash": "2c62012b58fc265088c75d0fd215dab8d6318ae12672d7d8511c4515a5cdaaf4",
+            "round": 6,
+            "rule": "delta-delta",
+            "state_hash": "411595b0d4c34143b5faa6f5e34f7f30eb7b2ef3d99fb60b1435e788286a52d7"
+          },
+          {
+            "event_hash": "57c957227f87e54746e43eb4618d4c726b5fc201f2fe0eea14ae48889caed398",
+            "gate": 25,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 33,
+            "previous_event_hash": "4e59c37e090910f44b245ea25500c1b0742a550bb1a35bde0c392c20ad6ad301",
+            "round": 7,
+            "state_hash": "ee413477693c94cb5b79dd2d29cc7bc1deb2e0c3876e9a12940f07f721b39d6e",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "0903ccb7af08ba875aabeb3251cfaf5a8105d88aa0ac0cdab5b704826b5d0d5e",
+            "kind": "native_rewrite",
+            "pair": [
+              25,
+              33
+            ],
+            "previous_event_hash": "57c957227f87e54746e43eb4618d4c726b5fc201f2fe0eea14ae48889caed398",
+            "round": 7,
+            "rule": "gamma-gamma",
+            "state_hash": "4c95df672ae2fdc6ef025a0c28b35500d9defd33ff15a8a3bc797279eacaf154"
+          },
+          {
+            "event_hash": "3526a1ed5cfb48f025c70ee853fa81b3927c4ef5b2d62050ff4f8e9e52f33ad3",
+            "kind": "native_rewrite",
+            "pair": [
+              14,
+              15
+            ],
+            "previous_event_hash": "0903ccb7af08ba875aabeb3251cfaf5a8105d88aa0ac0cdab5b704826b5d0d5e",
+            "round": 7,
+            "rule": "gamma-gamma",
+            "state_hash": "342da0e09548c6a385922b89859d1ffd37cf45379e227e59d479218f1b3b4993"
+          }
+        ],
+        "external_packets": 7,
+        "final_hash": "342da0e09548c6a385922b89859d1ffd37cf45379e227e59d479218f1b3b4993",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 498,
+          "next_id": 34,
+          "tick": 14,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ]
+          ]
+        },
+        "first_symbol": "gamma",
+        "future_socket": true,
+        "initial_hash": "89ba239b6ba5c6b924c2546bb95c52ead3f4da06b6605fd738f9aa9f1a366a75",
+        "initial_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "gamma"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "gamma"
+            ],
+            [
+              11,
+              "gamma"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              19,
+              "gamma"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              21,
+              "gamma"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 512,
+          "next_id": 27,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ]
+          ]
+        },
+        "last_event_hash": "3526a1ed5cfb48f025c70ee853fa81b3927c4ef5b2d62050ff4f8e9e52f33ad3",
+        "pattern": "alternating",
+        "processed": 7,
+        "receiver": 1,
+        "rewrites": 14,
+        "rows": [
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 19,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 27,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 1,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "291fdb0ae06d9d99667eab9f20bfba97de09d43d931831185ceed016013f696c",
+            "symbol": "gamma"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 20,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 28,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 2,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "37f8a2b17300472da4f4af154e945a79c3efe5d2c95a406cd8ebf371bc73f455",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 21,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 29,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 3,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "8ee4f6a15fa61ba847a8ed778eb60b8d6ae1da1db715b5dc12556496d217133f",
+            "symbol": "gamma"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 22,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 30,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 4,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "cc466e156cd00b7e8faec52ec56178e0d155005b4ac0e2e9c5b9b77157813b53",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 23,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 31,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 5,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "c93f11aa6b48c81880e4f97c9bd14b5055720ce3365e285b3dc4a945f319f304",
+            "symbol": "gamma"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 24,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 32,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 6,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "411595b0d4c34143b5faa6f5e34f7f30eb7b2ef3d99fb60b1435e788286a52d7",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 25,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 33,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 7,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "342da0e09548c6a385922b89859d1ffd37cf45379e227e59d479218f1b3b4993",
+            "symbol": "gamma"
+          }
+        ],
+        "same_receiver": true,
+        "seven_continuous": true,
+        "stages": 8,
+        "stopped": null,
+        "successful_responses": 7,
+        "word": [
+          "gamma",
+          "delta",
+          "gamma",
+          "delta",
+          "gamma",
+          "delta",
+          "gamma"
+        ]
+      }
+    },
+    {
+      "name": "uniform_delta",
+      "result": {
+        "all_processed": true,
+        "events": [
+          {
+            "event_hash": "f148f19a3ee0227e09e34562f76730ff1a8e40e31cf04018360cb9cd66a387a9",
+            "gate": 19,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 27,
+            "previous_event_hash": "83548becff18c58666cc95cbfa7aa5368c27c7c2aaee02e50404efce71bee247",
+            "round": 1,
+            "state_hash": "5a68f987016c6c4bf9e292be9399ac44679505df342d1b08306530895373f849",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "9c9fa6342d296ecb56a5e44468b6a7b6c6d52e2726af83aed16eb8f1f4634d95",
+            "kind": "native_rewrite",
+            "pair": [
+              19,
+              27
+            ],
+            "previous_event_hash": "f148f19a3ee0227e09e34562f76730ff1a8e40e31cf04018360cb9cd66a387a9",
+            "round": 1,
+            "rule": "delta-delta",
+            "state_hash": "829d8bf10cac8ccd53b22f503ad696a3e53544c522a8c238a8275d9dabe8a8ab"
+          },
+          {
+            "event_hash": "9f148e66bb180e65dad272a92e89205a0987f8a2f7b6c1a564c87e5a9cbe8f1d",
+            "kind": "native_rewrite",
+            "pair": [
+              2,
+              3
+            ],
+            "previous_event_hash": "9c9fa6342d296ecb56a5e44468b6a7b6c6d52e2726af83aed16eb8f1f4634d95",
+            "round": 1,
+            "rule": "delta-delta",
+            "state_hash": "8a690323c888a7681bc348bdee432c13c94ace9449da108c4365d1f539b1568b"
+          },
+          {
+            "event_hash": "149b405acb954e4aed8fdd9b3a9e3e884e28f50ac5b16960e0b2a28cbe3976dd",
+            "gate": 20,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 28,
+            "previous_event_hash": "9f148e66bb180e65dad272a92e89205a0987f8a2f7b6c1a564c87e5a9cbe8f1d",
+            "round": 2,
+            "state_hash": "a769049d2f1cb8cb5f21574a8b16d3be34212eb8a67e1b17587d2eee74876dbc",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "70acb5d656f9eb56b8c96253eb147e9636f0f91fe09184a1821b31daa37f49ae",
+            "kind": "native_rewrite",
+            "pair": [
+              20,
+              28
+            ],
+            "previous_event_hash": "149b405acb954e4aed8fdd9b3a9e3e884e28f50ac5b16960e0b2a28cbe3976dd",
+            "round": 2,
+            "rule": "delta-delta",
+            "state_hash": "86265d14264a18d18d000d6b2c140fc3afe149f81b21ef0596038228c49b6796"
+          },
+          {
+            "event_hash": "047a739f25741c9ba331a3053a03ac20fcee8a7a36e1340b041c8f874403f217",
+            "kind": "native_rewrite",
+            "pair": [
+              4,
+              5
+            ],
+            "previous_event_hash": "70acb5d656f9eb56b8c96253eb147e9636f0f91fe09184a1821b31daa37f49ae",
+            "round": 2,
+            "rule": "gamma-gamma",
+            "state_hash": "b5dcf15bce28c4bad0cd0d91d1dc7aafa0bc606841ed4c5cb1a5c3737a6ba2c5"
+          },
+          {
+            "event_hash": "63e47556f068b4c0568d9743c7371f5dbf52b7345ae19391676e9c13b6c0270c",
+            "gate": 21,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 29,
+            "previous_event_hash": "047a739f25741c9ba331a3053a03ac20fcee8a7a36e1340b041c8f874403f217",
+            "round": 3,
+            "state_hash": "576b9cdbc79406c44071c315315249bdd78b565fee6f6be5d827d1b515634596",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "71f86494ea7f72ca905ce45aa4d5969b17b8320b1312aaef18fdb1a9eba2a0a1",
+            "kind": "native_rewrite",
+            "pair": [
+              21,
+              29
+            ],
+            "previous_event_hash": "63e47556f068b4c0568d9743c7371f5dbf52b7345ae19391676e9c13b6c0270c",
+            "round": 3,
+            "rule": "delta-delta",
+            "state_hash": "2b1212e16f4e7f076326a347323d59d44593d854b9718546e98192a9037a4ef5"
+          },
+          {
+            "event_hash": "c5fcccd4f469c8f1d7de10d149471431d79729c068dd9fe9ee52438c7c33164f",
+            "kind": "native_rewrite",
+            "pair": [
+              6,
+              7
+            ],
+            "previous_event_hash": "71f86494ea7f72ca905ce45aa4d5969b17b8320b1312aaef18fdb1a9eba2a0a1",
+            "round": 3,
+            "rule": "delta-delta",
+            "state_hash": "b467a286733dc1407f8951ba5b900fabffd0589dc6b557c74a382cb857e2f7c6"
+          },
+          {
+            "event_hash": "44e8b778bb4b445a732c523ec972fb62f7e26ecaff816e2f5c36a2697125e744",
+            "gate": 22,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 30,
+            "previous_event_hash": "c5fcccd4f469c8f1d7de10d149471431d79729c068dd9fe9ee52438c7c33164f",
+            "round": 4,
+            "state_hash": "74a15295aadaf0a7d6d877fe4749e682b420e38d9215f2e85801781bdc09c1cd",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "8c92c4881b8033e0de54b9721bbd09254ec454110deb5d2b51b9e375902db739",
+            "kind": "native_rewrite",
+            "pair": [
+              22,
+              30
+            ],
+            "previous_event_hash": "44e8b778bb4b445a732c523ec972fb62f7e26ecaff816e2f5c36a2697125e744",
+            "round": 4,
+            "rule": "delta-delta",
+            "state_hash": "ab44f2442a33a76f7a5b6fa87002a05b63a17cb3e7f70dd70fc5db8ca54f8ba8"
+          },
+          {
+            "event_hash": "c0d7b3ca3da810c0ab87ac7d103688bb02722c0fae9f2c73fb6be654e1b5453f",
+            "kind": "native_rewrite",
+            "pair": [
+              8,
+              9
+            ],
+            "previous_event_hash": "8c92c4881b8033e0de54b9721bbd09254ec454110deb5d2b51b9e375902db739",
+            "round": 4,
+            "rule": "gamma-gamma",
+            "state_hash": "e168d559bc3de3360532c88b0623a667fa1047da1bbd91ea9fb64e49b504505b"
+          },
+          {
+            "event_hash": "05df828df85f89da27686a8f66a9a73d82eab0689a6ff6c6e42aa062b452b1b0",
+            "gate": 23,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 31,
+            "previous_event_hash": "c0d7b3ca3da810c0ab87ac7d103688bb02722c0fae9f2c73fb6be654e1b5453f",
+            "round": 5,
+            "state_hash": "effd9a26c976a5d22ad8bd740b19fd898898a05a3e803735e8dd7b5fdb0a9128",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "af131df36e9af93cb6f2838286a390b3c01deba0022968d26a7e6e735ccc4406",
+            "kind": "native_rewrite",
+            "pair": [
+              23,
+              31
+            ],
+            "previous_event_hash": "05df828df85f89da27686a8f66a9a73d82eab0689a6ff6c6e42aa062b452b1b0",
+            "round": 5,
+            "rule": "delta-delta",
+            "state_hash": "8ccfddbb13e80028e337b49fbf997221f88281146cd1c2291c307b6a101dc7a1"
+          },
+          {
+            "event_hash": "af4942a49a3351e209fe0b50582bdfe9ccfd2620145fd15f4346644affb502f9",
+            "kind": "native_rewrite",
+            "pair": [
+              10,
+              11
+            ],
+            "previous_event_hash": "af131df36e9af93cb6f2838286a390b3c01deba0022968d26a7e6e735ccc4406",
+            "round": 5,
+            "rule": "delta-delta",
+            "state_hash": "fbf7c2da799a5e8621eefe8fa38980bb11c17b100125b53bcc8b7191785b3094"
+          },
+          {
+            "event_hash": "d1ab334275124b790dc29b39adc905eb67e29634ee198cbcaf4970886160b06b",
+            "gate": 24,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 32,
+            "previous_event_hash": "af4942a49a3351e209fe0b50582bdfe9ccfd2620145fd15f4346644affb502f9",
+            "round": 6,
+            "state_hash": "109b794a2adba365887b1fec9dbcd3dff9ba7af6d094c5c1ffb04692408a383d",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "f4adf7d5e2fb516fd43b48692d98454b054cc70246ca9d316b6b6ca97d59c72f",
+            "kind": "native_rewrite",
+            "pair": [
+              24,
+              32
+            ],
+            "previous_event_hash": "d1ab334275124b790dc29b39adc905eb67e29634ee198cbcaf4970886160b06b",
+            "round": 6,
+            "rule": "delta-delta",
+            "state_hash": "191449e637fa58e3bfa9edba25cc50b955d922e4ba2075ea9b79f8bb94f2b26c"
+          },
+          {
+            "event_hash": "ec4be1ab992cf801c1d0bd46cffef3079a4e3281ccbac1f5cd5539dfe212c6fe",
+            "kind": "native_rewrite",
+            "pair": [
+              12,
+              13
+            ],
+            "previous_event_hash": "f4adf7d5e2fb516fd43b48692d98454b054cc70246ca9d316b6b6ca97d59c72f",
+            "round": 6,
+            "rule": "gamma-gamma",
+            "state_hash": "c1ff76d0640b2df9bafc11e90b45a08b0a9fcb0a145dbfc4454336dc9ee3d83a"
+          },
+          {
+            "event_hash": "3d114b6b5e46ffd29b3a6352882a657b516045302ae931f0912f05935d97b3dc",
+            "gate": 25,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 33,
+            "previous_event_hash": "ec4be1ab992cf801c1d0bd46cffef3079a4e3281ccbac1f5cd5539dfe212c6fe",
+            "round": 7,
+            "state_hash": "d7f0cee18806811ebfc25f2028d2472e0432ce0d0d249d123beaa9ec44b23218",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "adb14abd70933649bd97a34e2d26479b3457ef75edbe904896b99b011e608c65",
+            "kind": "native_rewrite",
+            "pair": [
+              25,
+              33
+            ],
+            "previous_event_hash": "3d114b6b5e46ffd29b3a6352882a657b516045302ae931f0912f05935d97b3dc",
+            "round": 7,
+            "rule": "delta-delta",
+            "state_hash": "a15cc469741ff610925a3dbe6a894d67d6970c5122a12ff3eb0876124a89d379"
+          },
+          {
+            "event_hash": "ca823564ad3abff52abf09fada1afe96c212415170c2f73839a4995649054d0a",
+            "kind": "native_rewrite",
+            "pair": [
+              14,
+              15
+            ],
+            "previous_event_hash": "adb14abd70933649bd97a34e2d26479b3457ef75edbe904896b99b011e608c65",
+            "round": 7,
+            "rule": "delta-delta",
+            "state_hash": "18e98f9e24cb6a1d82986f3be78020621c6a460735995dc1ee34b33c583b1ca7"
+          }
+        ],
+        "external_packets": 7,
+        "final_hash": "18e98f9e24cb6a1d82986f3be78020621c6a460735995dc1ee34b33c583b1ca7",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              26,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 498,
+          "next_id": 34,
+          "tick": 14,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                2
+              ],
+              [
+                18,
+                1
+              ]
+            ]
+          ]
+        },
+        "first_symbol": "delta",
+        "future_socket": true,
+        "initial_hash": "2cc5d23c002d32cd557dbd911b54ae44bde1630ff16e0e5e4ebb98e4783b80c1",
+        "initial_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "delta"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              5,
+              "gamma"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "delta"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "delta"
+            ],
+            [
+              12,
+              "gamma"
+            ],
+            [
+              13,
+              "gamma"
+            ],
+            [
+              14,
+              "delta"
+            ],
+            [
+              15,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              19,
+              "delta"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              21,
+              "delta"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "delta"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "delta"
+            ],
+            [
+              26,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 512,
+          "next_id": 27,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                2
+              ],
+              [
+                18,
+                1
+              ]
+            ]
+          ]
+        },
+        "last_event_hash": "ca823564ad3abff52abf09fada1afe96c212415170c2f73839a4995649054d0a",
+        "pattern": "uniform",
+        "processed": 7,
+        "receiver": 1,
+        "rewrites": 14,
+        "rows": [
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 19,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 27,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 1,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "8a690323c888a7681bc348bdee432c13c94ace9449da108c4365d1f539b1568b",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 20,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 28,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 2,
+            "rules": [
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "state_hash": "b5dcf15bce28c4bad0cd0d91d1dc7aafa0bc606841ed4c5cb1a5c3737a6ba2c5",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 21,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 29,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 3,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "b467a286733dc1407f8951ba5b900fabffd0589dc6b557c74a382cb857e2f7c6",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 22,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 30,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 4,
+            "rules": [
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "state_hash": "e168d559bc3de3360532c88b0623a667fa1047da1bbd91ea9fb64e49b504505b",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 23,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 31,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 5,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "fbf7c2da799a5e8621eefe8fa38980bb11c17b100125b53bcc8b7191785b3094",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 24,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 32,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 6,
+            "rules": [
+              "delta-delta",
+              "gamma-gamma"
+            ],
+            "state_hash": "c1ff76d0640b2df9bafc11e90b45a08b0a9fcb0a145dbfc4454336dc9ee3d83a",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 25,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 33,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 7,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "18e98f9e24cb6a1d82986f3be78020621c6a460735995dc1ee34b33c583b1ca7",
+            "symbol": "delta"
+          }
+        ],
+        "same_receiver": true,
+        "seven_continuous": true,
+        "stages": 8,
+        "stopped": null,
+        "successful_responses": 7,
+        "word": [
+          "delta",
+          "delta",
+          "delta",
+          "delta",
+          "delta",
+          "delta",
+          "delta"
+        ]
+      }
+    },
+    {
+      "name": "mismatched_delta",
+      "result": {
+        "all_processed": false,
+        "events": [
+          {
+            "event_hash": "1930b65c7fe2960eda8719f58f5669d8df509062d3aec46de5146db2734cdfc6",
+            "gate": 19,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 27,
+            "previous_event_hash": "91349a1e5aa7402b25d86ceae84a042271935219f67eebd65954f9e4172d4b9b",
+            "round": 1,
+            "state_hash": "ea7d01c54a0f1df9cade6e909cac96ba81b443e4f81fa41ac2b973dc9c0dfa92",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "44a4ea71f3678863b1c4e7d38dd9bb3a4ba03fa09feab4829521fa131f174c6c",
+            "kind": "native_rewrite",
+            "pair": [
+              19,
+              27
+            ],
+            "previous_event_hash": "1930b65c7fe2960eda8719f58f5669d8df509062d3aec46de5146db2734cdfc6",
+            "round": 1,
+            "rule": "gamma-delta",
+            "state_hash": "44bcd7d765fd25ef9e7c2f223793f87ca5d2cceaa236fa8749ec761b71a6fcd0"
+          },
+          {
+            "event_hash": "1e21457b5556cc3d59f83037759afd0ae55a79c1602c2ace9d3097e9230baf66",
+            "kind": "native_rewrite",
+            "pair": [
+              2,
+              28
+            ],
+            "previous_event_hash": "44a4ea71f3678863b1c4e7d38dd9bb3a4ba03fa09feab4829521fa131f174c6c",
+            "round": 1,
+            "rule": "gamma-delta",
+            "state_hash": "13e12cf012fc0552d50635bed19d90cc246ac5f68738daf4b898e75b0dbffde7"
+          },
+          {
+            "event_hash": "1ff647fdf11d217e040edd9ba87d10f46047608bd11b841cf89f715c703a0022",
+            "kind": "native_rewrite",
+            "pair": [
+              3,
+              29
+            ],
+            "previous_event_hash": "1e21457b5556cc3d59f83037759afd0ae55a79c1602c2ace9d3097e9230baf66",
+            "round": 1,
+            "rule": "gamma-delta",
+            "state_hash": "97012707eaa6e899f71689967a04781f0e1d91d12cdedc942e4bf0bb90070ab4"
+          },
+          {
+            "event_hash": "35720d664925128bba5a963a6f7ca0e9a1e51a6f070fbecf2d8d0f7bb2c9b2c9",
+            "kind": "native_rewrite",
+            "pair": [
+              30,
+              31
+            ],
+            "previous_event_hash": "1ff647fdf11d217e040edd9ba87d10f46047608bd11b841cf89f715c703a0022",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "state_hash": "bc73f8b4df59544b8de0a1ef4f50123758bb0bf24612d64d33fe85e3acce0093"
+          },
+          {
+            "event_hash": "19eb825e2f9acc6b30b133dedb90d81553b8b45efb66615903a2107230520223",
+            "kind": "native_rewrite",
+            "pair": [
+              34,
+              39
+            ],
+            "previous_event_hash": "35720d664925128bba5a963a6f7ca0e9a1e51a6f070fbecf2d8d0f7bb2c9b2c9",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "state_hash": "d49304f8e468b757816505d2b4c2ca9817ecbf7846fc8c0fb0f79a92a9c81e88"
+          },
+          {
+            "event_hash": "43708f491c1f5a68cd3de81a0a489c7ffc859a26898cb7699f5b0cd16f7525ae",
+            "kind": "native_rewrite",
+            "pair": [
+              35,
+              38
+            ],
+            "previous_event_hash": "19eb825e2f9acc6b30b133dedb90d81553b8b45efb66615903a2107230520223",
+            "round": 1,
+            "rule": "gamma-gamma",
+            "state_hash": "24305e3bd587f241a7635fd91987cd72c0a37eb76a4c493361af164b528fb793"
+          }
+        ],
+        "external_packets": 1,
+        "final_hash": "24305e3bd587f241a7635fd91987cd72c0a37eb76a4c493361af164b528fb793",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "gamma"
+            ],
+            [
+              11,
+              "gamma"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              21,
+              "gamma"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ],
+            [
+              32,
+              "delta"
+            ],
+            [
+              33,
+              "delta"
+            ],
+            [
+              36,
+              "delta"
+            ],
+            [
+              37,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 506,
+          "next_id": 40,
+          "tick": 6,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                1
+              ],
+              [
+                37,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                32,
+                1
+              ],
+              [
+                37,
+                2
+              ]
+            ],
+            [
+              [
+                32,
+                2
+              ],
+              [
+                37,
+                1
+              ]
+            ],
+            [
+              [
+                33,
+                1
+              ],
+              [
+                36,
+                2
+              ]
+            ],
+            [
+              [
+                33,
+                2
+              ],
+              [
+                36,
+                1
+              ]
+            ]
+          ]
+        },
+        "first_symbol": "gamma",
+        "future_socket": false,
+        "initial_hash": "89ba239b6ba5c6b924c2546bb95c52ead3f4da06b6605fd738f9aa9f1a366a75",
+        "initial_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "gamma"
+            ],
+            [
+              4,
+              "delta"
+            ],
+            [
+              5,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ],
+            [
+              8,
+              "delta"
+            ],
+            [
+              9,
+              "delta"
+            ],
+            [
+              10,
+              "gamma"
+            ],
+            [
+              11,
+              "gamma"
+            ],
+            [
+              12,
+              "delta"
+            ],
+            [
+              13,
+              "delta"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ],
+            [
+              16,
+              "delta"
+            ],
+            [
+              17,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              19,
+              "gamma"
+            ],
+            [
+              20,
+              "delta"
+            ],
+            [
+              21,
+              "gamma"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "gamma"
+            ],
+            [
+              24,
+              "delta"
+            ],
+            [
+              25,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 512,
+          "next_id": 27,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19,
+                1
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                19,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                20,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                21,
+                1
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                22,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                23,
+                1
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                23,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                24,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                25,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                26,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ]
+          ]
+        },
+        "last_event_hash": "43708f491c1f5a68cd3de81a0a489c7ffc859a26898cb7699f5b0cd16f7525ae",
+        "pattern": "alternating",
+        "processed": 1,
+        "receiver": 1,
+        "rewrites": 6,
+        "rows": [
+          {
+            "after": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 19,
+            "gate_symbol": "gamma",
+            "matched": false,
+            "packet": 27,
+            "receiver_mutable": false,
+            "receiver_survives": true,
+            "round": 1,
+            "rules": [
+              "gamma-delta",
+              "gamma-delta",
+              "gamma-delta",
+              "gamma-gamma",
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "24305e3bd587f241a7635fd91987cd72c0a37eb76a4c493361af164b528fb793",
+            "symbol": "delta"
+          }
+        ],
+        "same_receiver": true,
+        "seven_continuous": false,
+        "stages": 8,
+        "stopped": "receiver_absorbed_or_lost",
+        "successful_responses": 0,
+        "word": [
+          "delta",
+          "gamma",
+          "delta"
+        ]
+      }
+    },
+    {
+      "name": "twelve_stages",
+      "result": {
+        "all_processed": true,
+        "events": [
+          {
+            "event_hash": "f2682f13aae28a3d820f2a1cdb4ffdbfdfff62db542ca1a0dcc1ecbe4e0e3886",
+            "gate": 27,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 39,
+            "previous_event_hash": "a6f27f5957277d59c0acc962d5fada494f60c39056f187b50f5988eb4e9badf7",
+            "round": 1,
+            "state_hash": "f2a428f94a3a1e3c7c19e1e0041f10c568145a9b0365e773da5892a228b35153",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "b2d27418901346ff1f2cfe9b64ace780c82943b6300b7d6e2006b383f21cc782",
+            "kind": "native_rewrite",
+            "pair": [
+              27,
+              39
+            ],
+            "previous_event_hash": "f2682f13aae28a3d820f2a1cdb4ffdbfdfff62db542ca1a0dcc1ecbe4e0e3886",
+            "round": 1,
+            "rule": "delta-delta",
+            "state_hash": "7da7df31157705376504c23d26f4cd6dca8ad8f5d19315d2970c7bb66c0a6aaa"
+          },
+          {
+            "event_hash": "acf01a5c777f5d66775e8bfeecbf6b02d84dbfedb578377e9a9ceb1b31062314",
+            "kind": "native_rewrite",
+            "pair": [
+              2,
+              3
+            ],
+            "previous_event_hash": "b2d27418901346ff1f2cfe9b64ace780c82943b6300b7d6e2006b383f21cc782",
+            "round": 1,
+            "rule": "delta-delta",
+            "state_hash": "914a525455522bc88b62f278b41a526b0cfd112dd09092f9f614d26b45acacc2"
+          },
+          {
+            "event_hash": "aa1b571adf90c13c8c970cfd2ed527f7b13c027d50b87ab21d711ef29dbdfac5",
+            "gate": 28,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 40,
+            "previous_event_hash": "acf01a5c777f5d66775e8bfeecbf6b02d84dbfedb578377e9a9ceb1b31062314",
+            "round": 2,
+            "state_hash": "a109bdbe59272880dc7199b08e0f804a5e22284b37d3cf93ba20a6146ce0b124",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "3d636749c68090d7936c2805c6789d984f5ffe240e7059168faa5f450ba17844",
+            "kind": "native_rewrite",
+            "pair": [
+              28,
+              40
+            ],
+            "previous_event_hash": "aa1b571adf90c13c8c970cfd2ed527f7b13c027d50b87ab21d711ef29dbdfac5",
+            "round": 2,
+            "rule": "gamma-gamma",
+            "state_hash": "613915b9b5414ca1ca8a51d4ce03c53aa6f99743c478edd93766a5e9a694bcb5"
+          },
+          {
+            "event_hash": "88ebb6f39b3cd0de696dd2da8bab695ef99b20349a1f162f95146a582ac2f3ed",
+            "kind": "native_rewrite",
+            "pair": [
+              4,
+              5
+            ],
+            "previous_event_hash": "3d636749c68090d7936c2805c6789d984f5ffe240e7059168faa5f450ba17844",
+            "round": 2,
+            "rule": "gamma-gamma",
+            "state_hash": "0919a15a212ef08eaa6703c29f0e93abc3c6822ec4d88a20e0556ca20d1057e4"
+          },
+          {
+            "event_hash": "06d8dc25943f818ba30113777405c7cdfd097431164f3837576e211b994fd2e2",
+            "gate": 29,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 41,
+            "previous_event_hash": "88ebb6f39b3cd0de696dd2da8bab695ef99b20349a1f162f95146a582ac2f3ed",
+            "round": 3,
+            "state_hash": "74085f8602409d9e305e1565ff826b856b2506d6249693f581093d5bce4a313e",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "37bb2c484f8b55171cbfe6ee108c20bc471a5b8ee2d121f1b56bc6be65ec4abf",
+            "kind": "native_rewrite",
+            "pair": [
+              29,
+              41
+            ],
+            "previous_event_hash": "06d8dc25943f818ba30113777405c7cdfd097431164f3837576e211b994fd2e2",
+            "round": 3,
+            "rule": "delta-delta",
+            "state_hash": "f948e2ecded8d30f9284c4091c09ee8df02c6afacf7028d7edd9f2f7e3724c1d"
+          },
+          {
+            "event_hash": "7ff4a3d21f6a2d00a184d60ba6f36f8cae56495dc8dc6c0384f9055d5ea13e78",
+            "kind": "native_rewrite",
+            "pair": [
+              6,
+              7
+            ],
+            "previous_event_hash": "37bb2c484f8b55171cbfe6ee108c20bc471a5b8ee2d121f1b56bc6be65ec4abf",
+            "round": 3,
+            "rule": "delta-delta",
+            "state_hash": "fc822b2e98d3d358f197a6ab8cb94e56452c40f6c1493dbe9b89fa8acf4ff41e"
+          },
+          {
+            "event_hash": "9583802089eefddaf707fd43ef339617ab49c2b4a906a0cda1db74974293f8fe",
+            "gate": 30,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 42,
+            "previous_event_hash": "7ff4a3d21f6a2d00a184d60ba6f36f8cae56495dc8dc6c0384f9055d5ea13e78",
+            "round": 4,
+            "state_hash": "3109447733a58ed415e4ad4ac2bbe44f77ca8c47bf30feadb27c38cf9a2178f0",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "eb88c8d8b7b9f7b3afe055e011ec29ca245fa93e7afc808b0ee5740a3d8bcc44",
+            "kind": "native_rewrite",
+            "pair": [
+              30,
+              42
+            ],
+            "previous_event_hash": "9583802089eefddaf707fd43ef339617ab49c2b4a906a0cda1db74974293f8fe",
+            "round": 4,
+            "rule": "gamma-gamma",
+            "state_hash": "26fe415312863f69c01f75acb4023dd05d7a2011ae5ea690ecda12d59a4217de"
+          },
+          {
+            "event_hash": "9cd580c888ab4184b7ce9582fdcc09929f764c3ac4061d8e67db3bdb5b89e57f",
+            "kind": "native_rewrite",
+            "pair": [
+              8,
+              9
+            ],
+            "previous_event_hash": "eb88c8d8b7b9f7b3afe055e011ec29ca245fa93e7afc808b0ee5740a3d8bcc44",
+            "round": 4,
+            "rule": "gamma-gamma",
+            "state_hash": "8da41bcb0578e1b7faaa0732400e7e2b9d34cee54b546343ebc13e2c90df985f"
+          },
+          {
+            "event_hash": "7c6bc692062595a12ca7d4ca635872b96a2b919e1476830a372c1d1221848d25",
+            "gate": 31,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 43,
+            "previous_event_hash": "9cd580c888ab4184b7ce9582fdcc09929f764c3ac4061d8e67db3bdb5b89e57f",
+            "round": 5,
+            "state_hash": "5b9450d09a5da21c0209b2a1e5ee8d853a5fac38137cc6b50d3c569fcef145fd",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "e396f6ee89c3f5cb9aa0546d5522bf1c23847601b1d49206240cefc96e59f2b9",
+            "kind": "native_rewrite",
+            "pair": [
+              31,
+              43
+            ],
+            "previous_event_hash": "7c6bc692062595a12ca7d4ca635872b96a2b919e1476830a372c1d1221848d25",
+            "round": 5,
+            "rule": "delta-delta",
+            "state_hash": "09f142c1b01d5446924cb0d4d0ad6959020c86baed709567df8bcdb3b7e757d6"
+          },
+          {
+            "event_hash": "571a4767cd5e5e64cfa63e56d783c5f08b27ab61103ebccd4c727c94b0d53f7d",
+            "kind": "native_rewrite",
+            "pair": [
+              10,
+              11
+            ],
+            "previous_event_hash": "e396f6ee89c3f5cb9aa0546d5522bf1c23847601b1d49206240cefc96e59f2b9",
+            "round": 5,
+            "rule": "delta-delta",
+            "state_hash": "58275e8ac78a7a2939149f3c2b2559fbcab6a393ef5776b1c275c9147fa19fc2"
+          },
+          {
+            "event_hash": "67eee1684377107bbfc79d71134449b2aceb02cf9fc07a0f1fb7ab9ffff3387c",
+            "gate": 32,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 44,
+            "previous_event_hash": "571a4767cd5e5e64cfa63e56d783c5f08b27ab61103ebccd4c727c94b0d53f7d",
+            "round": 6,
+            "state_hash": "e52f81e52fc937a92ee0d15532724d1c69bf0ddd5fdac4e6d6702938dbdb1cf4",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "ad24d23bc03b7eb89921346a76ec3fb7b21fc181aa325197da7bd7700639ec8c",
+            "kind": "native_rewrite",
+            "pair": [
+              32,
+              44
+            ],
+            "previous_event_hash": "67eee1684377107bbfc79d71134449b2aceb02cf9fc07a0f1fb7ab9ffff3387c",
+            "round": 6,
+            "rule": "gamma-gamma",
+            "state_hash": "1f999ee77dbeffd37229040575f1a0a1a0aa223459d14b560390990ed8ea90ef"
+          },
+          {
+            "event_hash": "61fd3a9fd16996eed36c3af602aa92aee3b343e348533d03bbd1708c62581d9f",
+            "kind": "native_rewrite",
+            "pair": [
+              12,
+              13
+            ],
+            "previous_event_hash": "ad24d23bc03b7eb89921346a76ec3fb7b21fc181aa325197da7bd7700639ec8c",
+            "round": 6,
+            "rule": "gamma-gamma",
+            "state_hash": "37fca04021809d50c120b5e68d9b8a69cf0153f33c60f460b403c839fadb3722"
+          },
+          {
+            "event_hash": "045e4bfbb98eee00b254f59a915dfb10211b5aec2ec62576b976bfe180d439b8",
+            "gate": 33,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 45,
+            "previous_event_hash": "61fd3a9fd16996eed36c3af602aa92aee3b343e348533d03bbd1708c62581d9f",
+            "round": 7,
+            "state_hash": "2651dd47346405fe720e10f330d9eaf5bbed62c117d322d5119f9381827b4550",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "695c1f5270eeeff44dcf52f159252a8d11a8697a5a12d0f2942a29fcd797cd7c",
+            "kind": "native_rewrite",
+            "pair": [
+              33,
+              45
+            ],
+            "previous_event_hash": "045e4bfbb98eee00b254f59a915dfb10211b5aec2ec62576b976bfe180d439b8",
+            "round": 7,
+            "rule": "delta-delta",
+            "state_hash": "476ca5ece49384756eadd7975d73413a6c2432e4a43a37626a385599134cdac0"
+          },
+          {
+            "event_hash": "d930e5546a0fa3b8b474eab43d484b31f5dc447ab29a217c04bf38b77130815f",
+            "kind": "native_rewrite",
+            "pair": [
+              14,
+              15
+            ],
+            "previous_event_hash": "695c1f5270eeeff44dcf52f159252a8d11a8697a5a12d0f2942a29fcd797cd7c",
+            "round": 7,
+            "rule": "delta-delta",
+            "state_hash": "d15fbfa9ce87b62c5a6aff1b78399ffd63aea1a05aac72d86c2c880d572d7d60"
+          },
+          {
+            "event_hash": "b169cac89e8d8908e3868bccbb4c5117fcd5dd16fd8e9cbc92f1ac1d6edbcf4b",
+            "gate": 34,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 46,
+            "previous_event_hash": "d930e5546a0fa3b8b474eab43d484b31f5dc447ab29a217c04bf38b77130815f",
+            "round": 8,
+            "state_hash": "87f56eba0a674feeac081ea9b34e4551707240bcf47788716c89bf74147ac97b",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "4bd1f1953462bae89565bee4c6edf97886d96ef8e6f4f0d84c67d6fe16d490de",
+            "kind": "native_rewrite",
+            "pair": [
+              34,
+              46
+            ],
+            "previous_event_hash": "b169cac89e8d8908e3868bccbb4c5117fcd5dd16fd8e9cbc92f1ac1d6edbcf4b",
+            "round": 8,
+            "rule": "gamma-gamma",
+            "state_hash": "c3896d14898b53ee32f1d977bfad800309540243405ada78055b24686212607a"
+          },
+          {
+            "event_hash": "46317c49a3b7be3f37db05a0d1c93ef7c3cf6a1bd9425f821ea948ef85fdd646",
+            "kind": "native_rewrite",
+            "pair": [
+              16,
+              17
+            ],
+            "previous_event_hash": "4bd1f1953462bae89565bee4c6edf97886d96ef8e6f4f0d84c67d6fe16d490de",
+            "round": 8,
+            "rule": "gamma-gamma",
+            "state_hash": "56289e12b88ec15883cf01ebc1d76a0d64951c9f8e23b06d26a5cc3998b36e64"
+          },
+          {
+            "event_hash": "f5f6cfcd885103efef106e360136d937b16810bbddeb4232e6ec59c67eebb368",
+            "gate": 35,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 47,
+            "previous_event_hash": "46317c49a3b7be3f37db05a0d1c93ef7c3cf6a1bd9425f821ea948ef85fdd646",
+            "round": 9,
+            "state_hash": "f7eac7ffb2ab91d09cf8b7811f87c2967389f35c583dbd682cac569fee943c82",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "95b5846f5e5b5e43de6e2bf879c8b9e8e6c9c34c186eb9663028c69636c4d8b3",
+            "kind": "native_rewrite",
+            "pair": [
+              35,
+              47
+            ],
+            "previous_event_hash": "f5f6cfcd885103efef106e360136d937b16810bbddeb4232e6ec59c67eebb368",
+            "round": 9,
+            "rule": "delta-delta",
+            "state_hash": "70f00bf4d13398c22412781ab6b33fe537562de25133f44712cba7675bb880fb"
+          },
+          {
+            "event_hash": "0d6c286096f2decec606e4c532aae097d503f7c5b5cd8a7958fa4c135ea52ce3",
+            "kind": "native_rewrite",
+            "pair": [
+              18,
+              19
+            ],
+            "previous_event_hash": "95b5846f5e5b5e43de6e2bf879c8b9e8e6c9c34c186eb9663028c69636c4d8b3",
+            "round": 9,
+            "rule": "delta-delta",
+            "state_hash": "cfedb1cc09e8823c5d62f2f5c022398c44866edd33ab6e268778f04ff1110469"
+          },
+          {
+            "event_hash": "0cdc03642677edc296b629293ea68bbb41413f8b92ff7327177bd3ee785944ae",
+            "gate": 36,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 48,
+            "previous_event_hash": "0d6c286096f2decec606e4c532aae097d503f7c5b5cd8a7958fa4c135ea52ce3",
+            "round": 10,
+            "state_hash": "6b5f673be2cbda901e98bf197cbe5c64a3f520114bbf09c4f7bdd63ba11402ab",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "0c18a31b8620aedd27420ac100a32d470bc8556476f0565fe48cf7ba8a9fd445",
+            "kind": "native_rewrite",
+            "pair": [
+              36,
+              48
+            ],
+            "previous_event_hash": "0cdc03642677edc296b629293ea68bbb41413f8b92ff7327177bd3ee785944ae",
+            "round": 10,
+            "rule": "gamma-gamma",
+            "state_hash": "01f9d805b5e28e3719ee78b20bd533723efe751a63090b0fa9798831553f3f3e"
+          },
+          {
+            "event_hash": "32c9bafbb19350a000db0052f5550d2adfda56c7100998ea893531cf32b7ccc5",
+            "kind": "native_rewrite",
+            "pair": [
+              20,
+              21
+            ],
+            "previous_event_hash": "0c18a31b8620aedd27420ac100a32d470bc8556476f0565fe48cf7ba8a9fd445",
+            "round": 10,
+            "rule": "gamma-gamma",
+            "state_hash": "2e196b7b9f91a794cc4251593075046a094ef95250d70eb6bf44b36dec2b747f"
+          },
+          {
+            "event_hash": "2c4930dc9b9d2085b12468ba8e7e71a6cbf232a2e805d11df52140580547ae94",
+            "gate": 37,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 49,
+            "previous_event_hash": "32c9bafbb19350a000db0052f5550d2adfda56c7100998ea893531cf32b7ccc5",
+            "round": 11,
+            "state_hash": "105f874618a91435dd0ab3631607b7bab0a4a70d0223bea39376b0aab86c98c8",
+            "symbol": "delta"
+          },
+          {
+            "event_hash": "852d7d9c4109067e54c4ec4f0ace0ff335e06b4e9c9337b03877bdaa4dd3ef68",
+            "kind": "native_rewrite",
+            "pair": [
+              37,
+              49
+            ],
+            "previous_event_hash": "2c4930dc9b9d2085b12468ba8e7e71a6cbf232a2e805d11df52140580547ae94",
+            "round": 11,
+            "rule": "delta-delta",
+            "state_hash": "68b9a85b836257a75833f0624e8696b00f1e6b737ce17eb512ff23dba9e0ae6b"
+          },
+          {
+            "event_hash": "9185aa574120ded3ff02a5ce4d792d30b98f3c43d267297d4d542296d64e82a5",
+            "kind": "native_rewrite",
+            "pair": [
+              22,
+              23
+            ],
+            "previous_event_hash": "852d7d9c4109067e54c4ec4f0ace0ff335e06b4e9c9337b03877bdaa4dd3ef68",
+            "round": 11,
+            "rule": "delta-delta",
+            "state_hash": "54df396ae55a5b837dd52ef75afc07acfaabcf8a19bd33d667639ea78a68e63b"
+          },
+          {
+            "event_hash": "31521dc97b7daf1c57a04ba7b9cd1ab39b23a30f5aa2d43c500a5ec03e8dbb87",
+            "gate": 38,
+            "kind": "external_packet",
+            "loop": true,
+            "packet": 50,
+            "previous_event_hash": "9185aa574120ded3ff02a5ce4d792d30b98f3c43d267297d4d542296d64e82a5",
+            "round": 12,
+            "state_hash": "58ea2351b29eba6ba17cbb6005021dd515253db1476db2f06ee1d08d063c41ba",
+            "symbol": "gamma"
+          },
+          {
+            "event_hash": "979d72c04e9b90311d615e550358d9f51d3e02135af96fd7164aa391b1d87ecd",
+            "kind": "native_rewrite",
+            "pair": [
+              38,
+              50
+            ],
+            "previous_event_hash": "31521dc97b7daf1c57a04ba7b9cd1ab39b23a30f5aa2d43c500a5ec03e8dbb87",
+            "round": 12,
+            "rule": "gamma-gamma",
+            "state_hash": "4401c4ef0ae43ba8daf3c55c9f350c1861deef0fd7ccd544feef1cb130d70f37"
+          },
+          {
+            "event_hash": "87020d4a5ec8204fbc49a24e27d8cac920907ae56a4c4ebfc0228327a17a39f4",
+            "kind": "native_rewrite",
+            "pair": [
+              24,
+              25
+            ],
+            "previous_event_hash": "979d72c04e9b90311d615e550358d9f51d3e02135af96fd7164aa391b1d87ecd",
+            "round": 12,
+            "rule": "gamma-gamma",
+            "state_hash": "14ecf187b9af7a856abcf81f7d73f6b3c4f079204a5ca19fb52ef0400c2a80a1"
+          }
+        ],
+        "external_packets": 12,
+        "final_hash": "14ecf187b9af7a856abcf81f7d73f6b3c4f079204a5ca19fb52ef0400c2a80a1",
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              26,
+              "delta"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 488,
+          "next_id": 51,
+          "tick": 24,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                26,
+                1
+              ]
+            ]
+          ]
+        },
+        "first_symbol": "delta",
+        "future_socket": false,
+        "initial_hash": "2cbb9c88ede0c19fe177765458139539aab61a649bbf76b68f4291d3d073aca2",
+        "initial_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "delta"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              5,
+              "gamma"
+            ],
+            [
+              6,
+              "delta"
+            ],
+            [
+              7,
+              "delta"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ],
+            [
+              10,
+              "delta"
+            ],
+            [
+              11,
+              "delta"
+            ],
+            [
+              12,
+              "gamma"
+            ],
+            [
+              13,
+              "gamma"
+            ],
+            [
+              14,
+              "delta"
+            ],
+            [
+              15,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ],
+            [
+              18,
+              "delta"
+            ],
+            [
+              19,
+              "delta"
+            ],
+            [
+              20,
+              "gamma"
+            ],
+            [
+              21,
+              "gamma"
+            ],
+            [
+              22,
+              "delta"
+            ],
+            [
+              23,
+              "delta"
+            ],
+            [
+              24,
+              "gamma"
+            ],
+            [
+              25,
+              "gamma"
+            ],
+            [
+              26,
+              "delta"
+            ],
+            [
+              27,
+              "delta"
+            ],
+            [
+              28,
+              "gamma"
+            ],
+            [
+              29,
+              "delta"
+            ],
+            [
+              30,
+              "gamma"
+            ],
+            [
+              31,
+              "delta"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "delta"
+            ],
+            [
+              34,
+              "gamma"
+            ],
+            [
+              35,
+              "delta"
+            ],
+            [
+              36,
+              "gamma"
+            ],
+            [
+              37,
+              "delta"
+            ],
+            [
+              38,
+              "gamma"
+            ]
+          ],
+          "capacity": 512,
+          "format": "genesis-ic-0.1",
+          "fuel": 512,
+          "next_id": 39,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                27,
+                1
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                27,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                28,
+                2
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                29,
+                1
+              ]
+            ],
+            [
+              [
+                7,
+                0
+              ],
+              [
+                29,
+                2
+              ]
+            ],
+            [
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                30,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                30,
+                2
+              ]
+            ],
+            [
+              [
+                9,
+                2
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                31,
+                1
+              ]
+            ],
+            [
+              [
+                11,
+                0
+              ],
+              [
+                31,
+                2
+              ]
+            ],
+            [
+              [
+                11,
+                1
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                32,
+                1
+              ]
+            ],
+            [
+              [
+                13,
+                0
+              ],
+              [
+                32,
+                2
+              ]
+            ],
+            [
+              [
+                13,
+                2
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                33,
+                1
+              ]
+            ],
+            [
+              [
+                15,
+                0
+              ],
+              [
+                33,
+                2
+              ]
+            ],
+            [
+              [
+                15,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                34,
+                1
+              ]
+            ],
+            [
+              [
+                17,
+                0
+              ],
+              [
+                34,
+                2
+              ]
+            ],
+            [
+              [
+                17,
+                2
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                18,
+                0
+              ],
+              [
+                35,
+                1
+              ]
+            ],
+            [
+              [
+                19,
+                0
+              ],
+              [
+                35,
+                2
+              ]
+            ],
+            [
+              [
+                19,
+                1
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                20,
+                0
+              ],
+              [
+                36,
+                1
+              ]
+            ],
+            [
+              [
+                21,
+                0
+              ],
+              [
+                36,
+                2
+              ]
+            ],
+            [
+              [
+                21,
+                2
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                22,
+                0
+              ],
+              [
+                37,
+                1
+              ]
+            ],
+            [
+              [
+                23,
+                0
+              ],
+              [
+                37,
+                2
+              ]
+            ],
+            [
+              [
+                23,
+                1
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                24,
+                0
+              ],
+              [
+                38,
+                1
+              ]
+            ],
+            [
+              [
+                25,
+                0
+              ],
+              [
+                38,
+                2
+              ]
+            ],
+            [
+              [
+                25,
+                2
+              ],
+              [
+                26,
+                1
+              ]
+            ]
+          ]
+        },
+        "last_event_hash": "87020d4a5ec8204fbc49a24e27d8cac920907ae56a4c4ebfc0228327a17a39f4",
+        "pattern": "alternating",
+        "processed": 12,
+        "receiver": 1,
+        "rewrites": 24,
+        "rows": [
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 27,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 39,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 1,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "914a525455522bc88b62f278b41a526b0cfd112dd09092f9f614d26b45acacc2",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 28,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 40,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 2,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "0919a15a212ef08eaa6703c29f0e93abc3c6822ec4d88a20e0556ca20d1057e4",
+            "symbol": "gamma"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 29,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 41,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 3,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "fc822b2e98d3d358f197a6ab8cb94e56452c40f6c1493dbe9b89fa8acf4ff41e",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 30,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 42,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 4,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "8da41bcb0578e1b7faaa0732400e7e2b9d34cee54b546343ebc13e2c90df985f",
+            "symbol": "gamma"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 31,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 43,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 5,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "58275e8ac78a7a2939149f3c2b2559fbcab6a393ef5776b1c275c9147fa19fc2",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 32,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 44,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 6,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "37fca04021809d50c120b5e68d9b8a69cf0153f33c60f460b403c839fadb3722",
+            "symbol": "gamma"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 33,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 45,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 7,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "d15fbfa9ce87b62c5a6aff1b78399ffd63aea1a05aac72d86c2c880d572d7d60",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 34,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 46,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 8,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "56289e12b88ec15883cf01ebc1d76a0d64951c9f8e23b06d26a5cc3998b36e64",
+            "symbol": "gamma"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 35,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 47,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 9,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "cfedb1cc09e8823c5d62f2f5c022398c44866edd33ab6e268778f04ff1110469",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 36,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 48,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 10,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "2e196b7b9f91a794cc4251593075046a094ef95250d70eb6bf44b36dec2b747f",
+            "symbol": "gamma"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "changed": true,
+            "gate": 37,
+            "gate_symbol": "delta",
+            "matched": true,
+            "packet": 49,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 11,
+            "rules": [
+              "delta-delta",
+              "delta-delta"
+            ],
+            "state_hash": "54df396ae55a5b837dd52ef75afc07acfaabcf8a19bd33d667639ea78a68e63b",
+            "symbol": "delta"
+          },
+          {
+            "after": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "before": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "changed": true,
+            "gate": 38,
+            "gate_symbol": "gamma",
+            "matched": true,
+            "packet": 50,
+            "receiver_mutable": true,
+            "receiver_survives": true,
+            "round": 12,
+            "rules": [
+              "gamma-gamma",
+              "gamma-gamma"
+            ],
+            "state_hash": "14ecf187b9af7a856abcf81f7d73f6b3c4f079204a5ca19fb52ef0400c2a80a1",
+            "symbol": "gamma"
+          }
+        ],
+        "same_receiver": true,
+        "seven_continuous": true,
+        "stages": 12,
+        "stopped": null,
+        "successful_responses": 12,
+        "word": [
+          "delta",
+          "gamma",
+          "delta",
+          "gamma",
+          "delta",
+          "gamma",
+          "delta",
+          "gamma",
+          "delta",
+          "gamma",
+          "delta",
+          "gamma"
+        ]
+      }
+    }
+  ]
+}

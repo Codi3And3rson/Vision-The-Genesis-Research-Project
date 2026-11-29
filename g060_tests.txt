@@ -1,0 +1,10 @@
+test_cuts (test_g060.TestG060.test_cuts) ... ok
+test_native_replay (test_g060.TestG060.test_native_replay) ... ok
+test_shared_archive (test_g060.TestG060.test_shared_archive) ... ok
+test_shared_initial_wiring (test_g060.TestG060.test_shared_initial_wiring) ... ok
+test_witnesses (test_g060.TestG060.test_witnesses) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.424s
+
+OK

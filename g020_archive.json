@@ -1,0 +1,3892 @@
+{
+  "format": "genesis-g020-hashchain-1",
+  "protocol": "one fixed receiver; externally supplied isolated delta input; no graph reset or native law edits",
+  "worlds": {
+    "37726": {
+      "anchor": [
+        3,
+        1
+      ],
+      "chain_hash": "eacae2268c6fccab842eb4301d46339ca4572c471fbf7f6534e0e1614d6a2e79",
+      "counterfactuals": [
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 2,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 3,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 2,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 4,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "peer_port": 2,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 2,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": false,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 1
+        },
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "status": "free"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 2
+        },
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": false,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 3
+        },
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "status": "free"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 4
+        }
+      ],
+      "events": [
+        {
+          "entry_hash": "6aa97fd01dfa94bf75f7c167839ff850b64dc7f03c0940e585520fb0435a675e",
+          "event": {
+            "hash": "e74eaa2028f17788b11f521fedfac8f2fc7576fa1faf4961b5084877bb322cc8",
+            "node": 16,
+            "round": 1,
+            "source": 1,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "f4bf360ba102b088517c0c8816b5decd70b695f8d209156a9339967579cde3e7",
+          "sequence": 1
+        },
+        {
+          "entry_hash": "e2d7b82d44d5e59180e8ba7436aeb39323326e140f13b0b70bdbba4d225779f8",
+          "event": {
+            "hash": "618502497b7f323a242c877347de2c42f6d28922840393ae1458ffcc89acac8e",
+            "pair": [
+              1,
+              16
+            ],
+            "round": 1,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "6aa97fd01dfa94bf75f7c167839ff850b64dc7f03c0940e585520fb0435a675e",
+          "sequence": 2
+        },
+        {
+          "entry_hash": "5f3e589355e887817d778ff82c75863daf3b6bedd2b8e66a4146fb5dc962b559",
+          "event": {
+            "hash": "90f61dfb22925dbc4c90d8c9dbc4e1eb8761ae723c076f87d1cb32d5542c8a1c",
+            "pair": [
+              4,
+              17
+            ],
+            "round": 1,
+            "rule": "delta-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "e2d7b82d44d5e59180e8ba7436aeb39323326e140f13b0b70bdbba4d225779f8",
+          "sequence": 3
+        },
+        {
+          "entry_hash": "9edf26f20b4cf41ddc81571da508ff6e3d6c0743e78bf1df63752086a05b79f1",
+          "event": {
+            "hash": "966497cb6d371eb7f53186294fe3cfc49f8cd1258af6b69672dff80fa8c23b81",
+            "pair": [
+              5,
+              18
+            ],
+            "round": 1,
+            "rule": "delta-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "5f3e589355e887817d778ff82c75863daf3b6bedd2b8e66a4146fb5dc962b559",
+          "sequence": 4
+        },
+        {
+          "entry_hash": "4d88b6701a4b8e938b84bd7f525e81caadbd09c7d07326b9e1bd4906e723322b",
+          "event": {
+            "hash": "77cfb2b79fd03f99a3de83bbc7635da439a230b114970a7858bbff2510816639",
+            "node": 21,
+            "round": 2,
+            "source": 20,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "9edf26f20b4cf41ddc81571da508ff6e3d6c0743e78bf1df63752086a05b79f1",
+          "sequence": 5
+        },
+        {
+          "entry_hash": "658ff24248e7c9dcd895bbd711b4109a6b64b2e9c216486d377da0889d07f38d",
+          "event": {
+            "hash": "62df6138b733ce5ef73aa069c2ecee1b8f80e730d274373244388b2895f20cbf",
+            "pair": [
+              20,
+              21
+            ],
+            "round": 2,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "4d88b6701a4b8e938b84bd7f525e81caadbd09c7d07326b9e1bd4906e723322b",
+          "sequence": 6
+        },
+        {
+          "entry_hash": "8db1254cef3b3b3a3ca310de4309d8b9f85d21f4ad0390f432f948576698a9f4",
+          "event": {
+            "hash": "dcce5922fa9e203bf91f1efb818025a47a7541435424b8906f59bbafd9521ea7",
+            "pair": [
+              15,
+              23
+            ],
+            "round": 2,
+            "rule": "delta-epsilon",
+            "type": "native_rewrite"
+          },
+          "previous": "658ff24248e7c9dcd895bbd711b4109a6b64b2e9c216486d377da0889d07f38d",
+          "sequence": 7
+        },
+        {
+          "entry_hash": "686dad127c1cd58755a48b02179f9780d9dfd8a8e2784ab54fb9f4ba509aa0e7",
+          "event": {
+            "hash": "ea22b7dfdd8f25cfc0510df029ccf44933a3e163050babf535acd41e1a2cc432",
+            "node": 28,
+            "round": 3,
+            "source": 8,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "8db1254cef3b3b3a3ca310de4309d8b9f85d21f4ad0390f432f948576698a9f4",
+          "sequence": 8
+        },
+        {
+          "entry_hash": "5bfd26365408f3e3542a0094c0ab7a3c81b9d5309bbe302b6dc697ba399d1d89",
+          "event": {
+            "hash": "90c9fd6cd7b7d2255b49c7cbff02a482794f64100257e80f6244ddfc3ef38358",
+            "pair": [
+              8,
+              28
+            ],
+            "round": 3,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "686dad127c1cd58755a48b02179f9780d9dfd8a8e2784ab54fb9f4ba509aa0e7",
+          "sequence": 9
+        },
+        {
+          "entry_hash": "f73a2e26fb95424795afa0c242a59d337137aa3002f8184ddbe8ca643a86ecab",
+          "event": {
+            "hash": "beef8a7113a8bf2fd8f0e5d8666ecf267203d1ea6ccdb718ce477a98d0e36e55",
+            "pair": [
+              10,
+              29
+            ],
+            "round": 3,
+            "rule": "delta-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "5bfd26365408f3e3542a0094c0ab7a3c81b9d5309bbe302b6dc697ba399d1d89",
+          "sequence": 10
+        },
+        {
+          "entry_hash": "ace96cec19ee8f7c8bdda356186fea05cc80b4c61dde64d34792111058d4089e",
+          "event": {
+            "hash": "daa19278a28844b962f0890b0272766327776c2c785ce9a371fb1a40c4c63e72",
+            "node": 33,
+            "round": 4,
+            "source": 31,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "f73a2e26fb95424795afa0c242a59d337137aa3002f8184ddbe8ca643a86ecab",
+          "sequence": 11
+        },
+        {
+          "entry_hash": "2afbbcba3bbd3df78fa8e0a5dfcf33132c7787dae709d40e392deccd0198d41f",
+          "event": {
+            "hash": "0db6fac07e5649f91fefebdf137448132c7266bdc14c90c10358a8b8060a2f83",
+            "pair": [
+              31,
+              33
+            ],
+            "round": 4,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "ace96cec19ee8f7c8bdda356186fea05cc80b4c61dde64d34792111058d4089e",
+          "sequence": 12
+        },
+        {
+          "entry_hash": "18d900931944a5b9d7dbe5aba4a94b6559851f601e243715d6079cc6845c9218",
+          "event": {
+            "hash": "ccd93b90dd55c10f032b17ebc71a14328b240580b558d52c791c6ea36402b4f6",
+            "node": 38,
+            "round": 5,
+            "source": 25,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "2afbbcba3bbd3df78fa8e0a5dfcf33132c7787dae709d40e392deccd0198d41f",
+          "sequence": 13
+        },
+        {
+          "entry_hash": "80c4497acc30f1cd0dd5f6edae01e4d6fdd23984d8377320f79420587dd21f3e",
+          "event": {
+            "hash": "9c10e03e648bcb72f3496e793d7832537b32bde3b45f77424f68b8aebe801fdd",
+            "pair": [
+              25,
+              38
+            ],
+            "round": 5,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "18d900931944a5b9d7dbe5aba4a94b6559851f601e243715d6079cc6845c9218",
+          "sequence": 14
+        },
+        {
+          "entry_hash": "e30e6dc3c5d481f074a7d8e1f997de763ee00be544e97b456f38b62b47018985",
+          "event": {
+            "hash": "fd01576e74b8b7bd45f9aa5d2439b54b6eab8bdec64d3822d3b24b36a103d6b0",
+            "pair": [
+              27,
+              40
+            ],
+            "round": 5,
+            "rule": "delta-epsilon",
+            "type": "native_rewrite"
+          },
+          "previous": "80c4497acc30f1cd0dd5f6edae01e4d6fdd23984d8377320f79420587dd21f3e",
+          "sequence": 15
+        },
+        {
+          "entry_hash": "a075006699b0a89228457c005f5ba644f3ec403bc8e3c5302deddda0587e755b",
+          "event": {
+            "hash": "455ffe0ce4d70da4aeeb32a46b43fc1a09d1939c2e4d1978004a3d1fcb847be1",
+            "node": 45,
+            "round": 6,
+            "source": 37,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "e30e6dc3c5d481f074a7d8e1f997de763ee00be544e97b456f38b62b47018985",
+          "sequence": 16
+        },
+        {
+          "entry_hash": "cc27f708ddd4a37f56831c7cd2da48b1bf0781756dc8b133020d13a2c7cbe227",
+          "event": {
+            "hash": "d78c55ed5b97db5e20c4620b1c2da65dc5dd26652c81bcb27cc1e789dc68d796",
+            "pair": [
+              37,
+              45
+            ],
+            "round": 6,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "a075006699b0a89228457c005f5ba644f3ec403bc8e3c5302deddda0587e755b",
+          "sequence": 17
+        },
+        {
+          "entry_hash": "20151110556b2da5d6a30fe4d203513dd1fee39d50d20993f2d9b190c1e2d33a",
+          "event": {
+            "hash": "2598e55400deb5ae6430c8f5a7f57e3211d58c4c7f438766b7a24aef58c4d234",
+            "node": 50,
+            "round": 7,
+            "source": 24,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "cc27f708ddd4a37f56831c7cd2da48b1bf0781756dc8b133020d13a2c7cbe227",
+          "sequence": 18
+        },
+        {
+          "entry_hash": "f5482491e73c71899ca77a386c7cd67d5d4dcc537545a0c919387d93f5dc6ca8",
+          "event": {
+            "hash": "34d6dfda12905f04e3f26040a4c9ddb5c715f390868686fd26c8937b240360df",
+            "pair": [
+              24,
+              50
+            ],
+            "round": 7,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "20151110556b2da5d6a30fe4d203513dd1fee39d50d20993f2d9b190c1e2d33a",
+          "sequence": 19
+        },
+        {
+          "entry_hash": "731ea85a778bbdbb9d06eb3ab2abc2c377e4928db9b4f2d762146027c909ac60",
+          "event": {
+            "hash": "9c533e5704db9490dafb70e8d1641e6aa57cce57d85a3f03c19be85eccb1c9fb",
+            "pair": [
+              26,
+              52
+            ],
+            "round": 7,
+            "rule": "delta-epsilon",
+            "type": "native_rewrite"
+          },
+          "previous": "f5482491e73c71899ca77a386c7cd67d5d4dcc537545a0c919387d93f5dc6ca8",
+          "sequence": 20
+        },
+        {
+          "entry_hash": "317e9cfbb2d2ee6702db88c758cfed23a5ce1fb36f43d245e10336f0cd94b1df",
+          "event": {
+            "hash": "77123e783b4309c59b92d63a165e8052ddbd9801bdc8c873f3bdebdab0b5a88d",
+            "node": 57,
+            "round": 8,
+            "source": 36,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "731ea85a778bbdbb9d06eb3ab2abc2c377e4928db9b4f2d762146027c909ac60",
+          "sequence": 21
+        },
+        {
+          "entry_hash": "eacae2268c6fccab842eb4301d46339ca4572c471fbf7f6534e0e1614d6a2e79",
+          "event": {
+            "hash": "1b763d40667bde9a503efcb34dfbba02afd5b08ae08e32240eafb711093ba9a3",
+            "pair": [
+              36,
+              57
+            ],
+            "round": 8,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "317e9cfbb2d2ee6702db88c758cfed23a5ce1fb36f43d245e10336f0cd94b1df",
+          "sequence": 22
+        }
+      ],
+      "final_hash": "1b763d40667bde9a503efcb34dfbba02afd5b08ae08e32240eafb711093ba9a3",
+      "index": 37726,
+      "initial_hash": "f4bf360ba102b088517c0c8816b5decd70b695f8d209156a9339967579cde3e7",
+      "initial_state": {
+        "agents": [
+          [
+            1,
+            "gamma"
+          ],
+          [
+            3,
+            "gamma"
+          ],
+          [
+            4,
+            "delta"
+          ],
+          [
+            5,
+            "delta"
+          ],
+          [
+            7,
+            "gamma"
+          ],
+          [
+            8,
+            "gamma"
+          ],
+          [
+            10,
+            "delta"
+          ],
+          [
+            14,
+            "epsilon"
+          ],
+          [
+            15,
+            "epsilon"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 247,
+        "next_id": 16,
+        "tick": 3,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              2
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              10,
+              0
+            ]
+          ]
+        ]
+      },
+      "relabel_checks": {
+        "failed": [],
+        "passed": 64,
+        "tested": 64
+      },
+      "rounds": [
+        {
+          "after": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 2,
+          "native_output_changes": 1,
+          "native_rewrites": 3,
+          "nonabsorbing_changes": 1,
+          "port_classes": {
+            "port1": "mutable_auxiliary",
+            "port2": "mutable_auxiliary"
+          },
+          "qualified": true,
+          "round": 1,
+          "rules": {
+            "delta-delta": 2,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "966497cb6d371eb7f53186294fe3cfc49f8cd1258af6b69672dff80fa8c23b81",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 1,
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "mutable_auxiliary"
+          },
+          "qualified": true,
+          "round": 2,
+          "rules": {
+            "delta-epsilon": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "dcce5922fa9e203bf91f1efb818025a47a7541435424b8906f59bbafd9521ea7",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 1,
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 1,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "mutable_auxiliary"
+          },
+          "qualified": true,
+          "round": 3,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "beef8a7113a8bf2fd8f0e5d8666ecf267203d1ea6ccdb718ce477a98d0e36e55",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": true,
+          "round": 4,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "0db6fac07e5649f91fefebdf137448132c7266bdc14c90c10358a8b8060a2f83",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 5,
+          "rules": {
+            "delta-epsilon": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "fd01576e74b8b7bd45f9aa5d2439b54b6eab8bdec64d3822d3b24b36a103d6b0",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 6,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "d78c55ed5b97db5e20c4620b1c2da65dc5dd26652c81bcb27cc1e789dc68d796",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 7,
+          "rules": {
+            "delta-epsilon": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "9c533e5704db9490dafb70e8d1641e6aa57cce57d85a3f03c19be85eccb1c9fb",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 8,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "1b763d40667bde9a503efcb34dfbba02afd5b08ae08e32240eafb711093ba9a3",
+          "stop": "quiescent"
+        }
+      ],
+      "size": 13,
+      "streak": 4
+    },
+    "50574": {
+      "anchor": [
+        3,
+        1
+      ],
+      "chain_hash": "20d30e4d9cae1d0ce3ce31e100d8a53388ef9df96b5ff0050de0e3a4c62a7872",
+      "counterfactuals": [
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 3,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 4,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": false,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 1
+        },
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "status": "free"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 2
+        },
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 3,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 3,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": false,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 3
+        },
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "status": "free"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 4
+        }
+      ],
+      "events": [
+        {
+          "entry_hash": "2882f6b62cfe3046ce73b740cfb3fab93fad0323b319bec7316ac2e43b3d3209",
+          "event": {
+            "hash": "71df67e320f938150d5f4909ef054b3eb26b064140c83c8d30019a0ec47e35d9",
+            "node": 24,
+            "round": 1,
+            "source": 5,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "870e1f9626e60178c0b0488e302f0a30af57b0702b3f5532778508a6ae39d0e5",
+          "sequence": 1
+        },
+        {
+          "entry_hash": "724fef40be94dcbfa4ddeaf15a7b3cb8594f9b4afb2f7aa3a576801fb6dd5b42",
+          "event": {
+            "hash": "52928fd80243c85fdf779805eabf47826153362317b098b554c775c1739149e5",
+            "pair": [
+              5,
+              24
+            ],
+            "round": 1,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "2882f6b62cfe3046ce73b740cfb3fab93fad0323b319bec7316ac2e43b3d3209",
+          "sequence": 2
+        },
+        {
+          "entry_hash": "542e506079498ea25ce2383e5027190c348979bcd1648777a0174f8932e85573",
+          "event": {
+            "hash": "bc247e14ca212df91700a65cc9b7c1878f8c0dec57a52fd6aa87f5b436988e45",
+            "pair": [
+              2,
+              26
+            ],
+            "round": 1,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "724fef40be94dcbfa4ddeaf15a7b3cb8594f9b4afb2f7aa3a576801fb6dd5b42",
+          "sequence": 3
+        },
+        {
+          "entry_hash": "ea70fa748421e8c4884d62ecee56820fd79f97bfa6c8a62a44123c22f7b0d418",
+          "event": {
+            "hash": "01e5163d9f6318cc8b08a3aa8c494e74c05b0dd4a083b9e1be34a959dcf36ce1",
+            "pair": [
+              13,
+              25
+            ],
+            "round": 1,
+            "rule": "delta-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "542e506079498ea25ce2383e5027190c348979bcd1648777a0174f8932e85573",
+          "sequence": 4
+        },
+        {
+          "entry_hash": "859f07d027d75748135889a11c9e2d66da98f3d9e9833edd277c66d09f9ef2f9",
+          "event": {
+            "hash": "a65a9e3240c29da8e3780e1f4f108e77f73d9045c252ee57d5c73abd595efe25",
+            "node": 33,
+            "round": 2,
+            "source": 27,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "ea70fa748421e8c4884d62ecee56820fd79f97bfa6c8a62a44123c22f7b0d418",
+          "sequence": 5
+        },
+        {
+          "entry_hash": "9e96e5efacc7988d5d596a442b63cc6a9e85c61bdfc9ac9bde66ef8b7bbfb566",
+          "event": {
+            "hash": "b36d71b030c341c4f6efe1da2b17c53b7f9083461992f9d3dc7fe976db81179f",
+            "pair": [
+              27,
+              33
+            ],
+            "round": 2,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "859f07d027d75748135889a11c9e2d66da98f3d9e9833edd277c66d09f9ef2f9",
+          "sequence": 6
+        },
+        {
+          "entry_hash": "9c5b703e529bb6bc526759d3489714dbb1fa037567d0353af7b868ea94537536",
+          "event": {
+            "hash": "a7b1add15d895761b83648316225d391bc49476a6c48aedd4387ebd7134b642a",
+            "pair": [
+              31,
+              35
+            ],
+            "round": 2,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "9e96e5efacc7988d5d596a442b63cc6a9e85c61bdfc9ac9bde66ef8b7bbfb566",
+          "sequence": 7
+        },
+        {
+          "entry_hash": "d06c752c8e3cdf98c36cfb2abe64b20b88556b6aa5446b92c4f2b64a144d9281",
+          "event": {
+            "hash": "3f1df522ca4216b5ab3e0f241f117eff41125ee8e7ef9cfbade7364222285691",
+            "node": 42,
+            "round": 3,
+            "source": 28,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "9c5b703e529bb6bc526759d3489714dbb1fa037567d0353af7b868ea94537536",
+          "sequence": 8
+        },
+        {
+          "entry_hash": "24e07ef76eeb07d73595c791b000fd9dea94482dd38c004a8452b34f8342dc01",
+          "event": {
+            "hash": "f813e0c59a1cc6f88f0ae18f8250aa917a4bc4fa318ead3eb57fde46a4d81d36",
+            "pair": [
+              28,
+              42
+            ],
+            "round": 3,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "d06c752c8e3cdf98c36cfb2abe64b20b88556b6aa5446b92c4f2b64a144d9281",
+          "sequence": 9
+        },
+        {
+          "entry_hash": "3bd50af7332b206fc6d3aaa4840046a931d2ac353deb47a1e96cf0dfbe2cfe0f",
+          "event": {
+            "hash": "367c758a9f140b98e73a94c2aa2b9d1904ebe3d425921a635713dd5c690eef98",
+            "pair": [
+              19,
+              43
+            ],
+            "round": 3,
+            "rule": "delta-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "24e07ef76eeb07d73595c791b000fd9dea94482dd38c004a8452b34f8342dc01",
+          "sequence": 10
+        },
+        {
+          "entry_hash": "0967922653bd80931de80f0856043abda13c090fa8273b90f01544d57d43e390",
+          "event": {
+            "hash": "07e11b2c942fd725d560e85ffd52d70c681bc3765b998d21d70d0f88396eb52c",
+            "pair": [
+              32,
+              44
+            ],
+            "round": 3,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "3bd50af7332b206fc6d3aaa4840046a931d2ac353deb47a1e96cf0dfbe2cfe0f",
+          "sequence": 11
+        },
+        {
+          "entry_hash": "b996a450c3de20469f3e8d885e0ceed9b333cfb863a6dddda1173a7e28334125",
+          "event": {
+            "hash": "a81121d60508814665bd2053c700a2a8caadf54244349dbf69eb32068f976f45",
+            "node": 51,
+            "round": 4,
+            "source": 45,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "0967922653bd80931de80f0856043abda13c090fa8273b90f01544d57d43e390",
+          "sequence": 12
+        },
+        {
+          "entry_hash": "6f11955cbd9c535f57ccff3527d52e4de5c0032a11140389179a1a5e22890843",
+          "event": {
+            "hash": "f85be1641357c3ba80f8510c26313510c968b47e17068f4a34cb8ad1599d191f",
+            "pair": [
+              45,
+              51
+            ],
+            "round": 4,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "b996a450c3de20469f3e8d885e0ceed9b333cfb863a6dddda1173a7e28334125",
+          "sequence": 13
+        },
+        {
+          "entry_hash": "1778ed3e9a6005fffa4b187eb06a2419abc29798080f7eb4b96244683d149003",
+          "event": {
+            "hash": "83b064abcaf9de13fea193cab5f00a1410e23fa2a68d1f5e665805021d73e541",
+            "pair": [
+              49,
+              53
+            ],
+            "round": 4,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "6f11955cbd9c535f57ccff3527d52e4de5c0032a11140389179a1a5e22890843",
+          "sequence": 14
+        },
+        {
+          "entry_hash": "8b747af0237c6bfaa381a9c5b97a1625379cfb99ed2fecf812e192dde21ec6ac",
+          "event": {
+            "hash": "7d639ae19906c55f61dbb605a78b0b8b60ceecc7c063c28973845ca03d77fb84",
+            "node": 60,
+            "round": 5,
+            "source": 37,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "1778ed3e9a6005fffa4b187eb06a2419abc29798080f7eb4b96244683d149003",
+          "sequence": 15
+        },
+        {
+          "entry_hash": "26ec4e21d4d6a444db5f0a939d2b1628acd064c45b708fe043b64b3279a20124",
+          "event": {
+            "hash": "dc5331e73c14578cd80ab93127191ae5e6f6f36036c802dc56220ea35ee5b0f3",
+            "pair": [
+              37,
+              60
+            ],
+            "round": 5,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "8b747af0237c6bfaa381a9c5b97a1625379cfb99ed2fecf812e192dde21ec6ac",
+          "sequence": 16
+        },
+        {
+          "entry_hash": "cbcc5d88db1d6e40e6208a1862020fff5777fa8562f2a84743a9b81c0e8a8bdb",
+          "event": {
+            "hash": "a956ef981b97eec8145c52af031465d8652e326efddd9acfad023342c036c668",
+            "pair": [
+              41,
+              62
+            ],
+            "round": 5,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "26ec4e21d4d6a444db5f0a939d2b1628acd064c45b708fe043b64b3279a20124",
+          "sequence": 17
+        },
+        {
+          "entry_hash": "8b5659ec453f57788a87300351238359260a1c8e6852b3a58897f52c7d4759eb",
+          "event": {
+            "hash": "61693cceb734dfb0845ea031cc3746b89a11b0be07d8bd0fc1836e58489fbd84",
+            "node": 69,
+            "round": 6,
+            "source": 55,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "cbcc5d88db1d6e40e6208a1862020fff5777fa8562f2a84743a9b81c0e8a8bdb",
+          "sequence": 18
+        },
+        {
+          "entry_hash": "d256e986c46fba2db6ef5e85167d40b22be98302eed1c5caadc225876c52364a",
+          "event": {
+            "hash": "46a47294b8ccf79b3236bb47d847fa01fd8585a282fa9ceabab5df4827eaaf6e",
+            "pair": [
+              55,
+              69
+            ],
+            "round": 6,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "8b5659ec453f57788a87300351238359260a1c8e6852b3a58897f52c7d4759eb",
+          "sequence": 19
+        },
+        {
+          "entry_hash": "d9004af863be1dc9a6eb9f122d87baeafbcf650da8f78098eb5db08ce455d1f5",
+          "event": {
+            "hash": "45fc4443cb19f3ce2bf1ca0cee9de8884dbc348b983fc0614e0237d14ca5b5a7",
+            "pair": [
+              59,
+              71
+            ],
+            "round": 6,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "d256e986c46fba2db6ef5e85167d40b22be98302eed1c5caadc225876c52364a",
+          "sequence": 20
+        },
+        {
+          "entry_hash": "db1c4e54f7fbb9d4c4d0cf493a63880cc9876b5ce9747e9b66a37992826616d8",
+          "event": {
+            "hash": "143d08fa19f26664994811c76cda6f990c9b7459e5253daeb559ea2b1723c71c",
+            "node": 78,
+            "round": 7,
+            "source": 54,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "d9004af863be1dc9a6eb9f122d87baeafbcf650da8f78098eb5db08ce455d1f5",
+          "sequence": 21
+        },
+        {
+          "entry_hash": "e41ecdbfb839bc9e1c8ead366d4f938d0e312c2d51f80720ac14f30233448822",
+          "event": {
+            "hash": "bb2298ada0282602dfab5bb50c9ef42177726407cc07a8179c085944400db61d",
+            "pair": [
+              54,
+              78
+            ],
+            "round": 7,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "db1c4e54f7fbb9d4c4d0cf493a63880cc9876b5ce9747e9b66a37992826616d8",
+          "sequence": 22
+        },
+        {
+          "entry_hash": "88620e19545babdedfc0c62e3fc0a393c5054e09487fe301f7332eac096723e4",
+          "event": {
+            "hash": "769d547bd4f1c7802185580f90655b0f70863be2ad93f877f4f48935ef981222",
+            "pair": [
+              58,
+              80
+            ],
+            "round": 7,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "e41ecdbfb839bc9e1c8ead366d4f938d0e312c2d51f80720ac14f30233448822",
+          "sequence": 23
+        },
+        {
+          "entry_hash": "617e4a3bb8a108d39faa6758e97d9e5a7a273a99efd014eebdde2d256c2f3227",
+          "event": {
+            "hash": "249e08cad0abba0861d9afe4070509a6e6b0835f7a6f9f8c671007d547c955b8",
+            "node": 87,
+            "round": 8,
+            "source": 36,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "88620e19545babdedfc0c62e3fc0a393c5054e09487fe301f7332eac096723e4",
+          "sequence": 24
+        },
+        {
+          "entry_hash": "b5f3f82956a48c9d2b2c45706917c148391987e66b721568261b43636b2a65e6",
+          "event": {
+            "hash": "fc221a5375609371076a6edaa11a96d0548cb6e3b748d40ffd7f77f618bb9da9",
+            "pair": [
+              36,
+              87
+            ],
+            "round": 8,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "617e4a3bb8a108d39faa6758e97d9e5a7a273a99efd014eebdde2d256c2f3227",
+          "sequence": 25
+        },
+        {
+          "entry_hash": "20d30e4d9cae1d0ce3ce31e100d8a53388ef9df96b5ff0050de0e3a4c62a7872",
+          "event": {
+            "hash": "b327cf020c5b8224a2f458ac55334daa30e14154f370c63ce8960e7809f40d24",
+            "pair": [
+              40,
+              89
+            ],
+            "round": 8,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "b5f3f82956a48c9d2b2c45706917c148391987e66b721568261b43636b2a65e6",
+          "sequence": 26
+        }
+      ],
+      "final_hash": "b327cf020c5b8224a2f458ac55334daa30e14154f370c63ce8960e7809f40d24",
+      "index": 50574,
+      "initial_hash": "870e1f9626e60178c0b0488e302f0a30af57b0702b3f5532778508a6ae39d0e5",
+      "initial_state": {
+        "agents": [
+          [
+            2,
+            "gamma"
+          ],
+          [
+            3,
+            "delta"
+          ],
+          [
+            4,
+            "gamma"
+          ],
+          [
+            5,
+            "gamma"
+          ],
+          [
+            7,
+            "epsilon"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "gamma"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "gamma"
+          ],
+          [
+            15,
+            "gamma"
+          ],
+          [
+            16,
+            "delta"
+          ],
+          [
+            19,
+            "delta"
+          ],
+          [
+            20,
+            "delta"
+          ],
+          [
+            22,
+            "epsilon"
+          ],
+          [
+            23,
+            "epsilon"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 246,
+        "next_id": 24,
+        "tick": 4,
+        "wires": [
+          [
+            [
+              2,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              19,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              15,
+              2
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              16,
+              1
+            ],
+            [
+              22,
+              0
+            ]
+          ]
+        ]
+      },
+      "relabel_checks": {
+        "failed": [],
+        "passed": 64,
+        "tested": 64
+      },
+      "rounds": [
+        {
+          "after": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 2,
+          "native_output_changes": 1,
+          "native_rewrites": 3,
+          "nonabsorbing_changes": 1,
+          "port_classes": {
+            "port1": "mutable_auxiliary",
+            "port2": "mutable_auxiliary"
+          },
+          "qualified": true,
+          "round": 1,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 2
+          },
+          "source_distance": 2,
+          "state_hash": "01e5163d9f6318cc8b08a3aa8c494e74c05b0dd4a083b9e1be34a959dcf36ce1",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 1,
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "mutable_auxiliary"
+          },
+          "qualified": true,
+          "round": 2,
+          "rules": {
+            "gamma-delta": 2
+          },
+          "source_distance": 1,
+          "state_hash": "a7b1add15d895761b83648316225d391bc49476a6c48aedd4387ebd7134b642a",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 1,
+          "native_output_changes": 1,
+          "native_rewrites": 3,
+          "nonabsorbing_changes": 1,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "mutable_auxiliary"
+          },
+          "qualified": true,
+          "round": 3,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 2
+          },
+          "source_distance": 2,
+          "state_hash": "07e11b2c942fd725d560e85ffd52d70c681bc3765b998d21d70d0f88396eb52c",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": true,
+          "round": 4,
+          "rules": {
+            "gamma-delta": 2
+          },
+          "source_distance": 1,
+          "state_hash": "83b064abcaf9de13fea193cab5f00a1410e23fa2a68d1f5e665805021d73e541",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 5,
+          "rules": {
+            "gamma-delta": 2
+          },
+          "source_distance": 2,
+          "state_hash": "a956ef981b97eec8145c52af031465d8652e326efddd9acfad023342c036c668",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 6,
+          "rules": {
+            "gamma-delta": 2
+          },
+          "source_distance": 2,
+          "state_hash": "45fc4443cb19f3ce2bf1ca0cee9de8884dbc348b983fc0614e0237d14ca5b5a7",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 7,
+          "rules": {
+            "gamma-delta": 2
+          },
+          "source_distance": 2,
+          "state_hash": "769d547bd4f1c7802185580f90655b0f70863be2ad93f877f4f48935ef981222",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 8,
+          "rules": {
+            "gamma-delta": 2
+          },
+          "source_distance": 2,
+          "state_hash": "b327cf020c5b8224a2f458ac55334daa30e14154f370c63ce8960e7809f40d24",
+          "stop": "quiescent"
+        }
+      ],
+      "size": 21,
+      "streak": 4
+    },
+    "75574": {
+      "anchor": [
+        1,
+        1
+      ],
+      "chain_hash": "56376efed5be55f142aff93c3d5ca5d4f84315e5b2837f7e45ae12cb2db19566",
+      "counterfactuals": [
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "status": "free"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "gamma"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 1
+        },
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 2,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 3,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 4,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 1,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": false,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 2
+        },
+        {
+          "arms": {
+            "d": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 2,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "e": {
+              "after": {
+                "port1": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "epsilon"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 2,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 2,
+              "qualified": true,
+              "stop": "quiescent"
+            },
+            "g": {
+              "after": {
+                "port1": {
+                  "status": "free"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "before": {
+                "port1": {
+                  "peer_port": 2,
+                  "status": "linked",
+                  "symbol": "gamma"
+                },
+                "port2": {
+                  "peer_port": 0,
+                  "status": "linked",
+                  "symbol": "delta"
+                }
+              },
+              "native_rewrites": 1,
+              "qualified": true,
+              "stop": "quiescent"
+            }
+          },
+          "distinguishable": true,
+          "no_input_quiescent": true,
+          "round": 3
+        }
+      ],
+      "events": [
+        {
+          "entry_hash": "1a72302c2c77ffaa349947cff8b78d4aaa177c2852efb6fc6cebf4d585ac36c8",
+          "event": {
+            "hash": "4e5a5228cbd298a7a5031d97948cbaed9752f4bcea4ff762866fb0ff5424f6f4",
+            "node": 22,
+            "round": 1,
+            "source": 16,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "f1572eb05bb9d5cd126a1d90152cb3de97b21b28fe8e45f6a83aa1c165186c20",
+          "sequence": 1
+        },
+        {
+          "entry_hash": "244acf5702304ff19ab6d0524d3905a0de826b808f0d57a0fa37e297c5a46422",
+          "event": {
+            "hash": "bb6ebefb0329ba7f84049e28bd1c610fe11ca6c68b8e7eeb44d835878fd3a520",
+            "pair": [
+              16,
+              22
+            ],
+            "round": 1,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "1a72302c2c77ffaa349947cff8b78d4aaa177c2852efb6fc6cebf4d585ac36c8",
+          "sequence": 2
+        },
+        {
+          "entry_hash": "c6370d59a5bd0ba04f4bcdbe9bd68461d4f1dfcbbef0f66d25a6b9dbc025a1b8",
+          "event": {
+            "hash": "3712364b2759536051e27c54c53f5025f2ab626814b0266a8ab8c9780cad62e4",
+            "node": 27,
+            "round": 2,
+            "source": 10,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "244acf5702304ff19ab6d0524d3905a0de826b808f0d57a0fa37e297c5a46422",
+          "sequence": 3
+        },
+        {
+          "entry_hash": "2ba32a73bb963f117f32f60e8d2bf4b657ade7eb936b822fd8b6d9e87e53953f",
+          "event": {
+            "hash": "93fbb9be83dd2653e2b6681e59f698aa9e4c130681bdcc9295f6b4c18e0d2925",
+            "pair": [
+              10,
+              27
+            ],
+            "round": 2,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "c6370d59a5bd0ba04f4bcdbe9bd68461d4f1dfcbbef0f66d25a6b9dbc025a1b8",
+          "sequence": 4
+        },
+        {
+          "entry_hash": "692d2522e39bf1f0413fc537290fb8b4d8a16974ca7f1ca7a1aae59574077806",
+          "event": {
+            "hash": "b32f7f977cf3c0de3f1d02c534aee1bd2bc10ff97e8807ce3794827d54d67134",
+            "pair": [
+              13,
+              28
+            ],
+            "round": 2,
+            "rule": "delta-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "2ba32a73bb963f117f32f60e8d2bf4b657ade7eb936b822fd8b6d9e87e53953f",
+          "sequence": 5
+        },
+        {
+          "entry_hash": "e29fd64a181411e22ca0ec62d3954cdea36c219d361cb3ea0d21896a482e4c3b",
+          "event": {
+            "hash": "9d6b9fd852f827fcf276e6823a8374ddc54b8af6574a83420a64c0490351fe05",
+            "pair": [
+              17,
+              29
+            ],
+            "round": 2,
+            "rule": "delta-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "692d2522e39bf1f0413fc537290fb8b4d8a16974ca7f1ca7a1aae59574077806",
+          "sequence": 6
+        },
+        {
+          "entry_hash": "817c20f7fda96e30851208c0942ed55c18fa1d29af015305b4659d36a0114970",
+          "event": {
+            "hash": "4a0c2fb55fa489a221e547a518d9c40b0f3a92a13f7664491b79db649f24f7ee",
+            "node": 32,
+            "round": 3,
+            "source": 30,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "e29fd64a181411e22ca0ec62d3954cdea36c219d361cb3ea0d21896a482e4c3b",
+          "sequence": 7
+        },
+        {
+          "entry_hash": "400baef4ee58a017b2e6624e80eb41cb20efe57cf9455ccba4a97b605055192d",
+          "event": {
+            "hash": "2ef9a25d56d54dd641d6c64ad402220317c49e2b0c8d9905b6e1e0de80b5c1bb",
+            "pair": [
+              30,
+              32
+            ],
+            "round": 3,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "817c20f7fda96e30851208c0942ed55c18fa1d29af015305b4659d36a0114970",
+          "sequence": 8
+        },
+        {
+          "entry_hash": "2f10a512f3e8a8fa5ab527025844f9e15f6518c8fd45f746058767912f91e997",
+          "event": {
+            "hash": "84ac56878d988f2aa2e0d00054022db36299ba34630104f521a05bfac0e19999",
+            "pair": [
+              18,
+              33
+            ],
+            "round": 3,
+            "rule": "delta-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "400baef4ee58a017b2e6624e80eb41cb20efe57cf9455ccba4a97b605055192d",
+          "sequence": 9
+        },
+        {
+          "entry_hash": "e297846107296ef8f71547cac2168d6d21b8506a9f664b9a0763cd8dbfd6c75b",
+          "event": {
+            "hash": "55f1ee44be44655d149a177ed8ca7bd11347960413cbea04b0e47c27489cc8ca",
+            "node": 37,
+            "round": 4,
+            "source": 26,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "2f10a512f3e8a8fa5ab527025844f9e15f6518c8fd45f746058767912f91e997",
+          "sequence": 10
+        },
+        {
+          "entry_hash": "a395abb4ea123783fea461ee885ecdd72ee436e35fe01094457639f5e2f97b47",
+          "event": {
+            "hash": "42fa4c8d6270c8d6ee0f2d8a2c42d38094d487d74f7c950794d0f502200a361c",
+            "pair": [
+              26,
+              37
+            ],
+            "round": 4,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "e297846107296ef8f71547cac2168d6d21b8506a9f664b9a0763cd8dbfd6c75b",
+          "sequence": 11
+        },
+        {
+          "entry_hash": "a4db86e5c9858721fc510607aa6b443bab16700c87e0c423ca78568fefe443ac",
+          "event": {
+            "hash": "dbcec3effa267574c0b3c4950e4f359fe711025a553628ecd6f31459f521cdfc",
+            "node": 42,
+            "round": 5,
+            "source": 36,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "a395abb4ea123783fea461ee885ecdd72ee436e35fe01094457639f5e2f97b47",
+          "sequence": 12
+        },
+        {
+          "entry_hash": "eda6f626a9572c991427b68fabf656265e1041f6f7414d50dbda01b7a036bda2",
+          "event": {
+            "hash": "9d08ea409901b4135836c2b23343adb00538bfd6a14a86b7a8ef46edb42587b5",
+            "pair": [
+              36,
+              42
+            ],
+            "round": 5,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "a4db86e5c9858721fc510607aa6b443bab16700c87e0c423ca78568fefe443ac",
+          "sequence": 13
+        },
+        {
+          "entry_hash": "1d9403c0fb2b2fa512327328a3537baa3a57cec2866fe5e754f1cb255c1d122d",
+          "event": {
+            "hash": "f545ea4d5bde5264faa637fe995374f9823c8ee0fe71634de6f0f25bd0a63943",
+            "node": 47,
+            "round": 6,
+            "source": 35,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "eda6f626a9572c991427b68fabf656265e1041f6f7414d50dbda01b7a036bda2",
+          "sequence": 14
+        },
+        {
+          "entry_hash": "61eb0622bdce22219ca27774d908826bc786db78f3dd60095b2b751184eb6c6e",
+          "event": {
+            "hash": "392c95f2881775bc5a9c16f2998517adb36cdd2e44ee549feff12acbd7f7722a",
+            "pair": [
+              35,
+              47
+            ],
+            "round": 6,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "1d9403c0fb2b2fa512327328a3537baa3a57cec2866fe5e754f1cb255c1d122d",
+          "sequence": 15
+        },
+        {
+          "entry_hash": "70db64d435cb343eef477ec38d86f61161ae383d83018daa655e57935f34eb23",
+          "event": {
+            "hash": "53397a441f2b08acb52cb02453e7f9997a59176e63a21e2f720f354ee36cbb64",
+            "node": 52,
+            "round": 7,
+            "source": 25,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "61eb0622bdce22219ca27774d908826bc786db78f3dd60095b2b751184eb6c6e",
+          "sequence": 16
+        },
+        {
+          "entry_hash": "20e16a59ea81b6e8db7c56b183771cf2e159ce60ae8893202b602624e86da013",
+          "event": {
+            "hash": "a780d9302f6de7830dc3af48ee046c4087e24cecf54ccb69384337b0dee65907",
+            "pair": [
+              25,
+              52
+            ],
+            "round": 7,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "70db64d435cb343eef477ec38d86f61161ae383d83018daa655e57935f34eb23",
+          "sequence": 17
+        },
+        {
+          "entry_hash": "c31659395f083ba0c4f65f0b276e8f14fd2fd2c3414eeb9ddeb31ae591017ac1",
+          "event": {
+            "hash": "050b0b30e666476fdbb86ce97e6e8233d9f892c3ef6ab65099d31cd322211782",
+            "node": 57,
+            "round": 8,
+            "source": 50,
+            "symbol": "d",
+            "type": "external_input"
+          },
+          "previous": "20e16a59ea81b6e8db7c56b183771cf2e159ce60ae8893202b602624e86da013",
+          "sequence": 18
+        },
+        {
+          "entry_hash": "56376efed5be55f142aff93c3d5ca5d4f84315e5b2837f7e45ae12cb2db19566",
+          "event": {
+            "hash": "f5c6599a2310fc91695e9675098daf72e6063405ecc93d9e03b52749ae1827e8",
+            "pair": [
+              50,
+              57
+            ],
+            "round": 8,
+            "rule": "gamma-delta",
+            "type": "native_rewrite"
+          },
+          "previous": "c31659395f083ba0c4f65f0b276e8f14fd2fd2c3414eeb9ddeb31ae591017ac1",
+          "sequence": 19
+        }
+      ],
+      "final_hash": "f5c6599a2310fc91695e9675098daf72e6063405ecc93d9e03b52749ae1827e8",
+      "index": 75574,
+      "initial_hash": "f1572eb05bb9d5cd126a1d90152cb3de97b21b28fe8e45f6a83aa1c165186c20",
+      "initial_state": {
+        "agents": [
+          [
+            1,
+            "delta"
+          ],
+          [
+            2,
+            "delta"
+          ],
+          [
+            5,
+            "gamma"
+          ],
+          [
+            6,
+            "delta"
+          ],
+          [
+            8,
+            "delta"
+          ],
+          [
+            9,
+            "gamma"
+          ],
+          [
+            10,
+            "gamma"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "delta"
+          ],
+          [
+            16,
+            "gamma"
+          ],
+          [
+            17,
+            "delta"
+          ],
+          [
+            18,
+            "delta"
+          ],
+          [
+            19,
+            "delta"
+          ],
+          [
+            20,
+            "gamma"
+          ],
+          [
+            21,
+            "gamma"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 247,
+        "next_id": 22,
+        "tick": 3,
+        "wires": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              17,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              16,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              16,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              1
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              2
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          [
+            [
+              9,
+              1
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              17,
+              0
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              18,
+              0
+            ]
+          ],
+          [
+            [
+              18,
+              1
+            ],
+            [
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              18,
+              2
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          [
+            [
+              19,
+              1
+            ],
+            [
+              20,
+              2
+            ]
+          ],
+          [
+            [
+              19,
+              2
+            ],
+            [
+              21,
+              2
+            ]
+          ]
+        ]
+      },
+      "relabel_checks": {
+        "failed": [],
+        "passed": 64,
+        "tested": 64
+      },
+      "rounds": [
+        {
+          "after": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "gamma"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 1,
+          "native_output_changes": 1,
+          "native_rewrites": 1,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "mutable_auxiliary",
+            "port2": "absorbing_principal"
+          },
+          "qualified": true,
+          "round": 1,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "bb6ebefb0329ba7f84049e28bd1c610fe11ca6c68b8e7eeb44d835878fd3a520",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 1,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 1,
+          "native_output_changes": 1,
+          "native_rewrites": 3,
+          "nonabsorbing_changes": 1,
+          "port_classes": {
+            "port1": "mutable_auxiliary",
+            "port2": "absorbing_principal"
+          },
+          "qualified": true,
+          "round": 2,
+          "rules": {
+            "delta-delta": 2,
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "9d6b9fd852f827fcf276e6823a8374ddc54b8af6574a83420a64c0490351fe05",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 2,
+              "status": "linked",
+              "symbol": "gamma"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 1,
+          "native_rewrites": 2,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": true,
+          "round": 3,
+          "rules": {
+            "delta-delta": 1,
+            "gamma-delta": 1
+          },
+          "source_distance": 1,
+          "state_hash": "84ac56878d988f2aa2e0d00054022db36299ba34630104f521a05bfac0e19999",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 4,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "42fa4c8d6270c8d6ee0f2d8a2c42d38094d487d74f7c950794d0f502200a361c",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 5,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "9d08ea409901b4135836c2b23343adb00538bfd6a14a86b7a8ef46edb42587b5",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 6,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "392c95f2881775bc5a9c16f2998517adb36cdd2e44ee549feff12acbd7f7722a",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 7,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 2,
+          "state_hash": "a780d9302f6de7830dc3af48ee046c4087e24cecf54ccb69384337b0dee65907",
+          "stop": "quiescent"
+        },
+        {
+          "after": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "after_attachment": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "before": {
+            "port1": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            },
+            "port2": {
+              "peer_port": 0,
+              "status": "linked",
+              "symbol": "delta"
+            }
+          },
+          "input": "d",
+          "mutable_ports": 0,
+          "native_output_changes": 0,
+          "native_rewrites": 1,
+          "nonabsorbing_changes": 0,
+          "port_classes": {
+            "port1": "absorbing_principal",
+            "port2": "absorbing_principal"
+          },
+          "qualified": false,
+          "round": 8,
+          "rules": {
+            "gamma-delta": 1
+          },
+          "source_distance": 3,
+          "state_hash": "f5c6599a2310fc91695e9675098daf72e6063405ecc93d9e03b52749ae1827e8",
+          "stop": "quiescent"
+        }
+      ],
+      "size": 17,
+      "streak": 3
+    }
+  }
+}

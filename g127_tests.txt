@@ -1,0 +1,17 @@
+test_catalogue (test_g127.G127.test_catalogue) ... ok
+test_cover (test_g127.G127.test_cover) ... ok
+test_cpp (test_g127.G127.test_cpp) ... ok
+test_inherited_integrity (test_g127.G127.test_inherited_integrity) ... ok
+test_integer (test_g127.G127.test_integer) ... ok
+test_kernel (test_g127.G127.test_kernel) ... ok
+test_native_coupling (test_g127.G127.test_native_coupling) ... ok
+test_numpy (test_g127.G127.test_numpy) ... ok
+test_pinned_controls (test_g127.G127.test_pinned_controls) ... ok
+test_relaxation (test_g127.G127.test_relaxation) ... ok
+test_single_entry_regression (test_g127.G127.test_single_entry_regression) ... ok
+test_solver_sample (test_g127.G127.test_solver_sample) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 10.542s
+
+OK

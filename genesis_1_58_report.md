@@ -1,0 +1,58 @@
+# Genesis 1.58 — G-158
+## Donor-assisted returning-constructor synthesis and inverse principal-strand closure
+
+**Result:** new donor-survival constraints, inverse local solver, 140 successful finite donor-separation controls, and an exact all-older donor bypass theorem. No returning productive emitter was found. The founding kernel is unchanged. This is a computational mathematics investigation, not a claim of life, intelligence, biological inheritance or novel peer-reviewed mathematics.
+
+## 1. Source integrity and scope
+
+G-157 archive verified 2,204 manifest entries (2,183 inherited), including the original kernel SHA-256 `67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2`. All 2,204 entries are carried forward without modification. This phase uses only native binary interactions, and closed indexed-port graphs for productive synthesis. The desired endpoint is P ->* P disjoint union D, with P connected, exact species- and port-preserving parent isomorphism, and D an independent certified recurrent core. Host capacity/fuel budgets are not the mathematical regulation mechanism.
+
+## 2. Donor survival and cut theorem
+
+Fix a finite trace and a set O of agents surviving from its beginning to its end. An edge between two O ports is permanent throughout that trace. A mixed creation transfers each consumed auxiliary endpoint to a new principal port; it cannot create a new wire between two surviving O agents. Same-species annihilation splices at most two external pairs, so if A is the number of annihilations, |W_O(T)|-|W_O(0)| <= 2A. If an O port is attached to a newborn principal via mixed creation, that newborn cannot be consumed without consuming the O agent, regardless of whether the O port is principal or auxiliary. It remains a neighbor to the end of the trace. No consuming interaction can involve a non-O agent whose principal is directly attached to O unless O is also consumed.
+
+If O forms the entire closed final daughter, every mixed touch of O is therefore excluded. For a closed initial binary graph, c0=3|O|-2|W_O(0)|. At the detached daughter endpoint cT=0, so c0=2(|W_O(T)|-|W_O(0)|)<=4A. A connected root with a nonempty proper donor subset requires c0>=2, and at least two non-O agents must exist initially to initiate any interaction preserving O. Every initial crossing edge joins an O port to an auxiliary port of an agent eventually consumed by annihilation, if that neighboring agent is consumed; in the all-older closed-daughter case all initial crossing neighbors must be consumed, because the final daughter is disconnected. These conclusions depend on the immutable old-agent identities, not on observer labels or a preferred schedule.
+
+For an exact returning binary emitter, M-2A_gamma=g and M-2A_delta=d, where g,d are daughter species counts. At the minimum population-ledger budget (including at least one annihilation), the all-older daughter must have at least |E(D)|-2(A_gamma+A_delta) pre-existing wires in the initial parent:
+
+| Target | Events | Annihilations | Daughter edges | Pre-existing minimum | Max cut | Minimum parent size |
+|---|---:|---:|---:|---:|---:|---:|
+| Original | 9 | 1 | 21 | 19 | 4 | 16 |
+| 72 | 9 | 1 | 21 | 19 | 4 | 16 |
+| 264 | 10 | 2 | 18 | 14 | 8 | 14 |
+| 278 | 13 | 3 | 21 | 15 | 12 | 16 |
+| 371 | 9 | 1 | 21 | 19 | 4 | 16 |
+
+All these budgets have only delta annihilations. Therefore in these hypothetical all-older minimum-budget emitters all initial daughter-external wires must attach on the non-donor side to delta auxiliary ports of agents participating in a delta annihilation. These are necessary conditions, not existence results.
+
+## 3. All-older donor bypass theorem
+
+Assume a closed binary root P, a finite native trace with no consumption of O, and a closed final daughter D consisting exactly of O. Every final D edge x-y either already exists at any intermediate boundary or has both endpoints attached to distinct non-O external ports a,b. Proof: an old-old edge is permanent, so an intermediate old-old edge must be a final one; closure excludes free ports. Define pi_D by deleting O and, for each not-yet-formed D edge, joining the two external partners a,b. Every pair originally executed is still enabled under the projection because neither of its principals can have been connected to O. Mixed interactions never touch O, and same-species annihilation is path gluing, which commutes with the donor bypass gluing. Thus the same selected native sequence executes on pi_D(P), and its final graph is exactly the non-D final graph. This is an exact trace projection, not a new native rule, and may admit additional active pairs that are not selected by the witness.
+
+If P ->* P disjoint union D were an all-older productive emission, then Q=pi_D(P) has |P|-|D| agents and Q ->* P by the same native trace. A necessary precursor-regeneration condition is therefore Q ->* P ->* P disjoint union D. Q is not necessarily connected. If Q is in the excluded connected finite-lifetime exact recurrence class from G-155, it cannot lead to a permanent detached independently renewing D (using the inherited strong-commutation/recurrence argument). No universal impossibility for all other Q is asserted.
+
+Native evidence: 20 all-older finite construction controls, 458 exact intermediate state comparisons, 240 removed initial donor-agent incidences. Reduced-264 direct-delta witness: 38-agent root, 26-agent bypass precursor, 19 selected native events, 12-agent rebuilt parent-type component; detached daughter retains all 12 old agents. The original precursor is not restored.
+
+## 4. Positive finite donor separation
+
+G-157's partial inverse construction is applied to a product of one of five minimum-population parent-type organizations and a reduced-264 daughter. Every parent-type agent is prepared as a native birth module, and 0,2,4,6,8,10,12 daughter agents are retained. One transparent G-143 bridge joins the two prepared compartments, using each of the four direct/latent gamma/delta variants. Five parent identities x seven ages x four bridge geometries = 140 trials. All initial graph edits are preparation only; execution chooses legal construction and guard interactions without rewiring. This scheduler selects construction interactions to preserve exact donor identities; it is not an unfiltered scheduler. After completion, each separate component is run independently for 128 randomly selected native interactions. Every component turns over its initial final-construction agents.
+
+Projection: discharge the remaining guard (on a clone) and use the G-155/G-157 precursor contraction observer. The bound is U_parent+52+4m+b, with m the number of prepared birth modules, b=2 for direct guard or 6 for latent guard. This is conservative, not an exact root maximum. 4,466 construction events, 4,606 projection comparisons, 1,904 native-born parent-type agents, 840 older daughter agent incidences, 35,840 continuation interactions, 280 separately replayed continuation components. 40 new old-old wires, 270 permanent mixed traps, 5,916 lock checks. All 20 all-older daughters had an initial cut of two; each has exactly one new old-old wire and no mixed trap. No population violation. No automatic repeated construction or parent restoration is shown.
+
+## 5. Bidirectional local synthesis
+
+For fixed event lifetimes, all prescribed active principal edges, final D wires, and exact parent boundary correspondence are required in partial matchings at each event boundary. Propagate known wires forward through native local splices; propagate backward through mixed creation by inverting newborn principal to old auxiliary, checking fixed internal newborn auxiliary wires. For inverse annihilation, any required output wire arises from a path using zero, one or two of the two distinct splice pairs, oriented arbitrarily. Enumerate at most 13 paths per required wire. Paths must agree with known input wires, and different required output edges cannot share splice pairs. A four-mask dynamic program checks disjoint usage and intersects the supported input edges to force only consequences valid in every compatible local path assignment. Unknown wires remain unknown; a local support is necessary, not sufficient for global completion. If fully specified, only exact native execution can establish a witness. With pinned controls known free ports are preserved. This is a stronger constraint language, not a complete SAT decision procedure.
+
+Fresh fixture audit: 1,024 native local graphs (515 mixed, 262 gamma annihilation, 247 delta annihilation), 4,096 inverse checks, 21,230 forced input-edge incidences, 515 exact mixed inverse comparisons, 941 intentionally inconsistent output checks rejected. Known recurrence controls: 142/142 pinned native replays (6,480 events), 122 complete unpinned reconstructions, 20 partial fixed points; 18,596 forward and 18,596 backward propagation steps. The 122 reconstructions do not represent new productive emitters.
+
+## 6. Productive search results
+
+Sampled reduced-264 target: M=8,10,12,14; older donor sizes 0,2,4,6,8,10,12; 180 samples per cell. Old donor identities are never consumed; the corresponding outgoing birth slots are assigned as replacements in the parent return bijection. Non-donor lifetimes are sampled using the inherited FIFO wrap model. All 5,040 skeletons reject forced wire conflicts. Then target the all-older special case: first event is a delta annihilation; exactly one of the 18 daughter edges is initially missing, its endpoints attached to a splice pair of this event. For M=8,10,12, sample 24 lifetime skeletons each, exhaustively enumerate 18 target edges x two auxiliary indices x two orientations per skeleton. All 5,184 incidences reject. The latter is exhaustive over those port choices for the sampled lifetimes, not all productive lifetimes or arbitrary daughter geometries. Some samples may violate G-157 relaxed resource bounds and are intentionally included as screening controls. The independent endpoint-chasing forward-only verification reproduced all 10,224 rejections; backward constraints were not necessary to establish these particular negative results. No unverified candidate was counted as a native productive trial.
+
+## 7. Reproducibility and limitations
+
+Seed choices, lifetime sampling, budgets, target, bridge placements and donor sizes were selected by the researcher. During development pinned partial control handling was corrected to preserve free ports. A missing `same` import in demonstration/independent replay was corrected; new tests rerun. All 201 inherited tests (test_g134 through test_g157) and seven new tests passed. Inherited nonfatal file-reader warnings remain in the test log. Native donor separation controls consume finite prepared construction machinery; no actual returning parent, autonomous reproduction, renewable independent daughter emission, phase-independent inheritance, or adaptive evolution established. The search is not exhaustive. External mathematical review outstanding.
+
+## 8. Next objective — G-159: Donor-bypass precursor synthesis and productive regeneration
+
+Use the bypass theorem to search for a smaller connected precursor Q whose native development restores a larger donor-bearing P. Constrain the construction to admit an independently renewing older daughter after detachment, check all-old and mixed-age variants, verify exact parent return and repeatability with disjoint daughter lineages. Avoid the connected exact recurrence exclusion, distinguish local and global population regulation, and retain the founding kernel byte-for-byte. This changes the synthesis target, not the laws.

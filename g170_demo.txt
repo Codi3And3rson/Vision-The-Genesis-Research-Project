@@ -1,0 +1,67 @@
+{
+  "original": {
+    "cases": 12,
+    "closed_negative": 11,
+    "inherited_rechecks": 12,
+    "stats": {
+      "oracle_calls": 803364,
+      "nodes": 848691,
+      "square_branch": 647500,
+      "defect_pruned": 100056,
+      "event_branch": 41967,
+      "memo": 190876,
+      "motif_pruned": 55777,
+      "ledger_endpoints": 3391,
+      "topology_checked": 3355,
+      "retained_rejected": 9462,
+      "actual_motif_rejected": 36,
+      "cap": 1
+    },
+    "exact_restorations": 0
+  },
+  "alternatives": {
+    "screen_stats": {
+      "same_ideal": 240,
+      "native_steps": 6869,
+      "splits": 367,
+      "same_ideal_splits": 240,
+      "original_remainder": 42,
+      "distinct_splits": 334,
+      "certified_daughters": 334,
+      "novel_remainders": 324,
+      "repeat_topology": 33,
+      "quota_sample": 240,
+      "quota_sample_splits": 127
+    },
+    "retained_certificates": 48,
+    "replayed_prefix_steps": 616,
+    "replayed_daughter_steps": 1208,
+    "repair_status": {
+      "closed_negative": 102,
+      "capped": 36,
+      "motif_excluded": 6
+    }
+  },
+  "audit": {
+    "short_ideals": 4154,
+    "high_ideals": 5354,
+    "positive_windows": 5,
+    "pruning": {
+      "prefix_checks": 21381,
+      "full_ideals": 2703,
+      "target_controls": 33
+    },
+    "order_dependence": {
+      "ab": [
+        0,
+        2
+      ],
+      "ba": [
+        1,
+        1
+      ],
+      "total": 2
+    }
+  },
+  "exact_reproduction": false
+}

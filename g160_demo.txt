@@ -1,0 +1,18 @@
+{
+  "target_minimum_reproductive_interactions": 18,
+  "initial": 72,
+  "peak": 72,
+  "first_donor_release": 4,
+  "fresh_interface_assembled": 34,
+  "newborn_release_agents": 8,
+  "complete_second_release": 38,
+  "final": 36,
+  "independent_components": 3,
+  "each_recurrent_range": [
+    12,
+    52
+  ],
+  "independent_continuation_steps": 384,
+  "returning_constructor": false,
+  "local_potential_checks": 4545
+}

@@ -1,0 +1,46 @@
+{
+  "grafts": {
+    "labelled": 1134,
+    "connected": 1128,
+    "mixed_active": 1125
+  },
+  "distinct": 909,
+  "screen_outcomes": {
+    "cycle": 700,
+    "population_cap": 176,
+    "normal": 33
+  },
+  "lineage_audit": {
+    "screen_replays": 909,
+    "screen_interactions": 24428,
+    "two_lineage_certificates": 112,
+    "renewing_components": 224,
+    "recurrence_steps": 1152,
+    "same_universe_steps": 1152
+  },
+  "candidate_outcomes": {
+    "capped": 8
+  },
+  "forward": {
+    "expanded": 1280,
+    "native_trials": 6424,
+    "split_skips": 319,
+    "omitted": 2709,
+    "ledger_prune": 295
+  },
+  "inverse": {
+    "possible_descriptions": 11520,
+    "inventory_skipped_descriptions": 3312,
+    "verified_split_descriptions": 8208,
+    "unique_split_bridges": 4104,
+    "verified_mixed_predecessors": 2152
+  },
+  "suffix_audit": {
+    "states": 1288,
+    "first_trials": 6448,
+    "second_trials": 24063,
+    "matching_prefix_suffix_pairs": 6
+  },
+  "controls": 4,
+  "autonomous_reproduction": false
+}

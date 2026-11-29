@@ -1,0 +1,193 @@
+{
+  "conditions": "Inputs and wire cuts are initial conditions; post-init events are native rewrites only",
+  "rows": {
+    "cut_0": {
+      "archive": {
+        "agents": 6,
+        "events": 2,
+        "final_state_hash": "6fecdc6e06cef2a4dadcafe247cd8d77bd16363ce9d0d595e3baa8aed0393964",
+        "ticks": 1,
+        "verified": true
+      },
+      "cut": 0,
+      "final_hash": "6fecdc6e06cef2a4dadcafe247cd8d77bd16363ce9d0d595e3baa8aed0393964",
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "initial_hash": "2794be24c8b330453592bf34ca046e55c2c68eb5998ce0ab2a1391042f2e281e",
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "material": "epsilon",
+      "rewrites": 1
+    },
+    "cut_1": {
+      "archive": {
+        "agents": 6,
+        "events": 3,
+        "final_state_hash": "0e70e344b9e92505d2de195fa86d228494c38fa2a4acafa1382181b6e4ff739c",
+        "ticks": 2,
+        "verified": true
+      },
+      "cut": 1,
+      "final_hash": "0e70e344b9e92505d2de195fa86d228494c38fa2a4acafa1382181b6e4ff739c",
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "initial_hash": "646eceee06fc6a4936acf3237b64cd16a187f55fc66de6ac5950af000f954ee6",
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "material": "epsilon",
+      "rewrites": 2
+    },
+    "cut_2": {
+      "archive": {
+        "agents": 6,
+        "events": 4,
+        "final_state_hash": "94207e9d76667f6c8409be1c05400694816a5e74b91262e9d6b13bf2bf15b07e",
+        "ticks": 3,
+        "verified": true
+      },
+      "cut": 2,
+      "final_hash": "94207e9d76667f6c8409be1c05400694816a5e74b91262e9d6b13bf2bf15b07e",
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "initial_hash": "fd70f603cc7df3e9566ed86f2a0725c61f3b190b11b6d1391bf8b56ba5f494dc",
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "material": "epsilon",
+      "rewrites": 3
+    },
+    "cut_3": {
+      "archive": {
+        "agents": 6,
+        "events": 5,
+        "final_state_hash": "7df84985bb0df5bb5a5a04b1caf45f5288cf5733e0af80abab5e59408577af8a",
+        "ticks": 4,
+        "verified": true
+      },
+      "cut": 3,
+      "final_hash": "7df84985bb0df5bb5a5a04b1caf45f5288cf5733e0af80abab5e59408577af8a",
+      "final_token": {
+        "status": "free"
+      },
+      "initial_hash": "2c038504144985e2c82ab08ba009d0283f721146d4ee2d18337d026330b262dc",
+      "initial_token": {
+        "status": "free"
+      },
+      "material": "epsilon",
+      "rewrites": 4
+    },
+    "delta": {
+      "archive": {
+        "agents": 14,
+        "events": 5,
+        "final_state_hash": "b453fecd2fa133812359d271963043ec6cae4527b20550ac166ceaece28972d5",
+        "ticks": 4,
+        "verified": true
+      },
+      "cut": null,
+      "final_hash": "b453fecd2fa133812359d271963043ec6cae4527b20550ac166ceaece28972d5",
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "delta"
+      },
+      "initial_hash": "ed1d57cf4743f3135b8f9509d88a3ce9c7a004575a251bc18a68d74962a7b21c",
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "material": "delta",
+      "rewrites": 4
+    },
+    "epsilon": {
+      "archive": {
+        "agents": 6,
+        "events": 5,
+        "final_state_hash": "8e719bf8f8109b41e434853c80efacdf28f90689b9330d297dd8449bf42e4606",
+        "ticks": 4,
+        "verified": true
+      },
+      "cut": null,
+      "final_hash": "8e719bf8f8109b41e434853c80efacdf28f90689b9330d297dd8449bf42e4606",
+      "final_token": {
+        "peer_port": 0,
+        "status": "linked",
+        "symbol": "epsilon"
+      },
+      "initial_hash": "621ee098ceccce45d714d2ffb10d66b2886b142956e8613bd59002df15724def",
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "material": "epsilon",
+      "rewrites": 4
+    },
+    "gamma": {
+      "archive": {
+        "agents": 4,
+        "events": 2,
+        "final_state_hash": "75a4cf21181b4c9e1d02babf3b39057b678ef964ad2247682b5b2d8a11b3891f",
+        "ticks": 1,
+        "verified": true
+      },
+      "cut": null,
+      "final_hash": "75a4cf21181b4c9e1d02babf3b39057b678ef964ad2247682b5b2d8a11b3891f",
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "initial_hash": "9698e9519c5b81d2d72b24b7c2ed32ed49cf5590ad479c258dcd4305cc90c893",
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "material": "gamma",
+      "rewrites": 1
+    },
+    "no_input": {
+      "archive": {
+        "agents": 5,
+        "events": 1,
+        "final_state_hash": "ad6803252a6c347dece94758b814087ba4e7b0748f44d4d0304b143e9fda6226",
+        "ticks": 0,
+        "verified": true
+      },
+      "cut": null,
+      "final_hash": "ad6803252a6c347dece94758b814087ba4e7b0748f44d4d0304b143e9fda6226",
+      "final_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "initial_hash": "ad6803252a6c347dece94758b814087ba4e7b0748f44d4d0304b143e9fda6226",
+      "initial_token": {
+        "peer_port": 1,
+        "status": "linked",
+        "symbol": "gamma"
+      },
+      "material": null,
+      "rewrites": 0
+    }
+  }
+}

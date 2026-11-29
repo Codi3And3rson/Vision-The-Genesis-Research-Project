@@ -1,0 +1,20 @@
+test_catalogue (test_g126.G126.test_catalogue) ... ok
+test_controls (test_g126.G126.test_controls) ... ok
+test_coverage (test_g126.G126.test_coverage) ... ok
+test_finite (test_g126.G126.test_finite) ... ok
+test_kernel (test_g126.G126.test_kernel) ... ok
+test_local (test_g126.G126.test_local) ... ok
+test_phase_exact (test_g126.G126.test_phase_exact) ... ok
+test_phase_independent (test_g126.G126.test_phase_independent) ... ok
+test_propagation (test_g126.G126.test_propagation) ... ok
+test_return (test_g126.G126.test_return) ... ok
+test_solver_sample (test_g126.G126.test_solver_sample) ... ok
+test_witness (test_g126.G126.test_witness) ... ok
+test_transport_cycle (test_g123.G123.test_transport_cycle) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 17.649s
+
+OK

@@ -1,0 +1,1175 @@
+{
+  "delta": {
+    "archive": {
+      "contacts": 5,
+      "events": 22,
+      "final_hash": "8b66cd46bf1d560b8c052c7c2c9f662b6bb708b22ea6b2e6f0f9ac8afff85c02",
+      "rewrites": 3,
+      "supplies": 3,
+      "verified": true
+    },
+    "rounds": [
+      {
+        "contacts": 3,
+        "event_seq": 9,
+        "mixed": 2,
+        "near_mixed": 2,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "gamma",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ],
+              [
+                "gamma",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    2,
+                    "gamma",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    1,
+                    "gamma",
+                    -1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    1,
+                    "gamma",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "round": 1,
+        "state_hash": "c6dfe0358863194c409dd5b8f9590da68d8c8d8c88802c307ef7c07c8a6dd9e8"
+      },
+      {
+        "contacts": 4,
+        "event_seq": 15,
+        "mixed": 0,
+        "near_mixed": 0,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "gamma",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ],
+              [
+                "gamma",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    2,
+                    "delta",
+                    1
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    2,
+                    "gamma",
+                    -1
+                  ]
+                ]
+              ],
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    2,
+                    "gamma",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    1,
+                    "gamma",
+                    -1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    1,
+                    "gamma",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "round": 2,
+        "state_hash": "c3642a55c9f3c6fb1fa1b0b29cf1e451a03697f63cf0f4ccdb7268119a1cc433"
+      },
+      {
+        "contacts": 5,
+        "event_seq": 21,
+        "mixed": 0,
+        "near_mixed": 0,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "gamma",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    2,
+                    "delta",
+                    1
+                  ]
+                ]
+              ],
+              [
+                "gamma",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    2,
+                    "delta",
+                    1
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    2,
+                    "delta",
+                    -1
+                  ]
+                ]
+              ],
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    2,
+                    "gamma",
+                    -1
+                  ]
+                ]
+              ],
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    2,
+                    "gamma",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    1,
+                    "gamma",
+                    -1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    1,
+                    "gamma",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "round": 3,
+        "state_hash": "8b66cd46bf1d560b8c052c7c2c9f662b6bb708b22ea6b2e6f0f9ac8afff85c02"
+      }
+    ]
+  },
+  "gamma": {
+    "archive": {
+      "contacts": 5,
+      "events": 22,
+      "final_hash": "cf598a52e1851c68311ea31d3d51730f082d3be9e644c2d5f14e32e9885d41dd",
+      "rewrites": 3,
+      "supplies": 3,
+      "verified": true
+    },
+    "rounds": [
+      {
+        "contacts": 3,
+        "event_seq": 8,
+        "mixed": 1,
+        "near_mixed": 1,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ],
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    1,
+                    "gamma",
+                    1
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "gamma",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    2,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "round": 1,
+        "state_hash": "7736a959db4833a8b6020049a8906268c4c3d1c3b636b62e3592e5bf61e77d7a"
+      },
+      {
+        "contacts": 4,
+        "event_seq": 15,
+        "mixed": 1,
+        "near_mixed": 1,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ],
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            []
+          ]
+        },
+        "round": 2,
+        "state_hash": "46f77e421449b3de3c4f1bddf7f81ca73603a71ebf4f7727bb02c1cde2c7d76c"
+      },
+      {
+        "contacts": 5,
+        "event_seq": 21,
+        "mixed": 0,
+        "near_mixed": 0,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    2,
+                    "gamma",
+                    1
+                  ]
+                ]
+              ],
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "gamma",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "wire",
+                    2,
+                    2,
+                    "delta",
+                    -1
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "round": 3,
+        "state_hash": "cf598a52e1851c68311ea31d3d51730f082d3be9e644c2d5f14e32e9885d41dd"
+      }
+    ]
+  },
+  "isolated": {
+    "archive": {
+      "contacts": 0,
+      "events": 20,
+      "final_hash": "647cbc98dbd78b97d9346f71c896e84c145eba5facb989271306ceca91ae4d6a",
+      "rewrites": 1,
+      "supplies": 3,
+      "verified": true
+    },
+    "rounds": [
+      {
+        "contacts": 0,
+        "event_seq": 7,
+        "mixed": 0,
+        "near_mixed": 0,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            []
+          ]
+        },
+        "round": 1,
+        "state_hash": "058334ec8255cadd5c59f90cfe05cf125b28c4fd231516eb72b8362bb179fb03"
+      },
+      {
+        "contacts": 0,
+        "event_seq": 13,
+        "mixed": 0,
+        "near_mixed": 0,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            []
+          ]
+        },
+        "round": 2,
+        "state_hash": "b86e5866c9eb5083ce5387ce47f5df357bdb42fb2590ce80328229bb2f99479d"
+      },
+      {
+        "contacts": 0,
+        "event_seq": 19,
+        "mixed": 0,
+        "near_mixed": 0,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            []
+          ]
+        },
+        "round": 3,
+        "state_hash": "647cbc98dbd78b97d9346f71c896e84c145eba5facb989271306ceca91ae4d6a"
+      }
+    ]
+  },
+  "sham": {
+    "archive": {
+      "contacts": 1,
+      "events": 17,
+      "final_hash": "0e2ccf3cf05292be814e7bb2c986440760303bc13f50b98a7e355309eac3436a",
+      "rewrites": 1,
+      "supplies": 0,
+      "verified": true
+    },
+    "rounds": [
+      {
+        "contacts": 1,
+        "event_seq": 6,
+        "mixed": 0,
+        "near_mixed": 0,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "gamma",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "gamma",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "round": 1,
+        "state_hash": "e65140942678a444b9c524c61fb0f5e1db5dc5f5414ed285770fc9fc45db92c2"
+      },
+      {
+        "contacts": 1,
+        "event_seq": 11,
+        "mixed": 0,
+        "near_mixed": 0,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "gamma",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "gamma",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "round": 2,
+        "state_hash": "18c04b4bc795011d2b61885863b710bfbd999bc702321d9d46f8186e4a774766"
+      },
+      {
+        "contacts": 1,
+        "event_seq": 16,
+        "mixed": 0,
+        "near_mixed": 0,
+        "observation": {
+          "free": true,
+          "present": true,
+          "shells": [
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "delta",
+                    1
+                  ],
+                  [
+                    "free",
+                    1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "delta",
+                [
+                  [
+                    "wire",
+                    0,
+                    1,
+                    "gamma",
+                    1
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "gamma",
+                [
+                  [
+                    "free",
+                    0
+                  ],
+                  [
+                    "wire",
+                    1,
+                    0,
+                    "delta",
+                    -1
+                  ],
+                  [
+                    "free",
+                    2
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "round": 3,
+        "state_hash": "0e2ccf3cf05292be814e7bb2c986440760303bc13f50b98a7e355309eac3436a"
+      }
+    ]
+  }
+}

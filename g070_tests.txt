@@ -1,0 +1,17 @@
+test_baseline_and_economy (test_g070.TestG070.test_baseline_and_economy) ... ok
+test_controls (test_g070.TestG070.test_controls) ... ok
+test_literal_schedule_enumeration (test_g070.TestG070.test_literal_schedule_enumeration) ... ok
+test_native_replay (test_g070.TestG070.test_native_replay) ... ok
+test_resources (test_g070.TestG070.test_resources) ... ok
+test_role_relative_restoration (test_g070.TestG070.test_role_relative_restoration) ... ok
+test_baselines (test_g069.TestG069.test_baselines) ... ok
+test_controls (test_g069.TestG069.test_controls) ... ok
+test_independent_unmemoized_schedules (test_g069.TestG069.test_independent_unmemoized_schedules) ... ok
+test_native_replay (test_g069.TestG069.test_native_replay) ... ok
+test_resource_accounting (test_g069.TestG069.test_resource_accounting) ... ok
+test_role_relative_restoration (test_g069.TestG069.test_role_relative_restoration) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 9.163s
+
+OK

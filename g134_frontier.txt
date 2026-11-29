@@ -1,0 +1,1 @@
+states 1445039 transitions 10326839 deadlocks 0 peak 76 normalized_returns 598032 max_spread 7

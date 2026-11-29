@@ -1,0 +1,19 @@
+test_bypass (test_g090.G090.test_bypass) ... ok
+test_full_reproduction (test_g090.G090.test_full_reproduction) ... exhaustive 548
+paired 96
+serial 6 50
+probes 24 18
+retention 200
+ok
+test_kernel (test_g090.G090.test_kernel) ... ok
+test_literal_and_independent_orders (test_g090.G090.test_literal_and_independent_orders) ... ok
+test_selective_retention (test_g090.G090.test_selective_retention) ... ok
+test_traces_and_material (test_g090.G090.test_traces_and_material) ... ok
+test_kernel (test_g089.G089.test_kernel) ... ok
+test_literal (test_g089.G089.test_literal) ... ok
+test_resource_limits (test_g089.G089.test_resource_limits) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 17.109s
+
+OK

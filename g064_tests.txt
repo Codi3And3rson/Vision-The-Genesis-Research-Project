@@ -1,0 +1,15 @@
+test_all_four_step_paths_and_cuts (test_g064.TestG064.test_all_four_step_paths_and_cuts) ... ok
+test_isomorphism_relabel_and_ports (test_g064.TestG064.test_isomorphism_relabel_and_ports) ... ok
+test_long_run_independent_replay (test_g064.TestG064.test_long_run_independent_replay) ... ok
+test_scaffold_audit (test_g064.TestG064.test_scaffold_audit) ... ok
+test_screen_reproduction (test_g064.TestG064.test_screen_reproduction) ... ok
+test_bypass (test_g063.TestG063.test_bypass) ... ok
+test_counts (test_g063.TestG063.test_counts) ... ok
+test_random_native_schedules (test_g063.TestG063.test_random_native_schedules) ... ok
+test_replay (test_g063.TestG063.test_replay) ... ok
+test_reproduction (test_g063.TestG063.test_reproduction) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.342s
+
+OK

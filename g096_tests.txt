@@ -1,0 +1,36 @@
+test_kernel (test_g096.G096.test_kernel) ... ok
+test_inherited_pumping (test_g096.G096.test_inherited_pumping) ... /mnt/data/g096_work/g096_pumping.py:80: ResourceWarning: unclosed file <_io.TextIOWrapper name='g095_cycle_growth.json' mode='r' encoding='utf-8'>
+  for r in json.load(open('g095_cycle_growth.json')):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_context_embedding (test_g096.G096.test_context_embedding) ... ok
+test_witnesses_and_retry (test_g096.G096.test_witnesses_and_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.549s
+
+OK
+test_small_exhaustion (test_g096.G096.test_small_exhaustion) ... ok
+test_small_pumping (test_g096.G096.test_small_pumping) ... /mnt/data/g096_work/g096_small_pumps.py:22: ResourceWarning: unclosed file <_io.TextIOWrapper name='g096_search_2.json' mode='r' encoding='utf-8'>
+  rows=[r for n in (2,3,4) for r in json.load(open(f'g096_search_{n}.json'))['rows'] if r['status']=='overflow']
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/g096_work/g096_small_pumps.py:22: ResourceWarning: unclosed file <_io.TextIOWrapper name='g096_search_3.json' mode='r' encoding='utf-8'>
+  rows=[r for n in (2,3,4) for r in json.load(open(f'g096_search_{n}.json'))['rows'] if r['status']=='overflow']
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/g096_work/g096_small_pumps.py:22: ResourceWarning: unclosed file <_io.TextIOWrapper name='g096_search_4.json' mode='r' encoding='utf-8'>
+  rows=[r for n in (2,3,4) for r in json.load(open(f'g096_search_{n}.json'))['rows'] if r['status']=='overflow']
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 17.134s
+
+OK
+test_g093 (test_g096.G096.test_g093) ... ok
+test_g086_4 (test_g096.G096.test_g086_4) ... ok
+test_g086_16 (test_g096.G096.test_g086_16) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.891s
+
+OK

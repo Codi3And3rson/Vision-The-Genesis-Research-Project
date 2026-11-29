@@ -1,0 +1,14 @@
+test_complete_experiment (test_g093.G093.test_complete_experiment) ... ok
+test_controls_and_lineage (test_g093.G093.test_controls_and_lineage) ... ok
+test_inherited_1 (test_g093.G093.test_inherited_1) ... ok
+test_inherited_16 (test_g093.G093.test_inherited_16) ... ok
+test_inherited_4 (test_g093.G093.test_inherited_4) ... ok
+test_kernel (test_g093.G093.test_kernel) ... ok
+test_literal (test_g093.G093.test_literal) ... ok
+test_same_environment (test_g093.G093.test_same_environment) ... ok
+test_traces (test_g093.G093.test_traces) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 14.607s
+
+OK

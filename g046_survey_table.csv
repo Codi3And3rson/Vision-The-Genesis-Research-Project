@@ -1,0 +1,9 @@
+mode,two_symbol_packet_designs,single_symbol_trials,valid_single_symbol_trials,preactivated_packet_trials,native_active_trials,ready_again_trials,native_splices,core_consumption_trials,core_changed_trials,counterexamples_to_stable_core,strict_binary_service_candidates
+mixed/mixed,928,1856,1796,208,1796,0,0,1856,1856,0,0
+one_aux/aux,3056,6112,5736,1824,1448,276,0,0,0,0,0
+one_aux/principal,3056,6112,5968,608,464,0,0,0,0,0,0
+one_principal/aux,3056,6112,5736,1824,1448,276,0,828,828,0,0
+one_principal/principal,3056,6112,5968,608,5968,0,0,6112,6112,0,0
+two_aux_same/two_aux,928,1856,1800,624,568,32,36,0,0,0,0
+two_aux_split/two_aux,928,1856,1800,624,568,32,36,0,0,0,0
+two_principal/mixed,928,1856,1800,208,1800,0,0,1856,1856,0,0

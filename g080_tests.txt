@@ -1,0 +1,16 @@
+test_active_counterexample (test_g080.TestG080.test_active_counterexample) ... ok
+test_archived_counts (test_g080.TestG080.test_archived_counts) ... ok
+test_calibration (test_g080.TestG080.test_calibration) ... ok
+test_delta_native_turnover (test_g080.TestG080.test_delta_native_turnover) ... ok
+test_inherited_baseline (test_g080.TestG080.test_inherited_baseline) ... ok
+test_replay_stratified (test_g080.TestG080.test_replay_stratified) ... ok
+test_calibration_and_literal (test_g079.TestG079.test_calibration_and_literal) ... ok
+test_best_replay_and_unsafe_branches (test_g079.TestG079.test_best_replay_and_unsafe_branches) ... ok
+test_cuts (test_g079.TestG079.test_cuts) ... ok
+test_boundary_graph_and_budget (test_g079.TestG079.test_boundary_graph_and_budget) ... ok
+test_integrated_baseline (test_g079.TestG079.test_integrated_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.588s
+
+OK

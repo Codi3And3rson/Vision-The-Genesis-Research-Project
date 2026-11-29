@@ -1,0 +1,61 @@
+{
+  "profiles": 344,
+  "outcomes": {
+    "population_cap": 264,
+    "round_cap": 80
+  },
+  "signatures": 141,
+  "endpoints": 177,
+  "rules": {
+    "gamma-delta": 44525,
+    "gamma-gamma": 13124,
+    "delta-delta": 15310
+  },
+  "annihilation_events": {
+    "connected": 28408,
+    "split": 25,
+    "extinct": 1
+  },
+  "observed_parent_returns": 0,
+  "audit": {
+    "profiles": 344,
+    "interactions": 72959,
+    "rounds": 4882,
+    "branch_occurrences": 50,
+    "distinct_branches": 33,
+    "branch_extinct": 1,
+    "branch_unresolved": 21,
+    "branch_renewing": 10,
+    "branch_nonempty_normal": 1,
+    "branch_replay_steps": 1357
+  },
+  "balance": {
+    "comparisons": 648,
+    "reachable_relaxation": 326
+  },
+  "shared": 22,
+  "shared_persistent_steps": 234,
+  "shared_other_steps": 80,
+  "search_outcomes": {
+    "capped": 8,
+    "hit": 2
+  },
+  "search_states": 963,
+  "search": {
+    "macro_trials": 4784,
+    "waste_erasures": 150,
+    "indexed_W": 150,
+    "indexed_C": 1666,
+    "possible": 13536,
+    "inventory_skipped": 1296,
+    "split_verified": 12240,
+    "hits_C": 1,
+    "hits_W": 1
+  },
+  "suffix_audit": {
+    "first": 4784,
+    "erase_trials": 150,
+    "last": 8299
+  },
+  "autonomous_reproduction": false
+}

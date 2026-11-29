@@ -1,0 +1,28 @@
+{
+  "panels": [
+    {
+      "counts": {
+        "all_changed": 1187,
+        "attempts": 10000,
+        "four_changed_unique": 158,
+        "four_unique": 5812,
+        "max_mutable": 3,
+        "valid_all_four": 7372
+      },
+      "seed": 38105
+    },
+    {
+      "counts": {
+        "all_changed": 1223,
+        "attempts": 10000,
+        "four_changed_unique": 172,
+        "four_unique": 5862,
+        "max_mutable": 3,
+        "valid_all_four": 7414
+      },
+      "seed": 38106
+    }
+  ],
+  "scope": "Seeded, nonexhaustive five-agent packets: four gamma/delta helper symbols, 1..7 random internal edges, no pre-contact active pair.",
+  "success_examples": []
+}

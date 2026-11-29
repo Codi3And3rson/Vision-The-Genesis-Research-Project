@@ -1,0 +1,11 @@
+START early 20 modules
+RESULT early True 330 seconds 24.33
+START middle 6 modules
+RESULT middle True 143 seconds 12.05
+START recent_A 6 modules
+RESULT recent_A True 145 seconds 6.97
+START recent_B 6 modules
+RESULT recent_B True 172 seconds 1.57
+START recent_C 13 modules
+RESULT recent_C True 633 seconds 35.69
+COMPLETE 1423

@@ -1,0 +1,14 @@
+test_all_baselines (test_g085.TestG085.test_all_baselines) ... ok
+test_controls (test_g085.TestG085.test_controls) ... ok
+test_cuts (test_g085.TestG085.test_cuts) ... ok
+test_economy_screen (test_g085.TestG085.test_economy_screen) ... ok
+test_literal_one_stage (test_g085.TestG085.test_literal_one_stage) ... ok
+test_trace_replay (test_g085.TestG085.test_trace_replay) ... ok
+test_poset_and_native_last_event (test_g084.TestG084.test_poset_and_native_last_event) ... ok
+test_native_trace_and_resources (test_g084.TestG084.test_native_trace_and_resources) ... ok
+test_all_controls (test_g084.TestG084.test_all_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 16.487s
+
+OK

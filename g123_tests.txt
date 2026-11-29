@@ -1,0 +1,15 @@
+test_kernel (test_g123.G123.test_kernel) ... ok
+test_native_replays (test_g123.G123.test_native_replays) ... ok
+test_plain_witnesses (test_g123.G123.test_plain_witnesses) ... ok
+test_routing (test_g123.G123.test_routing) ... ok
+test_search_coverage (test_g123.G123.test_search_coverage) ... ok
+test_symbolic_controls (test_g123.G123.test_symbolic_controls) ... ok
+test_transport_cycle (test_g123.G123.test_transport_cycle) ... ok
+test_weaker_return (test_g123.G123.test_weaker_return) ... ok
+test_g086 (test_g115.G115.test_g086) ... ok
+test_g093 (test_g115.G115.test_g093) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 20.649s
+
+OK

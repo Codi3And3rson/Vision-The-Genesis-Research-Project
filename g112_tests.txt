@@ -1,0 +1,15 @@
+test_batch (test_g112.G112.test_batch) ... ok
+test_controls (test_g112.G112.test_controls) ... ok
+test_g086 (test_g112.G112.test_g086) ... ok
+test_g093 (test_g112.G112.test_g093) ... ok
+test_kernel (test_g112.G112.test_kernel) ... ok
+test_macros (test_g112.G112.test_macros) ... ok
+test_nonlinear (test_g112.G112.test_nonlinear) ... ok
+test_replay (test_g112.G112.test_replay) ... ok
+test_target (test_g112.G112.test_target) ... ok
+test_traps (test_g112.G112.test_traps) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 20.663s
+
+OK

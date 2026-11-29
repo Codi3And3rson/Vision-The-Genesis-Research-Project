@@ -1,0 +1,506 @@
+{
+  "both_terminal_peer_auxiliaries_free": 0,
+  "both_terminal_peer_principals": 0,
+  "both_terminal_peers_native_born": 0,
+  "candidate_designs": 2112,
+  "exact_aux_invariant": 418,
+  "examples": [
+    {
+      "added_edges": [],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        null
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        null
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        null
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        null
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            4,
+            2
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        null
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        null
+      ]
+    },
+    {
+      "added_edges": [],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        "gamma"
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        "gamma"
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        "gamma"
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        "gamma"
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            2
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        "gamma"
+      ]
+    },
+    {
+      "added_edges": [
+        [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "observations": {
+        "DD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "DG": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GD": {
+          "peer_port": 2,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "GG": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "delta"
+        }
+      },
+      "receiver": [
+        "gamma",
+        "gamma",
+        "gamma",
+        "gamma"
+      ]
+    }
+  ],
+  "family": "G050 sender + up to two extra local edges, fixed normalizer pair",
+  "objective": "G-053",
+  "restrictions": "Only sampled 9/10-agent receivers with fixed two-wire normalizer; no theorem",
+  "surviving_linked_NAND_witnesses": 364,
+  "valid_four_world_pairs": 1916
+}

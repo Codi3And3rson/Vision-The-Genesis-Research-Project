@@ -1,0 +1,5261 @@
+{
+  "contract": "single auxiliary contact to quiescent connected 3-agent seed; gamma/delta message; two gamma/delta helpers; all labeled partial matchings of eight remaining packet ports; active pairs in packet permitted and separately labeled",
+  "counts": {
+    "active_and_released": 196,
+    "dormant_packet_trials": 4288,
+    "invalid_designs": 304,
+    "preactive_packet_trials": 1216,
+    "single_trials": 5504,
+    "trials_dock_released": 196,
+    "trials_native_rewrites": 1216,
+    "two_branch_designs": 3056,
+    "valid_two_branch_designs": 2752
+  },
+  "examples": {
+    "passive": {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [],
+      "symbol": "gamma",
+      "trial": {
+        "dock_released": false,
+        "helper_symbols": [
+          "gamma",
+          "gamma"
+        ],
+        "native_rewrites": 0,
+        "original_agents_preserved": true,
+        "packet_active_before_contact": false,
+        "root_aux_2_token": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "seed_interior_unchanged": true,
+        "shape": [],
+        "symbol": "gamma",
+        "terminal_dock_token": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "terminal_hash": "fd1206a495a7a90e74641321e2f219b0e2e568c8b904cf03d870c61e95ae1ef3",
+        "terminal_quiescent": true,
+        "valid": true
+      }
+    },
+    "preactive_occupied": {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          0,
+          2
+        ]
+      ],
+      "symbol": "delta",
+      "trial": {
+        "dock_released": false,
+        "helper_symbols": [
+          "gamma",
+          "gamma"
+        ],
+        "native_rewrites": 1,
+        "original_agents_preserved": true,
+        "packet_active_before_contact": true,
+        "root_aux_2_token": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "seed_interior_unchanged": true,
+        "shape": [
+          [
+            0,
+            2
+          ]
+        ],
+        "symbol": "delta",
+        "terminal_dock_token": {
+          "peer_port": 0,
+          "status": "linked",
+          "symbol": "gamma"
+        },
+        "terminal_hash": "82ec80e33b6d3fd25f33a56f9b0ef631d7ac7c50973b27f7264d3c992c6d9796",
+        "terminal_quiescent": true,
+        "valid": true
+      }
+    },
+    "preactive_released": {
+      "helpers": [
+        "gamma",
+        "gamma"
+      ],
+      "shape": [
+        [
+          0,
+          2
+        ]
+      ],
+      "symbol": "gamma",
+      "trial": {
+        "dock_released": true,
+        "helper_symbols": [
+          "gamma",
+          "gamma"
+        ],
+        "native_rewrites": 1,
+        "original_agents_preserved": true,
+        "packet_active_before_contact": true,
+        "root_aux_2_token": {
+          "peer_port": 1,
+          "status": "linked",
+          "symbol": "delta"
+        },
+        "seed_interior_unchanged": true,
+        "shape": [
+          [
+            0,
+            2
+          ]
+        ],
+        "symbol": "gamma",
+        "terminal_dock_token": {
+          "status": "free"
+        },
+        "terminal_hash": "a69a71acaf81c50bd0eec4261c55285c7d37c21f639bc0f36bf184ff2179bfd8",
+        "terminal_quiescent": true,
+        "valid": true
+      }
+    }
+  },
+  "experiment": "G-042 auxiliary boundary enumeration",
+  "fixed_principal_control": {
+    "final_state": {
+      "agents": [
+        [
+          4,
+          "delta"
+        ],
+        [
+          9,
+          "delta"
+        ],
+        [
+          10,
+          "delta"
+        ],
+        [
+          11,
+          "gamma"
+        ]
+      ],
+      "capacity": 4096,
+      "format": "genesis-ic-0.1",
+      "fuel": 4092,
+      "next_id": 13,
+      "tick": 4,
+      "wires": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        [
+          [
+            9,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        [
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            2
+          ]
+        ]
+      ]
+    },
+    "generated_delta_gates": 3,
+    "initial_state": {
+      "agents": [
+        [
+          1,
+          "gamma"
+        ],
+        [
+          2,
+          "delta"
+        ],
+        [
+          3,
+          "delta"
+        ],
+        [
+          4,
+          "delta"
+        ],
+        [
+          5,
+          "gamma"
+        ]
+      ],
+      "capacity": 4096,
+      "format": "genesis-ic-0.1",
+      "fuel": 4096,
+      "next_id": 6,
+      "tick": 0,
+      "wires": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      ]
+    },
+    "native_events": [
+      {
+        "after_hash": "6ca5d724e0baa36f26c4dabe802e5604c16dd6caee3b62b0a0b71796916b14ef",
+        "pair": [
+          1,
+          6
+        ],
+        "rule": "gamma-gamma"
+      },
+      {
+        "after_hash": "b172d3f6cf01e0b6b574d811be3b680e6a10966092ea9dac3f4c96eabfe26256",
+        "pair": [
+          2,
+          8
+        ],
+        "rule": "delta-delta"
+      },
+      {
+        "after_hash": "ef21376ad85ccf5a9bf04c7dcb3ab9378a919d5f3fe98789c5db4ae1b1d50d7b",
+        "pair": [
+          3,
+          7
+        ],
+        "rule": "gamma-delta"
+      },
+      {
+        "after_hash": "a38127b5d031cd6c70a972ca0426399062aa60a9dd5499b4e5523461a4192742",
+        "pair": [
+          5,
+          12
+        ],
+        "rule": "gamma-gamma"
+      }
+    ],
+    "native_rewrites": 4,
+    "original_gate_consumed": true,
+    "packet_ids": [
+      6,
+      7,
+      8
+    ],
+    "same_gate_address_can_be_reused": false
+  },
+  "no_seed_interior_change_observed": true,
+  "repeated_dock_32": {
+    "final_state": {
+      "agents": [
+        [
+          1,
+          "delta"
+        ],
+        [
+          2,
+          "gamma"
+        ],
+        [
+          3,
+          "delta"
+        ]
+      ],
+      "capacity": 256,
+      "format": "genesis-ic-0.1",
+      "fuel": 468,
+      "next_id": 68,
+      "tick": 32,
+      "wires": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ]
+    },
+    "fixed_dock_reused": true,
+    "host_injected_preactive_packet": true,
+    "initial_state": {
+      "agents": [
+        [
+          1,
+          "delta"
+        ],
+        [
+          2,
+          "gamma"
+        ],
+        [
+          3,
+          "delta"
+        ]
+      ],
+      "capacity": 256,
+      "format": "genesis-ic-0.1",
+      "fuel": 500,
+      "next_id": 4,
+      "tick": 0,
+      "wires": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ]
+    },
+    "native_rewrites": 32,
+    "pulses": 32,
+    "root_readout_stored_messages": false,
+    "seed_agents_still_three": true,
+    "seed_interior_identical": true,
+    "stages": [
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              4,
+              "gamma"
+            ],
+            [
+              5,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 500,
+          "next_id": 6,
+          "tick": 0,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                5,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "0651f0936e8a362fa416c5f1b9a3b8cfb7cd4f1da13f6364634a91d96fe931a7",
+            "pair": [
+              4,
+              5
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 499,
+          "next_id": 6,
+          "tick": 1,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 1
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              6,
+              "gamma"
+            ],
+            [
+              7,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 499,
+          "next_id": 8,
+          "tick": 1,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                6,
+                0
+              ],
+              [
+                7,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "6b6dc6b9da784e178d03bdd941b4a7ee61c334f6e96f945eb8917febc941bdf1",
+            "pair": [
+              6,
+              7
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 498,
+          "next_id": 8,
+          "tick": 2,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 2
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              8,
+              "gamma"
+            ],
+            [
+              9,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 498,
+          "next_id": 10,
+          "tick": 2,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                8,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "93a323baaf682a1f73c28c36446a6469eadf347f98d4da01afee4ba302e91590",
+            "pair": [
+              8,
+              9
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 497,
+          "next_id": 10,
+          "tick": 3,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 3
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              10,
+              "gamma"
+            ],
+            [
+              11,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 497,
+          "next_id": 12,
+          "tick": 3,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                10,
+                0
+              ],
+              [
+                11,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "32b231923bb968475727aa5730d9401d5b4827bf8a81a7321c29c76b5fc2da2f",
+            "pair": [
+              10,
+              11
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 496,
+          "next_id": 12,
+          "tick": 4,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 4
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              12,
+              "gamma"
+            ],
+            [
+              13,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 496,
+          "next_id": 14,
+          "tick": 4,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                12,
+                0
+              ],
+              [
+                13,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "e3b2219c347815e423019cf0b3766078b28d16b3707ae4ef29960427d538c6e3",
+            "pair": [
+              12,
+              13
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 495,
+          "next_id": 14,
+          "tick": 5,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 5
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              14,
+              "gamma"
+            ],
+            [
+              15,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 495,
+          "next_id": 16,
+          "tick": 5,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                14,
+                0
+              ],
+              [
+                15,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "d5a67b66e525072eab8e1ee1bd1d4e99bfcef1e5b101dd403275ab349ceb0260",
+            "pair": [
+              14,
+              15
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 494,
+          "next_id": 16,
+          "tick": 6,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 6
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              16,
+              "gamma"
+            ],
+            [
+              17,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 494,
+          "next_id": 18,
+          "tick": 6,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                16,
+                0
+              ],
+              [
+                17,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "ab6f5f3ddb99172e669362baea9abf6ff035a2646230f0ae19367d73bf72e568",
+            "pair": [
+              16,
+              17
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 493,
+          "next_id": 18,
+          "tick": 7,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 7
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              18,
+              "gamma"
+            ],
+            [
+              19,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 493,
+          "next_id": 20,
+          "tick": 7,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                18,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                18,
+                0
+              ],
+              [
+                19,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "aef28e65f294ae4c8acfd6e520fb9224f351339eb0efd6a7d4e81c6001a078cf",
+            "pair": [
+              18,
+              19
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 492,
+          "next_id": 20,
+          "tick": 8,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 8
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              20,
+              "gamma"
+            ],
+            [
+              21,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 492,
+          "next_id": 22,
+          "tick": 8,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                20,
+                0
+              ],
+              [
+                21,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "5a3c8f1524fc0972c2d7482d7b908cbcc6c983ecd0d9332484826d62189c8c50",
+            "pair": [
+              20,
+              21
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 491,
+          "next_id": 22,
+          "tick": 9,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 9
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              22,
+              "gamma"
+            ],
+            [
+              23,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 491,
+          "next_id": 24,
+          "tick": 9,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                22,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                22,
+                0
+              ],
+              [
+                23,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "6627d3f73b4286c385941f9985efa7ce8b0d3c0bf580b7136f4d6dcf85ae6894",
+            "pair": [
+              22,
+              23
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 490,
+          "next_id": 24,
+          "tick": 10,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 10
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              24,
+              "gamma"
+            ],
+            [
+              25,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 490,
+          "next_id": 26,
+          "tick": 10,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                24,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                24,
+                0
+              ],
+              [
+                25,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "062b66e847d656c69ea46ec7a085f318fe0f4139d4dccd4a665dbafc065f23d8",
+            "pair": [
+              24,
+              25
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 489,
+          "next_id": 26,
+          "tick": 11,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 11
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              26,
+              "gamma"
+            ],
+            [
+              27,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 489,
+          "next_id": 28,
+          "tick": 11,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                26,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                26,
+                0
+              ],
+              [
+                27,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "adbfbd31e3c95d75553ffc6ce36da6473b9f2af73540b669b411a268a671454a",
+            "pair": [
+              26,
+              27
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 488,
+          "next_id": 28,
+          "tick": 12,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 12
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              28,
+              "gamma"
+            ],
+            [
+              29,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 488,
+          "next_id": 30,
+          "tick": 12,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                28,
+                0
+              ],
+              [
+                29,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "7b41d5e0d90908afe59a562d5c5433b20a27f0a77379ea8692fe558ba77f092d",
+            "pair": [
+              28,
+              29
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 487,
+          "next_id": 30,
+          "tick": 13,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 13
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              30,
+              "gamma"
+            ],
+            [
+              31,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 487,
+          "next_id": 32,
+          "tick": 13,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                30,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                30,
+                0
+              ],
+              [
+                31,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "d52e8ab44f26723c39a0dbbeca0e4d6b8028037404eea114ba54aedf18f1e1a8",
+            "pair": [
+              30,
+              31
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 486,
+          "next_id": 32,
+          "tick": 14,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 14
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              32,
+              "gamma"
+            ],
+            [
+              33,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 486,
+          "next_id": 34,
+          "tick": 14,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                32,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                32,
+                0
+              ],
+              [
+                33,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "4b8b9489e333b2e3c37d4b59426ad6174d34a3c738c8289421037af70ee20aa7",
+            "pair": [
+              32,
+              33
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 485,
+          "next_id": 34,
+          "tick": 15,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 15
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              34,
+              "gamma"
+            ],
+            [
+              35,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 485,
+          "next_id": 36,
+          "tick": 15,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                34,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                34,
+                0
+              ],
+              [
+                35,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "c6f399d90c978d4d3613d4a8a232583313632316073b2ef2854a33b47d45f8de",
+            "pair": [
+              34,
+              35
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 484,
+          "next_id": 36,
+          "tick": 16,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 16
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              36,
+              "gamma"
+            ],
+            [
+              37,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 484,
+          "next_id": 38,
+          "tick": 16,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                36,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                36,
+                0
+              ],
+              [
+                37,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "d5cacd41dfab764cd86dc276de892328fbcac17cce01e96e2b392e79b09ce19a",
+            "pair": [
+              36,
+              37
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 483,
+          "next_id": 38,
+          "tick": 17,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 17
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              38,
+              "gamma"
+            ],
+            [
+              39,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 483,
+          "next_id": 40,
+          "tick": 17,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                38,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                38,
+                0
+              ],
+              [
+                39,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "10fbc98aa122cef51b04ab1dc1835a5a4492946860ede3d759211111d8b9c4e8",
+            "pair": [
+              38,
+              39
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 482,
+          "next_id": 40,
+          "tick": 18,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 18
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              40,
+              "gamma"
+            ],
+            [
+              41,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 482,
+          "next_id": 42,
+          "tick": 18,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                40,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                40,
+                0
+              ],
+              [
+                41,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "e448f4ec9f1af5c53160a1a9ff61319a41fa445c1f3137778b143a500885afa8",
+            "pair": [
+              40,
+              41
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 481,
+          "next_id": 42,
+          "tick": 19,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 19
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              42,
+              "gamma"
+            ],
+            [
+              43,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 481,
+          "next_id": 44,
+          "tick": 19,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                42,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                42,
+                0
+              ],
+              [
+                43,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "1be786ae5f1235e5c290b5d8c391ee77fcf5810cfd03a59d7cadb009cf818f90",
+            "pair": [
+              42,
+              43
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 480,
+          "next_id": 44,
+          "tick": 20,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 20
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              44,
+              "gamma"
+            ],
+            [
+              45,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 480,
+          "next_id": 46,
+          "tick": 20,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                44,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                44,
+                0
+              ],
+              [
+                45,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "a2e1987a7b5cc0f7af9a2e40848f220ab342ce1a4fe9889b39eb4f6a2da22d8f",
+            "pair": [
+              44,
+              45
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 479,
+          "next_id": 46,
+          "tick": 21,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 21
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              46,
+              "gamma"
+            ],
+            [
+              47,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 479,
+          "next_id": 48,
+          "tick": 21,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                46,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                46,
+                0
+              ],
+              [
+                47,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "5addff49339eba8d802c2af760650963675e63568b1b96de604c8932b330d624",
+            "pair": [
+              46,
+              47
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 478,
+          "next_id": 48,
+          "tick": 22,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 22
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              48,
+              "gamma"
+            ],
+            [
+              49,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 478,
+          "next_id": 50,
+          "tick": 22,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                48,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                48,
+                0
+              ],
+              [
+                49,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "328d5041e09ce86d05686246dc29ef33c554094b18ab3cd4325a9c1a35e6a669",
+            "pair": [
+              48,
+              49
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 477,
+          "next_id": 50,
+          "tick": 23,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 23
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              50,
+              "gamma"
+            ],
+            [
+              51,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 477,
+          "next_id": 52,
+          "tick": 23,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                50,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                50,
+                0
+              ],
+              [
+                51,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "e67fc67d953a838c48ca950940a940c52b67477ba0385c0410ce47ddd34fa05b",
+            "pair": [
+              50,
+              51
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 476,
+          "next_id": 52,
+          "tick": 24,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 24
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              52,
+              "gamma"
+            ],
+            [
+              53,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 476,
+          "next_id": 54,
+          "tick": 24,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                52,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                52,
+                0
+              ],
+              [
+                53,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "f53aa3b477c08fb6ffd6cb96662fd88cbd5ccf600c24248f8159e723baed622c",
+            "pair": [
+              52,
+              53
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 475,
+          "next_id": 54,
+          "tick": 25,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 25
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              54,
+              "gamma"
+            ],
+            [
+              55,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 475,
+          "next_id": 56,
+          "tick": 25,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                54,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                54,
+                0
+              ],
+              [
+                55,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "1c4ffb993a43ccf4248092cf4b155656a4bb1e8d45329f2a34f724e132ff00d3",
+            "pair": [
+              54,
+              55
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 474,
+          "next_id": 56,
+          "tick": 26,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 26
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              56,
+              "gamma"
+            ],
+            [
+              57,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 474,
+          "next_id": 58,
+          "tick": 26,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                56,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                56,
+                0
+              ],
+              [
+                57,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "b8983e400b9f45e028d886154b0330054d66893df0f2d61877378f33e1adb81e",
+            "pair": [
+              56,
+              57
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 473,
+          "next_id": 58,
+          "tick": 27,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 27
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              58,
+              "gamma"
+            ],
+            [
+              59,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 473,
+          "next_id": 60,
+          "tick": 27,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                58,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                58,
+                0
+              ],
+              [
+                59,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "65c70bca35c1e9f7dc5ca82436a07726afa796ee99fe6b502438c43548dd0dcd",
+            "pair": [
+              58,
+              59
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 472,
+          "next_id": 60,
+          "tick": 28,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 28
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              60,
+              "gamma"
+            ],
+            [
+              61,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 472,
+          "next_id": 62,
+          "tick": 28,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                60,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                60,
+                0
+              ],
+              [
+                61,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "c1d8bee1ed4d0053f65d514616b50cccd03188773482e8d344d568df07abe5b8",
+            "pair": [
+              60,
+              61
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 471,
+          "next_id": 62,
+          "tick": 29,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 29
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              62,
+              "gamma"
+            ],
+            [
+              63,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 471,
+          "next_id": 64,
+          "tick": 29,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                62,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                62,
+                0
+              ],
+              [
+                63,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "57dfd48ec384e1df6c470ead4977c95816d12ca8736498a85eaa19b7fd66b78f",
+            "pair": [
+              62,
+              63
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 470,
+          "next_id": 64,
+          "tick": 30,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 30
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              64,
+              "gamma"
+            ],
+            [
+              65,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 470,
+          "next_id": 66,
+          "tick": 30,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                64,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                64,
+                0
+              ],
+              [
+                65,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "2bcd83935796ee1d26bf853a15462297352fc9491ab01f80ad45d04816c2ffe8",
+            "pair": [
+              64,
+              65
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 469,
+          "next_id": 66,
+          "tick": 31,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 31
+      },
+      {
+        "contacted_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ],
+            [
+              66,
+              "gamma"
+            ],
+            [
+              67,
+              "gamma"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 469,
+          "next_id": 68,
+          "tick": 31,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                66,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              [
+                66,
+                0
+              ],
+              [
+                67,
+                0
+              ]
+            ]
+          ]
+        },
+        "events": [
+          {
+            "after_hash": "2d6e167881a3652cf780c485b6eb05d37878fa970e6508dea732442db939f006",
+            "pair": [
+              66,
+              67
+            ],
+            "rule": "gamma-gamma"
+          }
+        ],
+        "final_state": {
+          "agents": [
+            [
+              1,
+              "delta"
+            ],
+            [
+              2,
+              "gamma"
+            ],
+            [
+              3,
+              "delta"
+            ]
+          ],
+          "capacity": 256,
+          "format": "genesis-ic-0.1",
+          "fuel": 468,
+          "next_id": 68,
+          "tick": 32,
+          "wires": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        },
+        "fixed_dock_free": true,
+        "native_rewrites": 1,
+        "packet_was_active_before_docking": true,
+        "seed_observation_unchanged": true,
+        "stage": 32
+      }
+    ]
+  },
+  "result_not_general_nogo_beyond_protocol": true
+}

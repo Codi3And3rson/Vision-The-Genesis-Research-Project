@@ -1,0 +1,75 @@
+{
+  "matched_interface_replays": [
+    {
+      "parent": "72",
+      "signal": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "output": "gamma",
+      "daughter_ceiling": 112,
+      "native_prefix": 24,
+      "random_steps": 1024,
+      "random_peak": 110,
+      "root_upper_bound": 266
+    },
+    {
+      "parent": "72",
+      "signal": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "output": "delta",
+      "daughter_ceiling": 128,
+      "native_prefix": 21,
+      "random_steps": 1024,
+      "random_peak": 104,
+      "root_upper_bound": 240
+    },
+    {
+      "parent": "371",
+      "signal": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "output": "gamma",
+      "daughter_ceiling": 112,
+      "native_prefix": 16,
+      "random_steps": 1024,
+      "random_peak": 110,
+      "root_upper_bound": 264
+    }
+  ],
+  "blind_growth_replays": [
+    {
+      "parent": "parent",
+      "prefix": 191,
+      "pump": 8,
+      "increase": 16
+    },
+    {
+      "parent": "371",
+      "prefix": 177,
+      "pump": 8,
+      "increase": 16
+    }
+  ]
+}

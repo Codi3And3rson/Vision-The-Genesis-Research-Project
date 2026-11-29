@@ -1,0 +1,93 @@
+{
+  "stats": {
+    "ideals": 4154,
+    "native_ideals": 4067,
+    "minima_checks": 1330
+  },
+  "rows": [
+    {
+      "label": "phase:9",
+      "K": 1,
+      "ideals": 56,
+      "signatures": 79,
+      "reachable": 79
+    },
+    {
+      "label": "phase:21",
+      "K": 1,
+      "ideals": 19,
+      "signatures": 79,
+      "reachable": 79
+    },
+    {
+      "label": "phase:26",
+      "K": 1,
+      "ideals": 32,
+      "signatures": 90,
+      "reachable": 90
+    },
+    {
+      "label": "phase:41",
+      "K": 1,
+      "ideals": 56,
+      "signatures": 79,
+      "reachable": 79
+    },
+    {
+      "label": "phase:42",
+      "K": 1,
+      "ideals": 82,
+      "signatures": 86,
+      "reachable": 86
+    },
+    {
+      "label": "random:15",
+      "K": 2,
+      "ideals": 18,
+      "signatures": 70,
+      "reachable": 70
+    },
+    {
+      "label": "active:18",
+      "K": 0,
+      "ideals": 723,
+      "signatures": 143,
+      "reachable": 143
+    },
+    {
+      "label": "mixed:12",
+      "K": 0,
+      "ideals": 617,
+      "signatures": 141,
+      "reachable": 141
+    },
+    {
+      "label": "mixed:12:0",
+      "K": 0,
+      "ideals": 617,
+      "signatures": 143,
+      "reachable": 143
+    },
+    {
+      "label": "mixed:12:1",
+      "K": 0,
+      "ideals": 612,
+      "signatures": 137,
+      "reachable": 137
+    },
+    {
+      "label": "mixed:12:3",
+      "K": 1,
+      "ideals": 682,
+      "signatures": 148,
+      "reachable": 148
+    },
+    {
+      "label": "mixed:12:9",
+      "K": 0,
+      "ideals": 553,
+      "signatures": 135,
+      "reachable": 135
+    }
+  ]
+}

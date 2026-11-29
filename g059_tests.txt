@@ -1,0 +1,10 @@
+test_all_orders (test_g059.TestG059.test_all_orders) ... ok
+test_cuts (test_g059.TestG059.test_cuts) ... ok
+test_initial_dormancy (test_g059.TestG059.test_initial_dormancy) ... ok
+test_reproduce (test_g059.TestG059.test_reproduce) ... ok
+test_shared (test_g059.TestG059.test_shared) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.502s
+
+OK
