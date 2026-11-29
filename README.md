@@ -18,7 +18,7 @@ The founding rules remain unchanged across the research series. See [the foundat
 
 ## Get started
 
-Install Git and Python 3. These instructions were checked with **Python 3.14.4**. The core demo and G-213 checks use only Python's standard library; no `pip install` step is needed for these commands.
+Install Git and Python 3. These instructions were checked with **Python 3.14.4**. The core demo and G-213/G-214 checks use only Python's standard library; no `pip install` step is needed for these commands.
 
 ```powershell
 git clone https://github.com/Codi3And3rson/Vision-The-Genesis-Research-Project.git
@@ -56,7 +56,7 @@ python -S genesis_kernel.py --help
 ## Run the tests
 
 For the branch, commit, and pull request workflow, see [CONTRIBUTING.md](CONTRIBUTING.md).
-GitHub Actions runs the core and G-213 checks on pushes and pull requests into `main`.
+GitHub Actions runs the core, G-213, and G-214 checks on pushes and pull requests into `main`.
 
 Start with the 11 core engine and archive tests:
 
@@ -64,15 +64,15 @@ Start with the 11 core engine and archive tests:
 python -S -m unittest -v test_genesis
 ```
 
-Check the latest included experiment together with the core engine:
+Run the same core and experiment checks as GitHub Actions:
 
 ```powershell
-python -S -m unittest -v test_g213 test_genesis
+python -S -m unittest -v test_g214 test_g213 test_genesis
 ```
 
-This runs 17 tests using the supplied G-213 evidence. Older experiments have their own instructions in `README_G###.md`; consult those before running historical probes or release verifiers.
+This runs 23 tests using the supplied G-213 and G-214 evidence. See [README_G214.md](README_G214.md) for the G-214 findings and reproduction commands. Older experiments have their own instructions in `README_G###.md`; consult those before running historical probes or release verifiers.
 
-## Reproduce the latest experiment: G-213
+## Reproduce G-213
 
 G-213 asks whether a branching gate can reliably finish restoring itself before the next input starts being processed, regardless of the order of valid changes.
 

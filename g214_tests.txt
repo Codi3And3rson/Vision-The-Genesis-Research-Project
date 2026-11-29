@@ -1,0 +1,22 @@
+test_all_native_edges_and_explicit_quotient_bijections (test_g214.G214Tests.test_all_native_edges_and_explicit_quotient_bijections) ... ok
+test_complete_residual_dependency_table (test_g214.G214Tests.test_complete_residual_dependency_table) ... ok
+test_counterexamples_native_ledgers_and_frozen_cycles (test_g214.G214Tests.test_counterexamples_native_ledgers_and_frozen_cycles) ... ok
+test_independent_path_count_and_terminal_contract (test_g214.G214Tests.test_independent_path_count_and_terminal_contract) ... ok
+test_integrated_module_identical_inputs_and_resources (test_g214.G214Tests.test_integrated_module_identical_inputs_and_resources) ... ok
+test_unchanged_kernel_and_predecessor_artifacts (test_g214.G214Tests.test_unchanged_kernel_and_predecessor_artifacts) ... ok
+test_independent_rewrite_order (test_genesis.ArchiveTests.test_independent_rewrite_order) ... ok
+test_rejects_forged_world_transition (test_genesis.ArchiveTests.test_rejects_forged_world_transition) ... ok
+test_tampering_detected (test_genesis.ArchiveTests.test_tampering_detected) ... ok
+test_transactional_persistence_and_full_replay (test_genesis.ArchiveTests.test_transactional_persistence_and_full_replay) ... ok
+test_annihilation_connectivity (test_genesis.RewriteTests.test_annihilation_connectivity) ... ok
+test_capacity_fuel (test_genesis.RewriteTests.test_capacity_fuel) ... ok
+test_erasure_propagates (test_genesis.RewriteTests.test_erasure_propagates) ... ok
+test_free_ports_and_restore (test_genesis.RewriteTests.test_free_ports_and_restore) ... ok
+test_gamma_delta_feedback_loop (test_genesis.RewriteTests.test_gamma_delta_feedback_loop) ... ok
+test_reverse_order (test_genesis.RewriteTests.test_reverse_order) ... ok
+test_six_rules (test_genesis.RewriteTests.test_six_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.397s
+
+OK

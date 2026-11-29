@@ -72,6 +72,73 @@ def local_obstructions():
             "cleanup_only_counterexample": cleanup_counter, "frozen_auxiliary_cycles": frozen}
 
 
+def residual_convergence(graph):
+    """Read-only extraction of the remaining four-leaf completion square.
+
+All states come from the unfiltered complete graph. No operation is disabled.
+"""
+    assert graph["complete"]
+    states, rows, unsafe_frontier = [], [], []
+    roles = graph["roles"]
+    anchors = set(roles["anchors"].values())
+    first = roles["packets"][0]
+    hport = tuple(roles["entries"][1]["helper"])
+    for node in graph["nodes"]:
+        parent = node["parent"]
+        if parent is None:
+            u = Universe.from_state(graph["initial"])
+        else:
+            u = Universe.from_state(states[parent["from"]].state())
+            native_event(u, parent["pair"])
+        states.append(u)
+        b = node["boundaries"][0]
+        if b["tail_intact"] and b["active_tail_pairs"] and not b["exact"]:
+            unsafe_frontier.append(node["id"])
+        gammas = {a for a, s in u.agents.items() if s == "gamma"} - anchors
+        if not b["tail_intact"] or len(gammas) != 5 or set(roles["module"]) & set(u.agents):
+            continue
+        hp = u.wires.get(hport)
+        if hp is None or hp[1] != 2 or hp[0] not in gammas:
+            continue
+        h = hp[0]
+        a, ap = u.wires[(h, 1)]
+        left, lp = u.wires[(a, 1)]
+        right, rp = u.wires[(a, 2)]
+        tree = {h, a, left, right}
+        if (ap, lp, rp) != (0, 0, 0) or len(tree) != 4 or not tree <= gammas:
+            continue
+        c = next(iter(gammas - tree))
+        if u.wires.get((c, 1)) != (c, 2):
+            continue
+        pending = {name for name, agent in zip(("D", "T", "R", "S", "X", "Y", "Z", "W"), first)
+                   if agent in u.agents}
+        assert pending <= {"X", "Y", "Z", "W"}
+        completed = {"X", "Y", "Z", "W"} - pending
+        active = {a for pair in b["active_tail_pairs"] for a in pair}
+        core = roles["entries"][1]["core"][0] in active
+        gate = roles["entries"][1]["gate_root"][0] in active
+        assert core == ({"X", "W"} <= completed)
+        assert gate == ({"Y", "Z"} <= completed)
+        assert b["exact"] == (not pending)
+        assert len(u.agents) == 20 + 2 * len(pending)
+        rows.append({"node": node["id"], "events": node["depth"],
+                     "completed_leaves": sorted(completed), "pending_leaves": sorted(pending),
+                     "core_enabled": core, "gate_entry_enabled": gate, "exact_boundary": b["exact"],
+                     "remaining_agents": len(u.agents)})
+    assert len(rows) == 16 and len({tuple(row["completed_leaves"]) for row in rows}) == 16
+    assert set(unsafe_frontier) <= {row["node"] for row in rows}
+    base = next(row for row in rows if not row["completed_leaves"])
+    node, trace = graph["nodes"][base["node"]], []
+    while node["parent"] is not None:
+        trace.append(node["parent"]["pair"])
+        node = graph["nodes"][node["parent"]["from"]]
+    return {"domain": "Intact future packet; all old module agents gone; exactly the renewed core loop and four-Gamma helper/tree skeleton remain as non-anchor Gammas, with helper port attached.",
+            "rows": rows, "unsafe_intact_frontier_nodes": unsafe_frontier,
+            "all_first_unsafe_exposures_covered": True,
+            "base_witness": replay(graph["initial"], roles, list(reversed(trace))),
+            "native_release_formula": {"core": "X and W", "gate_entry": "Y and Z", "exact_renewal": "X and Y and Z and W"}}
+
+
 def run():
     results = {"integrated": explore(integrated_build)}
     for mode in ("parallel", "crossed"):
@@ -79,12 +146,13 @@ def run():
     graphs = {name: result.pop("graph") for name, result in results.items()}
     evidence = {"schema": "genesis-g214-convergence-v1", "experiments": results,
                 "local_obstructions": local_obstructions(),
+                "residual_convergence": residual_convergence(graphs["integrated"]),
                 "contract": "Exact whole-module interface, all required material retired, intact future inputs, every functional blocker renewed. Any enabled future-packet interaction before the exact boundary is unsafe. No relaxation."}
     return graphs, evidence
 
 
 if __name__ == "__main__":
     graphs, evidence = run()
-    (ROOT / "g214_graphs.json").write_text(json.dumps(graphs, sort_keys=True, separators=(",", ":")) + "\n")
-    (ROOT / "g214_evidence.json").write_text(json.dumps(evidence, sort_keys=True, indent=2) + "\n")
+    (ROOT / "g214_graphs.json").write_text(json.dumps(graphs, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+    (ROOT / "g214_evidence.json").write_text(json.dumps(evidence, sort_keys=True, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({name: result["summary"] for name, result in evidence["experiments"].items()}, indent=2))
