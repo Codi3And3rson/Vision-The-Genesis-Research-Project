@@ -1,0 +1,22 @@
+# Keep hashed G-214 artifacts consistent across Windows and Linux.
+/README_G214.md text eol=lf
+/g214_evidence.json text eol=lf
+/g214_graphs.json text eol=lf
+/g214_integrated.py text eol=lf
+/g214_obstruction_notes.md text eol=lf
+/g214_probe.py text eol=lf
+/g214_tests.txt text eol=lf
+/genesis_2_14_report.md text eol=lf
+/test_g214.py text eol=lf
+/README.md text eol=lf
+/g214_validation.json text eol=lf
+
+# Preserve the exact bytes recorded in the historical G-213 manifest.
+/README_G213.md text eol=lf
+/g213_evidence.json text eol=crlf
+/g213_explore.py text eol=lf
+/g213_graph.json text eol=crlf
+/g213_tests.txt text eol=crlf
+/g213_topology.py text eol=lf
+/genesis_2_13_report.md text eol=lf
+/test_g213.py text eol=lf

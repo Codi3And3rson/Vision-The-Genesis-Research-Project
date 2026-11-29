@@ -25,5 +25,5 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.14'
-      - name: Run core and G-213 tests
-        run: python -S -m unittest -v test_g213 test_genesis
+      - name: Run core, G-213, and G-214 tests
+        run: python -S -m unittest -v test_g214 test_g213 test_genesis

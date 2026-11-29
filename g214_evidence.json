@@ -14048,5 +14048,1371 @@
       }
     }
   },
+  "residual_convergence": {
+    "all_first_unsafe_exposures_covered": true,
+    "base_witness": {
+      "checkpoints": [
+        {
+          "admitted": [
+            false
+          ],
+          "after": 0,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 1,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 2,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 3,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 4,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": false,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 5,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 6,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 7,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 8,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 9,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 10,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 11,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        },
+        {
+          "admitted": [
+            false
+          ],
+          "after": 12,
+          "boundaries": [
+            {
+              "active_tail_pairs": [],
+              "after_packet": 1,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            },
+            {
+              "active_tail_pairs": [],
+              "after_packet": 2,
+              "exact": false,
+              "map": null,
+              "original_module_gone": true,
+              "tail_intact": true
+            }
+          ],
+          "packets_consumed": false,
+          "terminal": false,
+          "terminal_ready": false,
+          "unsafe_history": false
+        }
+      ],
+      "events": [
+        {
+          "born": [
+            29,
+            30,
+            31,
+            32
+          ],
+          "consumed": [
+            1,
+            6
+          ],
+          "pair": [
+            1,
+            6
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            33,
+            34,
+            35,
+            36
+          ],
+          "consumed": [
+            2,
+            8
+          ],
+          "pair": [
+            2,
+            8
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            37,
+            38,
+            39,
+            40
+          ],
+          "consumed": [
+            3,
+            33
+          ],
+          "pair": [
+            3,
+            33
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            41,
+            42,
+            43,
+            44
+          ],
+          "consumed": [
+            4,
+            37
+          ],
+          "pair": [
+            4,
+            37
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            45,
+            46,
+            47,
+            48
+          ],
+          "consumed": [
+            5,
+            38
+          ],
+          "pair": [
+            5,
+            38
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [
+            49,
+            50,
+            51,
+            52
+          ],
+          "consumed": [
+            7,
+            32
+          ],
+          "pair": [
+            7,
+            32
+          ],
+          "rule": "gamma-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            9,
+            34
+          ],
+          "pair": [
+            9,
+            34
+          ],
+          "rule": "delta-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            29,
+            30
+          ],
+          "pair": [
+            29,
+            30
+          ],
+          "rule": "delta-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            31,
+            35
+          ],
+          "pair": [
+            31,
+            35
+          ],
+          "rule": "gamma-gamma"
+        },
+        {
+          "born": [],
+          "consumed": [
+            39,
+            51
+          ],
+          "pair": [
+            39,
+            51
+          ],
+          "rule": "gamma-gamma"
+        },
+        {
+          "born": [],
+          "consumed": [
+            49,
+            50
+          ],
+          "pair": [
+            49,
+            50
+          ],
+          "rule": "delta-delta"
+        },
+        {
+          "born": [],
+          "consumed": [
+            43,
+            47
+          ],
+          "pair": [
+            43,
+            47
+          ],
+          "rule": "gamma-gamma"
+        }
+      ],
+      "final": {
+        "agents": [
+          [
+            10,
+            "delta"
+          ],
+          [
+            11,
+            "delta"
+          ],
+          [
+            12,
+            "delta"
+          ],
+          [
+            13,
+            "delta"
+          ],
+          [
+            14,
+            "delta"
+          ],
+          [
+            15,
+            "delta"
+          ],
+          [
+            16,
+            "delta"
+          ],
+          [
+            17,
+            "delta"
+          ],
+          [
+            18,
+            "delta"
+          ],
+          [
+            19,
+            "delta"
+          ],
+          [
+            20,
+            "delta"
+          ],
+          [
+            21,
+            "delta"
+          ],
+          [
+            22,
+            "gamma"
+          ],
+          [
+            23,
+            "gamma"
+          ],
+          [
+            24,
+            "gamma"
+          ],
+          [
+            25,
+            "gamma"
+          ],
+          [
+            26,
+            "gamma"
+          ],
+          [
+            27,
+            "gamma"
+          ],
+          [
+            28,
+            "gamma"
+          ],
+          [
+            36,
+            "gamma"
+          ],
+          [
+            40,
+            "gamma"
+          ],
+          [
+            41,
+            "delta"
+          ],
+          [
+            42,
+            "delta"
+          ],
+          [
+            44,
+            "gamma"
+          ],
+          [
+            45,
+            "delta"
+          ],
+          [
+            46,
+            "delta"
+          ],
+          [
+            48,
+            "gamma"
+          ],
+          [
+            52,
+            "gamma"
+          ]
+        ],
+        "capacity": 256,
+        "format": "genesis-ic-0.1",
+        "fuel": 244,
+        "next_id": 53,
+        "tick": 12,
+        "wires": [
+          [
+            [
+              10,
+              0
+            ],
+            [
+              41,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              52,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              18,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              0
+            ],
+            [
+              42,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              36,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              45,
+              0
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              16,
+              0
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              20,
+              0
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              46,
+              0
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          [
+            [
+              14,
+              1
+            ],
+            [
+              16,
+              1
+            ]
+          ],
+          [
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              15,
+              1
+            ],
+            [
+              17,
+              1
+            ]
+          ],
+          [
+            [
+              15,
+              2
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            [
+              16,
+              2
+            ],
+            [
+              19,
+              1
+            ]
+          ],
+          [
+            [
+              17,
+              0
+            ],
+            [
+              36,
+              2
+            ]
+          ],
+          [
+            [
+              17,
+              2
+            ],
+            [
+              24,
+              1
+            ]
+          ],
+          [
+            [
+              18,
+              2
+            ],
+            [
+              25,
+              1
+            ]
+          ],
+          [
+            [
+              19,
+              2
+            ],
+            [
+              26,
+              1
+            ]
+          ],
+          [
+            [
+              20,
+              1
+            ],
+            [
+              23,
+              1
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              27,
+              1
+            ]
+          ],
+          [
+            [
+              21,
+              1
+            ],
+            [
+              22,
+              1
+            ]
+          ],
+          [
+            [
+              21,
+              2
+            ],
+            [
+              28,
+              1
+            ]
+          ],
+          [
+            [
+              22,
+              0
+            ],
+            [
+              22,
+              2
+            ]
+          ],
+          [
+            [
+              23,
+              0
+            ],
+            [
+              23,
+              2
+            ]
+          ],
+          [
+            [
+              24,
+              0
+            ],
+            [
+              24,
+              2
+            ]
+          ],
+          [
+            [
+              25,
+              0
+            ],
+            [
+              25,
+              2
+            ]
+          ],
+          [
+            [
+              26,
+              0
+            ],
+            [
+              26,
+              2
+            ]
+          ],
+          [
+            [
+              27,
+              0
+            ],
+            [
+              27,
+              2
+            ]
+          ],
+          [
+            [
+              28,
+              0
+            ],
+            [
+              28,
+              2
+            ]
+          ],
+          [
+            [
+              36,
+              1
+            ],
+            [
+              40,
+              0
+            ]
+          ],
+          [
+            [
+              40,
+              1
+            ],
+            [
+              44,
+              0
+            ]
+          ],
+          [
+            [
+              40,
+              2
+            ],
+            [
+              48,
+              0
+            ]
+          ],
+          [
+            [
+              41,
+              1
+            ],
+            [
+              46,
+              1
+            ]
+          ],
+          [
+            [
+              41,
+              2
+            ],
+            [
+              44,
+              1
+            ]
+          ],
+          [
+            [
+              42,
+              1
+            ],
+            [
+              45,
+              1
+            ]
+          ],
+          [
+            [
+              42,
+              2
+            ],
+            [
+              44,
+              2
+            ]
+          ],
+          [
+            [
+              45,
+              2
+            ],
+            [
+              48,
+              1
+            ]
+          ],
+          [
+            [
+              46,
+              2
+            ],
+            [
+              48,
+              2
+            ]
+          ],
+          [
+            [
+              52,
+              1
+            ],
+            [
+              52,
+              2
+            ]
+          ]
+        ]
+      },
+      "ledger": {
+        "births": 24,
+        "consumptions": 24,
+        "final_agents": 28,
+        "initial_agents": 28
+      }
+    },
+    "domain": "Intact future packet; all old module agents gone; exactly the renewed core loop and four-Gamma helper/tree skeleton remain as non-anchor Gammas, with helper port attached.",
+    "native_release_formula": {
+      "core": "X and W",
+      "exact_renewal": "X and Y and Z and W",
+      "gate_entry": "Y and Z"
+    },
+    "rows": [
+      {
+        "completed_leaves": [],
+        "core_enabled": false,
+        "events": 12,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 595,
+        "pending_leaves": [
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ],
+        "remaining_agents": 28
+      },
+      {
+        "completed_leaves": [
+          "X"
+        ],
+        "core_enabled": false,
+        "events": 13,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 616,
+        "pending_leaves": [
+          "W",
+          "Y",
+          "Z"
+        ],
+        "remaining_agents": 26
+      },
+      {
+        "completed_leaves": [
+          "Y"
+        ],
+        "core_enabled": false,
+        "events": 13,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 621,
+        "pending_leaves": [
+          "W",
+          "X",
+          "Z"
+        ],
+        "remaining_agents": 26
+      },
+      {
+        "completed_leaves": [
+          "Z"
+        ],
+        "core_enabled": false,
+        "events": 13,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 623,
+        "pending_leaves": [
+          "W",
+          "X",
+          "Y"
+        ],
+        "remaining_agents": 26
+      },
+      {
+        "completed_leaves": [
+          "W"
+        ],
+        "core_enabled": false,
+        "events": 13,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 624,
+        "pending_leaves": [
+          "X",
+          "Y",
+          "Z"
+        ],
+        "remaining_agents": 26
+      },
+      {
+        "completed_leaves": [
+          "X",
+          "Y"
+        ],
+        "core_enabled": false,
+        "events": 14,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 630,
+        "pending_leaves": [
+          "W",
+          "Z"
+        ],
+        "remaining_agents": 24
+      },
+      {
+        "completed_leaves": [
+          "X",
+          "Z"
+        ],
+        "core_enabled": false,
+        "events": 14,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 632,
+        "pending_leaves": [
+          "W",
+          "Y"
+        ],
+        "remaining_agents": 24
+      },
+      {
+        "completed_leaves": [
+          "W",
+          "X"
+        ],
+        "core_enabled": true,
+        "events": 14,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 633,
+        "pending_leaves": [
+          "Y",
+          "Z"
+        ],
+        "remaining_agents": 24
+      },
+      {
+        "completed_leaves": [
+          "Y",
+          "Z"
+        ],
+        "core_enabled": false,
+        "events": 14,
+        "exact_boundary": false,
+        "gate_entry_enabled": true,
+        "node": 635,
+        "pending_leaves": [
+          "W",
+          "X"
+        ],
+        "remaining_agents": 24
+      },
+      {
+        "completed_leaves": [
+          "W",
+          "Y"
+        ],
+        "core_enabled": false,
+        "events": 14,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 636,
+        "pending_leaves": [
+          "X",
+          "Z"
+        ],
+        "remaining_agents": 24
+      },
+      {
+        "completed_leaves": [
+          "W",
+          "Z"
+        ],
+        "core_enabled": false,
+        "events": 14,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 637,
+        "pending_leaves": [
+          "X",
+          "Y"
+        ],
+        "remaining_agents": 24
+      },
+      {
+        "completed_leaves": [
+          "X",
+          "Y",
+          "Z"
+        ],
+        "core_enabled": false,
+        "events": 15,
+        "exact_boundary": false,
+        "gate_entry_enabled": true,
+        "node": 639,
+        "pending_leaves": [
+          "W"
+        ],
+        "remaining_agents": 22
+      },
+      {
+        "completed_leaves": [
+          "W",
+          "X",
+          "Y"
+        ],
+        "core_enabled": true,
+        "events": 15,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 640,
+        "pending_leaves": [
+          "Z"
+        ],
+        "remaining_agents": 22
+      },
+      {
+        "completed_leaves": [
+          "W",
+          "X",
+          "Z"
+        ],
+        "core_enabled": true,
+        "events": 15,
+        "exact_boundary": false,
+        "gate_entry_enabled": false,
+        "node": 641,
+        "pending_leaves": [
+          "Y"
+        ],
+        "remaining_agents": 22
+      },
+      {
+        "completed_leaves": [
+          "W",
+          "Y",
+          "Z"
+        ],
+        "core_enabled": false,
+        "events": 15,
+        "exact_boundary": false,
+        "gate_entry_enabled": true,
+        "node": 643,
+        "pending_leaves": [
+          "X"
+        ],
+        "remaining_agents": 22
+      },
+      {
+        "completed_leaves": [
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ],
+        "core_enabled": true,
+        "events": 16,
+        "exact_boundary": true,
+        "gate_entry_enabled": true,
+        "node": 645,
+        "pending_leaves": [],
+        "remaining_agents": 20
+      }
+    ],
+    "unsafe_intact_frontier_nodes": [
+      633,
+      635,
+      639,
+      640,
+      641,
+      643
+    ]
+  },
   "schema": "genesis-g214-convergence-v1"
 }

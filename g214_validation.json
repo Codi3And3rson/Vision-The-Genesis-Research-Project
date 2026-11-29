@@ -1,0 +1,185 @@
+{
+  "all_native_quotient_graphs_complete": true,
+  "archived_transitions_replayed_with_explicit_bijections": 6747,
+  "artifact_sha256": {
+    "README_G214.md": "12e2e33b381747b65004bf3f3a7518c5a9cf473d635a85b35907c6e2ce3ef03c",
+    "g214_evidence.json": "68029de33a4cb8a5f61fa5f7604850646b5589674690ef393067f9eda660f5c4",
+    "g214_graphs.json": "50de9f830f8fde2b0035f8588e04242d069d14d1d8797a4f2345176433e1c260",
+    "g214_integrated.py": "904c5b8d1ad83b3599bd28f850364988eacadb45d8d41f11bf63268d93f62bd2",
+    "g214_obstruction_notes.md": "123cc83ccc8b8f62f83c959dfbfbdf2951ce91a7df4c770c89b6d1b91f49d182",
+    "g214_probe.py": "631c6662e02f0579c742d7c7a8ae53d520039a960e7602944781537efbea6340",
+    "g214_tests.txt": "f60e461e43c05e1e8b740727f56ed5cf3c4b56230cb882854c6d31783ee049ff",
+    "genesis_2_14_report.md": "284e6c95fb677272664d2ab753a82d66058448e68ef8b5222e78cc41d9a9274e",
+    "test_g214.py": "06d1d65c32871659b634763ebc49d8a2452251f04e2df158f32290ce2d4fca18"
+  },
+  "both_evidence_artifacts_reproduce_byte_identically": true,
+  "client_date": "2026-11-29",
+  "errors": 0,
+  "exact_contract_retained": true,
+  "existing_kernel_archive_tests": 11,
+  "failures": 0,
+  "first_unsafe_intact_frontier_states": 6,
+  "focused_probe_tests": 6,
+  "inherited_checks": {
+    "all_recorded_hashes_match": false,
+    "g207_file_entries_checked": 2942,
+    "g207_file_entries_matched": 2941,
+    "g207_manifest_sha256": "36310448846691bd4ec9ddb000fd7451919f24087371d1eaf2232211fc5e36d0",
+    "g207_mismatches": [
+      {
+        "actual": "d108f3560ddec48d36d20366bf5dbd9ed8567a146962e22b0c53f031dd972b14",
+        "expected": "c8c879e0a0aaabfe81eaba7479ed539d90883ba842b422938e892b9b505a7c41",
+        "path": "README.md"
+      }
+    ],
+    "kernel_and_research_artifact_hashes_match": true,
+    "later_recorded_artifact_entries_verified": 42,
+    "readme_current_version_preserved": true,
+    "validation_sha256": {
+      "g208_validation.json": "18f329b4c00a98cef41954b6e54cf05ef3c9aa0b1cba516d0ad9c432c54d3486",
+      "g209_validation.json": "b4c0e9417e2c92672d010227c4696af8cf75a9ef2aa284c7cbb868245bb379c9",
+      "g210_validation.json": "2ac77e8dfe8325cbe5416027c0a3344c3af83e144f5d5a0ff4fa79a869cc3168",
+      "g211_validation.json": "b097d73df28866882640fcafee3a8972acd0c2b1a5064deb60d0bafe3bca07e2",
+      "g212_validation.json": "a714f2147344e1c9fc38c9207b34fe7712f90a36867bbe0909184ffc687b4478",
+      "g213_validation.json": "88ae5012b1deace412a2e3e478d13f4979d83401f3b3a282e92310d4769a1fce"
+    }
+  },
+  "kernel_sha256": "67ae1afcbac32ca8d6422c95c331dfda5bba367cda8d6d4cfd2b85b9cec1ace2",
+  "kernel_unchanged": true,
+  "python": "3.14.4",
+  "residual_completion_subsets_verified": 16,
+  "schema": "genesis-g214-validation-v1",
+  "states": 1850,
+  "summaries": {
+    "coupled_crossed": {
+      "all_maximal_paths_terminal_ready": false,
+      "bounds": {
+        "events": 64,
+        "states": 50000
+      },
+      "complete": true,
+      "cutoffs": [],
+      "edges": 740,
+      "expanded": 232,
+      "history_entries": 476,
+      "interface_only_sensitivity": {
+        "definition": "Exact five-gamma labelled interface and intact input tail; detached leftover material is permitted. This is a diagnostic, not a change to the primary boundary.",
+        "safe_paths": 252560,
+        "unsafe_paths": 0
+      },
+      "max_depth": 12,
+      "maximal_paths": 252560,
+      "packets": 2,
+      "peak_agents": 40,
+      "renewal_states": [
+        0,
+        0
+      ],
+      "safe_live_paths": 0,
+      "states": 232,
+      "terminal_classes": [
+        {
+          "admitted_mask": 0,
+          "events": 12,
+          "paths": 252560,
+          "terminal_ready": false,
+          "unsafe": false
+        }
+      ],
+      "terminal_states": 1,
+      "unsafe_paths": 0
+    },
+    "coupled_parallel": {
+      "all_maximal_paths_terminal_ready": false,
+      "bounds": {
+        "events": 64,
+        "states": 50000
+      },
+      "complete": true,
+      "cutoffs": [],
+      "edges": 740,
+      "expanded": 232,
+      "history_entries": 476,
+      "interface_only_sensitivity": {
+        "definition": "Exact five-gamma labelled interface and intact input tail; detached leftover material is permitted. This is a diagnostic, not a change to the primary boundary.",
+        "safe_paths": 252560,
+        "unsafe_paths": 0
+      },
+      "max_depth": 12,
+      "maximal_paths": 252560,
+      "packets": 2,
+      "peak_agents": 40,
+      "renewal_states": [
+        0,
+        0
+      ],
+      "safe_live_paths": 0,
+      "states": 232,
+      "terminal_classes": [
+        {
+          "admitted_mask": 0,
+          "events": 12,
+          "paths": 252560,
+          "terminal_ready": false,
+          "unsafe": false
+        }
+      ],
+      "terminal_states": 1,
+      "unsafe_paths": 0
+    },
+    "integrated": {
+      "all_maximal_paths_terminal_ready": true,
+      "bounds": {
+        "events": 64,
+        "states": 50000
+      },
+      "complete": true,
+      "cutoffs": [],
+      "edges": 5267,
+      "expanded": 1386,
+      "history_entries": 5425,
+      "interface_only_sensitivity": {
+        "definition": "Exact five-gamma labelled interface and intact input tail; detached leftover material is permitted. This is a diagnostic, not a change to the primary boundary.",
+        "safe_paths": 2042087357685760,
+        "unsafe_paths": 3802180655688144
+      },
+      "max_depth": 32,
+      "maximal_paths": 5844268013373904,
+      "packets": 2,
+      "peak_agents": 40,
+      "renewal_states": [
+        1,
+        1
+      ],
+      "safe_live_paths": 2042087357685760,
+      "states": 1386,
+      "terminal_classes": [
+        {
+          "admitted_mask": 0,
+          "events": 32,
+          "paths": 1988905196675280,
+          "terminal_ready": true,
+          "unsafe": true
+        },
+        {
+          "admitted_mask": 1,
+          "events": 32,
+          "paths": 2042087357685760,
+          "terminal_ready": true,
+          "unsafe": false
+        },
+        {
+          "admitted_mask": 1,
+          "events": 32,
+          "paths": 1813275459012864,
+          "terminal_ready": true,
+          "unsafe": true
+        }
+      ],
+      "terminal_states": 1,
+      "unsafe_paths": 3802180655688144
+    }
+  },
+  "test_command": "python -S -m unittest -v test_g214 test_genesis",
+  "tests_run": 17
+}
